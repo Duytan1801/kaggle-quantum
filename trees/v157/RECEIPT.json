@@ -1,0 +1,84 @@
+{
+ "portfolio": "v157_cost_surface",
+ "shas_ok": true,
+ "verifiers": [
+  "verify_submission_invsqrt.py",
+  "verify_submission_dqi.py",
+  "dfthcsos/verify.py"
+ ],
+ "verifies": {
+  "invsqrt": {
+   "status": "PASS",
+   "score": 60639.92586221679,
+   "num_qubits": 37,
+   "toffoli_count": 1401.875328581306,
+   "toffoli_equivalent": 1638.9169151950484,
+   "rotation_count": 33.0,
+   "rotation_eps": 2.783547271556754e-13,
+   "verified_shots": 200540928,
+   "worst_error_over_tolerance": 0.9989875177643798,
+   "worst_x": 426,
+   "circuit_sha256": "fb9f8e5aa5cee8b1f65dfd0e3c30e134478f411d3f4ac01158152000ac02cda0"
+  },
+  "dqi": {
+   "status": "PASS",
+   "score": 306425274449.66595,
+   "num_qubits": 900,
+   "toffoli_count": 316113.3539355469,
+   "value_errors": 1,
+   "phase_errors": 0,
+   "verified_shots": 102400,
+   "effective_error_rate": 0.0009104197583220583,
+   "repetition_factor": 1.1967314991687559,
+   "circuit_sha256": "6f292c66cf0b24c0c462aafbb499e050c5dd45274fa712bdcdcb59eb6679c03e"
+  },
+  "dfthcsos": {
+   "status": "PASS",
+   "score": 249036492.05325943,
+   "num_qubits": 405,
+   "toffoli_count": 13108.0,
+   "lambda_eff": 46.91065903646806,
+   "batch_size": 5
+  }
+ },
+ "leg_timings": {
+  "invsqrt": 689.1,
+  "dqi": 246.3,
+  "dfthcsos": 24.6
+ },
+ "public_dqi_evidence": [
+  {
+   "release": "konradbhopenottaken/qcc-best-per-task-merge-lb-33-31090",
+   "public_lb": 33.3109,
+   "dqi_sha256": "6f292c66cf0b24c0c462aafbb499e050c5dd45274fa712bdcdcb59eb6679c03e",
+   "note": "the best-per-task merge tree that ships these exact DQI bytes together with the SAME invsqrt 6709af70 and the SAME chemistry npz 6d455bb8 + 15 loaders we ship in v155; its notebook ran the unchanged official verifiers on every file and the tree scored 33.31090 on the board -- i.e. +0.00022 over our v154 33.31068 with the same other two legs"
+  },
+  {
+   "release": "goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-31092 (V38)",
+   "public_lb": 33.31092,
+   "dqi_sha256": "6f292c66cf0b24c0c462aafbb499e050c5dd45274fa712bdcdcb59eb6679c03e",
+   "note": "the V38 public tree whose DQI is these exact bytes (unchanged, pinned by sha256 in the notebook); its other two legs are 6709af70 and a chemistry table that is 343.59 cost units better than ours, so V38 is +0.00024 over v154"
+  },
+  {
+   "release": "konradbhopenottaken/qcc-light-mu-selector-dqi (dataset)",
+   "public_lb": null,
+   "dqi_sha256": "6f292c66cf0b24c0c462aafbb499e050c5dd45274fa712bdcdcb59eb6679c03e",
+   "note": "the public dataset that ships these exact bytes as dqi_6f292c66.kmb.xz (uncompressed sha256 6f292c66..., 779,195,574 B, 900 q, Apache-2.0, NOTICE credits Syed Asad Ali as the generator author)"
+  }
+ ],
+ "dqi_default_salt_failed_shots": 1,
+ "ratios": {
+  "invsqrt": 34.24763807320661,
+  "dqi": 79.7566833465867,
+  "dfthcsos": 13.474328844938526
+ },
+ "gm": 33.26352607585092,
+ "dataset": "badboyhalo1801/qcc-release-v157",
+ "source": {
+  "release": "atakanaldemir/qcc-cost-surface-and-phase-checks (V7)",
+  "public_lb": null,
+  "public_projection": 33.3143532006668,
+  "note": "v157 adopts the atakanaldemir V7 cost-surface tree.  The inverse is the Maoxin V7 measurement-conditioned phase fold (fb9f8e5a, 37 q, official cost 60,639.92586221679), the chemistry is the goodpjw V40 table refit by atakanaldemir (npz cb4ff0b9 + 15 loaders, T 13,108, Q 405, lambda_eff 46.91065903646806, official cost 249,036,492.05325943), and the DQI is BYTE-IDENTICAL to our v155 (6f292c66).  Their own notebook ran the unchanged official verifiers on every file and reports the local default-salt GM 33.26352608 -- which reproduces exactly from their leg costs.  The board draw for the DQI is a deterministic function of its bytes, so the clean 0-failure draw from ref 59090628 carries over.  Expected v157 board score = 33.31433246 (+0.00343246).  The prior note follows for lineage: v155 = v154 with ONE leg swapped: the DQI is the 6f292c66 file published by konrad (900 q, Tony Li decoder plus ten public gate rewrites, Apache-2.0, generator by Syed Asad Ali), replacing our b183c793.  The other two legs are byte-identical to v154: invsqrt 6709af70 (37 q, 60,658.40) and chemistry npz 6d455bb8 + 15 loaders (T 13,108, lambda_eff 46.910872871, cost 249,037,627.24).  Public board evidence for these exact bytes: konrad merge 33.31090 and goodpjw2008 V38 33.31092, against our v154 33.31068 -> expected +0.00022."
+ },
+ "verdict": "V157-RECEIPT-PASS"
+}

@@ -133,6 +133,25 @@ else
   log "public radar fresh (age ${radar_age}s) — reusing work/harvest/PENDING.tsv"
 fi
 
+# ---- Stage 0.5: MCP pulse (arxiv watches + local paper cache) --------------
+# The MCP servers are the campaign's sensors and library.  Asking the model to
+# "use the MCPs" is a request, not a guarantee, so the PIPELINE does the pull:
+# harness/mcp_pulse.py calls the same code path the arxiv MCP exposes to the
+# model (arxiv_mcp_server.tools.alerts.handle_check_alerts) and writes
+#   work/recon/mcp_alerts.md        new papers on the registered topic watches
+#   work/recon/mcp_paper_cache.md   every paper already downloaded (do not re-read)
+# The wake prompt tells the agent to read both.  Best-effort: a failure here
+# must never abort the wake.
+MCP_PY=${MCP_PY:-$HOME/.local/share/uv/tools/arxiv-mcp-server/bin/python}
+if [ -x "$MCP_PY" ] && [ -f "$PROJ/harness/mcp_pulse.py" ]; then
+  MCP_START=$(date +%s)
+  timeout 300 "$MCP_PY" "$PROJ/harness/mcp_pulse.py" >>"$LOG" 2>&1 \
+    || log "MCP pulse FAILED (rc=$?) — continuing (agent can call arxiv.check_alerts itself)"
+  log "MCP pulse done in $(( $(date +%s) - MCP_START ))s"
+else
+  log "MCP pulse skipped (interpreter or script missing)"
+fi
+
 # ---- Stage 1: primary model A ----------------------------------------------
 backoff=$RETRY_BASE
 a429=0

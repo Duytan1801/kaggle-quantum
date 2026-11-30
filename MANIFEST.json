@@ -1,8 +1,8 @@
 {
  "files": {
   "state/RESEARCH_DOCTRINE.md": {
-   "sha256": "5def48439c028b028c12a71c7e5d4a99e7333480a10d534cf2816d8d4acf654f",
-   "size": 10181
+   "sha256": "c93a6f0faeea88c5a2efb769617c826cc647ff0a198c581b32652cc11c29c018",
+   "size": 11404
   },
   "state/RESEARCH.md": {
    "sha256": "086a2a42f2dd1542382e643020882d2c74c734536d0df14eb4f32828f429f125",
@@ -17,40 +17,40 @@
    "size": 41717
   },
   "state/KERNEL_WATCH.md": {
-   "sha256": "b7753fe3430f7ce135adfb76eda877d2e9d0ce0ff19d854c11d59bd893d501bf",
-   "size": 108457
+   "sha256": "65895e90ad4b1372fafc281ce21afb7ee3e7ef8de5bcfd14785d50555696e753",
+   "size": 111775
   },
   "state/RESEARCH_STATE.md": {
-   "sha256": "41a580c4a5e7502f841073156b578412162d17f6abbd14935156313cf807b2b4",
-   "size": 105641
+   "sha256": "f3192837ad93edf24b9a54f61bd3f85f49390b96444a7c008fb2c23299f2c5e7",
+   "size": 113399
   },
   "state/CALIBRATION.md": {
-   "sha256": "3151605f7e5fc83888daf1fe6cae7fdce9f747477c6fc55ab89a25e85914e166",
-   "size": 31872
+   "sha256": "219d829c3b84fe82d7b7bf6cc548e41e26775695144b075b2c169a6811a795d8",
+   "size": 36108
   },
   "state/GOALS.md": {
    "sha256": "9fe7d7f50845a83b53d91068546b5a7c8e5e3a0e86a7d6d16f02c3ab07f3aa05",
    "size": 29141
   },
   "harvest/ADOPTED.tsv": {
-   "sha256": "9a66c109a2c16b92250dbeaa291ad0ef5ad73fdef549debeb74047cf5fe8fc8e",
-   "size": 251133
+   "sha256": "284d97bf96f83d1c6276c20e967166b67c68e69aef9d705189831f486c7eecee",
+   "size": 301351
   },
   "harvest/watch.log": {
-   "sha256": "78046b312a61b22c96ac86cfe0e2f131127ab34e60969e3fb74a117949dddf6e",
-   "size": 448457
+   "sha256": "1be3b4ada8981c4b8e7ca9a89106c455d959824c8b86ac00f23d91884aa75b00",
+   "size": 641837
   },
   "harvest/PENDING.tsv": {
-   "sha256": "47df0b18459374c29ea3343a500b918dcbfbd66a84b67924429adec63e23294c",
-   "size": 325
+   "sha256": "b4001989f177f934b8b66d0a83619cb8201a80df663a4c8b4c84b9b7ab56d5fc",
+   "size": 1019
   },
   "harvest/SEEN.tsv": {
-   "sha256": "6d57ce3458eeb1a58ccb1160489ad614f5bd05b535cbbe4dd1aeeb19e8a33147",
-   "size": 111710
+   "sha256": "24e06486cb87eaf1f98e78ddb42e57e24e5834708c9abb444408f274df38398d",
+   "size": 139491
   },
   "harvest/AUTHORS.txt": {
-   "sha256": "89b670b7b6821ebe67bdf7ef3116d96acbe6c0a23911f5202d4b7042dc1e0c4b",
-   "size": 2626
+   "sha256": "5540198830eea523c0067d60ff8c66426d56870515c1c4927427c52d5bd40167",
+   "size": 2772
   },
   "harness/harvest_kernels.sh": {
    "sha256": "ff9d79fdbe96071916fd4b2eb214139178ee9b41bfd9782049fafc62a52e9a21",
@@ -69,8 +69,8 @@
    "size": 2188
   },
   "harness/CONTINUE_PROMPT.md": {
-   "sha256": "5a35aa9929a7ae6d6485c5e7247be63520ad9bf40d4f0f4cb7bc8f93b1f58d8a",
-   "size": 5202
+   "sha256": "c14679a606263cb1cdeed4eed8d62c9fec6705c03392a68ee40f7b28d5c9a893",
+   "size": 6610
   },
   "harness/watch_public.sh": {
    "sha256": "3231755f4e78934c23bc7132c6a372f043c093d3b32f1dc58b883c920b275e94",
@@ -85,8 +85,12 @@
    "size": 16762
   },
   "harness/campaign_wake.sh": {
-   "sha256": "f5da899f3bc818fe2e1d7cfb50a6fcad658f9c75c5cb3b3b6d26d36d44d91fe3",
-   "size": 8884
+   "sha256": "ef3c3a11868c05c274033e3249a850735c8b968b4c956e151de265ab1db31830",
+   "size": 9991
+  },
+  "tools/chem_h50.py": {
+   "sha256": "ff6680ac4cd2a37163f0c910ed70a16306def7e2a3e74256b0ced1f50dfb17c4",
+   "size": 18602
   },
   "tools/build_moat_v141.generated.py": {
    "sha256": "113a129385e60c6a07ab0ab28a339a61e835adcf40eabb1c3dc8bde84051791c",
@@ -112,6 +116,10 @@
    "sha256": "d533fd1d68b58ee4618723dcaba45244866855f7d5496e2430f68e188d0f2a55",
    "size": 5087
   },
+  "tools/invsqrt_dial_common.py": {
+   "sha256": "2f2ea0b0e60d0d664a4e2233ce114897e3fe342202e3dfbb8b769dbc134f4ddd",
+   "size": 2851
+  },
   "tools/build_moat_v143.py": {
    "sha256": "948e3ffa8703d1f29c1533966958a08a1e2e941354a57f4c7d97e4ca3ec7f9f5",
    "size": 2401
@@ -120,6 +128,10 @@
    "sha256": "4fbaba0078794bdc512a11e36ef0641a9a85c7b004f8962665ecd29411a9ce14",
    "size": 2457
   },
+  "tools/chem_wtriv.py": {
+   "sha256": "c168304fd51959b03220b3f62fc1f96ee7fa2c9ffe41fb234ee122791779f5e5",
+   "size": 3016
+  },
   "tools/build_receipt_v145.py": {
    "sha256": "07968977d8408a17ed1e542c45bb3c0ce8227ee3dcb3cc62eb3cd64461f502f4",
    "size": 8952
@@ -127,6 +139,10 @@
   "tools/radar_queue.py": {
    "sha256": "21b4cdb19496963acc479226e079e27f6690d1068037bfbabf5230b9d551fe1f",
    "size": 3409
+  },
+  "tools/invsqrt_dial_model.py": {
+   "sha256": "2d0370a7222d160e5af9c083f8939b5c6d7bbdf996c753d51f1a7ef9ea606611",
+   "size": 6205
   },
   "tools/chem_pstruct.py": {
    "sha256": "660bd7f738280f129e4ec1e583c960c9f7d7c6449c9a743e010c58cfba68f813",
@@ -140,6 +156,10 @@
    "sha256": "7f2c920a5e3080ac5009aa9badeb42f800eb5e349b6e069ab73228adf5e38c16",
    "size": 7331
   },
+  "tools/chem_dbg4.py": {
+   "sha256": "528dcc3387b7b84bf244c2187d55c54295130a9a91233a5adaeb18d5b285cc8f",
+   "size": 2916
+  },
   "tools/build_moat_v132.py": {
    "sha256": "5bddf3ef95443d3a1161ed6f061164658d88b0dd6df8fa7a1bb45efc72ea2a2b",
    "size": 11452
@@ -151,6 +171,10 @@
   "tools/chem_dbg2.py": {
    "sha256": "1921c025bc8abe39f1ad5d03961908b60dd62f7a4ef22c747b13aa235c3e28df",
    "size": 1896
+  },
+  "tools/build_moat_v157.py": {
+   "sha256": "a50a3d637032ca1eecbe2d10194cb725376e1a8facca18dfb099ecb6535cc8c3",
+   "size": 18022
   },
   "tools/chem_cross_sweep.py": {
    "sha256": "cc8e5b25245b067ad2ba42824c643dcb2420dc0de1e4d400cda8ca878db80ab3",
@@ -184,6 +208,10 @@
    "sha256": "1fff51e2ee757ebb77ef7037e951f2cecdfd94f79e3538eea894c6ffe0a48191",
    "size": 5825
   },
+  "tools/chem_emit.py": {
+   "sha256": "54796f30d973b29d32e33141e88467afd0c4805dc01eff292972187180c84ebc",
+   "size": 2876
+  },
   "tools/assemble_v130.py": {
    "sha256": "9d274b521ceb9580ae98f5943c3f9b3cdf1fb5ef9a8f5765d533cbc9a79c1f00",
    "size": 8554
@@ -195,6 +223,10 @@
   "tools/dqi_equiv_check.py": {
    "sha256": "d5c4f031e7ede83343ab3f98cca7caffbe426b86e869bc3b5ec2d4361054b0ef",
    "size": 3917
+  },
+  "tools/chem_swap.py": {
+   "sha256": "063c29b33788b2c2ac09479e76dde3b622daf0da19b610d3c33ef3a201be3114",
+   "size": 2943
   },
   "tools/rebuild_chem_npz.py": {
    "sha256": "43a85828dfb7199f889168b969e62a1e3d973e1cbf7458145d70f1f38bb1953f",
@@ -272,6 +304,18 @@
    "sha256": "4f672eb1005ce6e40446902da565dc106a6ec18395dcdd005d12aedac3c88da0",
    "size": 6271
   },
+  "tools/chem_lam2.py": {
+   "sha256": "78971d6d85da3bf8c7d9482098ac123d5df82fda4d95074b4d8b175008c28d07",
+   "size": 5140
+  },
+  "tools/invsqrt_dial_sens.py": {
+   "sha256": "ee36087556c7b2b85f8445c7e3d8c846daff9481ec9bc47889f984d9ed2267f1",
+   "size": 7178
+  },
+  "tools/chem_zfree.py": {
+   "sha256": "b0de9424e9f1184444b8c8aa374e7d74d634ba0ed162218f81748b3c709b8840",
+   "size": 5592
+  },
   "tools/build_moat_v123.py": {
    "sha256": "2e4ddbe57739779569c0b4d0079f03932ddaa1fa9cdbb4298cbfd2000bf530ac",
    "size": 7244
@@ -291,6 +335,10 @@
   "tools/build_moat_v151.py": {
    "sha256": "53d0d511efbe84d07c0666f5a6617e3a3041e017eb10b8db121f048b184e7e67",
    "size": 13321
+  },
+  "tools/chem_greedy.py": {
+   "sha256": "8673e19898b5829aa59b4963f97ccaf0ffcc36d573520a0c8cd31b39533d0b6b",
+   "size": 5287
   },
   "tools/chem_bankrank.py": {
    "sha256": "e7b205b11e27e3c9bb02d9444ea147151647f6522e5f8044e372bf5d185309bf",
@@ -316,6 +364,10 @@
    "sha256": "ce5f33bc78602f7401adef4fc62b53c6b442b874c42690c7da118391ab88a622",
    "size": 12970
   },
+  "tools/chem_deg2.py": {
+   "sha256": "25c911b87596baef1e9bc1f889276f3cc4c4ee5a6a6235fdd1dd26a343bd2c74",
+   "size": 3987
+  },
   "tools/build_salt_lab.py": {
    "sha256": "efa1db52fe6783b2ba63f49b9eb3360f13142dee9fddc365cca891101dc3f207",
    "size": 7212
@@ -328,6 +380,10 @@
    "sha256": "86868a0763579b6aa42a3664387403987b39809bb622001711180b0687202aba",
    "size": 1419
   },
+  "tools/chem_config_targets.py": {
+   "sha256": "9291c414d7dff8308b6e6f40f86918db269b497da669086e51973cfe808faf7e",
+   "size": 3569
+  },
   "tools/build_moat_v127.py": {
    "sha256": "c370ab02e43150dbf694631ac53760e4888f401a0605a0c44c33e311ae872c2c",
    "size": 7922
@@ -335,6 +391,14 @@
   "tools/scratch_funcs.py": {
    "sha256": "d6df1048539d5ef50b8d3b62f93e0a7867ccef7f48b813a04a06be303bce1708",
    "size": 3529
+  },
+  "tools/chem_zspan.py": {
+   "sha256": "dd81267e23a586db40de0a249aff9b3dad740b2303ca5d8394967a0370af8f6c",
+   "size": 7636
+  },
+  "tools/chem_metrics.py": {
+   "sha256": "f86d95634da1487972f48592981f089f8cdba164cecffa65ac967eb89643a72d",
+   "size": 4193
   },
   "tools/cmp_tree.py": {
    "sha256": "bcfc8e025823cd0b0e8b639adfe992efa642d38bac0a16b0655aa6175bfee445",
@@ -352,9 +416,17 @@
    "sha256": "296066dfeee999c31dbf6e4155a532fe1d9ac0e46ff121404d2a175b92a91994",
    "size": 13667
   },
+  "tools/chem_qspan.py": {
+   "sha256": "011dd479b88cd74916dcecb3fac4e220cedba0e860f3b3b4daee02a71314f5f4",
+   "size": 4547
+  },
   "tools/h24_divider_affine.py": {
    "sha256": "10e1d80ea37a82ac1294b6194f649e33af347a425cc5a95f927520464b593851",
    "size": 4113
+  },
+  "tools/build_chem_refit_input.py": {
+   "sha256": "f3764e2967f6bc002ac957b32445055045e3ddcace347566ab53df2703380b9e",
+   "size": 2736
   },
   "tools/build_moat_v135.py": {
    "sha256": "cae1776332bd1af613143c032ac3aa50106cbfb867bcfc8609f59c82caf160d3",
@@ -404,6 +476,10 @@
    "sha256": "8d93278b768500f162bac9872651d0e1e731370754c94322049aa6326754f8c0",
    "size": 7698
   },
+  "tools/invsqrt_dial_probe.py": {
+   "sha256": "e8f6528228e869f8581904836b2fe9457ce3bfa894497bf8534845ab2bd5a449",
+   "size": 4763
+  },
   "tools/build_snapshot_v136.py": {
    "sha256": "0ad071a0244072a9f550b8b54d1f447778500b7c86a4db46dc2841f7a04359b9",
    "size": 5059
@@ -411,6 +487,14 @@
   "tools/build_codeevolve_chem_bundle.py": {
    "sha256": "b86cf2a15cadcc91247a3454b67750e965a4e65bfd0585d29bed139c07f81381",
    "size": 4435
+  },
+  "tools/chem_l1opt.py": {
+   "sha256": "0a6e5477feda6d9edff31908b9095478e808a839489e03475bda12ef3b67454b",
+   "size": 7100
+  },
+  "tools/chem_ands.py": {
+   "sha256": "a8179aaed405978542bf2a937ef21e81b79f2618a3bd327b92a445636bcd9780",
+   "size": 3577
   },
   "tools/build_snapshot_v148.py": {
    "sha256": "addcd8b92e90d03cf0a27ad05318a322c8936365c0b65c2d42af499ae15af62b",
@@ -420,6 +504,10 @@
    "sha256": "a786e1dcca447476fbe97088e56622888686f9a453d4633e32c4a7ca1ef425b4",
    "size": 3986
   },
+  "tools/chem_truncate.py": {
+   "sha256": "d292238586a0769eba3aa909d3a64d1d5042ee310520c50e79b96f292fe5101d",
+   "size": 5764
+  },
   "tools/chem_gauge_probe.py": {
    "sha256": "f18e2c45d8ab40a1a2a4588144c496a56415870eb4fe1c94904f431255f28b0d",
    "size": 3476
@@ -428,6 +516,10 @@
    "sha256": "71b1cb28acaa8f3567ceae3a7610887445b2e0bc29976a18e2255f3ff1229798",
    "size": 7390
   },
+  "tools/chem_plant.py": {
+   "sha256": "9cbb39224c3475d6f9f239655706a25ed5bca70025172b3888004481f503930a",
+   "size": 8053
+  },
   "tools/adjudicate_wake_2026-11-28.py": {
    "sha256": "2e082383c1b074d0ccd32e91868df7bbcbef00c6ccc71115af9e7797ef2a7c62",
    "size": 13038
@@ -435,6 +527,10 @@
   "tools/build_moat_v141.py": {
    "sha256": "c25ff3304a893f104daf5c0febe2e04c1b5ea0d7321e9aef9c70f1a1c670b723",
    "size": 1754
+  },
+  "tools/chem_zero.py": {
+   "sha256": "f9aca5f32f3873964062dc204eda87fcc3407c87a5eddd2f6348cdb6de047c52",
+   "size": 2928
   },
   "tools/build_snapshot_v142.py": {
    "sha256": "6daa8710d88ffffc3c72a2f76c4ff975b9740034242f3e321dbdd9ef38025751",
@@ -468,6 +564,10 @@
    "sha256": "8a5fde1152d43c55d1e1e1a118f4440405c9ac8d23e64dd5045fddbc2757bb83",
    "size": 2664
   },
+  "tools/chem_merge.py": {
+   "sha256": "380d9ac2d3f3c0574725bc8bbd4d5886b67c512796b007dcd18a3a2ee3992bc1",
+   "size": 4297
+  },
   "tools/h24_carry_probe.py": {
    "sha256": "5fe402d742e5a7a1b208c2fa34f2a863743608e2001318f0fd5231dd8291df17",
    "size": 4000
@@ -496,6 +596,10 @@
    "sha256": "942c8f2c29683b5a2180bbe4f365751153d6124034b683942a0b7a1f5dfb29e9",
    "size": 2904
   },
+  "tools/chem_rank.py": {
+   "sha256": "279a212efd5ffa31364edb63a7459645fcbc23ab1f81754479f1fabe8337990a",
+   "size": 4388
+  },
   "tools/build_snapshot_v147.py": {
    "sha256": "f3fba77bc696f6a6e73c3408c056de0df11a013322ce1b8e9949fe1674b71b8a",
    "size": 4755
@@ -508,6 +612,14 @@
    "sha256": "8011eeda04f6fb34d53b7ac30b37cf2626f5f60dee03a1de241460aa132859cc",
    "size": 11798
   },
+  "tools/chem_zmatch.py": {
+   "sha256": "49d2d55659bbc600dcda561cd1c275ef023fadc7c58b5ac11875766af6b3e408",
+   "size": 8228
+  },
+  "tools/chem_cover2.py": {
+   "sha256": "a019cc819e2473bbf8eff0fe5fc8857d879873a2db665c47ebc49342d2d37d0c",
+   "size": 7822
+  },
   "tools/h24_cswap_runs.py": {
    "sha256": "c94f031c7a5f1f40fd01e1f0a316c56469e67a336f3651e73b723b7bd1d0c874",
    "size": 2245
@@ -516,6 +628,10 @@
    "sha256": "be47d980512d74619b9385a23bc309397cf24d68ca2781c428d292240d01cb2a",
    "size": 4110
   },
+  "tools/chem_dbg5.py": {
+   "sha256": "89cf3a4b146d9983c169585a91f4586ebe3586b18d19239fa3a8f12dfa428b18",
+   "size": 2950
+  },
   "tools/apply_verdicts.py": {
    "sha256": "00475eb875377072aec05a6e107ef784cacfeb4619a6b03b4e5ec15849ec63d0",
    "size": 1989
@@ -523,6 +639,10 @@
   "tools/build_v144_tree.py": {
    "sha256": "79102098b0604fa40bdf94aad27726241339ccb9493d25d5a9b9879317bdd9a5",
    "size": 3929
+  },
+  "tools/chem_used.py": {
+   "sha256": "a438350c78e718d1b058d989b642606025466e5ee0638ab2f9aa546a868af550",
+   "size": 2738
   },
   "tools/build_salt_probe.py": {
    "sha256": "f884f1c49be35fd72c37280bb112f92a961f91196994536ce084b710f86e2ee7",
@@ -533,12 +653,20 @@
    "size": 3024
   },
   "tools/chem_dbg.py": {
-   "sha256": "aa95023c6f2cd1817e1c5b54f99053730e924963ddbe20677414e655983a700b",
-   "size": 1694
+   "sha256": "7820808ad8402c8b7187f1afe3fe37e5d95494bbbed0be9fe8570072f9e38e74",
+   "size": 1275
   },
   "tools/build_v142_tree.py": {
    "sha256": "214461b18c3bc5e69e85f01153d6b26f5f696b4d0e142884ccbfd40c529ea2bf",
    "size": 3603
+  },
+  "tools/chem_window.py": {
+   "sha256": "ce2ba8df784e51e99ae5c48ba7dc535dc006e6bc06d8b989069cc048e24466f6",
+   "size": 4143
+  },
+  "tools/invsqrt_zpow_census.py": {
+   "sha256": "2514bf66cfe5e975ce66929a1f0a45d33b30228dc5a93637441b1a00653f6c51",
+   "size": 3951
   },
   "tools/close_scope.py": {
    "sha256": "a8a134c003a394bd41a7e7ba53170f18735dcde97bb7dc6125dc6e6b611efc6e",
@@ -547,6 +675,10 @@
   "tools/chem_lamrank.py": {
    "sha256": "59383c39d29c11e6d075fb9b511af3a776698837a59a471f05c37bdf45aa3e1f",
    "size": 3984
+  },
+  "tools/chem_trees.py": {
+   "sha256": "d68cf098a823d960c05f273e5a3939709a10a9f8607e45dbd170c3222d26ba64",
+   "size": 9323
   },
   "tools/chem_oldplan.py": {
    "sha256": "14b1feb07350dacf568a8d4f78e118b5588a7aa10651798db9ca7dfb72c3a349",
@@ -588,6 +720,10 @@
    "sha256": "f55bd2a8b4bf69dad243bc0dc60d65073212373af6e0cd3f65cf24f5140d15cf",
    "size": 6492
   },
+  "tools/chem_words.py": {
+   "sha256": "f0581ef8eb1f57a85de5afc9c1bda4f946e1990ccc5af50ce9cb565bcaac9f27",
+   "size": 3035
+  },
   "tools/build_moat_v126.py": {
    "sha256": "20493466b394cdf36fd4dcbe22f384592ad68a8d4aa47f04633a23683bbbb816",
    "size": 7898
@@ -599,6 +735,10 @@
   "tools/build_moat_v147b.generated.py": {
    "sha256": "6ab24c232e9f702b73f173b2a89250c6909539771441918249cd6cbce9351523",
    "size": 13544
+  },
+  "tools/invsqrt_strip.py": {
+   "sha256": "4c7e7e6df7b7bc44f45cb4b9fbcf4b0b98d30decfe695083c01d49affc8bc814",
+   "size": 6225
   },
   "tools/assemble_v128.py": {
    "sha256": "0ce5638e32e44f09c5735830e1272ec2370c5ae3767f3208e4f823512981e950",
@@ -640,9 +780,21 @@
    "sha256": "d044a72fa91e84a0de5b62b3909fa07b95c24f13f1351c2d7faee214fd29263b",
    "size": 8543
   },
+  "tools/chem_q_lever.py": {
+   "sha256": "2c58dda5a42cbd7ad0e9e3ad11463d3f46d734c3d2d8b4e71d44c44f85d8c7b6",
+   "size": 7207
+  },
   "tools/build_receipt_v135.py": {
    "sha256": "211dc3432e0e8430058357a821c08526a50ab245a4fc06df311aadfcad806703",
    "size": 6822
+  },
+  "tools/chem_solve.py": {
+   "sha256": "49eaff44a1df0d7755693629f3b46d35ae5031055eb2e2a26d86b25c85d2a42c",
+   "size": 9073
+  },
+  "tools/chem_dead.py": {
+   "sha256": "5b07c20cfd5099785ad3aa0a81e7993053606db936e992bbebc13cc2b180b310",
+   "size": 4753
   },
   "tools/chem_brot_cliff.py": {
    "sha256": "4e84b1f46e54b9c6225dba0efeb0e3f800357ef4c0d431d50228d6d36af0bb3b",
@@ -664,6 +816,10 @@
    "sha256": "2d5c704e2e235951211ec2a45334103a8eccb254faa634f85b445ea68d4a5536",
    "size": 3368
   },
+  "tools/chem_plant2.py": {
+   "sha256": "0d6ba812c3e29ca03eda5af99e0eaf12e5241fb152efa98a4cc9e8b3283b2383",
+   "size": 10510
+  },
   "tools/publish_codeevolve_chem_bundle.py": {
    "sha256": "3a000649fcbb18d543e4b87c6f030cccbf2a3ff88277371b16a5bc33b23e62fd",
    "size": 3601
@@ -679,6 +835,10 @@
   "tools/probe_chain.py": {
    "sha256": "77f2c85df3131a442ea8fc3aa716d2147ef4de508d302d601b5f8023a457a150",
    "size": 1436
+  },
+  "tools/invsqrt_errprofile.py": {
+   "sha256": "2075d6a7b698e0979bf499a18ec9f4a83b0a09a47f62270da241c3e6ab8f2857",
+   "size": 4906
   },
   "tools/build_moat_v152.py": {
    "sha256": "626ad93414f8ba767935afc5bc2e4bf12d12924b6698a8f0f76735b3b408f82e",
@@ -696,6 +856,10 @@
    "sha256": "e5ad9a3f26494ee91c35fe4fd15e3de724882a85636fc9bc366fb27796d5fb72",
    "size": 6545
   },
+  "tools/chem_lam3.py": {
+   "sha256": "f31afe0212948fa03e9d130a3fc828e36010eeef210532885fbdecb131895300",
+   "size": 3901
+  },
   "tools/kmb_cols.py": {
    "sha256": "c2e4860d03b2258f88de2af18cc15d8d267b98ca29f692108b9cfcf0d47cd98e",
    "size": 3352
@@ -703,6 +867,10 @@
   "tools/h32_root_split_driver.py": {
    "sha256": "3457e22a2f58ce8bf68eef20470a0bf6c4903d26bd98e8cead7de9c667dc78c3",
    "size": 4264
+  },
+  "tools/dqi_build_variant.py": {
+   "sha256": "15f88bf5413120d68b9aa3736f8b09653f9680bcb82c5df0efad5736f93d3c18",
+   "size": 4415
   },
   "tools/chem_qdim.py": {
    "sha256": "8d477d43d425fa30b38adb41c895f74eee1c4da2a14c8732c6a0589b4b1af979",
@@ -776,6 +944,10 @@
    "sha256": "e4d47ad101ba315908fad56eabf2b7c9f9451ace7b87e6655d6327f615cbbf63",
    "size": 6746
   },
+  "tools/dqi_classical_failure_hunt.py": {
+   "sha256": "ea40fc38fe28e89dc365c868741e671fd42e59bbb072d9f67b2f370fa1505c8d",
+   "size": 8254
+  },
   "tools/dqi_tof_sites.py": {
    "sha256": "9646ec0431cf476607390e0aa921647cbb55ce83d1a0dec6a78fe5ab700cbc1b",
    "size": 10944
@@ -783,6 +955,10 @@
   "tools/ds_scan.py": {
    "sha256": "8ac382f426aab319bf195b5d2a98d9f29ca04033c7fc5d0a2cfefa824cde5262",
    "size": 5287
+  },
+  "tools/invsqrt_probe.py": {
+   "sha256": "b624335fb9e766af74cedb64d3f9d71d399f381b75bfb7375f4b857614a919cd",
+   "size": 7114
   },
   "tools/build_moat_v148.generated.py": {
    "sha256": "4a121ec7210950b7469c7f6743d44767578509e5895ec1829462c10107d4c19c",
@@ -808,9 +984,17 @@
    "sha256": "849454687977391169c19f59dbbe51426358b304b55c941e7abd0d9c241599fa",
    "size": 13047
   },
+  "tools/invsqrt_bumpdiag.py": {
+   "sha256": "2934fae7e2499c28b1c6352b85777484a6176b64bf20372965cfd71cca3575cb",
+   "size": 3592
+  },
   "tools/chem_colrank.py": {
    "sha256": "07837e8168299785ac470d1c782e72aa85b9fb1fb98720c569838312702e1d0e",
    "size": 4159
+  },
+  "tools/chem_dbg3.py": {
+   "sha256": "a39897b72d0bd1ce0b2e52a903da868c503f555f5d46a14b88d559abb237371a",
+   "size": 1892
   },
   "tools/invsqrt_toffoli_scan.py": {
    "sha256": "2fb6787c9880b552b448d660bd73ba07525e0b8a2cba9bb676e3116306fbedcc",
@@ -828,6 +1012,14 @@
    "sha256": "51f1568f96638e8f2675edc28fddcdeb8204bca62ba436a599f743f051f56244",
    "size": 7970
   },
+  "tools/chem_degree.py": {
+   "sha256": "c3c7d0006f9db51d0cee700c1712fe04e99dea952d6964c08fb283e0f4bb2004",
+   "size": 2928
+  },
+  "tools/build_moat_v154.py": {
+   "sha256": "7c83bbaf32ff911184b9ec147663fa494535c4a69e27088c946cdfa720262424",
+   "size": 16209
+  },
   "tools/build_snapshot_v149.py": {
    "sha256": "77c662abc059cd5f4fa5ed0a0455c28650b29a1d65c47e6d7a9e7ad232a8e5e0",
    "size": 4497
@@ -835,6 +1027,10 @@
   "tools/sweep_invsqrt.py": {
    "sha256": "dcb254d89e61a13731e8c45fee9c256e6b590367f16f964bfd3168008a8ae287",
    "size": 3549
+  },
+  "tools/invsqrt_dial_collapse.py": {
+   "sha256": "400fa1b2209caf4074c91184e13031c1acd15efa23561015eb6f642965d873c2",
+   "size": 5340
   },
   "tools/evo_sweep.py": {
    "sha256": "cde6edec987c39b605eb48856fde4e7023b745b870ca2e2ed16cce780127906b",
@@ -864,13 +1060,17 @@
    "sha256": "c642d4d1d6972f1ad23144cb97fd3bd2a0052d708b1ef648a160df2c3214aec4",
    "size": 5268
   },
+  "tools/invsqrt_structure.py": {
+   "sha256": "6e9916c14bdcbb691c8ce3011750494a6b24a0150a0648dc8bb32e748f1c9ea6",
+   "size": 2267
+  },
   "tools/peak_runs.py": {
    "sha256": "35a7680489bd422ff294e7c4b8623b5e2e6c8d627bde2d1febb3fff5f7735307",
    "size": 1294
   },
   "tools/chem_lam.py": {
-   "sha256": "02d7ad27e1fb299c6413a22ba97630c6698d7b07ed63448737855008c2bd37fb",
-   "size": 7706
+   "sha256": "66216c13e4705595161303056fbc15f83505a1e425dbb339899252e42e88f223",
+   "size": 3994
   },
   "tools/chem_j_sizes.py": {
    "sha256": "9684a2561c4f3e5e4bc4941a143322afd90b9052f5ce0779d802d934740f1a36",
@@ -881,8 +1081,12 @@
    "size": 4209
   },
   "tools/chem_brot_probe.py": {
-   "sha256": "5ad92d08b0b53de35d58efec9ca85ddf80365d55c899cabfd4262271b4c22c40",
-   "size": 2948
+   "sha256": "a069c635373255a01184942bd394288c3463697a72abb266b18f4abfdadccc4c",
+   "size": 4539
+  },
+  "tools/chem_trivial.py": {
+   "sha256": "240d948cf39eb481665fb2ebeae9477e208d96e6098eb9e64cef195525ca0b88",
+   "size": 3983
   },
   "tools/build_snapshot_v141.py": {
    "sha256": "d010893328a0acbdfaaeab81f12a22ca7ea674d75eea1e3098df8ab8d60cd59e",
@@ -891,6 +1095,10 @@
   "tools/invsqrt_shrink.py": {
    "sha256": "82e48e3bd6bb8d2206b734decb6eaa0b4dec2aab8db9c97b571113ebf9774ee6",
    "size": 7500
+  },
+  "tools/build_moat_v155.py": {
+   "sha256": "e70cc83b11c3ed2b2a4da7f94986ef34b2046b7eed2511c4e8a7b26dff33df18",
+   "size": 16407
   },
   "tools/build_moat_v144.py": {
    "sha256": "792ca4188423a771d6155f86bc2bda894fc5fbb563381c029c3fe78005643e9d",
@@ -944,6 +1152,10 @@
    "sha256": "325e6ab4256a9e722704c2351d63561ff432731584e79c5089ec8b526f8b2889",
    "size": 4914
   },
+  "tools/chem_p_probe.py": {
+   "sha256": "89accd870c8c57a51051e9174c301c5b8a7b76056aeaa332edbf76f0d86867c6",
+   "size": 1916
+  },
   "tools/scan_releases.py": {
    "sha256": "ce43c71a9f0426dbf7e3fa794e7b3fee082b0d6f45edddf44c5e6b1e5605d58c",
    "size": 3718
@@ -956,9 +1168,17 @@
    "sha256": "1b0886ccef7dd32d240d2c2cc1bea7c52849012e1c86d9be150eb59d94e05f28",
    "size": 9927
   },
+  "tools/invsqrt_zpow.py": {
+   "sha256": "68c265a9c278a31c83f233cdccfbb528fab4f4c9301bf1949ccea11d54f39678",
+   "size": 2276
+  },
   "tools/adjudicate_wake_2026-11-26.py": {
    "sha256": "53884bb83aed93cfc26e3fd8f07a9ce82e2bf42c2a10194d1a753275bb3fa02c",
    "size": 9326
+  },
+  "tools/invsqrt_phase_probe.py": {
+   "sha256": "899c9ee8f080c09a74636a82f6d7486dcc3b913466b2d046ebe94c3b83921d0f",
+   "size": 3486
   },
   "tools/radar_repair.py": {
    "sha256": "4eb31717f76101da38d12ab057ebc998b2f61991d8616c3148b4366f7efa5e26",
@@ -980,17 +1200,29 @@
    "sha256": "83ae23193032713f873476eec66374ed036512fb1b76e79c238cb7e3388eee0c",
    "size": 3822
   },
+  "tools/invsqrt_condstats.py": {
+   "sha256": "149f81a16f53d6fd274f0ec84066dde38521c1a3865322326ae598980c893f0b",
+   "size": 2149
+  },
   "tools/minand_probe.py": {
    "sha256": "28226ca81ee5a663ad0a4691fabaccdd7055c43db2cf99dbba90d57257ddf418",
    "size": 3690
+  },
+  "tools/chem_wslack.py": {
+   "sha256": "dd335872541c489a23e6b2c5c26e1538263920877212bd875565c4192d4705b2",
+   "size": 6800
+  },
+  "tools/chem_factors.py": {
+   "sha256": "b2eeb462827214fb0089e7988e93cd69543779c3b302edb1798aabb61fca837d",
+   "size": 4723
   },
   "tools/build_moat_v143.generated.py": {
    "sha256": "34cd462441a59e2dea677052129c67c148ca277bda0d965ad62e457f15b730b8",
    "size": 11816
   },
   "tools/invsqrt_refit.py": {
-   "sha256": "5d6940b1cd364ac68470d9ff9f690a550061a5ddfea916746197a8ca71d0b5d4",
-   "size": 10254
+   "sha256": "fa1f4f445e4e0b538a7c43977619bc4d1698c97debdcecccebb8130de8a5fb71",
+   "size": 17923
   },
   "tools/make_codeevolve_chem_kernel.py": {
    "sha256": "1f258b38666079146b1d04c37ec6e3cde75b4cae4f05e45be8b4b731f3f15333",
@@ -1020,6 +1252,14 @@
    "sha256": "fce133788b4a6629744aa7409a5f19451f65860f930083671c2a21c50fecc19f",
    "size": 4379
   },
+  "tools/chem_rank2_probe.py": {
+   "sha256": "d18ab62bd74ee4d0889597491f65af183194fb20c3890a31f51cb666fe2f3a34",
+   "size": 3448
+  },
+  "tools/invsqrt_zpow_merge.py": {
+   "sha256": "0d08e70aa086fd39455dc14fbf2117992327b61df63fc39a18c8c4c68f2cd680",
+   "size": 5218
+  },
   "tools/rot_merge_scan.py": {
    "sha256": "91f7c68a26050b9f53084f83328f7af7a640a76ec157bb24924dfac24f35aef3",
    "size": 7393
@@ -1040,6 +1280,10 @@
    "sha256": "dfd47ae4c10731816a9e8310d5d38d046f238aadd06a7469680d876d7f5775e4",
    "size": 4799
   },
+  "tools/chem_mix2.py": {
+   "sha256": "d55b6e711defe52341043910d9d172db39b709ef225c0f950494aaa83a275467",
+   "size": 4722
+  },
   "tools/build_moat_v129.py": {
    "sha256": "7397d1de28203fd1fae48a8eb1f2aff2745a1ef28e116e3fb896ff9baadcecec",
    "size": 7954
@@ -1055,6 +1299,10 @@
   "tools/build_snapshot_v146.py": {
    "sha256": "dd749c0b01451204782df7c93188f28b6213f32d1c1962fe98dcb732d79840b3",
    "size": 4626
+  },
+  "tools/chem_peep.py": {
+   "sha256": "0168552d0a38d13a3f79d4131f9a5d5faab2e26f50cd868866ca3d97193dd013",
+   "size": 4714
   },
   "tools/chem_cover.py": {
    "sha256": "8ec84b731ccd353b18c2ea7301a94a5e44e2f1ded58f440778fddfc6024c7af8",
@@ -1072,9 +1320,17 @@
    "sha256": "5face9c2b5dd47fccb99ea874ffb5f2d655bbafb6de5811755acee9c216c6695",
    "size": 5140
   },
+  "tools/chem_rank2.py": {
+   "sha256": "114c9e193d450f2cef46703116b274072ee117857c880c15c99f9ff3ff0bd333",
+   "size": 9138
+  },
   "tools/find_factoring2.py": {
    "sha256": "4ede6bdf442708108a38028052f44da884783851c41ada5cf377c3b6b55b46d6",
    "size": 4203
+  },
+  "tools/chem_npz_scan.py": {
+   "sha256": "354d38ae95e3539baa27be30c1d7fba7ecc9c325c3784f9b286778787da27357",
+   "size": 5758
   },
   "tools/hw27_scan.py": {
    "sha256": "a2a48a9b79a793edb0193e56aa290b61eefeaefdc02662d4a129cd4d9530db8e",
@@ -1083,6 +1339,10 @@
   "tools/build_moat_v125.py": {
    "sha256": "da924f8b8ca37ef5b484269859866a232d67370243d04d9900b3361ef23543c1",
    "size": 7852
+  },
+  "tools/invsqrt_tightness.py": {
+   "sha256": "767395b39dca8c02749ab0f1395da9ce0cc1d5b8a25faa523e5ea7837b6844d9",
+   "size": 4576
   },
   "tools/build_v140_tree.py": {
    "sha256": "29f72e134bd6840974c3c030af4b7d104432b09ff9599936747f53b8c316ed77",
@@ -1116,13 +1376,29 @@
    "sha256": "6a9093ddce4bc9e8aede03726d626f37e7a7ca1eeecced525328cd4bdc2fb6b1",
    "size": 5390
   },
+  "tools/chem_dbg6.py": {
+   "sha256": "0742968c339bfd508ce2b1def0319b5a9418c057b832298884eace53688a3c70",
+   "size": 2600
+  },
   "tools/build_v146_tree.py": {
    "sha256": "3d1738c23518839a64a6768d97808a536ff9fed9b5760e855b31b588ba2bd899",
    "size": 4434
   },
+  "tools/chem_rank3.py": {
+   "sha256": "6f65e16fbce67e42dc2091c460812910a73daecb075ca9c5d56477ecac7155ca",
+   "size": 17511
+  },
   "tools/queue_sweep.py": {
    "sha256": "ba7316d1cb1fe9611311a47fd0675019b08a4d0a842c8be44b3e9e480eeae6e6",
    "size": 12384
+  },
+  "tools/chem_gram.py": {
+   "sha256": "88a9f29cd200d2a5bb66feffc954562e6c98fd125cec5e1ecc243b72d5ed72a7",
+   "size": 5557
+  },
+  "tools/chem_wdump.py": {
+   "sha256": "ea34815c3e7811b597e533c0406d073afe37fb1ce05311d19ac047feb59f1a9f",
+   "size": 3406
   },
   "tools/sweep_invsqrt_fast.py": {
    "sha256": "8e19d195917d34c3935131423a5204b1ede0418d81d563aa9fd30d6647d2885c",
@@ -1131,6 +1407,14 @@
   "tools/gap_attr.py": {
    "sha256": "31701a7e7114eb940474b43c3cd3cefd79a31881fae2b65a76a55ae9c01c06f7",
    "size": 8814
+  },
+  "tools/chem_pcount.py": {
+   "sha256": "9d5fafa49f0e7c5787db2d8ac37c39b8eff00547267d05b3a57283aa06da431f",
+   "size": 6106
+  },
+  "tools/chem_remix.py": {
+   "sha256": "c9cd15f241b11d38b5a9eae7ff8d897cb73a901b8183739d01060feb7f44bb67",
+   "size": 9100
   },
   "tools/build_receipt_v146.py": {
    "sha256": "8da4a1beee958ee5d7910d83f6de7dcd25cb3f4846f39fa7df710bb726f26298",
@@ -1148,21 +1432,45 @@
    "sha256": "2ee284839765dcbd33fa93d7b0c04456674c90c7fa04571bea5dffe7df3bf2a8",
    "size": 12821
   },
+  "tools/invsqrt_dial_lp.py": {
+   "sha256": "f2d2281b7e9d924a1ff8cca7da65032c9b362a57ba3273badef3f42b86e79f11",
+   "size": 7364
+  },
   "tools/assemble_v121.py": {
    "sha256": "a6e690ef50d56a8cae4220466fc7f9d1442b877dd418795d18c2b353d9ccbbce",
    "size": 2726
+  },
+  "tools/chem_v33.py": {
+   "sha256": "4319fd3a2bc4b5fea01e658aac5145eb8058ece3b1b4616994a8b4fbd92879c0",
+   "size": 4187
+  },
+  "tools/build_chem_train_kernel.py": {
+   "sha256": "f4aa884b313d9727c25007756839e059f90d1f05597b5ccb4d0f7eba94bc4413",
+   "size": 15067
   },
   "tools/wire_writes.py": {
    "sha256": "46b1cd9733027ef2c0186c245ec58b5466141016b6167aafa891eea15bb5a83b",
    "size": 2170
   },
+  "tools/chem_fscan.py": {
+   "sha256": "6a0c843a47dfb42e854e9b4e567a3abb8ec75cff5533fe12b26de278a0677e08",
+   "size": 5521
+  },
   "tools/test_loader_rewrite.py": {
    "sha256": "3954b5afe22bc0334bdf76870a8183d53a1954f75363acaf9cba3a7fbf11a9bc",
    "size": 4029
   },
+  "tools/chem_zprod.py": {
+   "sha256": "4fbaa929f893103f772e99b2ca3971878bf9b3fd1dcfa4e11bcc51fdc7ac6213",
+   "size": 3739
+  },
   "tools/chem_qstruct.py": {
    "sha256": "b198528c709cbc21ce1df2c88ffeca3536f40a75441ec8b0fef819e21caa6255",
    "size": 6466
+  },
+  "tools/auto_adjudicate_v154.py": {
+   "sha256": "d998dfc8256b2867abfd82cd215523ffa8781c4b7530f5bac78e91589dfe86bb",
+   "size": 22186
   },
   "tools/hold_spots.py": {
    "sha256": "d606f5c90444e5fc1829885fe793c2ccec4b632b7ab9104f3931364cb75c262b",
@@ -1171,6 +1479,10 @@
   "tools/chem_dim2.py": {
    "sha256": "fe48542909c5f56ad4eac0f13846ef9ceaeddb8f0af52ae0d86c265296392a9a",
    "size": 6229
+  },
+  "tools/build_moat_v156.py": {
+   "sha256": "60f16f3b88010c36e024ece72d0dcca72bce09e4909f2fea0a37846fafabce0f",
+   "size": 16473
   },
   "tools/tail_probe.py": {
    "sha256": "b746c03266dafd898b2eeb0d51502ef9e8469d138c7454827c980dbc0d79d9b1",
@@ -1192,6 +1504,10 @@
    "sha256": "fa3321ea682d9218d0cdc1e97bb95861d58393715f322eaa84e4c1f921dd1ef0",
    "size": 5596
   },
+  "tools/rot_hier_probe.py": {
+   "sha256": "7cf3baef3c9d3df7375b0d3f4bd88791cf4e4cf2a046e929794595bd78959d50",
+   "size": 2838
+  },
   "tools/chem_span.py": {
    "sha256": "fdac5e204770caaa19a75d4506f8a5770cfe82d3cdac43135f83090990230ccc",
    "size": 4475
@@ -1207,6 +1523,18 @@
   "tools/build_codeevolve_bundle2.py": {
    "sha256": "e040490b23034c0e48c0e47700d1e6ba148943dd2b6cded624b1af1982addbab",
    "size": 7074
+  },
+  "tools/chem_mix.py": {
+   "sha256": "13feb4e36a196750da1b3e9823f539935754f2689ce1b7e5c3fd02542532cca7",
+   "size": 13898
+  },
+  "tools/chem_transplant.py": {
+   "sha256": "aff83ac45a351d017f2f97432b1acec4a788c618f83dd5ddd3aeee9f6b78efdb",
+   "size": 4045
+  },
+  "tools/chem_wfeat.py": {
+   "sha256": "c94f6b3eff61b5b45285e7bb4e73920c3d17e23c924eee4ca806ca20e7d2534b",
+   "size": 7817
   },
   "tools/atlas_tools/atlas_family.py": {
    "sha256": "19fe95cfff405fe4e83203db73cbebd882503d4d8e28bb4eeccdc7d4d46551af",
@@ -1436,20 +1764,20 @@
    "sha256": "15a65f8ebcb7053c0dea85e5023d77805ba88359e0ce78ad40f5a80f8798c522",
    "size": 2826
   },
-  "trees/v153/SHA_TABLE.json": {
-   "sha256": "e17bd2f7f919240889375ee0be65513e17a6b21458dea8cf8c8509e3771cb119",
-   "size": 2472
+  "trees/v157/SHA_TABLE.json": {
+   "sha256": "edc973aadb83ebbc57f416f12ae4de77e84b70dc7218ae4d282d6e41f0b27dfc",
+   "size": 2397
   },
-  "trees/v153/RECEIPT.json": {
-   "sha256": "88d83cf5740feb8753b445420e2c7152f585d333595f8ce4637859f4439ac9ab",
-   "size": 3257
+  "trees/v157/RECEIPT.json": {
+   "sha256": "8231415dab5fd8b4f81e2ecf6c6d702aac0b80455987c00f44d97ac75b508d2a",
+   "size": 4400
   },
-  "trees/v153/submission.zip": {
-   "sha256": "ef8fe4f7a5b25ee1dd9ad2123ac359ce018e8a22269dc7066ee722e2af46767a",
-   "size": 78027850
+  "trees/v157/submission.zip": {
+   "sha256": "1358bd0834bc5452ba254cdc36817147793f6fe089d0ffa469a75b030161a26d",
+   "size": 109293776
   },
-  "trees/v153/README.txt": {
-   "sha256": "defb3e2502050e9fabda488ced845d349adb56c042a8ab3a5a5df8d0b120e677",
+  "trees/v157/README.txt": {
+   "sha256": "e770762af53a7f5b05a0c3e208da42f55987263d776c93921e92948ad5156c55",
    "size": 81
   }
  }

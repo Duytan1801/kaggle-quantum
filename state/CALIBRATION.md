@@ -544,3 +544,79 @@ been observed publicly for a tree that scored cleanly.
   by (a) a new invsqrt (60,927.55 -> 60,769.42, +0.0289 GM) and (b) a 257-word
   descent + loader re-solve (lambda_eff 46.91427 -> 46.91201, +0.0039 GM).
   Both are adoption-visible: the V33 notebook ships its own tree and receipt.
+
+### 2026-11-28 03:2x UTC — v153 MEASURED
+
+* **Prediction:** 33.29012 (invsqrt 60,769.42127769003, DQI b183c793 board
+  draw, chemistry 249,043,677.36582175).
+* **Actual board:** ref **59031287**, COMPLETE, **33.29012**.
+* **Residual: 0.0** — the prediction model (three measured leg costs + the
+  published board draw of the DQI bytes) reproduces the leaderboard score to
+  all 5 printed decimals.  Adopted from goodpjw2008's V33: +0.03279 over our
+  v151 (33.25733).
+
+### 2026-11-29 00:5x UTC — v154 PREDICTION (submitted, ref 59077508)
+
+* **Prediction:** **33.31070** (invsqrt 60,658.396854186816, DQI b183c793 same
+  bytes as v153 -> same board draw, chemistry 249,037,627.24471757).
+* **Tree:** goodpjw2008 V36 public-frontier release
+  (`qcc-shorter-chemistry-loaders-lb-33-31068`, public LB 33.31068) = invsqrt
+  `6709af702c0dd541` + DQI `b183c793b6b7c7a2` + chemistry npz `6d455bb8`
+  with 15 re-solved loaders.
+* **Evidence:** local official verifier PASS on all three legs (invsqrt
+  200,540,928 shots, DQI 102,400 shots, chemistry lambda_eff
+  46.910872870910524 / T 13,108 / Q 405) and the in-kernel moat-lab receipt
+  `work/receipts/V154_RECEIPT.json` (verdict `V154-RECEIPT-PASS`,
+  `shas_ok: true`, snapshot dataset `badboyhalo1801/qcc-release-v154` 18/18
+  files).  Gate `GATE-OK e1a5d801a078a7d6`.
+* **Model check:** the local default-salt GM is 33.25972; the published board
+  score of the identical tree is 33.31068, i.e. the board's DQI draw for
+  `b183c793` is worth **+0.05095 GM** (the same draw that made v153 score
+  33.29012 against its local 33.23919).  Our prediction therefore assumes the
+  *identical* board draw, and the expected residual is ~2e-5 (the difference
+  between our two candidate chemistry sets).
+* **Expected gain over v153:** +0.02058 (= +0.02043 from the cheaper invsqrt
+  leg 6709af70, +0.00015 from the V36 chemistry).
+
+### 2026-11-29 01:17 UTC — v154 MEASURED
+
+* **Prediction:** 33.31070.
+* **Actual board:** ref **59077508**, COMPLETE, **33.31068**.
+* **Residual: -0.00002** — the model (three locally measured leg costs + the
+  published board DQI draw for `b183c793`) predicts the board score to 2e-5.
+  The public release's own published score is 33.31068, i.e. our tree is
+  exactly the frontier tree.  **v154 is the new scored best.**
+* The DQI board-draw correction learned from v153 (+0.05095 GM over the local
+  default-salt GM) is now confirmed on a second tree: local GM 33.25972 ->
+  board 33.31068.  The correction is a property of the DQI bytes, not of the
+  other two legs, so it transfers.
+
+
+### 2026-11-29 07:12 UTC — v155 PREDICTED (submitted)
+
+* **Prediction:** **33.31090**.
+* **Submission:** ref **59090628**, `submission.zip`, 109,278,484 B, gated zip
+  sha `a6d9dec6525a1939`, label `v155_konrad_dqi`.
+* **Tree:** v154 with ONE leg swapped — DQI `b183c793` -> konrad's
+  `6f292c66cf0b24c0c462aafbb499e050c5dd45274fa712bdcdcb59eb6679c03e`
+  (900 q, 779,195,574 B, Tony Li decoder + 10 public rewrites, Apache-2.0,
+  generator by Syed Asad Ali).  invsqrt `6709af70` and chemistry `6d455bb8`
+  bytes UNCHANGED from v154.
+* **Model:** the DQI leg's local default-salt cost is 306,425,274,449.67 (the
+  in-kernel official verifier PASS).  The **board draw** for a given DQI byte
+  string is stochastic (v153 and v154 each saw a +0.05095 GM board correction
+  over the local default-salt GM, and that correction is a property of the DQI
+  bytes, not of the other legs).  konrad's own merge was measured on the board
+  at **33.31090** and goodpjw2008's V38 at **33.31092** with the same other two
+  legs, so the expected value of this DQI draw is
+  33.31068 (v154) + **+0.00022**.
+* **Two independent board anchors for these exact DQI bytes** (konrad merge
+  33.31090, gpw V38 33.31092) bracket the prediction, so the expected residual
+  is ~2e-5 as usual.
+* **NOT a resample:** the DQI bytes differ from every prior submission
+  (`b183c793` was used in v153/v154); the zip sha `a6d9dec6525a1939` is new.
+* **CAUTION recorded:** the earlier "+0.05056 GM DQI gain" from konrad's own
+  receipt was a LOCAL default-salt artifact, not a board gain (V38 with the
+  same DQI scored only +0.00024).  Do not re-derive it.
+* **Status:** PENDING at time of writing.
+

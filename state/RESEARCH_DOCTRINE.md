@@ -119,3 +119,18 @@ Source: deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-desig
     artifacts. Ours: work/evo/population.json (+ per-variant dirs). Without a persisted
     population, every wake re-learns what the last wake already tried — that is the circling bug
     in a new costume.
+
+27. **The MCPs are the sensors and the library — a hypothesis is not "blocked" until they
+    have been asked.** Three servers are connected (`arxiv`, `langsearch`, `kaggle`). Before
+    declaring any lane blocked, (a) search the literature for the mechanism
+    (`arxiv.search_papers` → `get_abstract` → targeted section read) and (b) search the open web
+    (`langsearch.web_search`) for a public implementation. "I did not know a paper existed" is not
+    a blocker; it is a missing search. The pipeline polls arXiv for the agent
+    (`harness/mcp_pulse.py` → `work/recon/mcp_alerts.md`), and every wake must read
+    `work/recon/mcp_alerts.md` + `work/recon/mcp_paper_cache.md`.
+28. **Never re-derive what we already know.** `work/LIT_CACHE.md` is the durable literature
+    ledger: every paper we touched, its verdict, and a priority-ordered read queue of papers the
+    MCP has already downloaded. Check it BEFORE searching; update it IN THE SAME WAKE you touch a
+    paper (one-line verdict there, deep notes in `work/recon/lit_<topic>_<date>.md`). A paper with
+    a verdict is closed — re-opening it requires a NEW mechanism, not a new search. A read that
+    yields no number or bound is not a result.

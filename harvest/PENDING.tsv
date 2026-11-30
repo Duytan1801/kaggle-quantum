@@ -1,2 +1,6 @@
-dataset	hillsidecollective/hillside-santa-2026-frontier	2026-11-28 02:55:45	Hillside Santa 2026 Open Frontier	hillsidecollective	2026-11-28T02:53:43.807000	global-updated
-dataset	ishankarnick/santa-2026-frontier-programs	2026-11-28 02:45:30	Santa 2026 Frontier Programs	ishankarnick	2026-11-28T02:42:03.430000	global-updated
+dataset	hillsidecollective/hillside-santa-2026-frontier	2026-11-30 03:27:06	Hillside Santa 2026 Open Frontier	hillsidecollective	2026-11-30T03:21:31.097000	global-updated
+dataset	ishankarnick/santa-2026-frontier-programs	2026-11-30 03:27:06	Santa 2026 Frontier Programs	ishankarnick	2026-11-30T03:17:26.597000	global-updated
+kernel	kozykappa/vqcc-33-31437-dqi-zero-failure	2026-11-30 02:58:06	VQCC | 33.31437 (DQI zero-failure)	Kydyrbek Kozykorpesh	2026-11-30T02:57:05.820000	comp-kernels
+kernel	asteriospanoras/qcc-33-25229-best-public-merge-and-credits	2026-11-30 02:58:06	QCC 33.25229 | Best public merge and credits	Asterios Panoras	2026-11-30T02:52:17.833000	comp-kernels
+kernel	zhurunda/santa-2026-verified-frontier-cf-audit	2026-11-30 03:17:02	Santa 2026 Verified Frontier CF Audit	zhurunda	2026-11-30T02:10:33.347000	user:zhurunda
+kernel	hillsidecollective/hillside-open-frontier-verified	2026-11-30 03:11:37	Hillside Open Frontier Verified	hillsidecollective	2026-11-30T02:10:09.143000	user:hillsidecollective

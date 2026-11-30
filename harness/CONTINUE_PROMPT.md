@@ -13,7 +13,29 @@ tail -40 work/RESEARCH_STATE.md   # live hypothesis queue (ranked, with kill cri
 tail -25 work/GOALS.md            # leverage map + ranked goals
 tail -15 KERNEL_WATCH.md          # operational log + last status
 tail -20 work/RESEARCH_DOCTRINE.md # binding rules (read when a rule is in question)
+head -60 work/LIT_CACHE.md        # literature ledger + READ QUEUE (anti-rediscovery)
 ```
+
+## MCP SENSORS — USE THEM EVERY WAKE (mandatory)
+Three MCP servers are connected: **arxiv**, **langsearch**, **kaggle**. They are
+the campaign's sensors and library, not decoration. Load the skill
+`qcc-mcp-recon` (`skill` tool, id `qcc-mcp-recon`) for the tool sequence.
+
+- The pipeline already polled arXiv for you before this turn:
+  `work/recon/mcp_alerts.md` (new papers on the registered watches) and
+  `work/recon/mcp_paper_cache.md` (papers already downloaded — read, don't
+  re-download). **Read both.**
+- Call `arxiv.check_alerts` yourself if the alerts file is stale or empty, and
+  `arxiv.search_papers` / `get_abstract` whenever a hypothesis is blocked.
+- Call a Kaggle MCP discovery tool (`list_kernels` / `list_datasets`) for the
+  public-release sweep; use `langsearch.web_search` when the radar looks slow
+  or a competitor claims a score we cannot find in `PENDING.tsv`.
+- **Anti-rediscovery:** `work/LIT_CACHE.md` holds every paper we already read
+  with its verdict plus a priority-ordered read queue of papers already
+  downloaded. Check it BEFORE searching; update it in the SAME wake you touch
+  a paper (row in `LIT_CACHE.md` + deep notes in `work/recon/lit_<topic>_<date>.md`).
+  A paper with a verdict is closed — do not re-read it.
+- A read that yields no number or bound is not a result.
 
 ## Invariants (non-negotiable; most are mechanically enforced — trust the tools)
 - **Rows move ONLY via `harness/submit_gate.sh <tree> <sha_table> <receipt> <label> [--submit]`.**

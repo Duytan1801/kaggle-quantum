@@ -1600,3 +1600,135 @@ two-receipt gate (snapshot dataset `qcc-release-v153` + moat-lab receipt).
 (`work/evo/qcc_chem_codeevolve`: exact evaluator, init program, config).  Its
 useful search space is NOT the reuse family above; it must propose structural
 rewrites (move a product earlier to unlock a later CX, drop XOR pairs).
+
+## 2026-11-28 04:1x-06:0x UTC — wake: H48 RE-OPENED (chain-corrected dead-word model)
+
+### 1. H48 (group-start loaders) — the algebraic barrier is GONE (35/35)
+
+Two earlier models of this lane were WRONG and are retired (do not re-run):
+
+* **Retired: the "quadratic span" model** (`work/tools/chem_qspan.py`, run this
+  wake).  It assumed the wired scheme realises only degree<=2 functions of the
+  address bits.  That is false: goodpjw2008's `build_loader` (cell 5 of the V33
+  notebook) realises `u AND v` with u,v ANY GF(2) combinations of the 82
+  *cached AND features*, and those features are themselves ANDs of address-bit
+  generators, so the realised space is far richer than quadratics.  The qspan
+  output (0/35 bits inside the quadratic space for EVERY batch, including the
+  wired ones) is an artefact of the wrong model.  The right space is
+  `P = span(F + {f_a AND f_b})`, dim **1217 of 1219** (codim 2).
+* **Retired: the "per-batch dead-word budget"** (k11 = 240 free entries, from
+  `chem_dead.py`).  It ignored that the word registers are **chained**:
+  `w_k = w_{k-1} XOR D_k`.  A change of `w_k` propagates into every later
+  batch, so it is only harmless if the NEXT loader absorbs it.  The
+  chain-safe free set is **empty for every batch k <= 12** (`chem_plant.py`).
+
+Correct model, now measured exactly (`work/tools/chem_zfree.py`,
+`chem_zmatch.py`, `chem_plant2.py`): a perturbation `delta` of `D_k`, supported
+on the dead addresses of column j, is legal iff
+
+  (1) `q_k(delta) = q_k(D_k)`  — loader k can realise `D_k + delta` in the wired
+      scheme (q = quotient modulo P, codim 2), and
+  (2) the **next** loader can apply `D_{k+1} + delta` (it then cancels the
+      error and the register is exact again; loaders k+2..14 are untouched).
+
+Measured for k=11 with batch 2's 82-feature space as the proxy:
+
+| test | result |
+|---|---|
+| perturbations that exist (35 column/bit pairs) | **35/35** |
+| perturbation support (addresses) | **1–2** (median 1) |
+| absorption by loader 12 **for free** (delta already in loader 12's product span) | 6/35 |
+| loader 12's own product span dim | 127 |
+| corrected target still outside P | 0/35 (all inside) |
+
+⇒ **H48 is ALGEBRAICALLY OPEN.**  The earlier verdict ("the wired 82-feature
+scheme cannot express the group-start targets; the obstruction is the product
+count") was based on the retired per-batch model.  The real obstruction is now
+only the **product count** of the corrected target (nP <= 157 to beat 240;
+<= 132 for the full +0.24 GM) plus the fact that the absorber may need extra
+products.
+
+`chem_pcount.py` (relaxed greedy product count, calibrated against
+goodpjw2008's solved wired batches nP = 123..132) is written but **not yet
+run** — it is the next discriminating test.
+
+### 2. H31 (ISR CodeEvolve width search) — KILLED by measurement
+
+The 2026-11-23 Kaggle kernel `badboyhalo1801/qcc-isr-codeevolve-evolutionary-width-search`
+was harvested this wake (`/tmp/opencode/isrout/search_summary.json`,
+copied to `work/recon/codeevolve_v5_2026-11-23/`): **550 programs, 138 built,
+412 failed to build, and EVERY successful build was Q=39** (cost 62,993.51,
+the unmodified baseline; `width_win = 0`).  The build-plan overlay search space
+(caps/env/stack_env/cfg) cannot reach a narrower circuit: the H1 accumulator
+needs 2 temporaries at live 37, so cap 38 is refused.  **Do not re-run H31.**
+The 36 q prize (+0.31 GM) needs a new *architecture*, not a plan overlay.
+
+### 3. Invsqrt phase-synthesis provenance — CLOSED (recon, `work/recon/invsqrt_phase_source.md`)
+
+* We **can** rebuild the 37 q frontier file byte-exactly locally: maoxin123's
+  notebook cell 5 embeds the `75e43352` bytes (lzma+base64) and
+  evgendvorkin's public dataset `evgendvorkin/proba-2` ships the phase
+  surgery (`phase_synthesis/t_three.py`, `t_three_candidate.json`, `t_emit.py`);
+  the recon executed it and reproduced `b08370f271ba8f17` exactly.
+* But the prize is tiny: the whole "four conditional T -> three T + Clifford
+  corrections" rewrite is worth **4.63 cost units = +0.0009 LB points** and is
+  ALREADY CONSUMED by the frontier.  Re-synthesising a better phase correction
+  can gain at most a few thousandths of a point.  **Phase tuning is closed.**
+* No public 36 q invsqrt exists; maoxin's generator + the 33 fitted rotations
+  live only in a Google-Drive notebook.  The leader's implied leg (~53,300) is
+  one fewer qubit (36 q) or ~1,440 Toffoli-equivalents at 37 q.
+
+### 4. Public-release queue — 10 rows adjudicated, PENDING empty
+
+`ishankarnick` (x2), `uniquedomains`, `hillsidecollective` (x2), `ozertuu`,
+`malyshevdanil` = out of scope (Santa 2026 / puzzle lanes);
+`kawh1111/qcomp-harvest-3326` (33.25906 bundle) and `mzishran/...portfolio-sea`
+and `dennis6886/...fused-dqi-reproduction` (21.37712, chemistry weight refit)
+= dominated; sources harvested into `work/gens/`.
+
+### Re-ranked queue after this wake
+
+1. **H48 (group-start loaders, k=11 first)** — +0.05 GM per loader, +0.24 GM
+   for all five.  ALGEBRAICALLY OPEN (35/35).  Next: relaxed product count
+   (`chem_pcount.py`) and, if nP <= 157, a plan builder for the k11 loader.
+2. **H49 (NEW, invsqrt 36 q)** — +0.31 GM; blocked on a new architecture
+   (the ISR/Tony families floor at 39/37 q; H31 closed the overlay space).
+3. **Chemistry CodeEvolve** (running on Kaggle until ~10:50 UTC) — harvest
+   `search_summary.json` when it lands.
+4. **Public-release radar** (always on; goodpjw2008 ships V-numbers ~daily).
+
+### 5. H48 next step, stated exactly (the product-count problem)
+
+The algebraic part of H48 is SOLVED (35/35).  What remains is a *bilinear
+rank* problem, and the old greedy (`chem_h48.py`, `chem_pcount.py`) does NOT
+measure it — it is retired with the other two wrong models:
+
+* A wired product is `u AND v` with u,v **arbitrary GF(2) combinations** of the
+  99-dim feature space, so ONE product can carry many pairwise terms
+  `f_a AND f_b` at once (it is still one Toffoli: the CNOT network is free).
+  A greedy over *single* pairwise ANDs therefore OVER-counts.
+* The correct quantity is the **bilinear rank** of each output's coordinate
+  matrix in the 99-dim feature space: the number of rank-1 factors needed.
+  goodpjw2008's solved wired batches need **nP = 123..132** products for 35
+  outputs (≈3.7 per output), i.e. the true bilinear rank per output is ~4.
+* The right greedy: repeatedly add a rank-1 matrix `alpha beta^T` (a product
+  `u AND v` with u = sum alpha_a f_a, v = sum beta_b f_b) that maximises the
+  rank gain of the joint span, i.e. the **bilinear-rank decomposition** of the
+  35 corrected targets, sharing products across outputs (the "wired" fan-out).
+
+**Chain constraint, corrected (important):** the absorber loader k+1 must apply
+`D_{k+1} + delta`; since a solved wired batch already has `D_{k+1} in P_{k+1}`,
+the condition is simply **`delta in P_{k+1}`** — the perturbation must be
+expressible by the absorber's own scheme.  It need not be in the absorber's
+*existing* product set (6/35 were), it may cost a few extra products there.
+
+**Build lane (next wake, local first, then Kaggle):**
+1. parameterise the solution space of `q_11(delta) = q_11(D_11)` (affine space
+   of dimension |S| - 2 over the dead set S) and search it for `delta in P_12`
+   with a SMALL bilinear rank in loader 12's feature space;
+2. compute the bilinear rank of the corrected k11 target with a rank-1
+   (product) decomposition, sharing products across outputs;
+3. kill criterion (pre-registered): if no decomposition with **nP <= 157**
+   (=> loader <= 239 CCX, a 1-Toffoli win) is found for k11, the 82-feature
+   group-start approach is dead; **nP <= 132** (=> 214 CCX) is the full
+   +0.05 GM on k11 alone and +0.24 GM on all five group-start batches.

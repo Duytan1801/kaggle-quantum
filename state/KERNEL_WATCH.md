@@ -204,3 +204,49 @@ no scored competition submission has ever been made — that is the M3 it3 direc
   maoxin123's b2190).  The generator for that lineage is the new research
   target: pull maoxin123's "QCC 33.287 | 37-qubit invsqrt at 60,774" notebook
   and search its phase correction.
+- 2026-11-28 04:1x-06:1x UTC | **H48 RE-OPENED (chain-corrected).**  The
+  word registers are CHAINED (`w_k = w_{k-1} XOR D_k`), so a dead-word change
+  at batch k must be absorbed by loader k+1; the old "240 free entries at k11"
+  and the old "quadratic span" model were both wrong and are retired.  With the
+  corrected model (`work/tools/chem_zfree.py`, `chem_zmatch.py`,
+  `chem_plant2.py`): **35/35** of k11's output bits admit a dead-word
+  perturbation supported on just 1-2 addresses that makes them representable in
+  the wired scheme; 6/35 are absorbed by loader 12 for free.  H48 is
+  algebraically OPEN; the remaining task is the bilinear-rank product count
+  (target nP <= 157).  Also: **H31 KILLED** (ISR CodeEvolve: 550 programs, 138
+  built, ALL Q=39, width_win=0 — do not re-run); **invsqrt phase synthesis
+  CLOSED** (byte-exact local rebuild proven, but the whole rewrite is worth
+  +0.0009 LB points and is already consumed); public queue adjudicated (10 rows,
+  PENDING empty).  v153 (ref 59031287, 33.29012) is still the frontier and was
+  submitted 3 h ago, so the NO-SILENT-DAY rule is satisfied.
+
+## 2026-11-29 00:58 UTC — v154 SUBMITTED (ref 59077508)
+
+* **v154 = goodpjw2008 V36 public-frontier release** (`qcc-shorter-chemistry-loaders-lb-33-31068`,
+  public LB 33.31068): invsqrt `6709af702c0dd541` (37 q, official local PASS
+  60,658.396854186816 on 200,540,928 shots) + DQI `b183c793b6b7c7a2` (same
+  bytes as v153 -> same board draw) + chemistry npz `6d455bb8` with 15
+  re-solved loaders (official local PASS 249,037,627.24471757, T 13,108,
+  lambda_eff 46.910872870910524, Q 405).
+* **Two-receipt gate:** snapshot dataset `badboyhalo1801/qcc-release-v154`
+  (18/18 files verified) -> moat-lab v73 in-kernel receipt
+  `work/receipts/V154_RECEIPT.json` (verdict `V154-RECEIPT-PASS`, `shas_ok:
+  true`, all three legs PASS in-kernel) -> `GATE-OK e1a5d801a078a7d6` ->
+  submitted.  **Predicted GM 33.31070** (local default-salt GM 33.25972 +
+  the known +0.05095 board DQI draw).
+* Submissions today: 1 of 5 used (4 remaining).
+* Public frontier harvested this wake: goodpjw V36 33.31068, mizeroluckygall
+  33.311 (measured chemistry 249,040,674.45 -> WORSE than V36's
+  249,037,627.24, rejected), maoxin123 37 q invsqrt 60,658 (adopted into
+  v154), konradbhopenottaken 33.31051 (chemistry = V35 loader set, measured
+  worse; DQI bytes identical to ours -> no splice),
+  ghazarosbarseghyan91 28.23441 (old DQI 6f78ecdd + V35 chemistry ->
+  dominated).  **Adjudicator bug fixed**: the DQI-receipt scraper was matching
+  the `dqi.kmb` FILE SIZE (617,641,556 B) and comparing it to our DQI cost,
+  producing bogus "+29 GM" dqi-candidates (`work/tools/auto_adjudicate_v154.py`).
+* Research lanes advanced: H50 (lambda_eff / Lambda lever) is now the top
+  hypothesis - 1 % of lambda_eff is worth +0.11 GM; the chemistry factorisation
+  (W, H2_I) can be re-solved **without touching the 15 loaders** as long as
+  the word table (u_b) is unchanged.  Write-up:
+  `work/recon/lambda_eff_lever_2026-11-29.md`.
+2026-11-30 01:16 | MCP PIPELINE: wired arxiv+langsearch+kaggle MCPs into the wake (AGENTS.md, CONTINUE_PROMPT.md, skill qcc-mcp-recon, harness/mcp_pulse.py as Stage 0.5 poll, doctrine rules 27-28, work/LIT_CACHE.md ledger with 15-paper read queue). 8 arxiv topic watches registered.

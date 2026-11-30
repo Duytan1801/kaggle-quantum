@@ -1576,3 +1576,290 @@ kaggle datasets download: error: argument -d/--dataset: expected one argument
 2026-11-28 02:38:10	specstream/sec-investment-advisers-sample	out-of-scope	not a QCC release (other competition / unrelated dataset)
 2026-11-28 02:38:10	topeseun100/quantum-circuit-compilation-original-work-sprint	no-candidate	sprint notebook; no 18-file tree.
 2026-11-28 02:38:10	maialghadhouri/autism-spectrum-disorder-arff-files	out-of-scope	not a QCC release (other competition / unrelated dataset)
+2026-11-28 03:17:34	mzishran/google-quantum-ai-verified-circuit-portfolio-sea	dominated	measured on its own loaders: chemistry 294,642,169.51 (lambda_eff 46.9215626, T 14,706, Q 427) = 45.6M above V33's 249,043,677.37; its own notebook quotes a local GM 28.234302. invsqrt ecf908fe (178 KB) and DQI 4471b493 (473 MB) are the older lineages.
+2026-11-28 03:17:34	hillsidecollective/hillside-santa-2026-frontier	out-of-scope	not a QCC release (Santa 2026 dataset); scan found no submission tree
+2026-11-28 03:17:34	ishankarnick/santa-2026-frontier-programs	out-of-scope	not a QCC release (Santa 2026 dataset); scan found no submission tree
+2026-11-28 03:40:47	ishankarnick/santa-2026-frontier-programs-126-912	out-of-scope	Santa 2026 puzzle competition kernel, not QCC
+2026-11-28 03:40:47	ishankarnick/santa-2026-frontier-programs	out-of-scope	Santa 2026 puzzle dataset, not QCC (re-appeared)
+2026-11-28 03:40:47	ozertuu/santa-2026-verified-frontier-lb-126-911	out-of-scope	Santa 2026 puzzle competition kernel, not QCC
+2026-11-28 03:40:47	ozertuu/santa-2026-multi-engine-frontier-lb-127-305	out-of-scope	Santa 2026 puzzle competition kernel, not QCC
+2026-11-28 03:40:47	hillsidecollective/hillside-open-frontier-verified	out-of-scope	Santa 2026 puzzle competition (126,911 steps, 1,000 puzzles); not QCC
+2026-11-28 03:40:47	asteriospanoras/squares-in-squares-live-frontier-atlas	out-of-scope	Squares-in-Squares packing competition, not QCC
+2026-11-28 03:40:47	malyshevdanil/squares-in-squares-living-atlas-of-tight-packings	out-of-scope	Squares-in-Squares packing competition, not QCC
+2026-11-28 03:40:47	maialghadhouri/autism-spectrum-classification	out-of-scope	unrelated classification competition
+2026-11-28 03:40:47	maialghadhouri/the-classification-of-autism-spectrum	out-of-scope	unrelated classification competition
+2026-11-28 03:40:47	bigbag1983/parameter-golf-retrospective	out-of-scope	OpenAI Parameter Golf retrospective, unrelated competition
+2026-11-28 03:40:47	muhakabartay/wdi-life-expectancy-at-birth	out-of-scope	World Bank life-expectancy dataset, not QCC
+2026-11-28 03:40:47	manwithacat/vqcc-negative-results	harvested	QCC negative-results LEDGER (519 rows) harvested from dataset manwithacat/vqcc-chemistry-negative-results into work/gens/manwithacat_negative_results_2026-11-27/; no submission tree
+2026-11-28 03:40:47	ghazarosbarseghyan91/vqcc-chemistry-loader-column-search	dominated	tree measured: invsqrt 75e43352 (60,774; ours 60,769.42), DQI 6f78ecdd (ours b183c793 clean draw), npz 0395a644 (V29 table, +11,961 chem cost). Ships a column-search orchestrator (dead-mask machinery + BankGroup lists) harvested to work/gens/ghazarosbarseghyan91_column_search_2026-11-28/
+2026-11-28 03:40:47	orel1986/qcc-v23-refit-fork	dominated	V22 loaders/table + prvsiyan invsqrt 6b592145 + DQI b183c793; all worse than v153. Generator script (dfthc-refit arm B, 10 salts) harvested to work/gens/orel1986_v23_refit_2026-11-28/
+2026-11-28 03:40:47	prvsiyan/vqcc-frontier-components	dominated	dataset with 4 frontiers: v60 (invsqrt 60,927.55 = Variance of X, ours 60,769.42), c15/c18 (chem 251,089,554.67), c33 (goodpjw V33 loaders + one pair-scale change: chem 249,043,677.36525 vs ours 249,043,677.36582 = -0.00057, far below any leaderboard resolution; README says so). Their DQI is evgendvorkin's (intrinsic cost equal to ours, difference is only the salt draw). Source list credits varianceofx/evgendvorkin/maoxin123/goodpjw2008 (all already harvested).
+2026-11-28 03:45:55	mzishran/google-quantum-ai-verified-circuit-portfolio-sea	dominated	re-checked: identical shas (invsqrt ecf908fe 60,927.58-class, DQI 4471b493, chem npz 6ef06081 -> chemistry 294,642,169.51, +45.6M vs V33). Still dominated.
+2026-11-28 03:45:55	hillsidecollective/hillside-santa-2026-frontier	out-of-scope	Santa 2026 puzzle dataset, not QCC
+2026-11-28 04:16:27	ishankarnick/santa-2026-frontier-programs	out-of-scope	Santa 2026 puzzle dataset, not QCC (re-appeared)
+2026-11-28 04:16:27	mizeroluckygall/qcc-circuit-selection-eight-salt-checks	dominated	portfolio selector: its picks are all OLDER lineages than v153 (invsqrt 0af21cb8 = 74,797; DQI f425ea20/66b4f18b = 347e9 vs our b183c793 305e9; chemistry 067af63a = 294.76M vs our V33 249.04M). Valuable for the 8-salt DQI risk table (+0.46% per failed shot). Source harvested.
+2026-11-28 05:08:44	ishankarnick/santa-2026-frontier-programs	out-of-scope	Santa 2026 puzzle dataset, not QCC
+2026-11-28 05:08:44	ishankarnick/santa-2026-frontier-programs-126-905	out-of-scope	Santa 2026 kernel, not QCC
+2026-11-28 05:08:44	uniquedomains/one-word-domain-lists	out-of-scope	domain-name lists, not QCC
+2026-11-28 05:08:44	kawh1111/qcomp-harvest-3326	dominated	harvest notebook for goodpjw2008 33.25906 bundle (rdaccel/qcc-33-25906-bundle-goodpjw2008); 33.25906 < our V33 33.29012. No generator source, no tree gain.
+2026-11-28 05:08:44	hillsidecollective/hillside-open-frontier-verified	out-of-scope	Santa 2026 Ironclad 48-Register Referee, not QCC
+2026-11-28 05:08:44	hillsidecollective/hillside-santa-2026-frontier	out-of-scope	Santa 2026 dataset, not QCC
+2026-11-28 05:08:44	ozertuu/santa-2026-verified-frontier-lb-126-905	out-of-scope	Santa 2026 kernel, not QCC
+2026-11-28 05:08:44	malyshevdanil/squares-in-squares-living-atlas-of-tight-packings	out-of-scope	squares-in-squares puzzle atlas, not QCC
+2026-11-28 05:08:44	mzishran/google-quantum-ai-verified-circuit-portfolio-sea	dominated	2026-11-19 kernel (re-listed): V8 portfolio of public circuits, all older lineages than ours; verifier-precision experiments do not change circuit bytes. Source harvested.
+2026-11-28 05:11:04	ishankarnick/santa-2026-frontier-programs	out-of-scope	Santa 2026 puzzle dataset, not QCC
+2026-11-28 05:11:04	ishankarnick/santa-2026-frontier-programs-126-905	out-of-scope	Santa 2026 puzzle kernel, not QCC
+2026-11-28 05:11:04	uniquedomains/one-word-domain-lists	out-of-scope	domain-name lists, not QCC
+2026-11-28 05:11:04	kawh1111/qcomp-harvest-3326	dominated	harvest notebook for goodpjw2008's 33.25906 bundle (rdaccel/qcc-33-25906-bundle-goodpjw2008); 33.25906 < our 33.29012 (V33). No generator source, no new tree.
+2026-11-28 05:11:04	hillsidecollective/hillside-open-frontier-verified	out-of-scope	Santa 2026 48-register referee kernel, not QCC
+2026-11-28 05:11:04	hillsidecollective/hillside-santa-2026-frontier	out-of-scope	Santa 2026 dataset, not QCC
+2026-11-28 05:11:04	ozertuu/santa-2026-verified-frontier-lb-126-905	out-of-scope	Santa 2026 kernel, not QCC
+2026-11-28 05:11:05	malyshevdanil/squares-in-squares-living-atlas-of-tight-packings	out-of-scope	squares-in-squares puzzle atlas, not QCC
+2026-11-28 05:11:05	mzishran/google-quantum-ai-verified-circuit-portfolio-sea	dominated	2026-11-19 vintage; V8 portfolio = public circuits older than ours (invsqrt/DQI/chem all dominated by v153). Re-checked: no 18-file tree newer than ours.
+2026-11-28 05:16:13	dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction	dominated	21.37712 << our 33.29012. Mechanism = chemistry weight refit (3-param LP on W/H2_I, margin 5e-9), parent V33; already measured negligible on our table (orel1986 v23-refit: -0.00057 chemistry cost). Source harvested.
+2026-11-28 05:41:25	ishankarnick/santa-2026-frontier-programs	out-of-scope	Santa 2026 puzzle dataset, not QCC
+2026-11-28 05:59:03	ishankarnick/santa-2026-frontier-programs-126-899	out-of-scope	Santa 2026 puzzle kernel, not QCC
+2026-11-28 05:59:03	ishankarnick/santa-2026-frontier-programs	out-of-scope	Santa 2026 puzzle dataset, not QCC
+2026-11-28 05:59:03	ozertuu/santa-2026-verified-frontier-lb-126-899	out-of-scope	Santa 2026 puzzle kernel, not QCC
+2026-11-28 05:59:03	asteriospanoras/squares-in-squares-live-frontier-atlas	out-of-scope	squares-in-squares puzzle atlas, not QCC
+2026-11-28 07:32:04	pablodiegoo/google-quantum-compilation-starter-notebook	dominated	starter notebook; no tree above the frontier; kernel output re-checked 2026-11-28 07:2x (still V32/V33-era bytes, all <= our v153)
+2026-11-28 07:32:04	ozertuu/santa-2026-verified-frontier-lb-126-895	out-of-scope	Santa 2026 puzzle kernel; output = submission.csv program rows only; ds_scan trees=[] artifacts=[] subzips=[]
+2026-11-28 07:32:04	ishankarnick/santa-2026-frontier-programs-126-896	out-of-scope	Santa 2026 puzzle kernel; output = submission.csv only; no QCC tree
+2026-11-28 07:32:04	ishankarnick/santa-2026-frontier-programs	out-of-scope	Santa 2026 puzzle dataset (CREDITS/README/sources.csv/submission.csv); no QCC tree
+2026-11-28 07:32:04	mzishran/google-quantum-ai-comparing-circuit-portfolios	dominated	v9 receipt: selected tree = goodpjw2008 V33; sha diff shows submission.zip payload BYTE-IDENTICAL to work/trees/v153 (all 18 payload shas equal) -> no new bytes
+2026-11-28 07:32:04	mzishran/google-quantum-ai-verified-circuit-portfolio-sea	dominated	2026-11-19 vintage V8 portfolio of public circuits; all legs older than ours (chem 294,642,169 vs V33 249,043,677)
+2026-11-28 07:32:04	avikdas567/fiat-shamir-quantum-subroutine-spacetime-co-design	dominated	18-file tree from rdaccel/qcc-27-31216-reproduction (27.31216 lineage, 2026-11-15 npz); notebook is analysis/simulation only, no loader generator; source harvested to work/gens/avikdas567_fiat_shamir_2026-11-28/
+2026-11-28 07:32:04	davidpiln/acc1-one-shared-denominator-for-a-dqi-decoder	parts	research kernel: ACC1 DQI decoder kernels (SomeJoint kit + shared-denominator ACC1 kernels) in kickmix source form; no shipped QCC tree; source harvested to work/gens/davidpiln_acc1_dqi_2026-11-28/ for the DQI generator lane
+2026-11-28 07:32:04	kawh1111/qcomp-harvest-1118u	dominated	packages junmiaotiao/qcc-frontier-20261118u (Nov-18 tree, 33.0x) -> below our v153; source harvested
+2026-11-28 07:32:04	kawh1111/qcomp-harvest-2729	dominated	packages ahoirg/qcc-portfolio-gm-27-28999 (27.28999) -> dominated; source harvested
+2026-11-28 07:32:04	mrkunkun/ibm-quantum-part-5-jp	rejected	IBM Quantum tutorial series (part 5, JP); no QCC tree, no circuit artefacts
+2026-11-28 08:58:51	ghazarosbarseghyan91/vqcc-28-23441-verified-portfolio	dominated	kernel output tree = goodpjw2008 V33 chem (16/16 loader+npz shas BYTE-IDENTICAL to work/trees/v153) + invsqrt b08370f2 (identical to v153) + DQI 6f78ecdd (the OLD v151/v147 DQI, NOT v153's b183c793). Only differing byte is dqi.kmb; v151 (6f78ecdd) measured 33.25733 vs v153 (b183c793) 33.29012 -> dominated by +0.03279 GM
+2026-11-28 08:58:51	ghazarosbarseghyan91/vqcc-combo-candidates	dominated	dataset tree byte-identical to the same author's vqcc-28-23441-verified-portfolio kernel output (V33 chem + invsqrt b08370f2 + DQI 6f78ecdd); dominated by our v153 (33.29012) by +0.03279 GM because v153 ships the better board-drawn DQI b183c793
+2026-11-29 00:42:23	goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-31068	dominated	complete 18-file tree, measured legs: chem PASS 249037627.24 (ours 249037627.24); invsqrt FAIL
+2026-11-29 00:42:24	mizeroluckygall/quantum-circuits-33-311-fixed-word-chem-refit	dominated	complete 18-file tree, measured legs: chem PASS 249040674.45 (ours 249037627.24); invsqrt FAIL
+2026-11-29 00:42:26	areebbb/qai-trim-the-loader-tune-the-circuit-33-31065	dominated	complete 18-file tree, measured legs: chem PASS 249038391.81 (ours 249037627.24); invsqrt FAIL
+2026-11-29 00:42:50	yalickj/qcc-v35-assemble-33-29024	dominated	complete 18-file tree, measured legs: chem PASS 249040901.67 (ours 249037627.24); invsqrt FAIL
+2026-11-29 00:43:04	goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-29022	dominated	complete 18-file tree, measured legs: chem PASS 249037627.24 (ours 249037627.24); invsqrt FAIL
+2026-11-29 00:43:13	konradbhopenottaken/qcc-best-per-task-merge-lb-33-31051	dqi-candidate	complete tree beats DQI by +0.05056 GM per its own receipt: 305,041,647,011.40 < 306,435,642,981.16 -- needs the full two-receipt gate (DQI cannot be verified locally)
+2026-11-29 00:43:24	rdaccel/qcc-33-29012-bundle-goodpjw2008	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:43:31	cosmorin/qcc-33-29012-verified-reproduction	dominated	complete 18-file tree, measured legs: chem PASS 249043677.37 (ours 249037627.24); invsqrt FAIL
+2026-11-29 00:43:32	areebbb/qai-trim-the-loader-tune-the-circuit-33-29012	dominated	complete 18-file tree, measured legs: chem PASS 249038391.81 (ours 249037627.24); invsqrt FAIL
+2026-11-29 00:43:35	ghazarosbarseghyan91/vqcc-33-29009-eda-errors-ablation-explainability	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-29 00:43:49	rdaccel/qcc-33-29012-reproduction-goodpjw2008	dominated	complete 18-file tree, measured legs: chem PASS 249043677.37 (ours 249037627.24); invsqrt FAIL
+2026-11-29 00:43:52	z111666/33-29009-lb-portfolio-audit-and-credits	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-29 00:43:56	asteriospanoras/qcc-33-25229-best-public-merge-and-credits	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-29 00:44:21	evgendvorkin/proba-2	dominated	complete 18-file tree, measured legs: chem PASS 249040673.87 (ours 249037627.24); invsqrt FAIL
+2026-11-29 00:44:26	georgymamarin/santa-2026-two-program-lineages	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:44:30	ishankarnick/santa-2026-frontier-programs	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:44:40	ozertuu/quantum-sim-linalg-cache	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:44:42	pablodiegoo/nfl-bdb-2027-kinematic-valuation-atlas	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:44:53	prvsiyan/vqcc-frontier-components	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-29 00:44:56	vibekaggler/santa-2026-v216-frontier-126756	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:45:12	ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation	dominated	complete 18-file tree, measured legs: chem PASS 249043677.37 (ours 249037627.24); invsqrt FAIL
+2026-11-29 00:45:22	atakanaldemir/qcc-cost-surface-and-phase-checks	dominated	complete 18-file tree, measured legs: chem PASS 249040447.13 (ours 249037627.24); invsqrt FAIL
+2026-11-29 00:45:38	ozertuu/google-quantum-ai-vqcc-33-25906-sota-apex	dqi-candidate	complete tree beats DQI by +29.08497 GM per its own receipt: 617,641,556.00 < 306,435,642,981.16 -- needs the full two-receipt gate (DQI cannot be verified locally)
+2026-11-29 00:45:56	areebbb/qai-trim-the-loader-tune-the-circuit-33-29008	dominated	complete 18-file tree, measured legs: chem PASS 249038391.81 (ours 249037627.24); invsqrt FAIL
+2026-11-29 00:46:03	dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction	dominated	complete 18-file tree, measured legs: chem PASS 249040901.67 (ours 249037627.24); invsqrt FAIL
+2026-11-29 00:46:08	evgendvorkin/squares-in-squares-dataset-v1	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:46:13	hillsidecollective/hillside-santa-2026-frontier	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:46:17	kindasomethin/santa-2026-exact-portfolio-checkpoints	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:46:19	pablodiegoo/google-quantum-compilation-verified-circuits-atlas	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:46:20	ghazarosbarseghyan91/vqcc-28-23441-verified-portfolio	dqi-candidate	complete tree beats DQI by +0.05091 GM per its own receipt: 305,031,836,855.83 < 306,435,642,981.16 -- needs the full two-receipt gate (DQI cannot be verified locally)
+2026-11-29 00:46:23	pablodiegoo/santa-2026-puzzle-structure-atlas	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:46:23	evgendvorkin/santa-2026-arithmetic-program-atlas	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:46:26	specstream/us-startup-funding-rounds	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:46:28	asteriospanoras/squares-in-squares-live-frontier-atlas	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:46:32	ghazarosbarseghyan91/vqcc-combo-candidates	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:46:41	jonu1988/24-phising	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:46:45	pablodiegoo/gga-benchmark-telemetry-atlas	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:46:47	evgendvorkin/spectra-to-structures-deep-eda-molecular-clues	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-29 00:46:47	pablodiegoo/ple-physical-engineering-verifier-benchmark-atlas	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:46:52	ishankarnick/santa-2026-frontier-programs-126-804	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:46:55	kindasomethin/santa-2026-exact-portfolio-frontier-126871	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:46:57	evgendvorkin/google-quantum-ai-deep-eda-with-analogies	dominated	complete 18-file tree, measured legs: chem PASS 249040673.87 (ours 249037627.24); invsqrt FAIL
+2026-11-29 00:47:02	hillsidecollective/hillside-open-frontier-verified	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:47:09	ishankarnick/santa-2026-frontier-programs-126-892	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:47:44	lucifer19/black-cat-quantum-heist-three-locks	dominated	complete 18-file tree, measured legs: chem PASS 250577083.84 (ours 249037627.24); invsqrt FAIL
+2026-11-29 00:49:15	mizeroluckygall/spectral-similarity-top-25-structure-ranking	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-29 00:49:21	ozertuu/santa-2026-verified-frontier-lb-126-879	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:49:24	pablodiegoo/google-quantum-compilation-starter-notebook	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-29 00:49:34	saoifjoihf/nist-radio-spectrum-occupancy	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:49:59	kozykappa/quantum-circuits-sparse-sos-factors-and-circuit	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested | zip submission.zip: 11 files, 11/18 of ours present, 11 changed, 0 extra | dir reference: 11 files, 11/18 of ours present, 11 changed, 0 extra | dir submission: 11 files, 11/18 of ours present, 11 changed, 0 extra
+2026-11-29 00:50:00	alexchilton/33-31-lb-which-circuits-survive-private-salt	dominated	complete 18-file tree, measured legs: chem PASS 249040674.45 (ours 249037627.24); invsqrt FAIL
+2026-11-29 00:50:25	maoxin123/qcc-33-31-37-qubit-invsqrt-at-60-658	dqi-candidate	complete tree beats DQI by +0.05056 GM per its own receipt: 305,041,647,011.40 < 306,435,642,981.16 -- needs the full two-receipt gate (DQI cannot be verified locally)
+2026-11-29 00:50:31	atakanaldemir/qcc-shared-products-and-controlled-refits	dominated	complete 18-file tree, measured legs: chem PASS 249041351.40 (ours 249037627.24); invsqrt FAIL
+2026-11-29 00:50:32	ozertuu/santa-2026-verified-frontier-lb-126-800	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:50:39	pablodiegoo/casmi26-forensic-mass-spec-shift-adduct-physics	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:50:43	pablodiegoo/santa-2026-clean-frontier-family-audit	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:51:18	ghazarosbarseghyan91/vqcc-chemistry-loader-column-search	dominated	complete 18-file tree, measured legs: chem PASS 249055638.49 (ours 249037627.24); invsqrt FAIL
+2026-11-29 00:51:25	ishankarnick/santa-2026-frontier-programs-126-879	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:51:32	kindasomethin/santa-2026-exact-portfolio-frontier-126880	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:52:13	ishankarnick/santa-2026-frontier-programs	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:52:20	ozertuu/santa-2026-verified-frontier-lb-126-886	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 00:52:38	mzishran/google-quantum-ai-circuit-portfolio-search	dominated	complete 18-file tree, measured legs: chem PASS 249040901.67 (ours 249037627.24); invsqrt FAIL
+2026-11-29 00:52:40	malyshevdanil/squares-in-squares-living-atlas-of-tight-packings	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-29 00:52:42	pablodiegoo/google-quantum-salt-survival-toffoli-audit	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-29 00:57:38	prvsiyan/verifier-guided-quantum-circuit-optimization	dominated	complete 18-file tree, measured legs: chem PASS 249038391.81 (ours 249037627.24); invsqrt FAIL
+2026-11-29 01:24:17	manwithacat/vqcc-apache-public-circuits	no-candidate	dataset download failed: of the reference you passed.
+References are usually '<owner>/<slug>', which you can find in the resource's URL.
+To search for one, try 'kaggle search <query>'.
+
+2026-11-29 01:24:19	ishankarnick/santa-2026-frontier-programs	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 01:24:46	areebbb/qai-trim-the-loader-tune-the-circuit-33-31065	dominated	complete 18-file tree, measured legs: chem PASS 249038391.81 (ours 249037627.24); invsqrt FAIL
+2026-11-29 01:24:50	hillsidecollective/hillside-open-frontier-verified	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 01:25:17	manwithacat/the-real-150k-was-the-friends-we-made	dominated	complete 18-file tree, measured legs: chem PASS 249038391.81 (ours 249037627.24); invsqrt FAIL
+2026-11-29 01:37:41	konradbhopenottaken/qcc-best-per-task-merge-lb-33-31051	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-29 01:37:43	hillsidecollective/hillside-santa-2026-frontier	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 01:37:43	georgymamarin/santa-2026-two-program-lineages	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 01:37:45	ishankarnick/santa-2026-frontier-programs	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 01:37:47	loganmann24/quantum-agent-bench-synthetic-readout	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 01:37:48	alexchilton/33-31-lb-which-circuits-survive-private-salt	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-29 01:37:48	konradbhopenottaken/qcc-light-mu-selector-dqi	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 02:16:44	ishankarnick/santa-2026-frontier-programs	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 02:16:52	ozertuu/quantum-sim-linalg-cache	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 02:19:07	ozertuu/google-quantum-ai-vqcc-33-25906-sota-apex	dominated	complete 18-file tree, measured legs: chem PASS 249037627.24 (ours 249037627.24); invsqrt FAIL
+2026-11-29 02:19:13	yusuketogashi/santa-2026-frontier-history-pool	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 03:10:35	hillsidecollective/hillside-open-frontier-verified	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 03:10:35	ishankarnick/santa-2026-frontier-programs	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 03:10:37	loganmann24/quantum-agent-bench	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 03:10:41	prvsiyan/vqcc-frontier-components	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-29 03:10:42	ozertuu/santa-2026-verified-frontier-lb-126-704	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 03:10:46	vibekaggler/santa-2026-v21-6-hybrid-cpu-gpu-frontier-lb-126756	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 03:11:12	malyshevdanil/squares-in-squares-living-atlas-of-tight-packings	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-29 04:46:24	ishankarnick/santa-2026-frontier-programs	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 04:46:25	yusuketogashi/santa-2026-frontier-history-pool	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 04:46:33	ozertuu/santa-2026-verified-frontier-lb-126-697	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 04:46:55	adilshamim8/google-quantum-ai-101	dominated	complete 18-file tree, measured legs: chem PASS 251089557.51 (ours 249037627.24); invsqrt FAIL
+2026-11-29 04:51:06	prvsiyan/verifier-guided-quantum-circuit-optimization	dominated	complete 18-file tree, measured legs: chem PASS 249037627.24 (ours 249037627.24); invsqrt FAIL
+2026-11-29 05:20:09	dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-29 05:20:09	hillsidecollective/hillside-santa-2026-frontier	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 05:20:10	ishankarnick/santa-2026-frontier-programs	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 05:20:11	manwithacat/vqcc-apache-public-circuits	no-candidate	dataset download failed: of the reference you passed.
+References are usually '<owner>/<slug>', which you can find in the resource's URL.
+To search for one, try 'kaggle search <query>'.
+
+2026-11-29 05:20:12	rahulyadavby/ravana-amrit-3d-short-blend	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 05:20:14	yusuketogashi/santa-2026-frontier-history-pool	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 05:20:16	hillsidecollective/hillside-open-frontier-verified	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 05:20:24	ozertuu/santa-2026-verified-frontier-lb-126-686	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 05:21:18	manwithacat/the-real-150k-was-the-friends-we-made	dominated	complete 18-file tree, measured legs: chem PASS 249037627.24 (ours 249037627.24); invsqrt FAIL
+2026-11-29 05:30:01	yuxuanzhqqq/spectrum-occupancy-prediction	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 05:34:35	mizeroluckygall/word-descent-chemistry-37-qubit-inverse-square-r	dominated	complete 18-file tree, measured legs: chem PASS 249037627.24 (ours 249037627.24); invsqrt FAIL
+2026-11-29 05:38:43	ghazarosbarseghyan91/vqcc-33-29009-eda-errors-ablation-explainability	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-29 05:38:44	ghazarosbarseghyan91/vqcc-33-29009-eda-errors-ablation-explainability	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 05:41:23	mizeroluckygall/qcc-chemistry-37q-invsqrt	dominated	complete 18-file tree, measured legs: chem PASS 249037627.24 (ours 249037627.24); invsqrt FAIL
+2026-11-29 05:41:23	mizeroluckygall/qcc-chemistry-37q-invsqrt	dominated	complete 18-file tree, measured legs: chem PASS 249037627.24 (ours 249037627.24)
+2026-11-29 05:53:21	goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-31092	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-29 05:53:25	ishankarnick/santa-2026-frontier-programs	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 05:56:32	konradbhopenottaken/qcc-light-mu-selector-dqi	dqi-candidate	CORRECTION of 2026-11-29 01:37 out-of-scope: ships dqi_6f292c66.kmb.xz (uncompressed sha256 6f292c66cf0b24c0c462aafbb499e050c5dd45274fa712bdcdcb59eb6679c03e, 779,195,574 B, 900q). Used by goodpjw2008 V38 (LB 33.31092) and konrad merge (LB 33.31090); adopting into v155 (+0.00022 over b183c793). Adjudicator fixed: binary circuit datasets no longer stamped out-of-scope.
+2026-11-29 06:19:22	mrkunkun/33-31090-quantum-best-per-task-merge-portfolio	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-29 06:19:26	hillsidecollective/hillside-santa-2026-frontier	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 06:19:29	ishankarnick/santa-2026-frontier-programs	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 06:19:33	yusuketogashi/santa-2026-frontier-history-pool	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 06:22:10	kozykappa/vqcc-tests	dominated	complete 18-file tree, measured legs: chem PASS 249037627.24 (ours 249037627.24); invsqrt FAIL
+2026-11-29 06:22:43	malyshevdanil/squares-in-squares-living-atlas-of-tight-packings	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-29 06:22:46	ozertuu/santa-2026-verified-frontier-lb-126-681	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 07:40:38	bobber/riemann-hypothesis-lean-proof-shortened	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 07:40:41	hillsidecollective/hillside-santa-2026-frontier	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 07:40:46	ishankarnick/santa-2026-frontier-programs	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 07:40:49	pablodiegoo/google-quantum-compilation-verified-circuits-atlas	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 07:40:52	hillsidecollective/hillside-open-frontier-verified	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 07:40:55	kozykappa/vqcc-shorter-loaders-verified-post-processing	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-29 07:40:58	kozykappa/vqcc-tests	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-29 07:41:02	mizeroluckygall/qcc-chemistry-loader-refinement-dqi-upgrade	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-29 07:41:05	mrkunkun/ibm-quantum-part-3-jp	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 07:41:09	mrkunkun/ibm-quantum-part-4-en	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 07:41:11	mrkunkun/ibm-quantum-part-4-jp	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 07:41:14	mrkunkun/ibm-quantum-part-5-en	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 07:41:16	mrkunkun/ibm-quantum-part-5-jp	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 07:41:24	ozertuu/santa-2026-verified-frontier-lb-126-676	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 07:41:26	pablodiegoo/google-quantum-compilation-starter-notebook	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-29 07:41:32	zhurunda/santa-2026-verified-frontier-cf-audit-126680	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-29 08:08:07	aisandboxhunt/ai-agent-sandbox-prices-and-specs	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 08:08:11	georgymamarin/santa-2026-two-program-lineages	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 08:08:14	ishankarnick/santa-2026-frontier-programs	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 08:08:43	alexchilton/33-31-lb-which-circuits-survive-private-salt	dominated	complete 18-file tree, measured legs: chem PASS 249037283.65 (ours 249037627.24); invsqrt FAIL
+2026-11-29 08:37:52	geobrando/health-professional-shortage-areas	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 08:37:56	hillsidecollective/hillside-santa-2026-frontier	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 08:37:58	ishankarnick/santa-2026-frontier-programs	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 08:38:00	pablodiegoo/ple-physical-engineering-verifier-benchmark-atlas	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 08:38:30	dzung271828/vqcc-frontier-portfolio-verification	dominated	complete 18-file tree, measured legs: chem PASS 249037283.65 (ours 249037627.24); invsqrt FAIL
+2026-11-29 08:39:00	malyshevdanil/squares-in-squares-living-atlas-of-tight-packings	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-29 08:39:07	ozertuu/santa-2026-verified-frontier-lb-126-672	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 08:39:40	sachchidanandadaki/vqcc-spliced-loader	dominated	complete 18-file tree, measured legs: chem PASS 249037283.65 (ours 249037627.24); invsqrt FAIL
+2026-11-29 09:19:30	ozertuu/google-quantum-ai-vqcc-33-25906-sota-apex	dominated	complete 18-file tree, measured legs: chem PASS 249037283.65 (ours 249037627.24); invsqrt PASS 60658.5232 (ours 60658.3969)
+2026-11-29 09:19:34	hillsidecollective/hillside-santa-2026-frontier	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 09:19:38	ishankarnick/santa-2026-frontier-programs	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-29 09:19:51	ozertuu/quantum-sim-linalg-cache	research-ledger	binary circuit artifact(s), no full 18-file tree: invsqrt.kmb (321,239 B), dqi.kmb (779,195,574 B), dfthcsos/angle_k_13.kmb (274,471 B), dfthcsos/angle_k_8.kmb (273,017 B), dfthcsos/angle_k_14.kmb (264,112 B), dfthcsos/angle_k_6.kmb (278,596 B)
+2026-11-29 09:20:23	aslan007x/qcc-v5-portfolio	dominated	complete 18-file tree, measured legs: chem PASS 249037283.65 (ours 249037627.24); invsqrt PASS 60658.5232 (ours 60658.3969)
+2026-11-30 00:33:32	goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-31433	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-30 00:33:32	goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-31439	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-30 00:34:07	maoxin123/qcc-33-314-37-qubit-invsqrt-at-60-639	adopted	complete tree beats invsqrt by +0.00340 GM (>= 0.001): 60639.8153 < 60658.3969
+2026-11-30 00:34:10	areebbb/qai-trim-the-loader-tune-the-circuit-33-31094	adopted	complete tree beats invsqrt by +0.00340 GM (>= 0.001): 60639.8153 < 60658.3969
+2026-11-30 00:34:42	cosmorin/qcc-33-31092-verified-reproduction	dominated	complete 18-file tree, measured legs: chem PASS 249037283.65 (ours 249037283.65); invsqrt PASS 60658.5232 (ours 60658.3969)
+2026-11-30 00:35:04	areebbb/qai-trim-the-loader-tune-the-circuit-33-31065	adopted	complete tree beats invsqrt by +0.00340 GM (>= 0.001): 60639.8153 < 60658.3969
+2026-11-30 00:35:06	dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-30 00:35:11	georgymamarin/santa-2026-two-program-lineages	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-30 00:35:11	wenbodai/qcc-33-31027-verified-three-task-portfolio	dominated	complete 18-file tree, measured legs: chem PASS 249037627.24 (ours 249037283.65); invsqrt PASS 60658.5232 (ours 60658.3969)
+2026-11-30 00:35:15	jezzlin/vqcc-6a16-adaptive-refit-1129	research-ledger	binary circuit artifact(s), no full 18-file tree: optimized_chemistry/dfthcsos/angle_k_13.kmb (274,471 B), optimized_chemistry/dfthcsos/angle_k_8.kmb (273,017 B), optimized_chemistry/dfthcsos/angle_k_14.kmb (264,112 B), optimized_chemistry/dfthcsos/angle_k_6.kmb (278,596 B), optimized_chemistry/dfthcsos/angle_k_4.kmb (281,599 B), optimized_chemistry/dfthcsos/angle_k_11.kmb (506,582 B)
+2026-11-30 00:35:18	orel1986/qcc-verifier-mutation-corpus	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-30 00:35:30	ozertuu/quantum-sim-linalg-cache	research-ledger	binary circuit artifact(s), no full 18-file tree: invsqrt.kmb (321,130 B), dqi.kmb (779,195,574 B), dfthcsos/angle_k_13.kmb (274,471 B), dfthcsos/angle_k_8.kmb (273,017 B), dfthcsos/angle_k_14.kmb (264,112 B), dfthcsos/angle_k_6.kmb (278,596 B)
+2026-11-30 00:35:35	yusuketogashi/santa-2026-frontier-history-pool	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-30 00:35:40	evgendvorkin/proba-2	dominated	complete 18-file tree, measured legs: chem PASS 249037282.96 (ours 249037283.65); invsqrt PASS 60658.5232 (ours 60658.3969)
+2026-11-30 00:35:52	ghazarosbarseghyan91/vqcc-combo-candidates	research-ledger	binary circuit artifact(s), no full 18-file tree: invsqrt.kmb (321,239 B), dqi.kmb (779,195,574 B), dfthcsos/angle_k_13.kmb (274,471 B), dfthcsos/angle_k_8.kmb (273,017 B), dfthcsos/angle_k_14.kmb (264,112 B), dfthcsos/angle_k_6.kmb (278,596 B)
+2026-11-30 00:35:55	manwithacat/vqcc-apache-public-circuits	no-candidate	dataset download failed: of the reference you passed.
+References are usually '<owner>/<slug>', which you can find in the resource's URL.
+To search for one, try 'kaggle search <query>'.
+
+2026-11-30 00:35:57	orel1986/santa-2026-gap-atlas-replay-validator	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-30 00:36:03	ozertuu/google-quantum-ai-vqcc-33-31437-sota-apex	adopted	complete tree beats invsqrt by +0.00340 GM (>= 0.001): 60639.8204 < 60658.3969
+2026-11-30 00:36:06	woofery/qcc-hourly-optimize-log-official-33-31375	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-30 00:36:09	prvsiyan/vqcc-frontier-components	research-ledger	binary circuit artifact(s), no full 18-file tree: invsqrt_5d6f5f72/invsqrt_5d6f5f72/invsqrt.kmb (321,130 B), chem_cb4ff0b9/chem_cb4ff0b9/dfthcsos/angle_k_13.kmb (274,471 B), chem_cb4ff0b9/chem_cb4ff0b9/dfthcsos/angle_k_8.kmb (273,017 B), chem_cb4ff0b9/chem_cb4ff0b9/dfthcsos/angle_k_14.kmb (264,112 B), chem_cb4ff0b9/chem_cb4ff0b9/dfthcsos/angle_k_6.kmb (278,596 B), chem_cb4ff0b9/chem_cb4ff0b9/dfthcsos/angle_k_4.kmb (281,599 B)
+2026-11-30 00:36:10	dzung271828/vqcc-frontier-portfolio-verification	dominated	complete 18-file tree, measured legs: chem PASS 249036638.75 (ours 249037283.65); invsqrt PASS 60658.6016 (ours 60658.3969)
+2026-11-30 00:36:12	manwithacat/the-real-150k-was-the-friends-we-made	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-30 00:36:20	ozertuu/santa-2026-verified-frontier-lb-126-572	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-30 00:36:23	specstream/global-sanctions-eu-uk-us-entities-analysis-2026	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-30 00:36:39	cosmorin/qcc-33-31068-verified-reproduction	dominated	complete 18-file tree, measured legs: chem PASS 249037627.24 (ours 249037283.65); invsqrt PASS 60658.5232 (ours 60658.3969)
+2026-11-30 00:36:43	alexchilton/33-31-lb-which-circuits-survive-private-salt	adopted	complete tree beats invsqrt by +0.00340 GM (>= 0.001): 60639.8204 < 60658.3969
+2026-11-30 00:37:12	ghazarosbarseghyan91/vqcc-28-23441-verified-portfolio	dominated	complete 18-file tree, measured legs: chem PASS 249036788.09 (ours 249037283.65); invsqrt PASS 60658.5232 (ours 60658.3969)
+2026-11-30 00:37:16	evgendvorkin/squares-in-squares-dataset-v1	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-30 00:37:19	ishankarnick/santa-2026-frontier-programs	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-30 00:37:21	evgendvorkin/google-quantum-ai-deep-eda-with-analogies	dominated	complete 18-file tree, measured legs: chem PASS 249037282.96 (ours 249037283.65); invsqrt PASS 60658.5232 (ours 60658.3969)
+2026-11-30 00:37:22	orel1986/orel1986-elf-frontier-bank-2026	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-30 00:37:26	orel1986/santa-2026-verified-frontier-programs	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-30 00:37:29	specstream/saas-ai-subprocessors-trust-centers-2026	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-30 00:37:55	mzishran/google-quantum-ai-chemistry-cost-search	adopted	complete tree beats invsqrt by +0.00340 GM (>= 0.001): 60639.8153 < 60658.3969
+2026-11-30 00:38:49	pablodiegoo/google-quantum-compilation-starter-notebook	dqi-candidate	complete tree beats DQI by +0.05050 GM per its own receipt: 305,033,672,024.33 < 306,425,274,449.67 -- needs the full two-receipt gate (DQI cannot be verified locally)
+2026-11-30 00:38:54	yusuketogashi/santa-2026-hourly-frontier-history-submission	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-30 00:39:24	kozykappa/vqcc-33-31437-dqi-zero-failure	adopted	complete tree beats invsqrt by +0.00340 GM (>= 0.001): 60639.8204 < 60658.3969
+2026-11-30 00:39:47	darkgobelin/qc-invsqrt-swap	dqi-candidate	complete tree beats DQI by +0.05063 GM per its own receipt: 305,030,244,839.87 < 306,425,274,449.67 -- needs the full two-receipt gate (DQI cannot be verified locally)
+2026-11-30 00:39:59	mizeroluckygall/quantum-circuits-33-314-chem-refit-37q-inverse	adopted	complete tree beats invsqrt by +0.00340 GM (>= 0.001): 60639.8153 < 60658.3969
+2026-11-30 00:40:18	malyshevdanil/squares-in-squares-living-atlas-of-tight-packings	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-30 00:40:26	orel1986/qcc-submission-zip-preflight	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested | zip case_555017.zip: 8 files, 8/18 of ours present, 8 changed, 0 extra | zip case_72373.zip: 7 files, 7/18 of ours present, 7 changed, 0 extra | zip case_252325.zip: 8 files, 8/18 of ours present, 8 changed, 0 extra | zip case_239964.zip: 8 files, 8/18 of ours present, 8 changed, 0 extra
+2026-11-30 00:40:34	specstream/anthropic-passes-openai-saas-subprocessors-2026	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-30 00:44:38	ozertuu/google-quantum-ai-vqcc-33-31092-sota-apex	adopted	complete tree beats invsqrt by +0.00340 GM (>= 0.001): 60639.8204 < 60658.3969
+2026-11-30 00:45:15	ghazarosbarseghyan91/vqcc-33-29009-eda-errors-ablation-explainability	dominated	complete 18-file tree, measured legs: chem PASS 249036788.09 (ours 249037283.65); invsqrt PASS 60658.6016 (ours 60658.3969)
+2026-11-30 00:45:19	evgendvorkin/santa-2026-arithmetic-program-atlas	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-30 00:45:23	hillsidecollective/hillside-santa-2026-frontier	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-30 00:45:26	orel1986/elf-calculator-2026-frontier-126615	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-30 00:45:29	orel1986/santa-2026-merged-verified-frontier-programs	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-30 00:45:34	specstream/global-sanctions-entities-eu-uk-us-2026	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-30 00:46:16	atakanaldemir/qcc-cost-surface-and-phase-checks	adopted	complete tree beats invsqrt by +0.00340 GM (>= 0.001): 60639.8153 < 60658.3969
+2026-11-30 00:46:20	hillsidecollective/hillside-open-frontier-verified	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-30 00:51:00	orecord/quantum-circuit-compilation-pipeline	dominated	complete 18-file tree, measured legs: chem PASS 249036638.75 (ours 249037283.65); invsqrt PASS 61696.3208 (ours 60658.3969)
+2026-11-30 00:57:06	prvsiyan/verifier-guided-quantum-circuit-optimization	adopted	complete tree beats invsqrt by +0.00340 GM (>= 0.001): 60639.8153 < 60658.3969
+2026-11-30 00:57:12	zhurunda/santa-2026-verified-frontier-cf-audit	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-30 02:44:34	ozertuu/google-quantum-ai-vqcc-33-31441-sota-apex	dominated	complete 18-file tree, measured legs: chem PASS 249036492.05 (ours 249036492.05); invsqrt PASS 60639.8550 (ours 60639.9259)
+2026-11-30 02:44:36	woofery/qcc-hourly-optimize-log-official-33-31375	research-ledger	about VQCC but ships no complete 18-file tree; public research/notes harvested
+2026-11-30 02:46:18	asteriospanoras/qcc-33-25229-best-public-merge-and-credits	dqi-candidate	complete tree beats DQI by +0.05073 GM per its own receipt: 305,027,519,333.88 < 306,425,274,449.67 -- needs the full two-receipt gate (DQI cannot be verified locally)
+2026-11-30 02:46:23	georgymamarin/santa-2026-two-program-lineages	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-30 02:46:26	hillsidecollective/hillside-santa-2026-frontier	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-30 02:46:30	ishankarnick/santa-2026-frontier-programs	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-30 02:57:52	manwithacat/vqcc-apache-public-circuits	research-ledger	binary circuit artifact(s), no full 18-file tree: circuits/dqi/35fa5ef9a2bf.kmb (479,124,848 B), circuits/dqi/15a4b7403356.kmb (473,123,120 B), circuits/dqi/2683225b3de4.kmb (480,407,564 B), circuits/dqi/1abd01dedaea.kmb (590,323,789 B), circuits/dqi/4432ec5fd63d.kmb (529,241,631 B), circuits/dqi/38f0ac173b0f.kmb (579,492,089 B)
+2026-11-30 02:58:05	ozertuu/quantum-sim-linalg-cache	research-ledger	binary circuit artifact(s), no full 18-file tree: invsqrt.kmb (321,130 B), dqi.kmb (779,195,574 B), dfthcsos/angle_k_13.kmb (274,471 B), dfthcsos/angle_k_8.kmb (273,017 B), dfthcsos/angle_k_14.kmb (264,112 B), dfthcsos/angle_k_6.kmb (278,596 B)
+2026-11-30 02:58:20	prvsiyan/vqcc-frontier-components	research-ledger	binary circuit artifact(s), no full 18-file tree: chem_cb4ff0b9/chem_cb4ff0b9/dfthcsos/angle_k_13.kmb (274,471 B), chem_cb4ff0b9/chem_cb4ff0b9/dfthcsos/angle_k_8.kmb (273,017 B), chem_cb4ff0b9/chem_cb4ff0b9/dfthcsos/angle_k_14.kmb (264,112 B), chem_cb4ff0b9/chem_cb4ff0b9/dfthcsos/angle_k_6.kmb (278,596 B), chem_cb4ff0b9/chem_cb4ff0b9/dfthcsos/angle_k_4.kmb (281,599 B), chem_cb4ff0b9/chem_cb4ff0b9/dfthcsos/angle_k_11.kmb (506,582 B)
+2026-11-30 02:58:54	alexchilton/33-31-lb-which-circuits-survive-private-salt	dominated	complete 18-file tree, measured legs: chem PASS 249036492.05 (ours 249036492.05); invsqrt PASS 60639.8550 (ours 60639.9259)
+2026-11-30 02:58:58	hillsidecollective/hillside-open-frontier-verified	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-30 03:00:05	manwithacat/the-real-150k-was-the-friends-we-made	dominated	complete 18-file tree, measured legs: chem PASS 249036492.05 (ours 249036492.05); invsqrt PASS 60639.8153 (ours 60639.9259)
+2026-11-30 03:00:11	ozertuu/santa-2026-verified-frontier-lb-125-303	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
+2026-11-30 03:00:20	ozertuu/santa-2026-verified-frontier-lb-126-566	out-of-scope	no QCC circuit candidate; release text has no VQCC/dfthcsos/kickmix content
