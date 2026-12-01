@@ -7793,3 +7793,33 @@ You have been rate limited. Wait a little while before retrying.
 2026-12-01 05:15:47 pass done: pending=9 (new 2) authors=232
 2026-12-01 05:35:46 pass done: pending=14 (new 5) authors=232
 2026-12-01 05:46:02 pass done: pending=16 (new 3) authors=232
+2026-12-01 05:56:15 pass done: pending=16 (new 1) authors=232
+2026-12-01 06:06:26 pass done: pending=8 (new 2) authors=232
+2026-12-01 06:16:40 pass done: pending=12 (new 4) authors=232
+2026-12-01 06:26:54 pass done: pending=12 (new 1) authors=232
+2026-12-01 06:45:24 POLL-FAILED (rc=1): kaggle datasets list --user zsyver --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-01 06:45:26 POLL-FAILED (rc=1): kaggle kernels list --user zsyver --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-01 06:45:26 pass done: pending=13 (new 2) authors=232
+2026-12-01 06:55:38 pass done: pending=9 (new 3) authors=232
+2026-12-01 07:05:50 pass done: pending=12 (new 3) authors=232
+2026-12-01 07:16:02 pass done: pending=13 (new 2) authors=232
+2026-12-01 07:26:14 pass done: pending=11 (new 0) authors=232
+2026-12-01 07:36:28 pass done: pending=14 (new 3) authors=232
+2026-12-01 07:55:12 pass done: pending=19 (new 6) authors=232
+2026-12-01 08:05:23 pass done: pending=21 (new 10) authors=232
+2026-12-01 08:15:35 pass done: pending=22 (new 1) authors=232
+2026-12-01 08:25:48 pass done: pending=13 (new 2) authors=232
+2026-12-01 08:36:01 pass done: pending=13 (new 1) authors=232
+2026-12-01 08:46:12 pass done: pending=12 (new 0) authors=232
+2026-12-01 09:04:45 pass done: pending=16 (new 4) authors=232
+2026-12-01 09:14:55 pass done: pending=17 (new 2) authors=232
+2026-12-01 09:25:08 pass done: pending=17 (new 1) authors=232
+2026-12-01 09:35:22 pass done: pending=18 (new 2) authors=234
+2026-12-01 09:45:35 pass done: pending=21 (new 3) authors=234
+2026-12-01 09:55:47 pass done: pending=22 (new 2) authors=234
+2026-12-01 10:14:51 pass done: pending=26 (new 4) authors=234
+2026-12-01 10:25:04 pass done: pending=26 (new 2) authors=234

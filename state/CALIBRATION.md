@@ -853,3 +853,51 @@ improved by a restart). Verdict: **CLOSED**, no score. The useful residue is
 structural rather than numerical: `Λ = 283` is the gauge optimum of an L1-penalised
 fit, which explains why every public refit lands at 283–308 — the λ lane was never
 an optimiser accident to be found by more search.
+
+### 2026-12-01 wake — v159 and v160 board scores (the model is calibrated to 5 decimals)
+
+| tree | legs (sha) | predicted board GM | **actual board GM** | error |
+|---|---|---:|---:|---:|
+| **v159** (ref 59194322) | invsqrt `c04bf1d0` + chem `ebad3710` + our DQI `6f292c66` | 33.40287734 | **33.40284** | **−0.00004** |
+| **v160** (ref 59196109) | invsqrt `480efcfb` + chem `a066c07f` + our DQI `6f292c66` | 33.40538183 | **33.40535** | **−0.00003** |
+
+Both predictions were made from the **board** DQI draw (305,024,406,163.35 = the
+exact k=0 value), not from the default-salt local score, and both landed within
+4e-5.  The residual is the board's 5-decimal display.  YALICKJ's own board row
+for the same triple reads **33.40543** against our **33.40535** — the 8e-5 gap
+is his slightly better invsqrt/chemistry seeds, not a model error.
+
+**Consequence for every projection in this repo:** a projected board GM is
+trustworthy to ±5e-5.  A lever must be worth **> 0.00005 GM** to be worth
+building, and "1 Toffoli in the DQI" is worth **2.94e-5 GM** — i.e. *one DQI
+Toffoli is below the display resolution of the leaderboard*.  This is the
+quantitative reason the DQI lane needs **thousands** of Toffolis, not tens.
+
+### 2026-12-01 — the arithmetic of yalickj's "unconditional call" lever (decoded)
+
+Their `acceptance.json` exposes `dqi_if_N` for N = 98, 93, 92 with values
+33.41985 / 33.49197 / 33.50647 and their README says "各省一门 / 六门 / 七门"
+(1 / 6 / 7 gates per province, 14 provinces ⇒ 14 / 84 / 98 calls).  Decoding the
+three numbers against the score model `GM = (Π REF_i/cost_i)^(1/3)` with
+`cost_dqi = R(0)·Q²·T`:
+
+| calls removed | ΔT (Toffolis/shot) | implied GM | their number |
+|---:|---:|---:|---:|
+| 14 | −407.4 | 33.41985 | `dqi_if_98` ✓ |
+| 84 | −2,455.3 | 33.49197 | `dqi_if_93` ✓ |
+| 98 | −2,866.1 | 33.50647 | `dqi_if_92` ✓ |
+
+⇒ **each "unconditional call" is worth 29.25 Toffolis/shot = +0.01446 GM**
+(the key `dqi_if_N` counts the calls that REMAIN of a 190-call pool).
+Their own "92 门是…第一个整数门数" checks out: 92 × 29.25 = 2,691 Toffolis ⇒
+**33.50026**, the first integer count that crosses 33.50 alone.
+
+**Priced on OUR bytes (board GM 33.40535, d = 305,024,406,163.35):**
+
+| calls removed | ΔT | new DQI cost | GM | Δ GM |
+|---:|---:|---:|---:|---:|
+| 98 (their engineering point) | −2,870 | 302.155e9 | **33.5065** | **+0.1011** |
+| 407 (all they located) | −11,904 | 293.121e9 | **33.9122** | **+0.5069** |
+
+**33.9122 is above the top-4 line (33.85905)** ⇒ the full 407-call lever is a
+#4 slot.  It is the only mechanism in this wake priced above +0.05 GM.

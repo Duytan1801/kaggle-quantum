@@ -158,12 +158,14 @@ fi
 # model (arxiv_mcp_server.tools.alerts.handle_check_alerts) and writes
 #   work/recon/mcp_alerts.md        new papers on the registered topic watches
 #   work/recon/mcp_paper_cache.md   every paper already downloaded (do not re-read)
-# The wake prompt tells the agent to read both.  Best-effort: a failure here
-# must never abort the wake.
+# It then runs harness/mcp_search.py, the ACTIVE query sweep (arXiv + langsearch)
+# that writes work/recon/mcp_search.md -- the fresh paper candidate pool the
+# agent triages first.  The wake prompt tells the agent to read all three.
+# Best-effort: a failure here must never abort the wake.
 MCP_PY=${MCP_PY:-$HOME/.local/share/uv/tools/arxiv-mcp-server/bin/python}
 if [ -x "$MCP_PY" ] && [ -f "$PROJ/harness/mcp_pulse.py" ]; then
   MCP_START=$(date +%s)
-  timeout 300 "$MCP_PY" "$PROJ/harness/mcp_pulse.py" >>"$LOG" 2>&1 \
+  timeout 900 "$MCP_PY" "$PROJ/harness/mcp_pulse.py" >>"$LOG" 2>&1 \
     || log "MCP pulse FAILED (rc=$?) — continuing (agent can call arxiv.check_alerts itself)"
   log "MCP pulse done in $(( $(date +%s) - MCP_START ))s"
 else

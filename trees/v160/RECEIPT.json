@@ -1,0 +1,223 @@
+{
+ "portfolio": "v160_yalickj_inv",
+ "shas_ok": true,
+ "verifiers": [
+  "verify_submission_invsqrt.py",
+  "verify_submission_dqi.py",
+  "dfthcsos/verify.py"
+ ],
+ "verifies": {
+  "invsqrt": {
+   "status": "PASS",
+   "score": 60145.74372813685,
+   "toffoli_equivalent": 1670.715103559357,
+   "toffoli_count": 1433.7493150425632,
+   "max_toffoli_count": 1729,
+   "t_count": 4.499976403819175,
+   "rotation_count": 33.0,
+   "rotation_eps": 3.0347127157720326e-13,
+   "num_qubits": 36,
+   "reaction_depth": 1599,
+   "num_ops": 34979,
+   "verified_shots": 200540928,
+   "worst_error_over_tolerance": 0.9988234118645649,
+   "worst_x": 484,
+   "circuit_sha256": "480efcfb1db63f8a35f975130248c2e6fb6417dc4dde92411ce3d7edcad580b2"
+  },
+  "chemistry": {
+   "status": "PASS",
+   "score": 249036084.0084954,
+   "lambda_eff": 46.91058217364108,
+   "toffoli_count": 13108.0,
+   "num_qubits": 405,
+   "brot": 7,
+   "batch_size": 5,
+   "num_circuits": 15,
+   "reaction_depth": 1194,
+   "num_ops": 573604,
+   "verified_shots": 78016,
+   "submission_sha256": "d3d0742c0743c769d67a2865e96f51049a04ba407e93eacfa5370e334ad7b78d",
+   "resources": {
+    "brot": 7,
+    "keep_bits": 10,
+    "angles_toffoli_per_pass": 3304.0,
+    "angles_toffoli": 6608.0,
+    "angles_qubits": 128,
+    "angles_selection_qubits": 11,
+    "angles_persistent_qubits": 35,
+    "angles_temporary_qubits": 82,
+    "outer_state_prep_toffoli": 337,
+    "inner_state_prep_toffoli": 4213,
+    "givens_rotations_toffoli": 1950,
+    "outer_state_prep_persistent_qubits": 40,
+    "outer_state_prep_temporary_qubits": 90,
+    "outer_state_prep_qubits": 130,
+    "inner_state_prep_persistent_qubits": 43,
+    "inner_state_prep_temporary_qubits": 287,
+    "inner_state_prep_qubits": 330,
+    "heuristic_persistent_qubits": 83,
+    "heuristic_temporary_qubits": 287,
+    "heuristic_toffoli": 6500,
+    "heuristic_qubits": 370,
+    "persistent_qubits": 118,
+    "temporary_qubits": 287,
+    "toffoli": 13108.0,
+    "qubits": 405,
+    "angles_within_cap": true
+   },
+   "metrics": {
+    "error_1": 0.01999999989500195,
+    "error_2": 0.0199999998950001,
+    "Lambda": 283.0123730122671,
+    "E_SOS": -22144.188248000104,
+    "E_gap": 3.9148980001045857,
+    "lambda_eff": 46.91058217364108,
+    "gap_in_domain": true
+   }
+  },
+  "dqi": {
+   "status": "PASS",
+   "score": 306425274449.66595,
+   "num_qubits": 900,
+   "toffoli_count": 316113.3539355469,
+   "value_errors": 1,
+   "phase_errors": 0,
+   "verified_shots": 102400,
+   "effective_error_rate": 0.0009104197583220583,
+   "repetition_factor": 1.1967314991687559,
+   "circuit_sha256": "6f292c66cf0b24c0c462aafbb499e050c5dd45274fa712bdcdcb59eb6679c03e"
+  }
+ },
+ "dqi_carryover": {
+  "note": "the DQI member is BYTE-IDENTICAL to the source receipt (sha256 above), whose official verifier receipt stands (status PASS).  A local re-run of the DQI verifier on this exact file was attempted (batch 16 / 1 worker) but the job exceeds the local 3 GB memory cage and was killed by the cage; the official receipt for these identical bytes stands.",
+  "source_receipt": "work/receipts/V158_RECEIPT.json",
+  "sha256": "6f292c66cf0b24c0c462aafbb499e050c5dd45274fa712bdcdcb59eb6679c03e"
+ },
+ "files": {
+  "invsqrt.kmb": [
+   "480efcfb1db63f8a35f975130248c2e6fb6417dc4dde92411ce3d7edcad580b2",
+   297588
+  ],
+  "dqi.kmb": [
+   "6f292c66cf0b24c0c462aafbb499e050c5dd45274fa712bdcdcb59eb6679c03e",
+   779195574
+  ],
+  "dfthcsos/angle_k_13.kmb": [
+   "7d66ccb79fae746629c432ba4de9bd54161ac68019f26717c2223cde97525aa9",
+   274471
+  ],
+  "dfthcsos/angle_k_8.kmb": [
+   "d9b184e454b7e80dde499de5f526a6505819cc819bc1cc2fdc3c6f2813287595",
+   273017
+  ],
+  "dfthcsos/angle_k_14.kmb": [
+   "a3310559e88ed16e7a88fc7241b35342276b9603731d7ed2694034f58729b301",
+   264112
+  ],
+  "dfthcsos/angle_k_6.kmb": [
+   "f6b73d41c2e9b5138d53534861d26dbb83d9f3cb6d1781f112f7bc419b0f5109",
+   278596
+  ],
+  "dfthcsos/angle_k_4.kmb": [
+   "f1f4d4fed75c6f693b4b35fd7b61215342adfacccc701a9aa50bf3ce610c5034",
+   283476
+  ],
+  "dfthcsos/angle_k_11.kmb": [
+   "a3e64e5547c79c48e11b26757a2361cff4a05c23a491bcbd6a5aa8bc2582f2ae",
+   506582
+  ],
+  "dfthcsos/submission.npz": [
+   "a066c07f026a19159f86f196c8949ac5eee04847cff3a8ebd1fa7196a88b84e8",
+   1864916
+  ],
+  "dfthcsos/angle_k_3.kmb": [
+   "2bb6f847a117ee67f8c5b279a8d2200283848d1aaf3a90710c4f53546303caca",
+   284274
+  ],
+  "dfthcsos/angle_k_1.kmb": [
+   "58a6872daeae102b530d617fbbebfcec01ab9de7ec75247eb9e301e707c940c3",
+   506006
+  ],
+  "dfthcsos/angle_k_7.kmb": [
+   "fccbd626570dbce081d62032b98d0b3bef2a860e803fa4ce9e7530f1c3cacd71",
+   505181
+  ],
+  "dfthcsos/angle_k_5.kmb": [
+   "2792c29547b3e7930a43b11bb0e51fc13b7ed1e4dcfddbf8e387a8de788f6873",
+   504806
+  ],
+  "dfthcsos/angle_k_0.kmb": [
+   "f2004c1f1d12f4a0028252aa3febd713856d246ff21134ca91a92348c4bf2994",
+   501906
+  ],
+  "dfthcsos/angle_k_2.kmb": [
+   "29904affa1722a771ef2e8aa79c1942549c4457dbf8856d94c7103a518f66619",
+   276787
+  ],
+  "dfthcsos/angle_k_12.kmb": [
+   "edf8ba4028da728179528ddac5c84823d223f7304069fdad6c07a8eef9138061",
+   278710
+  ],
+  "dfthcsos/angle_k_10.kmb": [
+   "e779ca18acaf2c7e00853d2957f3d8284d6f89ecf4a38b8f0e0740a1d1a5d56a",
+   286038
+  ],
+  "dfthcsos/angle_k_9.kmb": [
+   "c19dcdeb1284cb00fa7b3f38efd8ff87d1f1f4ecbc03f688c98740221d8ff7fe",
+   285191
+  ]
+ },
+ "leg_status": {
+  "invsqrt": true,
+  "chemistry": true,
+  "dqi": true
+ },
+ "verdict": "V160-RECEIPT-PASS",
+ "public_dqi_evidence": [
+  {
+   "release": "OUR OWN submission ref 59133279 (v157_cost_surface)",
+   "public_lb": 33.31435,
+   "dqi_sha256": "6f292c66cf0b24c0c462aafbb499e050c5dd45274fa712bdcdcb59eb6679c03e",
+   "note": "our own gated submission of 2026-11-30 01:55 UTC with these EXACT DQI bytes; the board scored it 33.31435, which back-solves to a DQI board cost of 305,027,519,333.88 -- i.e. the board draw for these bytes is the clean 0-failure one.  The draw depends only on the DQI bytes (seed = sha256 of the canonical .kmb serialization merged with the hidden board salt), so it carries over unchanged when the invsqrt or the chemistry is replaced."
+  },
+  {
+   "release": "konradbhopenottaken/qcc-best-per-task-merge-lb-33-31090",
+   "public_lb": 33.3109,
+   "dqi_sha256": "6f292c66cf0b24c0c462aafbb499e050c5dd45274fa712bdcdcb59eb6679c03e",
+   "note": "the best-per-task merge tree that ships these exact DQI bytes together with the SAME invsqrt 6709af70 and the SAME chemistry npz 6d455bb8 + 15 loaders we ship in v155; its notebook ran the unchanged official verifiers on every file and the tree scored 33.31090 on the board -- i.e. +0.00022 over our v154 33.31068 with the same other two legs"
+  },
+  {
+   "release": "goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-31092 (V38)",
+   "public_lb": 33.31092,
+   "dqi_sha256": "6f292c66cf0b24c0c462aafbb499e050c5dd45274fa712bdcdcb59eb6679c03e",
+   "note": "the V38 public tree whose DQI is these exact bytes (unchanged, pinned by sha256 in the notebook); its other two legs are 6709af70 and a chemistry table that is 343.59 cost units better than ours, so V38 is +0.00024 over v154"
+  },
+  {
+   "release": "konradbhopenottaken/qcc-light-mu-selector-dqi (dataset)",
+   "public_lb": null,
+   "dqi_sha256": "6f292c66cf0b24c0c462aafbb499e050c5dd45274fa712bdcdcb59eb6679c03e",
+   "note": "the public dataset that ships these exact bytes as dqi_6f292c66.kmb.xz (uncompressed sha256 6f292c66..., 779,195,574 B, 900 q, Apache-2.0, NOTICE credits Syed Asad Ali as the generator author)"
+  },
+  {
+   "release": "OUR OWN submissions ref 59133279 (v157) and 59140932 (v158)",
+   "public_lb": [
+    33.31435,
+    33.3278
+   ],
+   "dqi_sha256": "6f292c66cf0b24c0c462aafbb499e050c5dd45274fa712bdcdcb59eb6679c03e",
+   "note": "our own gated submissions with these EXACT DQI bytes; both board rows back-solve to a DQI board cost of 305,025,0xx,xxx = EXACTLY the k=0 (clean draw) value 1.1912604648115832 * 900^2 * 316113.3539355469, i.e. ZERO failed shots at the board salt.  The board draw is a deterministic function of the DQI bytes (seed = sha256 of the canonical .kmb serialization merged with the hidden board salt), so it carries over unchanged when the invsqrt or the chemistry is replaced.  CONTRAST: goodpjw2008 6f78ecdd, which pablodiegoo labels \"safe_for_private_eval\", back-solves from our own v147/v148 board rows to 306,479,2xx,xxx = the k=1 value, i.e. it DID draw one failed shot at the board salt -- so on the PUBLIC board 6f292c66 is worth +0.053 GM over 6f78ecdd."
+  }
+ ],
+ "dqi_default_salt_failed_shots": 1,
+ "ratios": {
+  "invsqrt": 34.529030734119,
+  "dfthcsos": 13.474350922579829,
+  "dqi_board": 80.12297734163883
+ },
+ "gm": 33.40538182558049,
+ "projected_board_gm": 33.40538182558049,
+ "dataset": "badboyhalo1801/qcc-release-v160",
+ "source": {
+  "note": "v160 = yalickj/qcc-frontier-3340-dsw-replay public release: invsqrt 480efcfb1db63f8a (official local PASS 60145.74372813685, 36 q, 1434.9995 Toff/shot -- their 'return-addition optimisation' layered on top of elias' deferred phase-repair c04bf1d0, saving a further 13.507 cost) + chemistry a066c07f026a1915 (official local PASS 249036084.0084954, T 13108, Q 405, lambda_eff 46.91058217364108 -- Alex Chilton's 'Loose Goose' W/H2_I refit, saving a further 94.10 cost) + OUR BYTE-IDENTICAL clean-drawing DQI 6f292c66 (board draw 305024406163.35 = the exact k=0 value, zero failed shots). Projected board GM 33.40538 (+0.00250 over v159)."
+ }
+}

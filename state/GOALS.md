@@ -630,3 +630,67 @@ npz untouched. The published compiler (`work/tools/chem_loader_plan.py`) can emi
 static plan given `P`; what is missing is the **plan generator** for an arbitrary
 target set — the same missing capability as H57, but scoped to 4 loaders instead of a
 new construction. Do this before any new synthesiser.
+
+---
+
+# Leverage map refresh — 2026-12-01 09:0x UTC (frontier jump: the public DQI census)
+
+## The one-line leverage map
+
+The competition score is the geometric mean of three `REF_i / cost_i` ratios, so a
+**−3.85 % cost cut on exactly one leg** moves the board GM from 33.40535 to 33.85905
+(the current top-4 line, David Pilný).  **One leg, one number.**  At 900 q the DQI's
+`Q²` factor makes one qubit worth **+0.0218 GM** and one Toffoli worth **+2.94e-5 GM**
+— i.e. the DQI must give up **thousands** of Toffolis, not tens.
+
+| leg | ours (board) | what a −3.85 % cut needs | public frontier | lane status |
+|---|---:|---|---|---|
+| **DQI** | 305.024406163e9 (900 q, 316,113.3539 T/shot) | **−12,525 T/shot** (or 885 q — **closed**) | 305.022264877e9 (`3fb3bafb`) — **we ARE the frontier** | **H59** (407 "unconditional calls", +0.51 GM, blocked on a missing artifact) · **H63** (HMR+classically-controlled-CZ uncomputation, the seed paper's own lever) · conditional routing (factor-2 on branch-dependent multiply-accumulates) |
+| invsqrt | 60,145.74372813685 (36 q, 1433.7493 T/shot) | ≤ **57,835** | 60,145.74 — **we ARE the frontier** (yalickj `480efcfb`) | H49 (new architecture, +0.31 GM, blocked); `square_root` stage = **little-explored** per the public stage ledger; **phase tuning closed** |
+| chemistry | 249,036,084.0084954 (405 q, T 13,108, λ_eff 46.91058217) | ≤ **239,116,000** | 249,036,084.01 — **we ARE the frontier** (yalickj `a066c07f`) | **H48** bilinear-rank search for the 4 group-start loaders (+0.205 GM if a static plan exists; the *reuse* variant is now KILLED) · λ_eff gauge exhausted (H58) · shape/prune killed (H56) |
+
+## What the 2026-12-01 public census changed
+
+1. **We hold the public frontier on all three legs simultaneously** (invsqrt
+   `480efcfb`, chemistry `a066c07f`, DQI `6f292c66` ≡ `3fb3bafb` to 0.0007 %).  There is
+   **no adoptable public tree left** — the only way to move is a mechanism, and the
+   mechanism has to be ours.
+2. **The DQI width lane is closed on public data** (4 independent narrow builds, all
+   worse) — the "spend qubits to save gates" exchange rate at Q = 900 is **702 Toffolis
+   per qubit**, so every ancilla-spending idea is dead at the DQI leg and alive only at
+   the chemistry leg (**65 Toffolis per qubit** at Q = 405).
+3. **The DQI measure-first lane is closed on our bytes** (0 candidate sites in
+   318,962 Toffoli-like ops) and the DQI conditional machinery is nearly exhausted
+   (4,918 regions, 49,124 Toffolis inside, 5.78 % skip rate, 2,839 Toffolis/shot saved).
+4. **The public stage ledger says where NOT to look**: DQI `scan` is *closed-at-floor*
+   (11 Toffolis/point), `prep` has no Toffolis, `middle`'s convert-pair replacement is
+   *closed on price*.  The live stages are `extract` (continued-fraction products and
+   divisions) and `synthesis` (locator/evaluator unrolling).
+
+## Ranked goals
+
+1. **H63 — the HMR-uncomputation census** (arXiv 2610.23832, the seed paper of our own
+   competition): *uncomputing a temporary logical-AND wire can use one HMR + a
+   classically-controlled CZ instead of a Toffoli — **1 Toffoli saved per temporary-AND
+   wire***.  We need **≥ 12,590** convertible pairs to close the top-4 gap.  This is a
+   **census on our own netlist** (we rebuild the Tony-Li DQI generator byte-for-byte
+   locally, so the build lane exists).  The census is running
+   (`work/tools/dqi_hmr_census.py`).  **The stage-level version of this lever is already
+   priced and killed** (NR-0084: replay/HMR of the `unextract` stage, 118,546 static T →
+   kill; NR-0081: HMR release/recompute, 889→888 q at +424 T → partial) — only the
+   per-wire census is unpriced.
+2. **H59 — watch yalickj's release stream** for the "407 unconditional calls" artifact.
+   Worth +0.51 GM and it would be a #4 slot, but the kernel does not exist yet.
+3. **H48 — the bilinear-rank search** for a static plan on k1/k5/k7/k11: the *reuse*
+   variant is KILLED (a published static plan's products cannot express the group-start
+   deltas — the plans are batch-specific), but a *new* product set over the wired 82-AND
+   space is still open and worth +0.205 GM.
+4. **Conditional routing** (arXiv 2610.22367): a factor-2 cut on any branch-dependent
+   multiply-accumulate (`(3n²+17n−2)/2`).  Our `extract` and `middle` are exactly that
+   shape; our ledger prices a 12-bit GF product at 42 T and extract at ≈1,117
+   product-equivalents ⇒ routing a few hundred products would deliver a large fraction of
+   the −12,525 needed.  Needs a **target search over our own netlist**, not a re-plan.
+5. **H62 — label our own `dqi.kmb`** against the 137 tagged public cards (a lookup) ⇒ the
+   stage profile of the bytes we ship, which is the map H59/H63/H64 need.
+6. **H49 — invsqrt at 36 q** (a new consuming-square-root construction; the `square_root`
+   stage is the only "little-explored" stage in the public ledger).  +0.31 GM, big build.

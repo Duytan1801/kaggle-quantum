@@ -1,0 +1,77 @@
+{
+ "tree": "v160 = yalickj/qcc-frontier-3340-dsw-replay (2026-12-01) + OUR DQI.  The inverse square root is the public 'DSW replay' file 480efcfb1db63f8a35f975130248c2e6fb6417dc4dde92411ce3d7edcad580b2 (official local PASS 60145.74372813685, 36 q, 1433.7493 Toffoli-like per shot run), replacing v159's c04bf1d09ff7e51be (60159.25084103902): -13.507 cost (their five-group return-addition optimisation on top of elias' deferred phase-repair).  The chemistry loaders are the public a066c07f026a1915 tree (official local PASS 249036084.0084954, T 13108, Q 405, lambda_eff 46.91058217364108), replacing v159's ebad3710 (249036178.10538203): -94.097 cost (Alex Chilton's 'Loose Goose' W/H2_I refit).  The DQI is BYTE-IDENTICAL to v158/v159 (6f292c66cf0b24c0c462aafbb499e050c5dd45274fa712bdcdcb59eb6679c03e) whose board draw is 305024406163.35 = EXACTLY the k=0 (zero failed shots) value, so it carries over unchanged.  Projected board score 33.40538183 (+0.00250 over v159's 33.40287734).",
+ "files": {
+  "dfthcsos/angle_k_0.kmb": [
+   "f2004c1f1d12f4a0028252aa3febd713856d246ff21134ca91a92348c4bf2994",
+   501906
+  ],
+  "dfthcsos/angle_k_1.kmb": [
+   "58a6872daeae102b530d617fbbebfcec01ab9de7ec75247eb9e301e707c940c3",
+   506006
+  ],
+  "dfthcsos/angle_k_10.kmb": [
+   "e779ca18acaf2c7e00853d2957f3d8284d6f89ecf4a38b8f0e0740a1d1a5d56a",
+   286038
+  ],
+  "dfthcsos/angle_k_11.kmb": [
+   "a3e64e5547c79c48e11b26757a2361cff4a05c23a491bcbd6a5aa8bc2582f2ae",
+   506582
+  ],
+  "dfthcsos/angle_k_12.kmb": [
+   "edf8ba4028da728179528ddac5c84823d223f7304069fdad6c07a8eef9138061",
+   278710
+  ],
+  "dfthcsos/angle_k_13.kmb": [
+   "7d66ccb79fae746629c432ba4de9bd54161ac68019f26717c2223cde97525aa9",
+   274471
+  ],
+  "dfthcsos/angle_k_14.kmb": [
+   "a3310559e88ed16e7a88fc7241b35342276b9603731d7ed2694034f58729b301",
+   264112
+  ],
+  "dfthcsos/angle_k_2.kmb": [
+   "29904affa1722a771ef2e8aa79c1942549c4457dbf8856d94c7103a518f66619",
+   276787
+  ],
+  "dfthcsos/angle_k_3.kmb": [
+   "2bb6f847a117ee67f8c5b279a8d2200283848d1aaf3a90710c4f53546303caca",
+   284274
+  ],
+  "dfthcsos/angle_k_4.kmb": [
+   "f1f4d4fed75c6f693b4b35fd7b61215342adfacccc701a9aa50bf3ce610c5034",
+   283476
+  ],
+  "dfthcsos/angle_k_5.kmb": [
+   "2792c29547b3e7930a43b11bb0e51fc13b7ed1e4dcfddbf8e387a8de788f6873",
+   504806
+  ],
+  "dfthcsos/angle_k_6.kmb": [
+   "f6b73d41c2e9b5138d53534861d26dbb83d9f3cb6d1781f112f7bc419b0f5109",
+   278596
+  ],
+  "dfthcsos/angle_k_7.kmb": [
+   "fccbd626570dbce081d62032b98d0b3bef2a860e803fa4ce9e7530f1c3cacd71",
+   505181
+  ],
+  "dfthcsos/angle_k_8.kmb": [
+   "d9b184e454b7e80dde499de5f526a6505819cc819bc1cc2fdc3c6f2813287595",
+   273017
+  ],
+  "dfthcsos/angle_k_9.kmb": [
+   "c19dcdeb1284cb00fa7b3f38efd8ff87d1f1f4ecbc03f688c98740221d8ff7fe",
+   285191
+  ],
+  "dfthcsos/submission.npz": [
+   "a066c07f026a19159f86f196c8949ac5eee04847cff3a8ebd1fa7196a88b84e8",
+   1864916
+  ],
+  "dqi.kmb": [
+   "6f292c66cf0b24c0c462aafbb499e050c5dd45274fa712bdcdcb59eb6679c03e",
+   779195574
+  ],
+  "invsqrt.kmb": [
+   "480efcfb1db63f8a35f975130248c2e6fb6417dc4dde92411ce3d7edcad580b2",
+   297588
+  ]
+ }
+}
