@@ -602,3 +602,31 @@ Exchange rates (unchanged): chemistry 1 loader Toffoli/pass = 0.001693 GM, 1 qub
 public catalogue swept every wake (cheap, and it is the only way an adopted release
 can land). (3) nothing else: invsqrt, DQI, the DQI draw, `lambda_eff`, the address
 count, the shape, and the word table are all closed with measurements or proofs.**
+
+### Correction to the loader floor (2026-12-01 04:1x) — "2,867 proven" is now "2,867 heuristic; 1,635 proven"
+
+The `Σ_o rank_o/4` argument bounds the number of **terminal products**, not the
+total gate count: a degree-4 monomial `(a·b)·(c·d)` costs 3 AND gates but enters the
+readout as *one* terminal, so the bound is `total ANDs ≥ Σ_o rank_o/4` and nothing
+stronger. Measured (`work/recon/chem_loader_rank.json`, 77 banks × 16):
+`Σ_o rank_o = 413…480 per loader` (mean rank 14.55 over 30 outputs) ⇒
+**proven floor 1,635–1,650/pass**, while 2,867 (82 cache + 109 products) is a
+*heuristic* floor that assumes the cache ANDs are unavoidable on top of the terminals.
+So:
+
+* hard bound **1,635**/pass, heuristic floor **2,867**, ours **3,304**, target **3,019**.
+* 3,019 is 1.85× the hard bound ⇒ **not excluded by any proof**, but it needs ~65 %
+  of the remaining slack, which the plan-level search (H51: 0 duplicate products,
+  0 affine products, every feature used) could not find in 15 loaders.
+* the design family looks Pareto-flat at ~220/loader from both sides: the static plan
+  gives 82 cache + 123–131 products (205–213) and the sliding-window gives 144 cache +
+  96 products (240) — i.e. trading 30 products for 62 cached ANDs, in both directions.
+
+**Cheapest next probe (≤ 30 min, zero risk, priced at up to +0.24 GM):** the four
+sliding-window loaders (k1, k5, k7, k11) cost **240** each = 144 cached + 96 products,
+while the static construction costs **205–213** elsewhere. If a *static* plan exists
+for those four readouts, each drops by ~30 ⇒ −120/pass ⇒ **+0.20…0.24 GM** with the
+npz untouched. The published compiler (`work/tools/chem_loader_plan.py`) can emit a
+static plan given `P`; what is missing is the **plan generator** for an arbitrary
+target set — the same missing capability as H57, but scoped to 4 loaders instead of a
+new construction. Do this before any new synthesiser.
