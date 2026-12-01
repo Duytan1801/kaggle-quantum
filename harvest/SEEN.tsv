@@ -62,6 +62,7 @@ dataset|atakanaldemir/qcc-shared-4022-loaders-and-own703-weights|2026-11-17T06:5
 dataset|atakanaldemir/qcc-shared-products-3317033|2026-11-23T13:33:11.740000
 dataset|atakanaldemir/qcc-shared-products-phase-cleanup-20261124|2026-11-23T23:28:07.643000
 dataset|atakanaldemir/qcc-terminal4028-curvature-research|2026-11-15T20:39:59.947000
+dataset|b05204047elias/vqcc-dqi-889q-source-tree|2026-12-01T05:16:18.800000
 dataset|balramsrinivasan/vqcc-28-10-norm-preserving-dqi-closings|2026-11-16T15:16:34.683000
 dataset|balramsrinivasan/vqcc-public-work-1118|2026-11-18T08:30:09.643000
 dataset|bhaviklimani/widle-exp084-accepted-baseline-qcc|2026-11-20T23:50:56.893000
@@ -193,6 +194,7 @@ dataset|hillsidecollective/hillside-santa-2026-frontier|2026-11-30T02:10:00.3570
 dataset|hillsidecollective/hillside-santa-2026-frontier|2026-11-30T03:21:31.097000
 dataset|hillsidecollective/hillside-santa-2026-frontier|2026-11-30T09:09:25.487000
 dataset|hillsidecollective/hillside-santa-2026-frontier|2026-11-30T22:55:38.763000
+dataset|hillsidecollective/hillside-santa-2026-frontier|2026-12-01T03:49:20.697000
 dataset|hillsidecollective/santa-2026-elf-r27-frontier|2026-11-27T22:06:03.233000
 dataset|ishankarnick/casmi-scorer-x1full|2026-11-08T11:53:10.237000
 dataset|ishankarnick/santa-2026-frontier-programs|2026-11-21T06:38:27.850000
@@ -367,6 +369,14 @@ dataset|ishankarnick/santa-2026-frontier-programs|2026-12-01T02:33:47.647000
 dataset|ishankarnick/santa-2026-frontier-programs|2026-12-01T02:50:13.693000
 dataset|ishankarnick/santa-2026-frontier-programs|2026-12-01T03:06:35.770000
 dataset|ishankarnick/santa-2026-frontier-programs|2026-12-01T03:23:04.993000
+dataset|ishankarnick/santa-2026-frontier-programs|2026-12-01T03:39:28.650000
+dataset|ishankarnick/santa-2026-frontier-programs|2026-12-01T03:55:59.277000
+dataset|ishankarnick/santa-2026-frontier-programs|2026-12-01T04:12:20.507000
+dataset|ishankarnick/santa-2026-frontier-programs|2026-12-01T04:28:40.787000
+dataset|ishankarnick/santa-2026-frontier-programs|2026-12-01T04:45:00.303000
+dataset|ishankarnick/santa-2026-frontier-programs|2026-12-01T05:01:23.397000
+dataset|ishankarnick/santa-2026-frontier-programs|2026-12-01T05:17:55.917000
+dataset|ishankarnick/santa-2026-frontier-programs|2026-12-01T05:34:20.330000
 dataset|issacizrealdavis/scbe-dense-bundle-sft-v1|2026-05-11T02:04:32.523000
 dataset|iwanttorungemma9b/vqcc-dfthc-soft-word-loaders|2026-11-05T01:09:42.397000
 dataset|iwanttorungemma9b/vqcc-optimized-submission|2026-11-04T15:44:13.817000
@@ -512,6 +522,7 @@ dataset|manwithacat/vqcc-private-dqi-candidates|2026-11-20T23:31:20.327000
 dataset|manwithacat/vqcc-private-dqi-candidates|2026-11-22T12:25:31.043000
 dataset|manwithacat/vqcc-private-dqi-candidates|2026-11-23T19:27:09.483000
 dataset|manwithacat/vqcc-private-dqi-candidates|2026-11-25T16:53:21.887000
+dataset|manwithacat/vqcc-private-dqi-candidates|2026-12-01T05:05:47.200000
 dataset|manwithacat/vqcc-private-frontier-disclosures|2026-11-20T15:36:41.567000
 dataset|manwithacat/vqcc-private-frontier-disclosures|2026-11-21T05:17:31.140000
 dataset|manwithacat/vqcc-reviewed-circuit-explanations-public|2026-11-01T14:06:30.317000
@@ -592,6 +603,7 @@ dataset|prvsiyan/vqcc-frontier-components|2026-11-29T18:51:37.743000
 dataset|prvsiyan/vqcc-frontier-components|2026-11-30T02:30:40.133000
 dataset|prvsiyan/vqcc-frontier-components|2026-11-30T04:11:59.167000
 dataset|prvsiyan/vqcc-frontier-components|2026-11-30T17:57:33.717000
+dataset|prvsiyan/vqcc-frontier-components|2026-12-01T05:39:58.487000
 dataset|prvsiyan/vqcc-hw12-chemistry-circuits-snapshot|2026-11-02T23:47:05.680000
 dataset|prvsiyan/vqcc-measured-cswap-rewrite|2026-11-08T19:17:20.367000
 dataset|prvsiyan/vqcc-verified-best-of-circuits-1104|2026-11-04T19:51:46.537000
@@ -661,6 +673,8 @@ dataset|soniciumquantumlab/sensor-placement|2026-11-18T23:44:28.483000
 dataset|soniciumquantumlab/social-community-detection|2026-11-18T23:46:07.670000
 dataset|soniciumquantumlab/sonar-sensor-array|2026-11-18T23:46:08.767000
 dataset|soniciumquantumlab/sonicium-function-calling-dataset|2026-11-18T23:46:08.593000
+dataset|soniciumquantumlab/sonicium-r-max-14b-function-calling-dataset-v4|2026-11-18T23:46:52.553000
+dataset|soniciumquantumlab/sonicium-r-max-14b-function-calling-dataset|2026-11-18T23:45:07.397000
 dataset|soniciumquantumlab/spectrum-allocation|2026-11-18T23:46:55.723000
 dataset|soniciumquantumlab/star-catalog-clustering|2026-11-18T23:46:09.713000
 dataset|soniciumquantumlab/star-observation-scheduling|2026-11-18T23:47:45.143000
@@ -737,6 +751,7 @@ dataset|uniquedomains/one-word-domain-lists|2026-11-26T04:21:47.563000
 dataset|uniquedomains/one-word-domain-lists|2026-11-27T04:19:45.980000
 dataset|uniquedomains/one-word-domain-lists|2026-11-28T04:22:40.990000
 dataset|uniquedomains/one-word-domain-lists|2026-11-30T04:51:29.147000
+dataset|uniquedomains/one-word-domain-lists|2026-12-01T04:24:03.990000
 dataset|varianceofx/vqcc-28075-verified-bundle|2026-11-16T09:45:01.747000
 dataset|varianceofx/vqcc-28147-verified-bundle|2026-11-18T08:05:37.463000
 dataset|varianceofx/vqcc-nov20-upgrade|2026-11-20T07:46:07.377000
@@ -948,6 +963,8 @@ kernel|aviral342/quantum-v3-kaggle-import|2026-11-19T11:12:49.710000
 kernel|aviral342/quantum-v3-kaggle-import|2026-11-19T11:27:05.053000
 kernel|ayman0al0araishi/notebook3639cceb7f|2026-11-19T09:56:42.713000
 kernel|ayman0al0araishi/notebook3639cceb7f|2026-11-21T01:42:05.163000
+kernel|b05204047elias/vqcc-33-40-sota-deferred-phase-repair|2026-12-01T04:15:03.627000
+kernel|b05204047elias/vqcc-33-40-sota-deferred-phase-repair|2026-12-01T04:18:24.377000
 kernel|b05204047elias/when-fewer-qubits-cost-less|2026-11-30T11:35:15.467000
 kernel|b05204047elias/when-fewer-qubits-cost-less|2026-11-30T13:59:41.687000
 kernel|balramsrinivasan/vqcc-28-10-gf24-closings-in-syed-v13-dqi|2026-11-16T15:31:16.243000
@@ -1006,6 +1023,8 @@ kernel|dehaiwang/vqcc-wb-milestone-assembly|2026-11-19T10:09:37.587000
 kernel|dennis6886/casmi26-anchored-spectral-network-four-refinements|2026-11-21T13:53:33.477000
 kernel|dennis6886/casmi26-anchored-spectral-network-reproduction|2026-11-21T13:53:29.733000
 kernel|dennis6886/casmi26-parent-spectrum-reranking|2026-12-01T02:53:05.360000
+kernel|dennis6886/casmi26-parent-spectrum-reranking|2026-12-01T04:09:53.947000
+kernel|dennis6886/casmi26-parent-spectrum-reranking|2026-12-01T04:18:20.757000
 kernel|dennis6886/qcc-dead-word-circuit-compilation-four-refinements|2026-11-21T12:20:21.997000
 kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-11-22T01:49:36.777000
 kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-11-22T10:21:35.940000
@@ -1026,6 +1045,7 @@ kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-11-30T04
 kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-11-30T04:43:42.203000
 kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-11-30T05:05:45.323000
 kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-11-30T05:12:06.647000
+kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-12-01T05:37:49.760000
 kernel|dfenglei/vqcc-v6-28190-verified|2026-11-19T07:13:51.363000
 kernel|dmitriigluzdov/casmi-26-from-spectra-to-structures|2026-10-21T14:37:15.207000
 kernel|dmitriigluzdov/casmi-26-the-data-behind-spectra-to-structures|2026-10-28T06:23:11.877000
@@ -1191,6 +1211,7 @@ kernel|hillsidecollective/hillside-open-frontier-verified|2026-11-30T02:10:09.14
 kernel|hillsidecollective/hillside-open-frontier-verified|2026-11-30T03:21:39.547000
 kernel|hillsidecollective/hillside-open-frontier-verified|2026-11-30T09:09:32.957000
 kernel|hillsidecollective/hillside-open-frontier-verified|2026-11-30T22:55:46.690000
+kernel|hillsidecollective/hillside-open-frontier-verified|2026-12-01T03:49:37.743000
 kernel|infnitycoder2009/invsqrt-edit-search|2026-11-12T10:11:47.717000
 kernel|infnitycoder2009/qcc-24-65388-public-portfolio-fork-v3|2026-11-04T23:31:41.257000
 kernel|infnitycoder2009/qcc-24-65388-verified-public-portfolio-fork|2026-11-05T02:02:17.260000
@@ -1366,6 +1387,7 @@ kernel|malyshevdanil/squares-in-squares-living-atlas-of-tight-packings|2026-11-2
 kernel|malyshevdanil/squares-in-squares-living-atlas-of-tight-packings|2026-11-30T05:13:20.550000
 kernel|malyshevdanil/squares-in-squares-living-atlas-of-tight-packings|2026-11-30T07:32:20.363000
 kernel|malyshevdanil/squares-in-squares-living-atlas-of-tight-packings|2026-11-30T23:26:24.923000
+kernel|malyshevdanil/squares-in-squares-living-atlas-of-tight-packings|2026-12-01T03:19:08.353000
 kernel|malyshevdanil/verifiable-quantum-compilation-getting-started|2026-10-22T23:34:46.573000
 kernel|manvenderraparia/vqcc-28-23163-lp-invsqrt-and-df-thc-refit|2026-11-19T01:25:39.250000
 kernel|manwithacat/dfthc-refit-reproduce-hw-21-and-hw-23|2026-11-06T08:57:24.860000
@@ -1377,6 +1399,7 @@ kernel|manwithacat/quantum-disclosures-collapse-at-midnight|2026-11-20T17:30:48.
 kernel|manwithacat/quantum-voodoo-2-electric-boogaloo|2026-11-22T12:40:18.590000
 kernel|manwithacat/quantum-voodoo-2-electric-boogaloo|2026-11-23T19:28:44.077000
 kernel|manwithacat/quantum-voodoo-2-electric-boogaloo|2026-11-25T16:54:58.570000
+kernel|manwithacat/quantum-voodoo-2-electric-boogaloo|2026-12-01T05:07:22.433000
 kernel|manwithacat/the-real-150k-was-the-friends-we-made|2026-11-19T02:46:03.937000
 kernel|manwithacat/the-real-150k-was-the-friends-we-made|2026-11-19T04:59:58.947000
 kernel|manwithacat/the-real-150k-was-the-friends-we-made|2026-11-19T11:15:39.210000
@@ -1602,6 +1625,7 @@ kernel|ozertuu/santa-2026-multi-engine-frontier-lb-128-251|2026-11-25T04:15:19.1
 kernel|ozertuu/santa-2026-multi-engine-frontier-lb-128-282|2026-11-25T02:59:55.470000
 kernel|ozertuu/santa-2026-multi-engine-frontier-lb-128-287|2026-11-25T01:44:49.410000
 kernel|ozertuu/santa-2026-multi-engine-frontier-lb-128-290|2026-11-24T23:58:23.157000
+kernel|ozertuu/santa-2026-verified-frontier-lb-125-270|2026-12-01T03:49:47.340000
 kernel|ozertuu/santa-2026-verified-frontier-lb-125-271|2026-11-30T22:45:04.573000
 kernel|ozertuu/santa-2026-verified-frontier-lb-125-293|2026-11-30T10:22:04.277000
 kernel|ozertuu/santa-2026-verified-frontier-lb-125-294|2026-11-30T09:21:50.503000

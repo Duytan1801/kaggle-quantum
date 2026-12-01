@@ -8,6 +8,7 @@ files, it does not restate them.
 ## Re-orient (bounded reads only — never dump whole files)
 ```bash
 cd /home/bandoc/Downloads/opencode
+cat work/recon/mcp_search.md        # ACTIVE search results — FRESH paper candidates (READ FIRST)
 cat work/harvest/PENDING.tsv          # PUBLIC RELEASES not yet adjudicated (see below)
 tail -40 work/RESEARCH_STATE.md   # live hypothesis queue (ranked, with kill criteria)
 tail -25 work/GOALS.md            # leverage map + ranked goals
@@ -16,15 +17,35 @@ tail -20 work/RESEARCH_DOCTRINE.md # binding rules (read when a rule is in quest
 head -60 work/LIT_CACHE.md        # literature ledger + READ QUEUE (anti-rediscovery)
 ```
 
-## MCP SENSORS — USE THEM EVERY WAKE (mandatory)
+## MCP SENSORS — RESEARCH FIRST, THEN BUILD (mandatory)
 Three MCP servers are connected: **arxiv**, **langsearch**, **kaggle**. They are
 the campaign's sensors and library, not decoration. Load the skill
 `qcc-mcp-recon` (`skill` tool, id `qcc-mcp-recon`) for the tool sequence.
 
-- The pipeline already polled arXiv for you before this turn:
-  `work/recon/mcp_alerts.md` (new papers on the registered watches) and
-  `work/recon/mcp_paper_cache.md` (papers already downloaded — read, don't
-  re-download). **Read both.**
+**The pipeline now runs an ACTIVE search for you before this turn.**
+`harness/mcp_search.py` executes every query in `harness/mcp_queries.json`
+against the arXiv MCP (and the high-value ones against langsearch), dedupes
+against `work/LIT_CACHE.md` + the local paper cache + a durable seen-state, and
+writes **`work/recon/mcp_search.md`** — the fresh candidate list, with the
+abstract snippet that decides whether to read it.
+
+**Therefore this wake is RESEARCH-FIRST:**
+1. Read `work/recon/mcp_search.md` (the fresh candidates) and
+   `work/recon/mcp_alerts.md` (the watches) FIRST.
+2. Triage with `arxiv.get_abstract` (cheap) → download only what is on-lane →
+   read with `arxiv.read_paper_section` / `search_paper_text`.
+3. **A read that yields no number or bound is not a result.** Write the concrete
+   quantity (gate count, ancilla count, asymptotic rate, an optimality bound)
+   and where it applies to our three legs.
+4. Write back the SAME wake: a row in `work/LIT_CACHE.md` (verdict) + deep
+   notes in `work/recon/lit_<topic>_<date>.md`. A paper with a verdict is
+   closed — do not re-read it.
+5. If the search turned up nothing on-lane for your lane, **add a query to
+   `harness/mcp_queries.json`** (never edit the search code) so the next wake
+   searches harder. A lane with no query is a lane that is not researched.
+6. Only after the literature step, advance the top hypothesis in
+   `work/RESEARCH_STATE.md`.
+
 - Call `arxiv.check_alerts` yourself if the alerts file is stale or empty, and
   `arxiv.search_papers` / `get_abstract` whenever a hypothesis is blocked.
 - Call a Kaggle MCP discovery tool (`list_kernels` / `list_datasets`) for the
@@ -34,7 +55,6 @@ the campaign's sensors and library, not decoration. Load the skill
   with its verdict plus a priority-ordered read queue of papers already
   downloaded. Check it BEFORE searching; update it in the SAME wake you touch
   a paper (row in `LIT_CACHE.md` + deep notes in `work/recon/lit_<topic>_<date>.md`).
-  A paper with a verdict is closed — do not re-read it.
 - A read that yields no number or bound is not a result.
 
 ## Invariants (non-negotiable; most are mechanically enforced — trust the tools)

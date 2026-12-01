@@ -1,3 +1,15 @@
-dataset	ishankarnick/santa-2026-frontier-programs	2026-12-01 03:24:32	Santa 2026 Frontier Programs	ishankarnick	2026-12-01T03:23:04.993000	global-updated
-kernel	dennis6886/casmi26-parent-spectrum-reranking	2026-12-01 03:08:02	CASMI26 Parent Spectrum Reranking	dennis6886	2026-12-01T02:53:05.360000	user:dennis6886
-dataset	saoifjoihf/nist-radio-spectrum-occupancy	2026-12-01 02:55:09	NIST Radio Spectrum Occupancy Dataset	saoifjoihf	2026-12-01T02:39:43.237000	global-updated
+dataset	prvsiyan/vqcc-frontier-components	2026-12-01 05:45:49	VQCC verified components, V60 and tables	prvsiyan	2026-12-01T05:39:58.487000	global-updated
+kernel	dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction	2026-12-01 05:45:48	Quantum Circuits 21.37712 | Fused DQI Reproduction	奶龙	2026-12-01T05:37:49.760000	comp-kernels
+dataset	ishankarnick/santa-2026-frontier-programs	2026-12-01 05:45:49	Santa 2026 Frontier Programs	ishankarnick	2026-12-01T05:34:20.330000	global-updated
+dataset	b05204047elias/vqcc-dqi-889q-source-tree	2026-12-01 05:25:50	VQCC DQI 889Q Expanded Source Tree	b05204047elias	2026-12-01T05:16:18.800000	global-updated
+kernel	manwithacat/quantum-voodoo-2-electric-boogaloo	2026-12-01 05:15:35	Quantum Voodoo 2: Electric Boogaloo	manwithacat	2026-12-01T05:07:22.433000	comp-kernels
+dataset	manwithacat/vqcc-private-dqi-candidates	2026-12-01 05:15:39	VQCC Quantum Voodoo	manwithacat	2026-12-01T05:05:47.200000	search:vqcc
+dataset	uniquedomains/one-word-domain-lists	2026-12-01 04:34:39	One-Word Domains: Brandable, Short and More	uniquedomains	2026-12-01T04:24:03.990000	global-updated
+kernel	b05204047elias/vqcc-33-40-sota-deferred-phase-repair	2026-12-01 04:34:38	VQCC 33.40 SOTA | Deferred Phase-Repair	Elias T.-H. Shieh	2026-12-01T04:18:24.377000	comp-kernels
+kernel	dennis6886/casmi26-parent-spectrum-reranking	2026-12-01 05:28:37	CASMI26 Parent Spectrum Reranking	dennis6886	2026-12-01T04:18:20.757000	user:dennis6886
+kernel	ozertuu/santa-2026-verified-frontier-lb-125-270	2026-12-01 04:21:39	Santa 2026 | Verified Frontier | LB 125,270	ozertuu	2026-12-01T03:49:47.340000	user:ozertuu
+kernel	hillsidecollective/hillside-open-frontier-verified	2026-12-01 04:18:58	Hillside Open Frontier Verified	hillsidecollective	2026-12-01T03:49:37.743000	user:hillsidecollective
+dataset	hillsidecollective/hillside-santa-2026-frontier	2026-12-01 03:55:11	Hillside Santa 2026 Open Frontier	hillsidecollective	2026-12-01T03:49:20.697000	global-updated
+kernel	malyshevdanil/squares-in-squares-living-atlas-of-tight-packings	2026-12-01 04:20:23	Squares in Squares Living Atlas of Tight Packings	malyshevdanil	2026-12-01T03:19:08.353000	user:malyshevdanil
+dataset	soniciumquantumlab/sonicium-r-max-14b-function-calling-dataset-v4	2026-12-01 05:34:13	Sonicium R Max Function-Calling SFT Dataset v4	soniciumquantumlab	2026-11-18T23:46:52.553000	user:soniciumquantumlab
+dataset	soniciumquantumlab/sonicium-r-max-14b-function-calling-dataset	2026-12-01 05:34:13	Sonicium R Max Function-Calling SFT – Volume I	soniciumquantumlab	2026-11-18T23:45:07.397000	user:soniciumquantumlab
