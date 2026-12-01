@@ -10,25 +10,77 @@
 
 ## NEXT WAKE — do exactly this, in order
 
-1. `kaggle kernels status badboyhalo1801/qcc-chem-fine-ladder-1201` (the priority)
-   and `.../qcc-chem-shape-prune-b46-1201` (the coarse control).
-2. When COMPLETE: `kaggle kernels output <ref> -p /tmp/opencode/h56_<which>` then
-   `work/toolchain/venv/bin/python work/tools/score_h56_stage.py --out /tmp/opencode/h56_<which>`
-   → it prices every stage from the official `heuristic_costs` + the MEASURED
-   `angles_toffoli_per_pass` and applies the gate (`PASS ∧ L < 4,760/pass`).
-   **Ignore the coarse kernel's `PREDICTIONS.json` GM column** (falsified model).
-3. If a stage is gated:
-   `work/toolchain/venv/bin/python work/tools/build_chem_swap_tree.py --chem-dir <out>/r<R>_b<B>_c<C>/candidate_beta<7|8> --dst-tree work/trees/v159_chem_b<B> --label "v159 = v158 + H56 (R,B,C) chemistry"`
+1. `kaggle kernels status badboyhalo1801/qcc-chem-fine-ladder-1201`.  When COMPLETE:
+   `kaggle kernels output … -p /tmp/opencode/h56fine` then
+   `work/toolchain/venv/bin/python work/tools/score_h56_stage.py --out /tmp/opencode/h56fine`.
+   **Read only the CONTINUOUS `E2` column.**  Every post stage is now known to fail:
+   β=7 throws in the kit whitelist (`canonicalize_words` β∈8..12) and β=8 post-hoc
+   quantisation measures 139.7–171.8 mHa (see the 2026-12-01 02:20 status).
+2. **Decision rule (pre-registered).**  Any B ≤ 64 whose *continuous* E2 is ≤ 12 mHa
+   → push a QAT kernel at that B (`qat_pipeline.quantize(u,w,h,brot=7,…)` — the Ahmed
+   trainer takes `brot` freely and has no whitelist) and post-process with
+   `work/tools/chem_beta7_post.py`.  If no B ≤ 64 gets under ~12 mHa, **the shape lane
+   is DEAD at C=46** → pivot to H57.
+3. **The loader side is SOLVED — do not re-derive it.**  `work/tools/chem_loader_synth.py`
+   synthesises + officially verifies all 15 loaders for any β=7 table in ~3 s:
+   `(9,46,46)` → 3,316 Toffolis/pass, 80 qubits, words reproduced exactly on all 490
+   addresses forward+reverse ⇒ **+2.7233 GM** once a passing factorisation exists.
+   `(9,64,46)` → 3,467/pass ⇒ +1.4133.  `(9,96,46)`/`(9,112,46)` are NEGATIVE
+   (−0.344/−0.933: the address count still needs 10–11 selection bits).
+4. If a stage is gated and passes at β=7:
+   `work/toolchain/venv/bin/python work/tools/build_chem_swap_tree.py --chem-dir <out>/r<R>_b<B>_c<C>/candidate_beta7 --dst-tree work/trees/v159_chem_b<B> --label "v159 = v158 + H56 (R,B,C) chemistry"`
    → 18-file tree + SHA table + local official chemistry PASS + predicted GM.
    Then push a moat-lab kernel on that tree for the in-kernel receipt, run
    `harness/submit_gate.sh <tree> <table> <receipt> v159 --submit`.
-4. If no stage is gated: record the measured E2 ladder in `work/CALIBRATION.md`
-   against the pre-registered probabilities (B≥112 0.35 / B=96…80 0.35 /
-   B=64…52 0.22 / B=46 0.08) and decide whether a longer-budget rerun at the
-   best stage is worth it.  **NO-SILENT-DAY deadline = 2026-12-01 05:28 UTC**
-   (24 h after v158); if nothing is gated by then, the recorded research reason
-   is the falsified loader model + the 145–200× initialisation gap + the
-   pre-registered ladder result.
+5. **NO-SILENT-DAY deadline = 2026-12-01 05:28 UTC** (24 h after v158).  If nothing is
+   gated by then the recorded research reason is: the fit ladder (11.3→17.6→26.4 mHa at
+   B=143→112→96) plus the measured post-hoc quantisation blow-up (139.7/252.8 mHa at
+   β=8/β=7) — i.e. no (9,B≤64,46) factorisation exists at β=7 yet.
+
+## LATEST STATUS (2026-12-01 02:20 UTC) — **the loader-synthesiser blocker is DISSOLVED; the (9,46,46) stage prices at +2.7233 GM and the only remaining gate is the fit; post-hoc quantisation measured dead (139.7 mHa @β=8, 252.8 mHa @β=7)**
+
+* **We have a working table→circuits loader synthesiser and it is verified.** Team
+  ThemBones' Apache-2.0 engine `chem_c4_build.py` (already in
+  `work/gens/q2026_v154/chemistry/repo/.cache/public_thembones_31679_2026-11-20/gen/chem/tools/`)
+  + leotang09's T7421 patcher (`chem/tb_loaders.py`, four *asserted* substitutions,
+  `CHEM_BROT`/`CHEM_HB` from the table) emits all 15 ANGLE_k loaders for **any** β=7
+  word table.  `work/tools/chem_loader_synth.py` does prune→synthesise→emit→**official**
+  `recover_words_from_circuits`→price in ~3 s.  Every family below reproduces its word
+  table **exactly on every address, forward and reverse**.
+
+  | shape | rows | L/pass | qubits | cost | Δ GM |
+  |---|---:|---:|---:|---:|---:|
+  | (9,127,46) shipped | 1,219 | 3,304 | 128 | 249,036,492 | 0 |
+  | (9,112,46) | 1,084 | 3,902 | 117 | 271,189,113 | −0.933 |
+  | (9,96,46) | 940 | 3,749 | 108 | 256,902,002 | −0.344 |
+  | (9,64,46) | 652 | 3,467 | 90 | 219,873,120 | **+1.4133** |
+  | (9,46,46) | 490 | **3,316** | 80 | 196,756,251 | **+2.7233** |
+
+  The ladder is **non-monotone in B**: the loader cost is set by the *address-bit
+  count* (11 bits while A>1,024, 10 while A>512, 9 below), not by the bank count —
+  which is why B=112/96 are worse than B=127 and B=64/46 are better.  The rank
+  theorem's break-even L_crit = 4,760 is irrelevant now: we are 30 % under it.
+  Deep note: `work/recon/chem_loader_synth_2026-12-01.md`.
+* **The engine does NOT give a free L win at the current shape.** With default plans it
+  emits 229 Toffolis for `angle_k_4` vs our shipped 212 (and cannot close `angle_k_0` in
+  400 tries) ⇒ ~3,570/pass at B=127.  Our 3,304 (maoxin123 wired-block loaders) is still
+  the best public number (T7421 families are 4,640–4,760).  An L win at fixed shape needs
+  a better wired-block plan search → **H57**.
+* **Post-hoc quantisation is measured dead.**  `work/tools/chem_beta7_post.py` relaxes the
+  kit's β whitelist **in memory** (`encode_vectors` supports 1≤brot≤30; only
+  `canonicalize_words`/`validate_compact` hard-code 8..12) and runs the kit's exact
+  post-processing on the (9,112,46) continuous solution (17.619 mHa):
+  **β=8 → 139.7 mHa, β=7 → 252.8 mHa** (error_1 21.8/45.5 mHa).  7–12× over the cap ⇒
+  **QAT is mandatory for any new table**; the shipped 19.267 mHa at β=7 exists only
+  because c1d was trained with quantisation in the loop.
+* **So the gate is now purely the factorisation**: continuous E2 = 11.33 / 12.43 / 12.56 /
+  17.62 / 26.40 mHa at B = 143 / 132 / 130 / 112 / 96 (≈ +0.5 mHa per dropped column,
+  B=96 stalled even under deep retrain) ⇒ B=64 ≈ 45–55, B=46 ≈ 70+ mHa.  The fine ladder
+  (running) is the test of that extrapolation.
+* Queue: `work/harvest/PENDING.tsv` emptied (13 rows adjudicated this wake; ozertuu's
+  33.32786 "apex" = our invsqrt + a worse DQI + konrad's chemistry weight refit
+  a066c07f at 249,036,084.008495, i.e. +0.000018 GM with the loaders unchanged — recorded
+  as an adopted-component candidate, not a submission).
 
 ## LATEST STATUS (2026-12-01 00:45 UTC) — H55 killed by proof; H56's loader model FALSIFIED by a GF(2) rank theorem (address lever ≤ +0.9 GM, the real lever is heurT+Q, +2.75 GM); kernel running
 
@@ -292,7 +344,8 @@
 
 ## QUEUE (ranked)
 
-H56 | **The chemistry PARAMETER-COUNT lever: prune B at fixed R=9, C=46 — the rank is unchanged, `heurT`+`Q` fall** (the loader does NOT fall: GF(2) rank ≤ 4 per product ⇒ rank-invariant in the bank count) | `error_2 ≥ tail(R·min(B,C))` (proven) with `R·C = 414` held ⇒ rank and error budget unchanged; the official `heuristic_costs` then gives T 13,108→10,842 and Q 405→386 at (9,46,46) ⇒ **0.7883× = +2.750 GM** at the SAME loader cost 3,304/pass (a 14,886-shape scan under rank ≥ 414 puts the lane optimum at (13,33,32) +2.801, only +0.05 above (9,46,46); R≥14 explodes Q to 622 ⇒ −2.05, and R>9 cannot reach the rank cap from a split — 354/420 at (12,35,35)). At the rank floor 2,867/pass it is +3.775; break-even loader cost **L_crit = 4,760/pass**. FALSIFIED sub-claim: the loader is NOT linear in the address count — 77 banks→6,547 rank, 31→6,499 (−0.73 %), 16→6,173 ⇒ the address lever alone is ≤ +0.9 GM and the (6,127,69) re-split is +0.03 | Kaggle GPU kernel **`badboyhalo1801/qcc-chem-shape-prune-b46-1201`** (RUNNING, pushed 2026-12-01 00:5x UTC): `curriculum.run` prune ladder `112 → 96 → 64 → 48 → 46` from the public T7421 `c1d_final.npz` (9,143,46), `total_seconds=18000`, `stage_seconds=1500`, brot `(8,7)`. Each stage prunes, trains 60 % L-BFGS + 40 % full-H GN, and on `E2 < 0.020` quantizes and runs `compile_verify` (the unchanged official verifier). Builder `work/tools/build_shape_fit_kernel.py`; local smoke test green (warm E2 19.267 mHa) | **TESTING (kernel running).** **SUCCESS** = a stage satisfies `passes_accuracy` AND its emitted family prices **< 4,760/pass** (at 3,304 ⇒ +2.750 GM). **PARTIAL** = ladder stops at B=64/96 → adopt that stage (+1.73/+0.41). **KILL** = cannot hold ≤20 mHa at (9,46,46) ⇒ the parameter lever is dead at C=46. The loader re-plan is now a non-degradation requirement, not a research problem | 2026-12-01 (corrected 00:45 UTC)
+H56 | **The chemistry PARAMETER-COUNT lever: prune B at fixed R=9, C=46 — the rank is unchanged, `heurT`+`Q` fall** (the loader does NOT fall: GF(2) rank ≤ 4 per product ⇒ rank-invariant in the bank count) | `error_2 ≥ tail(R·min(B,C))` (proven) with `R·C = 414` held ⇒ rank and error budget unchanged; the official `heuristic_costs` then gives T 13,108→10,842 and Q 405→386 at (9,46,46) ⇒ **0.7883× = +2.750 GM** at the SAME loader cost 3,304/pass (a 14,886-shape scan under rank ≥ 414 puts the lane optimum at (13,33,32) +2.801, only +0.05 above (9,46,46); R≥14 explodes Q to 622 ⇒ −2.05, and R>9 cannot reach the rank cap from a split — 354/420 at (12,35,35)). At the rank floor 2,867/pass it is +3.775; break-even loader cost **L_crit = 4,760/pass**. FALSIFIED sub-claim: the loader is NOT linear in the address count — 77 banks→6,547 rank, 31→6,499 (−0.73 %), 16→6,173 ⇒ the address lever alone is ≤ +0.9 GM and the (6,127,69) re-split is +0.03 | Kaggle GPU kernel **`badboyhalo1801/qcc-chem-shape-prune-b46-1201`** (RUNNING, pushed 2026-12-01 00:5x UTC): `curriculum.run` prune ladder `112 → 96 → 64 → 48 → 46` from the public T7421 `c1d_final.npz` (9,143,46), `total_seconds=18000`, `stage_seconds=1500`, brot `(8,7)`. Each stage prunes, trains 60 % L-BFGS + 40 % full-H GN, and on `E2 < 0.020` quantizes and runs `compile_verify` (the unchanged official verifier). Builder `work/tools/build_shape_fit_kernel.py`; local smoke test green (warm E2 19.267 mHa) | **TESTING — the LOADER side is now SOLVED and verified; the gate is purely the FIT.** 2026-12-01 02:20: `work/tools/chem_loader_synth.py` synthesises all 15 loaders for any β=7 table and the **official** simulator reproduces the words exactly ⇒ L = 3,316/pass at (9,46,46) ⇒ **+2.7233 GM** (3,467 at (9,64,46) ⇒ +1.4133; 3,902/3,749 at B=112/96 ⇒ −0.933/−0.344). The old "loader synthesiser is the real blocker" line is **RETRACTED**. Post-hoc quantisation is measured dead (β=8 139.7 mHa, β=7 252.8 mHa on the B=112 continuous solution) ⇒ QAT mandatory. **SUCCESS** = a β=7 QAT stage at B ≤ 64 passes. **KILL** = no B ≤ 64 holds ≤12 mHa *continuous* ⇒ the parameter lever is dead at C=46 | 2026-12-01 (rewritten 02:20 UTC)
+H57 | **Loader L at the FIXED shipped shape (9,127,46): a better wired-block plan search can cut 3,304 → the rank-theorem floor 2,867/pass ⇒ up to +0.79 GM, with ZERO accuracy / quantisation / draw risk** (the npz is untouched; only the 15 circuits change, so λ_eff, error_1, error_2, E_gap and the DQI/invsqrt legs are bit-identical) | `cost = λ_eff·T·Q` with `T = 2L + 6,500`, `Q = 405`, `λ_eff = 46.910659036468` ⇒ **1 Toffoli/pass = 0.001693 GM**; floor `Σ_o rank_o/4 = 2,867/pass` (`work/recon/chem_loader_rank.json`); our 3,304 is maoxin123's wired-block design (82-AND cache, 128 q), the public best (T7421 families 4,640–4,760); the ThemBones engine at *default* plans gives ~3,570 at this shape (229 vs 212 Toffolis on `angle_k_4`, and `angle_k_0` does not close in 400 tries) | cheapest test: `chem_c4_build.py` on the shipped table **with the wired path** (`eg.block_set` → `emit_c4` + kappa wires, plus `--inj g=plans.json` from `--dumpg` + the annealer `chem_c4_g0plans.py`/`chem_c4_ns.py`) and check `angle_k_4 < 212`, `angle_k_0 < 245` | **NEW** | — | 2026-12-01
 
 H55 | **Shape-forward: a smaller (R,B,C) cuts the loader ∝ N+R·B and state prep ∝ R·B·C** — target (6,96,40,6) | smaller shapes shrink both terms | the +2.9 GM estimate | (superseded by the rank bound) | **KILLED 2026-12-01 by a proof, no GPU needed:** `rank = 6·min(96,40) = 240` and **`tail(240) = 42.345 mHa`** — 2.1× the entire 20 mHa budget *before any fitting*.  (6,127,46) is also dead (`tail(276) = 24.890 mHa`).  The hard floor is `R·min(B,C) ≥ 290`; our 414 has only 5.70× headroom, which is exactly why rank is the scarce resource.  **Do not re-open the (6,96,40) family.**  Evidence: `work/recon/chem_shape_forward_lane_2026-12-01.md` | 2026-12-01
 

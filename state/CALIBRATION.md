@@ -777,3 +777,31 @@ if the error passes). Price the measured cost against the corrected table above,
 `PREDICTIONS.json` was written with the falsified linear loader — **ignore that
 file's GM column**; only its measured `E2` and the per-stage `*_continuous.json`
 are usable.
+
+## 2026-12-01 02:20 — H56 measured: the loader ladder is now exact, the quantisation gap is the killer
+
+**Pre-registered (2026-12-01 00:45, before the coarse kernel landed):** fine-ladder
+`PASS` probabilities `B≥112 0.35 / B=96…80 0.35 / B=64…52 0.22 / B=46 0.08`, with the
+loader cost assumed **invariant at 3,304/pass** (the rank theorem) and `L_crit = 4,760`.
+
+**Measured, in two independent pieces:**
+
+1. **Coarse kernel (continuous E2, official model).** (9,112,46) **17.619 mHa**;
+   (9,96,46) **26.400 mHa**, deep retrain 26.400114 (no progress). So the `B=96…80`
+   branch of the prediction is **falsified** — it cannot pass the 20 mHa cap even
+   continuously.
+2. **Loader synthesis (new capability, officially verified).** The assumed-invariant
+   3,304 is wrong: L = 3,902 (B=112), 3,749 (96), 3,467 (64), 3,316 (46) per pass.
+   The cost is set by the *address-bit count*, not the bank count, so the ladder is
+   **non-monotone**: B=112/96 are NEGATIVE (−0.933/−0.344 GM) and only B ≤ 64 pays
+   (+1.413 / +2.723). The rank theorem's invariance claim was right on its own axis
+   (banks) and irrelevant on this one.
+3. **Post-hoc quantisation (the assumption nobody had measured).** β=8: 139.7 mHa
+   (kernel 171.8); β=7: 252.8 mHa, on a continuous solution at 17.6 mHa. So even where
+   the continuous fit is under the cap, rounding is 7–12× over it. **QAT is mandatory**;
+   every "continuous → quantise → PASS" plan is dead.
+
+**Calibration error to carry forward:** the "loader cost is invariant in B" assumption
+was wrong by **+18 %/−0.4 %** depending on the power-of-2 boundary, and the
+"continuous 17.6 mHa ⇒ a stage is close" reading was wrong by **8–14×** because the
+quantisation gap was never in the model. Both are now measured, not assumed.

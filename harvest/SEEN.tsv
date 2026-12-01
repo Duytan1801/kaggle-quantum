@@ -116,6 +116,7 @@ dataset|evgendvorkin/santa-2026-arithmetic-program-atlas|2026-11-27T12:54:24.747
 dataset|evgendvorkin/santa-2026-arithmetic-program-atlas|2026-11-28T09:36:07.750000
 dataset|evgendvorkin/santa-2026-arithmetic-program-atlas|2026-11-28T21:21:11.930000
 dataset|evgendvorkin/santa-2026-arithmetic-program-atlas|2026-11-29T13:04:49.340000
+dataset|evgendvorkin/santa-2026-arithmetic-program-atlas|2026-11-30T14:18:29.353000
 dataset|evgendvorkin/squares-in-squares-dataset-v1|2026-11-24T20:01:15.637000
 dataset|evgendvorkin/squares-in-squares-dataset-v1|2026-11-25T10:03:36.983000
 dataset|evgendvorkin/squares-in-squares-dataset-v1|2026-11-25T10:53:38.280000
@@ -123,6 +124,7 @@ dataset|evgendvorkin/squares-in-squares-dataset-v1|2026-11-27T21:17:46.647000
 dataset|evgendvorkin/squares-in-squares-dataset-v1|2026-11-28T09:24:40.543000
 dataset|evgendvorkin/squares-in-squares-dataset-v1|2026-11-28T20:59:07.150000
 dataset|evgendvorkin/squares-in-squares-dataset-v1|2026-11-29T13:19:44.107000
+dataset|evgendvorkin/squares-in-squares-dataset-v1|2026-11-30T14:44:44.340000
 dataset|geobrando/health-professional-shortage-areas|2026-11-21T08:58:20.050000
 dataset|geobrando/health-professional-shortage-areas|2026-11-29T08:06:36.463000
 dataset|georgymamarin/kaggle-shakeup-atlas|2026-09-29T20:17:55.980000
@@ -141,6 +143,8 @@ dataset|georgymamarin/santa-2026-two-program-lineages|2026-11-29T07:32:50.797000
 dataset|georgymamarin/santa-2026-two-program-lineages|2026-11-29T19:33:49.710000
 dataset|georgymamarin/santa-2026-two-program-lineages|2026-11-30T01:33:15.963000
 dataset|georgymamarin/santa-2026-two-program-lineages|2026-11-30T07:34:08.380000
+dataset|georgymamarin/santa-2026-two-program-lineages|2026-11-30T19:45:46.860000
+dataset|georgymamarin/santa-2026-two-program-lineages|2026-12-01T01:33:50.277000
 dataset|ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation|2026-11-28T08:27:15.403000
 dataset|ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation|2026-11-28T19:26:18.427000
 dataset|ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation|2026-11-30T09:03:39.230000
@@ -188,6 +192,7 @@ dataset|hillsidecollective/hillside-santa-2026-frontier|2026-11-30T00:07:12.9330
 dataset|hillsidecollective/hillside-santa-2026-frontier|2026-11-30T02:10:00.357000
 dataset|hillsidecollective/hillside-santa-2026-frontier|2026-11-30T03:21:31.097000
 dataset|hillsidecollective/hillside-santa-2026-frontier|2026-11-30T09:09:25.487000
+dataset|hillsidecollective/hillside-santa-2026-frontier|2026-11-30T22:55:38.763000
 dataset|hillsidecollective/santa-2026-elf-r27-frontier|2026-11-27T22:06:03.233000
 dataset|ishankarnick/casmi-scorer-x1full|2026-11-08T11:53:10.237000
 dataset|ishankarnick/santa-2026-frontier-programs|2026-11-21T06:38:27.850000
@@ -352,6 +357,11 @@ dataset|ishankarnick/santa-2026-frontier-programs|2026-11-30T11:30:51.570000
 dataset|ishankarnick/santa-2026-frontier-programs|2026-11-30T23:49:58.037000
 dataset|ishankarnick/santa-2026-frontier-programs|2026-12-01T00:06:18.213000
 dataset|ishankarnick/santa-2026-frontier-programs|2026-12-01T00:22:38.810000
+dataset|ishankarnick/santa-2026-frontier-programs|2026-12-01T00:39:00.820000
+dataset|ishankarnick/santa-2026-frontier-programs|2026-12-01T00:55:22.670000
+dataset|ishankarnick/santa-2026-frontier-programs|2026-12-01T01:11:45.887000
+dataset|ishankarnick/santa-2026-frontier-programs|2026-12-01T01:28:07.213000
+dataset|ishankarnick/santa-2026-frontier-programs|2026-12-01T01:44:31.020000
 dataset|issacizrealdavis/scbe-dense-bundle-sft-v1|2026-05-11T02:04:32.523000
 dataset|iwanttorungemma9b/vqcc-dfthc-soft-word-loaders|2026-11-05T01:09:42.397000
 dataset|iwanttorungemma9b/vqcc-optimized-submission|2026-11-04T15:44:13.817000
@@ -815,6 +825,7 @@ kernel|alexchilton/33-31-lb-which-circuits-survive-private-salt|2026-11-30T01:24
 kernel|alexchilton/33-31-lb-which-circuits-survive-private-salt|2026-11-30T07:35:39.673000
 kernel|alexchilton/33-33-lb-which-circuits-survive-private-salt|2026-11-30T08:21:44.090000
 kernel|alexchilton/33-33-lb-which-circuits-survive-private-salt|2026-11-30T19:24:32.703000
+kernel|alexchilton/33-33-lb-which-circuits-survive-private-salt|2026-12-01T01:26:41.683000
 kernel|almondlabs/almond-labs-qcc-31-69054-demonstrable-advantage|2026-11-20T19:50:34.373000
 kernel|almondlabs/almond-labs-qcc-31-69692-demonstrable-advantage|2026-11-20T23:19:16.277000
 kernel|almondlabs/almond-labs-qcc-31-70105-demonstrable-advantage|2026-11-20T23:57:45.767000
@@ -1096,6 +1107,7 @@ kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-11-
 kernel|ghazarosbarseghyan91/vqcc-end-to-end|2026-11-13T20:45:58.597000
 kernel|ghazarosbarseghyan91/vqcc-goodpjw-13106-t-clean-dqi-v30-gate|2026-11-27T13:20:44.113000
 kernel|ghazarosbarseghyan91/vqcc-submit-salt-battery|2026-11-25T18:09:23.053000
+kernel|goodpjw2008/enveda-casmi-parent-spectra-28-arms-lb-0-512|2026-11-30T15:15:32.703000
 kernel|goodpjw2008/qcc-3-357-t-loaders-table-swap-lb-33-17029|2026-11-22T14:09:58.767000
 kernel|goodpjw2008/qcc-3-372-t-loaders-refit-table-lb-33-13877|2026-11-22T01:31:16.700000
 kernel|goodpjw2008/qcc-3-375-t-loaders-tight-table-lb-33-13521|2026-11-21T15:08:49.250000
@@ -1171,6 +1183,7 @@ kernel|hillsidecollective/hillside-open-frontier-verified|2026-11-30T00:07:21.93
 kernel|hillsidecollective/hillside-open-frontier-verified|2026-11-30T02:10:09.143000
 kernel|hillsidecollective/hillside-open-frontier-verified|2026-11-30T03:21:39.547000
 kernel|hillsidecollective/hillside-open-frontier-verified|2026-11-30T09:09:32.957000
+kernel|hillsidecollective/hillside-open-frontier-verified|2026-11-30T22:55:46.690000
 kernel|infnitycoder2009/invsqrt-edit-search|2026-11-12T10:11:47.717000
 kernel|infnitycoder2009/qcc-24-65388-public-portfolio-fork-v3|2026-11-04T23:31:41.257000
 kernel|infnitycoder2009/qcc-24-65388-verified-public-portfolio-fork|2026-11-05T02:02:17.260000
@@ -1306,6 +1319,7 @@ kernel|liuzewen123/vqcc-31-69054-almond-release-reverified|2026-11-20T22:05:17.7
 kernel|liuzewen123/vqcc-31-69054-reverified-almond-labs-qcc-31-69054|2026-11-20T22:51:36.943000
 kernel|liuzewen123/vqcc-31-69692-reverified-almond-labs-qcc-31-69692|2026-11-20T23:22:53.577000
 kernel|liuzewen123/vqcc-33-10189-v46-reverified-dag-splice-k6|2026-11-21T11:18:26.010000
+kernel|loganmann24/quantum-agent-bench-synthetic-readout-starter|2026-12-01T00:23:46.357000
 kernel|loganmann24/quantum-agent-bench|2026-11-26T21:38:45.383000
 kernel|logiclab/quantum-circuit-compilation-v58-submission|2026-11-25T13:21:08.340000
 kernel|loxigicck/breaking-frontier-lock-repro|2026-11-08T08:14:55.963000
@@ -1344,6 +1358,7 @@ kernel|malyshevdanil/squares-in-squares-living-atlas-of-tight-packings|2026-11-2
 kernel|malyshevdanil/squares-in-squares-living-atlas-of-tight-packings|2026-11-29T23:16:58.137000
 kernel|malyshevdanil/squares-in-squares-living-atlas-of-tight-packings|2026-11-30T05:13:20.550000
 kernel|malyshevdanil/squares-in-squares-living-atlas-of-tight-packings|2026-11-30T07:32:20.363000
+kernel|malyshevdanil/squares-in-squares-living-atlas-of-tight-packings|2026-11-30T23:26:24.923000
 kernel|malyshevdanil/verifiable-quantum-compilation-getting-started|2026-10-22T23:34:46.573000
 kernel|manvenderraparia/vqcc-28-23163-lp-invsqrt-and-df-thc-refit|2026-11-19T01:25:39.250000
 kernel|manwithacat/dfthc-refit-reproduce-hw-21-and-hw-23|2026-11-06T08:57:24.860000
@@ -1404,6 +1419,7 @@ kernel|manwithacat/vqcc-negative-results|2026-11-22T17:58:40.120000
 kernel|manwithacat/vqcc-negative-results|2026-11-24T17:53:38.097000
 kernel|manwithacat/vqcc-negative-results|2026-11-25T17:47:42.867000
 kernel|manwithacat/vqcc-negative-results|2026-11-27T17:40:46.553000
+kernel|manwithacat/vqcc-negative-results|2026-11-30T17:19:21.107000
 kernel|manwithacat/vqcc-quantum-voodoo|2026-11-20T23:06:23.397000
 kernel|manwithacat/working-with-a-chemistry-loader-end-to-end|2026-11-21T21:08:37.093000
 kernel|maoxin123/lb-25-09-syed-circuits-refit-chem-weights|2026-11-07T14:11:23.483000
@@ -1553,6 +1569,7 @@ kernel|ozertuu/google-quantum-ai-vqcc-33-31092-sota-apex|2026-11-29T08:48:27.927
 kernel|ozertuu/google-quantum-ai-vqcc-33-31437-sota-apex|2026-11-29T23:33:44.547000
 kernel|ozertuu/google-quantum-ai-vqcc-33-31441-sota-apex|2026-11-30T00:49:19.153000
 kernel|ozertuu/google-quantum-ai-vqcc-33-32786-sota-apex|2026-11-30T20:00:30.260000
+kernel|ozertuu/google-quantum-ai-vqcc-33-32786-sota-apex|2026-12-01T00:51:28.103000
 kernel|ozertuu/google-quantum-ai-vqcc-33-32800-sota-apex|2026-11-30T09:49:28.577000
 kernel|ozertuu/quantum-ai-fast-runner-starter-notebook|2026-11-18T17:37:18.403000
 kernel|ozertuu/santa-2026-138-867-1-sota-verified-portfolio|2026-11-19T08:45:52.510000

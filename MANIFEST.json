@@ -17,36 +17,36 @@
    "size": 41717
   },
   "state/KERNEL_WATCH.md": {
-   "sha256": "52efb6794a2f1332ba57448b7e955659eae68b85103b700d476c2f069d87cfac",
-   "size": 119553
+   "sha256": "e036e3d18f8389c18a376b96a27acd98ed5acfe846fa8c1c3142c28cd0d89265",
+   "size": 121458
   },
   "state/RESEARCH_STATE.md": {
-   "sha256": "b27653bafe06c67c3dc6aa470454b2ecee3a961ad8e4c638644a4ef07fda5351",
-   "size": 136941
+   "sha256": "8ae14a679bc688ac3ccce89cb558a8300f3c489520ab23e691cf24af411235cb",
+   "size": 142333
   },
   "state/CALIBRATION.md": {
-   "sha256": "a5998106f07f7c00b0ea5c28e8c9f90815db771c8940fb889e3cdc956c0df584",
-   "size": 45555
+   "sha256": "043bef85395bb0888a05800a89133359979ecb1b734c1909a175f6c3ffe78c87",
+   "size": 47355
   },
   "state/GOALS.md": {
-   "sha256": "7e6f4a16cfd4cad5c4b9e593752d5f3b4c24d4c63bf8383c74b920479cb25514",
-   "size": 36172
+   "sha256": "76df904685c9ff36f22aeb704ef4ff47a6adec904b051d95ab6582117f201171",
+   "size": 36599
   },
   "harvest/ADOPTED.tsv": {
-   "sha256": "d2ef834cdf02571e07d74dd7970e6516f549a1f937b480973aac5114028f02bb",
-   "size": 326693
+   "sha256": "62e83a586d024c5ec560991c524108c98aa6ea4de2ccc6ec194a0118fe35fa77",
+   "size": 329180
   },
   "harvest/watch.log": {
-   "sha256": "2525ecc2e2ea24e049ef9dad0d6b640b77bd98d8fc0f82c1473934713dd73a01",
-   "size": 776429
+   "sha256": "ad997e01dc89ad98c37033b322bc78af8002f7bc17270ae0173caf13555336eb",
+   "size": 776924
   },
   "harvest/PENDING.tsv": {
    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
    "size": 0
   },
   "harvest/SEEN.tsv": {
-   "sha256": "fb86ac3149c296e628f0a35d27dc16ce8336117772e4f28af0bf4e8ce55bfb00",
-   "size": 151808
+   "sha256": "a8bea79f6a7709803ac1d03ac3ddf8d963c3268afed9c1397c181232a3b3de29",
+   "size": 153209
   },
   "harvest/AUTHORS.txt": {
    "sha256": "7b5e0e7e373b6dfb4d96c9068591a91a31ae69b8fc123159766c00e1f441cdfb",
@@ -175,6 +175,10 @@
   "tools/build_moat_v157.py": {
    "sha256": "a50a3d637032ca1eecbe2d10194cb725376e1a8facca18dfb099ecb6535cc8c3",
    "size": 18022
+  },
+  "tools/chem_beta7_post.py": {
+   "sha256": "f25d42c3811adad80fa64cd81f1a6062a506028baf153c26926d04ae156ead37",
+   "size": 7632
   },
   "tools/chem_cross_sweep.py": {
    "sha256": "cc8e5b25245b067ad2ba42824c643dcb2420dc0de1e4d400cda8ca878db80ab3",
@@ -627,6 +631,10 @@
   "tools/build_snapshot_v147.py": {
    "sha256": "f3fba77bc696f6a6e73c3408c056de0df11a013322ce1b8e9949fe1674b71b8a",
    "size": 4755
+  },
+  "tools/chem_loader_synth.py": {
+   "sha256": "13d87e2d737cba4f50e255172b1aafd8e9196a7ca759ad4fa37e7be408951948",
+   "size": 8056
   },
   "tools/assemble_v123.py": {
    "sha256": "fd875eecbc089852efcbedadaccc0363853e5840bb95a50e755cc94432b42d62",

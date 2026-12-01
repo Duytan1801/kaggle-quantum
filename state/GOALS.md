@@ -556,8 +556,8 @@ pruning `B` does **not** cut the loader. What it does cut is the **official
 
 | rank | lever | expected GM | state |
 |---|---|---|---|
-| **1** | **H56 chemistry parameter-count lever** (prune `B` at fixed `R=9,C=46`; `heurT` 6,500→4,234, `Q` 405→386) | **+2.750 at B=46** (B=96 +0.41, B=64 +1.73, B=48 +2.29); **+3.775** at the 2,867 loader floor | **TESTING** — kernel `qcc-chem-shape-prune-b46-1201` running the ladder 112→96→64→48→46 |
-| 2 | loader plan **at the rank bound** (2,867 vs 3,304, needs 109 not 136 products) | **+0.9 max** on the address axis (874 of T=13,108) | dead as a research lane; no search code exists and the public plan is within 25 % of the bound |
+| **1** | **H56 chemistry parameter-count lever** (prune `B` at fixed `R=9,C=46`; `heurT` 6,500→4,234, `Q` 405→386) | **+2.7233 at B=46** (B=64 +1.4133; B=96 −0.344, B=112 −0.933) — priced with the MEASURED loaders (3,316/pass at B=46), not the assumed-invariant 3,304 | **TESTING** — the **loader side is SOLVED** (synthesised + officially verified: 3,316/pass at B=46, 3,467 at B=64); the gate is now purely the fit (continuous E2 17.6 @112, 26.4 @96 stalled) + β=7 QAT |
+| 2 | loader plan **at the rank bound** (2,867 vs 3,304, needs 109 not 136 products) | **+0.79 max** (1 Toffoli/pass = 0.001693 GM) | **NEW (H57)** — the search code **does** exist (ThemBones `chem_c4_build.py` wired path + `--inj` plans + `chem_c4_g0plans.py`/`chem_c4_ns.py` annealer); its default plans are 8 % worse (229 vs 212 on `angle_k_4`) and cannot close `angle_k_0`, so this is a plan-search problem, not a missing capability. Zero accuracy/quantisation/draw risk (npz untouched) |
 | 3 | `(6,127,69)` same-parameter re-split | **+0.03** (Q 404 vs 405) | dead — superseded by H56 |
 | 4 | DQI / invsqrt / chemistry-word / chemistry-plan / λ_eff levers | ≤ +0.0002 each | all **closed** (exact certificates or measurements) |
 
