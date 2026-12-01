@@ -1,0 +1,90 @@
+{
+ "portfolio": "v158_invsqrt36",
+ "shas_ok": true,
+ "verifiers": [
+  "verify_submission_invsqrt.py",
+  "verify_submission_dqi.py",
+  "dfthcsos/verify.py"
+ ],
+ "verifies": {
+  "invsqrt": {
+   "status": "PASS",
+   "score": 60566.49055755214,
+   "num_qubits": 36,
+   "toffoli_count": 1446.3117210717205,
+   "toffoli_equivalent": 1682.4025154875594,
+   "rotation_count": 33.0,
+   "rotation_eps": 3.0347127157720326e-13,
+   "verified_shots": 200540928,
+   "worst_error_over_tolerance": 0.9988234118645649,
+   "worst_x": 484,
+   "circuit_sha256": "c52e0b946cdd58bff7453e7b5db64c81f59cf7d7f0595263b309f575ef361bbc"
+  },
+  "dqi": {
+   "status": "PASS",
+   "score": 306425274449.66595,
+   "num_qubits": 900,
+   "toffoli_count": 316113.3539355469,
+   "value_errors": 1,
+   "phase_errors": 0,
+   "verified_shots": 102400,
+   "effective_error_rate": 0.0009104197583220583,
+   "repetition_factor": 1.1967314991687559,
+   "circuit_sha256": "6f292c66cf0b24c0c462aafbb499e050c5dd45274fa712bdcdcb59eb6679c03e"
+  },
+  "dfthcsos": {
+   "status": "PASS",
+   "score": 249036492.05325943,
+   "num_qubits": 405,
+   "toffoli_count": 13108.0,
+   "lambda_eff": 46.91065903646806,
+   "batch_size": 5
+  }
+ },
+ "leg_timings": {
+  "invsqrt": 378.7,
+  "dqi": 124.9,
+  "dfthcsos": 13.7
+ },
+ "public_dqi_evidence": [
+  {
+   "release": "OUR OWN submission ref 59133279 (v157_cost_surface)",
+   "public_lb": 33.31435,
+   "dqi_sha256": "6f292c66cf0b24c0c462aafbb499e050c5dd45274fa712bdcdcb59eb6679c03e",
+   "note": "our own gated submission of 2026-11-30 01:55 UTC with these EXACT DQI bytes; the board scored it 33.31435, which back-solves to a DQI board cost of 305,027,519,333.88 -- i.e. the board draw for these bytes is the clean 0-failure one.  The draw depends only on the DQI bytes (seed = sha256 of the canonical .kmb serialization merged with the hidden board salt), so it carries over unchanged when the invsqrt or the chemistry is replaced."
+  },
+  {
+   "release": "konradbhopenottaken/qcc-best-per-task-merge-lb-33-31090",
+   "public_lb": 33.3109,
+   "dqi_sha256": "6f292c66cf0b24c0c462aafbb499e050c5dd45274fa712bdcdcb59eb6679c03e",
+   "note": "the best-per-task merge tree that ships these exact DQI bytes together with the SAME invsqrt 6709af70 and the SAME chemistry npz 6d455bb8 + 15 loaders we ship in v155; its notebook ran the unchanged official verifiers on every file and the tree scored 33.31090 on the board -- i.e. +0.00022 over our v154 33.31068 with the same other two legs"
+  },
+  {
+   "release": "goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-31092 (V38)",
+   "public_lb": 33.31092,
+   "dqi_sha256": "6f292c66cf0b24c0c462aafbb499e050c5dd45274fa712bdcdcb59eb6679c03e",
+   "note": "the V38 public tree whose DQI is these exact bytes (unchanged, pinned by sha256 in the notebook); its other two legs are 6709af70 and a chemistry table that is 343.59 cost units better than ours, so V38 is +0.00024 over v154"
+  },
+  {
+   "release": "konradbhopenottaken/qcc-light-mu-selector-dqi (dataset)",
+   "public_lb": null,
+   "dqi_sha256": "6f292c66cf0b24c0c462aafbb499e050c5dd45274fa712bdcdcb59eb6679c03e",
+   "note": "the public dataset that ships these exact bytes as dqi_6f292c66.kmb.xz (uncompressed sha256 6f292c66..., 779,195,574 B, 900 q, Apache-2.0, NOTICE credits Syed Asad Ali as the generator author)"
+  }
+ ],
+ "dqi_default_salt_failed_shots": 1,
+ "ratios": {
+  "invsqrt": 34.28916244935584,
+  "dqi": 79.7566833465867,
+  "dfthcsos": 13.474328844938526
+ },
+ "gm": 33.27696436804723,
+ "dataset": "badboyhalo1801/qcc-release-v158",
+ "source": {
+  "release": "maoxin123/qcc-33-328-36-qubit-invsqrt-at-60-566 (V7)",
+  "public_lb": null,
+  "public_projection": 33.327716270286686,
+  "note": "v158 adopts maoxin123 36-QUBIT inverse square root c52e0b946cdd58bf (official cost 60,566.49055755214, 36 q, 1,446.3037 Toffoli-like gates run per shot) on top of our v157 tree.  The DQI (6f292c66) and the chemistry (npz cb4ff0b9 + 15 loaders, T 13,108, Q 405, lambda_eff 46.91065903646806, cost 249,036,492.05325943) are BYTE-IDENTICAL to v157.  The board DQI draw is a deterministic function of the DQI bytes alone, so the clean 0-failure board draw measured on ref 59133279 (board 33.31435) carries over unchanged.  Expected v158 board score = 33.32771627 (+0.01345879 over v157), reproducing maoxin123 33.32772 to 5 decimals.  Lineage: v157 = atakanaldemir V7 cost-surface tree (37 q invsqrt fb9f8e5a + DQI 6f292c66 + chemistry cb4ff0b9), board 33.31435 on ref 59133279."
+ },
+ "verdict": "V158-RECEIPT-PASS"
+}

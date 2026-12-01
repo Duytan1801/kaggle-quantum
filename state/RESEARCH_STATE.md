@@ -8,7 +8,182 @@
 > lambda_eff 46.91432641685298, chemistry PASS 250,195,979.3541336).  H38
 > measure-first rewrite KILLED (0 candidates).  Details in the last section.
 
-## LATEST STATUS (2026-11-23 01:20 UTC)
+## LATEST STATUS (2026-12-01 00:45 UTC) — H55 killed by proof; H56's loader model FALSIFIED by a GF(2) rank theorem (address lever ≤ +0.9 GM, the real lever is heurT+Q, +2.75 GM); kernel running
+
+* **A theorem about the target, not about our factor.**  `error_2 ≥ tail(R·min(B,C))`
+  where `tail(L) = ‖h − best_rank_L(h)‖_F`.  Measured on the official target
+  (`D = 2926`, `‖h‖_F = 12.184185`): `tail(240) = 42.345 mHa`, `tail(276) =
+  24.890 mHa`, **`tail(290) = 20.000 mHa` (the hard floor)**, `tail(414) =
+  3.506 mHa`.  So **H55's (6,96,40) is mathematically impossible** — 2.1× the
+  budget before any fitting — and it is **KILLED with no GPU run** (11 s of CPU).
+  Tool: `work/tools/chem_rank_bound.py`.
+* **Our own tree sits exactly on the line and wastes 5.70× of the headroom.**
+  (9,127,46) has `rank_x = 414` (measured by SVD, equal to the cap) and
+  `tail(414) = 3.506 mHa`, but the shipped factor's error is **19.997 mHa**
+  (continuous) / **20.0000 mHa** (7-bit words).  That 5.70× is why the practical
+  requirement is `rank ≥ 414`, and why the new lane holds `R·C = 414` fixed.
+* **H56 — the loader model is FALSIFIED; the shape lever survives through `heurT` + `Q`.**
+  H56 assumed the loader is linear in `76 + R·B` (2.7104 Toff/address), which
+  predicted B=46 ⇒ `L = 1,325` ⇒ **+8.65 GM**. **That is wrong.** Every loader
+  product's value table `M[bank, low]` is a sum of two bank outer products, two
+  mixed and one low outer product ⇒ **GF(2) rank ≤ 4**, so
+  `products ≥ Σ_o rank_o/4` and `L ≥ 15·(82 + Σ_o rank_o/4)`. Measured
+  `Σ_o rank_o = 413…480`/loader ⇒ products ≥ 109, floor **2,867/pass** vs the
+  3,304 we ship. Rank is **invariant in the bank count** (77 → 6,547; 31 →
+  6,499, −0.73 %; 16 → 6,173), so fewer addresses buy **zero** products: the
+  whole address lever is 874 of T=13,108 = **+0.9 GM**, and the (6,127,69)
+  re-split is **+0.03 GM**. The genuine lever is `heurT`+`Q` at unchanged
+  loader cost: **(9,46,46) ⇒ T 13,108→10,842, Q 405→386, 0.7883× = +2.750 GM**;
+  a 14,886-shape scan under `R·min(B,C) ≥ 414` puts the **whole lane's optimum at
+  (13,33,32) +2.801 GM**, only +0.05 above (9,46,46), so no further shape search
+  is warranted (and `R>9` cannot even reach the rank cap from a split: 354/420 at
+  (12,35,35)). At the 2,867 loader floor (9,46,46) is
+  **+3.775**. Break-even loader cost **L_crit = 4,760/pass**, so the 490-address
+  table only has to match our rate, not beat it. Proof + tool:
+  `work/recon/chem_loader_rank_2026-12-01.md`,
+  `work/tools/chem_loader_rank_bound.py` → `work/recon/chem_loader_rank.json`.
+  Kernel `badboyhalo1801/qcc-chem-shape-prune-b46-1201` is **RUNNING** the
+  ladder `112 → 96 → 64 → 48 → 46` from the public T7421 (9,143,46) factor.
+* **The one real dependency left: the fit — and it is now quantified as hard.**
+  Both routes to the winning shapes start **145–200× too high**: raw Schur
+  prune of `c1d_final` → (9,46,46) at 2,691.6 mHa; ViberTeam `split_initialize`
+  from our shipped (9,127,46) → (9,46,46) at **2,915.7 mHa** (and for `R>9` it
+  does not even reach the rank cap: 387/420 at (10,42,42)); the DCT initialiser
+  is 163× above the *trained* value at our own shape, so it is useless as a warm
+  start.  Tool `work/tools/chem_shape_split_probe.py`.  Mitigation: the public
+  T7421 recipe only ever pruned **13 columns** (143→132→130), so the coarse
+  1,500 s ladder is replaced by a **fine ladder** (≤8 columns/step,
+  13 steps, 1,200 s each) in `badboyhalo1801/qcc-chem-fine-ladder-1201`
+  (RUNNING).  Pre-registered probabilities in `work/CALIBRATION.md`: B≥112 0.35,
+  B=96…80 0.35, B=64…52 0.22, **B=46 only 0.08**.
+* **Sensors this wake (00:19–00:45 UTC):** `arxiv.check_alerts` ⇒ **0 new papers
+  across all 8 watches**; Kaggle MCP `search_notebooks` discovery found one new
+  release, `lestep/vqcc-hybrid-v36` — a **hybrid assembly** notebook that
+  splices other authors' public datasets (alexchilton 33.32 zip, maoxin123
+  37-qubit invsqrt 60,639, varianceofx 3,357-Toffoli dfthcsos) ⇒ every component
+  is dominated by ours, closed as `dominated`.  `work/harvest/PENDING.tsv` is
+  **empty** again (2 rows adjudicated: lestep + the santa-2026 re-surface;
+  `work/harvest/ADOPTED.tsv` is the record).
+* **Sensors, previous wake:** `arxiv.check_alerts` ⇒ **0 new papers across all 8
+  watches**; Kaggle MCP discovery found `codrin18/vqcc-private-circuits`
+  (priced officially: invsqrt 129,444.62, chemistry 787.9e6 — dominated on two
+  legs) and `anazemcev/vqcc-viberteam-verified-circuits` (R6/B144/C127, official
+  PASS **880,090,620.97** — 3.5× worse, but it ships the shape-parameterised
+  source that H56 now runs on).  `work/harvest/PENDING.tsv` is **empty** (61
+  rows adjudicated; `work/harvest/ADOPTED.tsv` is the record).
+
+
+* **v158 is the current board score: 33.32780** (ref `59140932`, COMPLETE
+  2026-11-30 05:28:36 UTC).  Predicted **33.32772**, residual **+0.00008**.
+  Tree = maoxin123's 36-qubit invsqrt `c52e0b946cdd58bf` (official PASS
+  60,566.49055755214) + our clean-drawing DQI `6f292c66cf0b24c0` + our chemistry
+  `cb4ff0b9` (official PASS 249,036,492.05325943).  In-kernel receipt
+  `work/receipts/V158_RECEIPT.json` (verdict `V158-RECEIPT-PASS`, moat-lab v77),
+  gate zip sha `a98792bc7cbbfffe`.  **3 submissions remain today.**
+  Top-4 line = David Pilný **33.82446** ⇒ gap **+0.49666**.  Public frontier =
+  dennis6886's tree at **33.32784** (we are 0.00004 behind it, inside salt
+  noise).
+* **THE PUBLIC CIRCUIT CATALOGUE IS IN.**  `manwithacat/vqcc-apache-public-circuits`
+  (10.26 GB, Apache-2.0) is the **complete catalogue of all 818 public circuits**
+  of the three tasks, with each one's official-verifier cost, shape, lineage and
+  licence.  Recomputed from its `manifest.csv`: the public minimum of every
+  leg **equals ours to the last digit** — invsqrt 60,566.4906 (`c52e0b94`),
+  dqi 305,024,406,163.35 (`6f292c66`), chemistry **249,036,492.0533** (`7e1d1d91fe04`),
+  and the catalogue's minimum `T_angles` over all 506 chemistry rows is
+  **6,608 = our 3,304 loader Toffolis per pass**.  **No public circuit beats
+  any of our three legs, and no public chemistry family has shorter loaders
+  than the ones we ship.**  (The "small-file" chemistry families in the
+  catalogue are *older shapes* at 294–296e6, not cheaper loaders.)
+  Evidence: `work/recon/manwithacat_release_sweep_2026-11-30.md`.
+* **THE CATALOGUE ALSO SHIPS CAPABILITY.**  The same author publishes a
+  **loader workbench** (exact loader IR: lift ⇄ emit ⇄ redundancy ⇄ merge
+  scans), the **519-row negative-results ledger** with numbers, an **agent
+  toolkit** (QHDL, dfthc-refit, DQI fast ranker, exact bilinear certificates),
+  a **loader formal checker**, a **modular parts catalogue** and the
+  **kickmix fork wheels**.  All harvested to `work/gens/manwithacat_*_2026-11-30/`.
+* **H51 (KILLED — FALSIFIED BY OUR OWN MEASUREMENT, 2026-11-30).**  The
+  premise was "the 4 loaders with only 96 products (k1,k5,k7,k11) are cheaper,
+  so port their construction".  **They are not cheaper: they cost MORE.**
+  Measured by re-emitting every published loader with the published compiler
+  (`work/tools/chem_loader_plan.py`): the four `BS` **sliding-window** loaders
+  cost **240 Toffolis each**, the ten `KS` **static-plan** loaders cost
+  **205–213**.  The window buys ~34 fewer products but pays ~62 MORE cached
+  ANDs ⇒ **the 35-product gap is not a saving**.  The earlier claim "up to
+  +0.51 GM from porting the window construction" is **WRONG and is withdrawn**;
+  porting it would cost **−0.05…−0.06 GM**.  The plan-level audit
+  (`work/tools/chem_plan_stats.py`, all 10 static plans) finds **0 duplicate
+  (U,V) products and 0 affine products** over 1,279 products (⇒ no free merges,
+  no fold-into-readout savings), each product serves ~13 output bits on
+  average, and all 99 features are used in products and readout (⇒ no dead
+  cache wire).  **Restated lane: the plan IS the frontier object and the search
+  INSIDE it is exhausted.**  Do not re-enter.
+  Evidence: `work/recon/our_chem_loader_ir_2026-11-30.md`,
+  `work/recon/goodpjw_v42_loader_compiler_2026-11-30.md`,
+  `work/recon/chem_shape_landscape_2026-11-30.md`.
+* **THE CHEMISTRY SHAPE LANE IS CLOSED (measured).**  `work/tools/chem_shape_landscape.py`
+  groups all **506** public chemistry rows of the catalogue by shape
+  (R,B,C,brot) ⇒ **22 distinct public shapes**; at the achievable λ_eff floor
+  (46.9107 — the error budget is exactly saturated) **NONE of the 22 beats our
+  cost**: our (9,127,46,7) shape is the unique global optimum at 249,036,492,
+  and the next best public shape (8,143,44,8) costs **294.6e6 = 18 % worse**
+  (its loader term alone is 4,022/pass vs our 3,304).  **A new shape cannot
+  pay for itself; a new shape would have to come with a *better factorization*
+  (lower λ_eff) AND a better loader plan.**  The catalogue also shows **no
+  public `brot=6` family exists** (only brot 7/8/10/12) and **all 132 brot=7
+  rows share `T_angles = 6,608`** ⇒ the loader plan, not the shape, is the
+  frontier object.
+* **H52 (brot=6) KILLED WITH NUMBERS.**  The r8 GPU run
+  `qcc-chem-re-train-r8-b127-c46-brot6-v2-glob-npz` finished (exit 0,
+  150,000 steps, 16,171 s): final brot=6 refit
+  `e1=352.342 mHa e2=538.647 mHa Lam=606.318 Egap=11.7610 lam_eff=118.8423`,
+  `passes=False`, **`best_feasible_lambda_eff = null`**, no `submission.npz`.
+  The target was λ_eff ≤ 48.08 (R=8) / ≤ 46.44 (R=9).  The arithmetic: one
+  lost word-precision bit costs ≈ **1.90×** in λ_eff while `T_total·Q_total`
+  can improve by at most ≈ **1.10×** ⇒ the lane is unreachable by re-quantizing.
+  (Its own brot=7 validation of the pruned R=8 warm start read λ_eff 62.42 —
+  a false alarm: the validation compares a *pruned* npz against the R=9
+  reference; the training itself plateaued at e2 ≈ 680 mHa.)
+  **Corrected pass criteria** (the old ones used a wrong loader term — they
+  hardcoded `ANGLES_TOF = 6608` for every shape) live in
+  `work/tools/chem_shape_surface.py`: with the 30-bit loader term L=2,940/pass,
+  R=9 needs **λ ≤ 49.29** for +0.50 GM / **≤ 51.54** to tie, R=8 needs
+  **≤ 51.13** / **≤ 53.47**.  Even those are unreachable given λ_eff 118.84.
+  Evidence: `work/recon/chem_loader_brot6_2026-11-30.md`,
+  `work/recon/chem_shape_landscape_2026-11-30.md`.
+* **DQI GF(2^12) bilinear lever CLOSED with an exact certificate.**
+  `workbench bilinear-structure --modulus 0x1053` (our DQI's field) gives
+  left/right/output flattening ranks all **12**, **0** rank-one cross products,
+  **0** non-zero annihilating input pairs, **no split witness** ⇒ the
+  multiplication tensor is full and no bilinear re-decomposition can lower the
+  DQI's field-multiplier cost.  Do not re-run it.
+* **DQI width CLOSED (measured).**  `work/tools/dqi_wire_liveness.py` over the
+  whole KMX assembly: **peak simultaneous live wires = 900** ⇒ Q = 900 is the
+  packing floor for the Tony-Li family.
+* **SomeJoint / ACC1 family measured WORSE than ours (closed).**  Both of
+  Pilný's entry points build locally: 883 q / 483,503 Toffolis and 897 q /
+  454,252 Toffolis vs our 900 q / 318,972 ⇒ `Q²×T` is 46 % worse.
+* **Tony Li's DQI generator is now rebuildable byte-for-byte locally**
+  (`work/recon/tonylica_dqi_generator_harvest_2026-11-30.md`): release
+  `4b572141…` (69,782,188 instructions, 318,972 Toffolis, Q=900) and
+  `--pa001` `3e079631…` (319,028 Toffolis, **56 worse** ⇒ dominated).
+* **MCP sensors this wake:** `arxiv.check_alerts` ⇒ **0 new papers across all
+  8 watches**; `kaggle.search_notebooks` + `search_datasets` +
+  `list_dataset_files` + `download_dataset` all answered.  The Kaggle MCP OAuth
+  refresher (`harness/mcp_auth_refresh.py`) works and is **now wired into
+  `harness/campaign_wake.sh` as Stage 0.45** (before the MCP pulse), so the
+  user-scoped Kaggle MCP sensors can no longer go stale between wakes.
+* **Top-4 gap and the remaining credible paths.**  Gap to David Pilný's
+  33.82446 is **+0.49666 GM**.  Every *adoption* path is closed (the public
+  catalogue's minimum of each leg equals ours to the last digit), every
+  *chemistry-shape* path is closed (0 of 22 public shapes beat us at the λ
+  floor), the chemistry *plan* interior is exhausted (0 duplicate / 0 affine
+  products), brot=6 is dead, DQI width/bilinear/Toffoli are dead, invsqrt 36 q
+  is the floor.  **What remains open is (a) the invsqrt private-salt
+  robustness question — the only salt-sensitive leg — and (b) any mechanism
+  that is not in the public catalogue at all.**  This wake measures (a) with
+  the official verifier at five salts.
+
+## OLD STATUS (2026-11-23 01:20 UTC)
 
 * **v146 is the new SCORED BEST: board 33.17029** (ref `58749949`, COMPLETE
   2026-11-23 00:34:54 UTC).  Prediction
@@ -94,6 +269,18 @@
   a local gate patch.  This is now the only route to the 33.83493 leader.
 
 ## QUEUE (ranked)
+
+H56 | **The chemistry PARAMETER-COUNT lever: prune B at fixed R=9, C=46 — the rank is unchanged, `heurT`+`Q` fall** (the loader does NOT fall: GF(2) rank ≤ 4 per product ⇒ rank-invariant in the bank count) | `error_2 ≥ tail(R·min(B,C))` (proven) with `R·C = 414` held ⇒ rank and error budget unchanged; the official `heuristic_costs` then gives T 13,108→10,842 and Q 405→386 at (9,46,46) ⇒ **0.7883× = +2.750 GM** at the SAME loader cost 3,304/pass (a 14,886-shape scan under rank ≥ 414 puts the lane optimum at (13,33,32) +2.801, only +0.05 above (9,46,46); R≥14 explodes Q to 622 ⇒ −2.05, and R>9 cannot reach the rank cap from a split — 354/420 at (12,35,35)). At the rank floor 2,867/pass it is +3.775; break-even loader cost **L_crit = 4,760/pass**. FALSIFIED sub-claim: the loader is NOT linear in the address count — 77 banks→6,547 rank, 31→6,499 (−0.73 %), 16→6,173 ⇒ the address lever alone is ≤ +0.9 GM and the (6,127,69) re-split is +0.03 | Kaggle GPU kernel **`badboyhalo1801/qcc-chem-shape-prune-b46-1201`** (RUNNING, pushed 2026-12-01 00:5x UTC): `curriculum.run` prune ladder `112 → 96 → 64 → 48 → 46` from the public T7421 `c1d_final.npz` (9,143,46), `total_seconds=18000`, `stage_seconds=1500`, brot `(8,7)`. Each stage prunes, trains 60 % L-BFGS + 40 % full-H GN, and on `E2 < 0.020` quantizes and runs `compile_verify` (the unchanged official verifier). Builder `work/tools/build_shape_fit_kernel.py`; local smoke test green (warm E2 19.267 mHa) | **TESTING (kernel running).** **SUCCESS** = a stage satisfies `passes_accuracy` AND its emitted family prices **< 4,760/pass** (at 3,304 ⇒ +2.750 GM). **PARTIAL** = ladder stops at B=64/96 → adopt that stage (+1.73/+0.41). **KILL** = cannot hold ≤20 mHa at (9,46,46) ⇒ the parameter lever is dead at C=46. The loader re-plan is now a non-degradation requirement, not a research problem | 2026-12-01 (corrected 00:45 UTC)
+
+H55 | **Shape-forward: a smaller (R,B,C) cuts the loader ∝ N+R·B and state prep ∝ R·B·C** — target (6,96,40,6) | smaller shapes shrink both terms | the +2.9 GM estimate | (superseded by the rank bound) | **KILLED 2026-12-01 by a proof, no GPU needed:** `rank = 6·min(96,40) = 240` and **`tail(240) = 42.345 mHa`** — 2.1× the entire 20 mHa budget *before any fitting*.  (6,127,46) is also dead (`tail(276) = 24.890 mHa`).  The hard floor is `R·min(B,C) ≥ 290`; our 414 has only 5.70× headroom, which is exactly why rank is the scarce resource.  **Do not re-open the (6,96,40) family.**  Evidence: `work/recon/chem_shape_forward_lane_2026-12-01.md` | 2026-12-01
+
+H51 | **A cheaper *plan* for our own chemistry loaders: the 11 high-cache-heavy loaders pay 123–131 products while 4 mixed-cache-heavy loaders pay 96, on the same table and the same 82 cache wires** | our family is a **chained mixed-cache construction** (measured: 3,304 Toffolis/pass = 1,543 cached ANDs + 1,761 products; k2 = 82 cached + 131 products; k1 = 144 cached + 96 products), and it is **not in the public 403-family corpus (22 Nov)** — so the ledger's "0 redundant ANDs / 0 merges / 0 spare caches" results do not apply to it. The workbench gives the *exact* IR (features, carrier schedule, GF(2) readout, 2,048-address checks) and can **emit** any edited IR back to a circuit, so a plan search is now a pure search over IRs with an exact checker.  **AND (2026-11-30, second half of the wake) goodpjw2008's v42 publishes the missing half: the loader CONSTRUCTOR and the PLANS.**  `build_loader(P, sel, wq)` emits a static plan (68 bank + 6 low + 8 mixed caches, 128 q) and **`build_window(b, wq)` emits a SLIDING-WINDOW loader** — a different construction that can use 143 bank features on 82 ancillas ("computed when a product needs it, released when nothing later needs it").  **The 4 loaders with only 96 products (k1,k5,k7,k11) are exactly the 4 `build_window` programs (`BS`); the ten 123–131-product loaders are the static plans (`KS`).**  **MEASURED 2026-11-30: this premise is FALSIFIED — the window construction is MORE expensive, not cheaper.**  The `BS` window loaders cost **240 Toffolis each** (k1, k5, k7, k11 all 240) vs **205–213** for the ten `KS` static-plan loaders: the window buys ~34 fewer products but pays ~62 MORE cached ANDs, so the product-count gap is **not** a saving.  H51's original framing ("port the window construction to the ten static-plan loaders ⇒ +0.51 GM") is **WITHDRAWN AS WRONG** — porting it would *increase* the loader cost. | **the +0.51 GM estimate is WITHDRAWN (the sign of the effect was wrong).**  The correct arithmetic: `1 loader Toffoli/pass = 0.001693 GM`; the window's own measured delta is **+27…+35 Toffolis/loader** (⇒ **−0.05…−0.06 GM if we ported it**), and the plan-level audit finds **0 free savings inside the plan** (see status) | **done so far (measured):** `work/tools/chem_loader_plan.py` extracts the published compiler from the notebook, decodes the plans, re-emits all 15 loaders and reproduces **3,059 + public k0's 245 = 3,304 Toffolis/pass exactly**, with **4 of our shipped loaders byte-identical** to the re-emitted ones (k6, k8, k12, k14) and every re-emitted loader round-tripping exactly on all 1,219 addresses.  **Done (measured, 2026-11-30):** the `BS` window grammar was decoded (`A` = compute a feature, `W` = add a word product, `D` = release a feature) and the window programs were re-emitted and costed: **240 Toffolis/loader for all four `BS` loaders vs 205–213 for the ten `KS` static plans** ⇒ the window is a *loss*, and the pre-registered KILL criterion (no loader with ≤ 110 products at ≤ 128 q) is met by the *static plans themselves*. | **KILLED (falsified by measurement, 2026-11-30).**  Restated lane: **the plan IS the frontier object and the search INSIDE it is exhausted** — `work/tools/chem_plan_stats.py` decodes all 10 static plans and finds **0 duplicate (U,V) products, 0 affine products** over 1,279 products (⇒ no free merges, no fold-into-readout savings), each product serves ~13 output bits on average (masks heavily shared), and all 99 features are used in products and readout (⇒ no dead cache wire).  **Do not re-enter "port the window construction".**  Evidence: `work/recon/our_chem_loader_ir_2026-11-30.md`, `work/recon/goodpjw_v42_loader_compiler_2026-11-30.md`, `work/recon/chem_shape_landscape_2026-11-30.md` | 2026-11-30
+
+H54 | **goodpjw2008 v42's chemistry table is 313.48 cost units better than ours** | their v42 does a word descent on batches 1–2 and re-solves the affected loaders at the **same** Toffoli counts: λ_eff 46.910659601 → **46.910599986**, chemistry cost **249,036,178.57** vs our 249,036,492.05325943 | **+0.000142 GM** (5× below the salt noise band) | take their weights `W`/`H2_I` (embedded in their notebook cell 4, sha `4e4963305517f7450e534ec74dd368a03e24b8c6478752e4b1a510e4d47f8c44`) and their post-descent word table, keep **our** DQI (their `3bfc0146` is 0.001 % worse on the zero-failure basis the private round uses) | **OPEN but tiny.**  Worth taking as a *component* for the next submission, **not worth a submission slot on its own** — the top-4 gap is +0.49666 GM | 2026-11-30
+
+H52 | **The `brot=6` chemistry word width** (35 → 30 bits per loader) | loader cost scales with bits (263 CCX/loader = 79 selection + 184 output stage ≈ 5.3 CCX per output bit) ⇒ ~12–13 % fewer loader Toffolis (3,304 → ≈2,900/pass) ⇒ chemistry 249.0e6 → ≈226.0e6 ⇒ **≈ +1.1 GM** | two Kaggle GPU kernels training the 30-bit table at R=8 (λ_eff target ≤ 48.0844) and R=9 (λ_eff target ≤ 46.4438): `qcc-chem-re-train-r8-b127-c46-brot6-v2-glob-npz`, `qcc-chem-re-train-r9-b127-c46-brot6-v2-glob-npz` (9 h budget, pushed 12:30 UTC, both RUNNING at 07:40).  Then re-plan the 15 loaders for the 30-bit table: `work/chem/replan_loaders.py` (syed3000 v18 compiler + basis planner + exact all-address proof) — `work/chem/build_loaders.py` (marculera tensor-QROM) gives 4,394/pass and is unusable | ≈ **+1.1 GM** | **TESTING.**  Harvest `submission_<tag>.npz` + `final_metrics.json` from `/kaggle/working/out`; require **λ_eff ≤ 46.4438** (R=9) or **≤ 48.0844** (R=8) **and** loader ≤ **3,165/pass** and `Q_total` ≤ 405.  **KILL**: if both runs miss their λ_eff target, or the 30-bit loaders cannot be re-planned ≤ 3,165/pass, the lane is dead and chemistry reverts to H51.  Evidence: `work/recon/chem_loader_brot6_2026-11-30.md` | 2026-11-30
+
+H53 | **The DQI GF(2^12) bilinear/basis lever** | the DQI's dominant Toffoli stages are `decoder_return` (109,515), `quantum_decoder_to_field_1` (90,766) and `field_2_to_root_1330_phase` (77,036); a cheaper field-multiplier decomposition would cut them | up to +0.35 GM per 10,000 Toffolis/shot | `workbench bilinear-structure --modulus 0x1053` (the workbench's exact certificate for our field) | **KILLED 2026-11-30 with an exact certificate:** left/right/output flattening ranks all **12**, **0** rank-one cross products, **0** non-zero annihilating input pairs, **no split witness** ⇒ the GF(2^12) tensor for `0x1053` is full and no bilinear re-decomposition can lower the multiplier's rank.  **Do not re-run.** | 2026-11-30
 
 H9 | **The public `asteriospanoras/qcc-circuit-atlas` dataset contains a full 18-file tree at GM 28.23162 — a
     submission-grade +0.0508 GM over our row** | dataset published 2026-11-19 00:39 UTC (after our last harvest

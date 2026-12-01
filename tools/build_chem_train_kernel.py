@@ -74,6 +74,13 @@ def build(a: argparse.Namespace) -> pathlib.Path:
     outdir.mkdir(parents=True, exist_ok=True)
 
     tag = f'r{a.R}-b{a.B}-c{a.C}-brot{a.brot}'
+    # The warm-start npz path is DISCOVERED AT RUNTIME, not hardcoded: Kaggle
+    # mounts an attached dataset under the slug derived from the dataset TITLE,
+    # not from the dataset ref, so `/kaggle/input/qcc-release-v157/...` may not
+    # exist (it did not on 2026-11-30: both re-training kernels died in 17 s
+    # with FileNotFoundError on the hardcoded path).  The glob below finds the
+    # npz whatever the mount directory is called, and checks that it really is
+    # a DF-THC factorization.
     cmd = (
         f"python3 /kaggle/working/train_dfthc_sagemaker.py "
         f"--R {a.R} --B {a.B} --C {a.C} --brot {a.brot} "
@@ -81,8 +88,8 @@ def build(a: argparse.Namespace) -> pathlib.Path:
         f"--target-e2 {a.target_e2} --max-hours {a.max_hours} "
         f"--steps {a.steps} --refit-steps {a.refit_steps} --seed {a.seed}"
         + (" --fp64" if a.fp64 else "")
-        + f" --data-dir {a.data_dir} --output-dir /kaggle/working/out "
-        f" --init-npz {WARM_NPZ}"
+        + " --data-dir {data_dir} --output-dir /kaggle/working/out "
+        f" --init-npz {{init_npz}}"
     )
 
     cells = [
@@ -136,10 +143,28 @@ def build(a: argparse.Namespace) -> pathlib.Path:
             "assert data_dir is not None, 'fcidump not found under /kaggle/input'\n"
             "print('DATA_DIR =', data_dir)\n"
             "print(sorted(p.name for p in Path(data_dir).iterdir()))\n"
-            "init_npz = Path('/kaggle/input/qcc-release-v157/dfthcsos__submission.npz')\n"
-            "print('warm npz exists:', init_npz.is_file(), init_npz)\n"
+            "\n"
+            "# ---- locate the warm-start factorization (DISCOVERY, not a hardcoded path) --\n"
+            "# Kaggle mounts an attached dataset under the slug derived from the dataset\n"
+            "# TITLE, not from its ref, so the ref name is not a reliable path.  Find the\n"
+            "# npz by glob and then CHECK that it is a DF-THC factorization.\n"
+            "cands = sorted(glob.glob('/kaggle/input/**/dfthcsos__submission.npz', recursive=True)\n"
+            "                 + glob.glob('/kaggle/input/**/submission.npz', recursive=True))\n"
+            "print('warm npz candidates:', cands)\n"
+            "init_npz = None\n"
+            "for c in cands:\n"
+            "    try:\n"
+            "        with np.load(c, allow_pickle=False) as dd:\n"
+            "            keys = set(dd.files)\n"
+            "    except Exception as e:\n"
+            "        print('  skip', c, e); continue\n"
+            "    if {'U', 'W', 'H2_I', 'tree_edges'} <= keys:\n"
+            "        init_npz = c\n"
+            "        print('  ACCEPT', c, 'keys', sorted(keys))\n"
+            "        break\n"
+            "assert init_npz is not None, 'no DF-THC factorization npz found under /kaggle/input'\n"
+            "print('warm npz:', init_npz)\n"
             "with np.load(init_npz, allow_pickle=False) as d:\n"
-            "    print('warm npz keys:', d.files)\n"
             "    print('  U', d['U'].shape, 'W', d['W'].shape, 'H2_I', d['H2_I'].shape,\n"
             "          'angle_words', d['angle_words'].shape, d['angle_words'].dtype)\n"
         ),
@@ -180,6 +205,7 @@ def build(a: argparse.Namespace) -> pathlib.Path:
         code(
             "# ---- run the trainer ----\n"
             f"CMD = {cmd!r}\n"
+            "CMD = CMD.format(data_dir=data_dir, init_npz=init_npz)\n"
             "print('RUN:', CMD, flush=True)\n"
             "t0 = time.time()\n"
             "rc = subprocess.run(CMD, shell=True).returncode\n"

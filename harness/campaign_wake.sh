@@ -133,6 +133,24 @@ else
   log "public radar fresh (age ${radar_age}s) — reusing work/harvest/PENDING.tsv"
 fi
 
+# ---- Stage 0.45: Kaggle MCP OAuth refresh ----------------------------------
+# The Kaggle MCP's access token lives in opencode's credential store and has a
+# 3 h TTL.  opencode's own refresh attempt sends a `scope` parameter, which
+# Kaggle's token endpoint rejects ("Invalid field 'scope'"), so the stored token
+# is never rotated and the mandatory user-scoped MCP sensors (search_notebooks,
+# search_datasets, download_dataset, ...) silently start answering
+# "Unauthenticated" between wakes.  harness/mcp_auth_refresh.py performs the
+# refresh WITHOUT `scope` and writes the new token back.  Best-effort: a failure
+# here must never abort the wake.
+if [ -f "$PROJ/harness/mcp_auth_refresh.py" ]; then
+  AUTH_START=$(date +%s)
+  timeout 120 python3 "$PROJ/harness/mcp_auth_refresh.py" --min-remaining 900 >>"$LOG" 2>&1 \
+    || log "Kaggle MCP auth refresh FAILED (rc=$?) — continuing (agent can use the kaggle CLI)"
+  log "Kaggle MCP auth refresh done in $(( $(date +%s) - AUTH_START ))s"
+else
+  log "Kaggle MCP auth refresh skipped (harness/mcp_auth_refresh.py missing)"
+fi
+
 # ---- Stage 0.5: MCP pulse (arxiv watches + local paper cache) --------------
 # The MCP servers are the campaign's sensors and library.  Asking the model to
 # "use the MCPs" is a request, not a guarantee, so the PIPELINE does the pull:

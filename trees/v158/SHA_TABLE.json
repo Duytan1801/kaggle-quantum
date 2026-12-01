@@ -1,0 +1,77 @@
+{
+ "tree": "v158 = v157 with ONE leg swapped: the inverse square root is maoxin123's 36-QUBIT file c52e0b946cdd58bf (official cost 60,566.49055755214, 36 q, 1,446.3037 Toffoli-like per shot run), replacing v157's 37 q fb9f8e5a (60,639.92586221679).  The DQI (6f292c66, 900 q) and the chemistry (npz cb4ff0b9 + 15 loaders, T 13,108, Q 405, lambda_eff 46.91065903646806, cost 249,036,492.05325943) are BYTE-IDENTICAL to v157.  The board DQI draw is a deterministic function of the DQI bytes alone (seed = sha256 of the canonical .kmb serialization of the dqi circuit, merged with the hidden board salt), so our measured clean 0-failure board draw carries over unchanged and the swap cannot re-roll the lottery.  Expected v158 board score = 33.32771627 (+0.01345879 over v157's measured 33.31435).",
+ "files": {
+  "dfthcsos/angle_k_0.kmb": [
+   "f2004c1f1d12f4a0028252aa3febd713856d246ff21134ca91a92348c4bf2994",
+   501906
+  ],
+  "dfthcsos/angle_k_1.kmb": [
+   "1e2f38e4404337e150fab44dd1cc072b33bb2c3f38d15c361934d3ad1a6c2d89",
+   501364
+  ],
+  "dfthcsos/angle_k_10.kmb": [
+   "e779ca18acaf2c7e00853d2957f3d8284d6f89ecf4a38b8f0e0740a1d1a5d56a",
+   286038
+  ],
+  "dfthcsos/angle_k_11.kmb": [
+   "a3e64e5547c79c48e11b26757a2361cff4a05c23a491bcbd6a5aa8bc2582f2ae",
+   506582
+  ],
+  "dfthcsos/angle_k_12.kmb": [
+   "edf8ba4028da728179528ddac5c84823d223f7304069fdad6c07a8eef9138061",
+   278710
+  ],
+  "dfthcsos/angle_k_13.kmb": [
+   "7d66ccb79fae746629c432ba4de9bd54161ac68019f26717c2223cde97525aa9",
+   274471
+  ],
+  "dfthcsos/angle_k_14.kmb": [
+   "a3310559e88ed16e7a88fc7241b35342276b9603731d7ed2694034f58729b301",
+   264112
+  ],
+  "dfthcsos/angle_k_2.kmb": [
+   "5481ec32533e7f35d40ee37db5afcf4b78a718b4eb05d2fe7800cdb01ca86615",
+   282963
+  ],
+  "dfthcsos/angle_k_3.kmb": [
+   "7bc1f5ba8ecbc0bd29f48caff801c1e0fd610922fe7fe08d21ab8d2c086401c1",
+   284022
+  ],
+  "dfthcsos/angle_k_4.kmb": [
+   "c6fa531a82c22f638eeae5aad158c4736bd838150b7cbce06d1712fd4c6452d1",
+   281599
+  ],
+  "dfthcsos/angle_k_5.kmb": [
+   "be1843442b8924842552c8ce66b295188bdd9b553d278e5b679ec4935a9bd9a7",
+   504484
+  ],
+  "dfthcsos/angle_k_6.kmb": [
+   "f6b73d41c2e9b5138d53534861d26dbb83d9f3cb6d1781f112f7bc419b0f5109",
+   278596
+  ],
+  "dfthcsos/angle_k_7.kmb": [
+   "fccbd626570dbce081d62032b98d0b3bef2a860e803fa4ce9e7530f1c3cacd71",
+   505181
+  ],
+  "dfthcsos/angle_k_8.kmb": [
+   "d9b184e454b7e80dde499de5f526a6505819cc819bc1cc2fdc3c6f2813287595",
+   273017
+  ],
+  "dfthcsos/angle_k_9.kmb": [
+   "c19dcdeb1284cb00fa7b3f38efd8ff87d1f1f4ecbc03f688c98740221d8ff7fe",
+   285191
+  ],
+  "dfthcsos/submission.npz": [
+   "cb4ff0b9874b5939800771691cd546242d4df2ac81f90697ded147ac30461dcf",
+   1864776
+  ],
+  "dqi.kmb": [
+   "6f292c66cf0b24c0c462aafbb499e050c5dd45274fa712bdcdcb59eb6679c03e",
+   779195574
+  ],
+  "invsqrt.kmb": [
+   "c52e0b946cdd58bff7453e7b5db64c81f59cf7d7f0595263b309f575ef361bbc",
+   304449
+  ]
+ }
+}

@@ -476,3 +476,109 @@ Measured leg values at v153 (the numbers any new idea must beat):
    affected loaders) — each round is ~+0.0005-0.002 GM and V33 did three rounds.
 5. **Public-release radar** — the frontier moved +0.033 GM in 36 h; the queue is
    the highest-expected-value channel and must be adjudicated every wake.
+
+## 2026-11-30 leverage refresh (after v158 scored 33.32780 and the public catalogue landed)
+
+The public frontier is now **33.32784** (dennis6886's tree) and we are at
+**33.32780** — 0.00004 behind, i.e. tied inside salt noise.  Top-4 line is
+**33.82446**, so the gap to #4 is **+0.49666 GM** and the gap to the leader
+(34.93746) is +1.61 GM.
+
+**What changed in the world.**  `manwithacat/vqcc-apache-public-circuits`
+(10.26 GB) is the **complete catalogue of all 818 public circuits** with their
+official-verifier costs.  Recomputed from its manifest:
+
+| leg | public minimum | ours (v158) | verdict |
+|---|---|---|---|
+| invsqrt | 60,566.4906 (`c52e0b94`, 36 q) | 60,566.49055755214 | **tied, exact** |
+| dqi | 305,024,406,163.35 (`6f292c66`) | the same file | **tied** |
+| chemistry | **249,036,492.0533** (`7e1d1d91fe04`) | 249,036,492.05325943 | **tied, exact** |
+| chemistry loaders | min `T_angles` = **6,608** (= 3,304/pass) over all 506 rows | 3,304/pass | **tied** |
+
+**⇒ We are on the public frontier in all three legs, and the public frontier has
+no shorter chemistry loaders than ours.**  Any further gain must be a *new
+mechanism*, not an adoption.  The catalogue's own stage map says where the
+public frontier is still moving: DQI `extract` / `middle` / `synthesis` are
+**active**; invsqrt `square_root` is **little-explored** ("about an eighth of
+the 44-qubit pick and never changed in a public edit") and `divider_phase` is
+closed-scoped but "the divider's construction itself is less explored";
+chemistry `weights` / `loaders` / `table` are all **closed-scoped** (scoped to
+the *current* design and word table, not closed at a floor).
+
+**Measured leg values and their marginal prices (unchanged, re-verified):**
+
+| leg | cost | marginal value |
+|---|---|---|
+| invsqrt `c52e0b94` | 60,566.49055755214 (36 q, 1,446.31 Toffoli/shot) | +0.00676 / Toffoli/shot (linear in `Q×C`) |
+| DQI `6f292c66` | 900 q, 316,113.35 Toffolis/shot, clean-board 305,027,519,333.88 | +0.0247 / qubit, +0.0352 / 1,000 Toffolis/shot |
+| chemistry `cb4ff0b9` | 249,036,492.053 (T 13,108, Q 405, λ_eff 46.91065903646806) | +0.001693 / loader Toffoli/pass, +0.02743 / qubit in Q_total, +0.002366 / 0.01 of λ_eff |
+
+**Ranked goals (re-ranked 2026-11-30):**
+1. **H51 — chemistry loader *plan* search on our own family (+0.63 GM ceiling).**
+   We now have the exact loader IR (lift ⇄ emit) and our family is a
+   *chained mixed-cache construction* that the public 403-family corpus does
+   not contain.  Measured: 11 loaders pay 123–131 products, 4 pay 96; the gap
+   is the target.  Cheapest test: a plan enumerator over (cache set on the 82
+   wires, GF(2) readout) with the IR's exact 2,048-address checker.
+2. **H52 — `brot=6` chemistry word width (+1.1 GM if λ_eff ≤ 46.4438).**
+   Two GPU kernels RUNNING.  Cheapest test: harvest `final_metrics.json` and
+   compare λ_eff against 48.0844 (R=8) / 46.4438 (R=9).
+3. **DQI Toffoli lane** — the public frontier moved to dennis6886's
+   `bdf9ad29dc763ecf`, which saves **exactly 2 Toffolis/shot** (paired
+   2,048-shot, seed 20261130: 316,122.946 vs 316,120.946) ⇒ **+0.00007 GM**,
+   far below draw noise, and it carries a rare-syndrome error risk ⇒
+   **dominated, not adopted**.  The DQI GF(2^12) bilinear lever is **closed
+   with an exact certificate** (full tensor).  The DQI **width** lever is
+   **closed by measurement** (peak simultaneous live wires = 900).
+4. **invsqrt 36 q is the floor** (exhaustive audit: 1,789 Toffoli-like gates,
+   1,446.30/shot, **none removable**; 36 q is the packing floor).  The only
+   named opening left is the catalogue's `square_root` stage, flagged
+   **little-explored** — a new architecture, not a rewrite.
+5. **Public-release radar** — now much cheaper to adjudicate: the 818-row
+   catalogue prices every public circuit without downloading it.  Keep the
+   radar on, but adjudicate *from the catalogue* first.
+6. **Capability harvest is now a first-class goal**: the catalogue's author
+   ships source-level tooling (loader IR compiler, 519-row negative-results
+   ledger, QHDL + identity registry, dfthc-refit, DQI fast ranker, exact
+   bilinear certificates, loader formal checker, modular parts catalogue).
+   Adopting those *is* the cheapest route to a new mechanism.
+
+## Leverage map refresh — 2026-12-01 00:45 UTC (CORRECTED: the chemistry PARAMETER count is the lever, not the address count)
+
+**The single most important new fact:** the chemistry error is bounded below by
+`tail(R·min(B,C))`, a property of the *target*; **but the ANGLE loader is not
+priced per address.** Every loader product's value table `M[bank, low]` has
+GF(2) rank ≤ 4, so `products ≥ Σ_o rank_o/4`; measured `Σ_o rank_o = 413…480`
+per loader ⇒ floor **2,867/pass** vs the 3,304 we ship, and the rank is
+**invariant in the bank count** (77 banks → 6,547; 31 → 6,499, −0.73 %). So
+pruning `B` does **not** cut the loader. What it does cut is the **official
+`heurT` and `Q`**, which depend on `R·B·C`.
+
+| rank | lever | expected GM | state |
+|---|---|---|---|
+| **1** | **H56 chemistry parameter-count lever** (prune `B` at fixed `R=9,C=46`; `heurT` 6,500→4,234, `Q` 405→386) | **+2.750 at B=46** (B=96 +0.41, B=64 +1.73, B=48 +2.29); **+3.775** at the 2,867 loader floor | **TESTING** — kernel `qcc-chem-shape-prune-b46-1201` running the ladder 112→96→64→48→46 |
+| 2 | loader plan **at the rank bound** (2,867 vs 3,304, needs 109 not 136 products) | **+0.9 max** on the address axis (874 of T=13,108) | dead as a research lane; no search code exists and the public plan is within 25 % of the bound |
+| 3 | `(6,127,69)` same-parameter re-split | **+0.03** (Q 404 vs 405) | dead — superseded by H56 |
+| 4 | DQI / invsqrt / chemistry-word / chemistry-plan / λ_eff levers | ≤ +0.0002 each | all **closed** (exact certificates or measurements) |
+
+**Break-even loader cost at B=46: `L_crit = 4,760/pass`.** We ship 3,304, so a
+490-address family only has to *match* our rate; it does not need a better
+Toffoli/address ratio. The "loader re-plan worth +4.6…+7.8" row is therefore
+**withdrawn**.
+
+**Consequences for strategy.**
+
+1. **Stop looking for chemistry gains in the word table, the plan, `λ_eff`, or
+   the address count.** All are closed with measurements or proofs. The only
+   remaining degree of freedom is the **parameter count `R·B·C`** (through the
+   official `heurT` and `Q`), at fixed rank `R·min(B,C) ≥ 414`.
+2. **Rank ≥ 414 is the practical floor** (our fit wastes 5.70× of `tail`), so a
+   "smaller shape" only helps if it keeps the rank. Any shape with
+   `R·min(B,C) < 290` is provably impossible and must not be tested again.
+3. **The loader is no longer the lever** (it is 3,304 of 13,108 T and does not
+   move with the shape). The win is `heurT` (6,500 of 13,108) plus one qubit of
+   `Q`.
+4. **invsqrt, DQI and the DQI draw are fully closed** on every axis we can
+   measure (salt, width, bilinear, Toffoli, 36 q floor). The composite GM is now
+   chemistry-only.
+

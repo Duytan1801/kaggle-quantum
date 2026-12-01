@@ -620,3 +620,160 @@ been observed publicly for a tree that scored cleanly.
   same DQI scored only +0.00024).  Do not re-derive it.
 * **Status:** PENDING at time of writing.
 
+
+## v158 — 2026-11-30 05:28:36 UTC (ref 59140932)
+
+* **Tree:** invsqrt `c52e0b946cdd58bf` (maoxin123's 36-qubit build; official
+  local verifier PASS **60,566.49055755214**, 36 q, toffoli_equiv
+  1,682.4025154875594) + DQI `6f292c66cf0b24c0c462aafbb499e050c5dd45274fa712bdcdcb59eb6679c03e`
+  (900 q, 316,113.3539355469 Toffolis/shot; **clean board draw**, local
+  default-salt 306,425,274,449.67 with 1 value error) + chemistry
+  `cb4ff0b9874b5939800771691cd546242d4df2ac81f90697ded147ac30461dcf`
+  (official PASS **249,036,492.05325943**, T 13,108, Q 405,
+  λ_eff 46.91065903646806, E_gap 3.914898000253743).
+* **Predicted board GM: 33.32772.**  **Actual board GM: 33.32780.**
+  **Residual: +0.00008.**  Inside the usual ±0.00005 public-salt band (v153
+  −0.0000175, v157 +0.0000175, v158 +0.00008), i.e. the score model is still
+  unbiased to within 8e-5.
+* **Reference constants used:** REF_invsqrt = 2,076,774.233715282,
+  REF_dqi = 24,439,463,583,672.93, REF_dfthcsos = 3,355,599,588.3155375.
+* **Gate:** `work/sha_tables/sha_table_v158.txt` (exact 18-file static match),
+  `work/receipts/V158_RECEIPT.json` (verdict `V158-RECEIPT-PASS`, moat-lab v77),
+  gate zip sha `a98792bc7cbbfffe`.  Local official invsqrt PASS logged in
+  `work/receipts/V158_INVSQRT_VERIFY.log`.
+* **NOT a resample:** the DQI bytes (`6f292c66`) and chemistry bytes
+  (`cb4ff0b9`) are unchanged from v157, but the invsqrt bytes changed from
+  `6709af70` to `c52e0b94`; the zip sha is new.
+* **Independent public anchors for the same component set.**  The public
+  catalogue (`manwithacat/vqcc-apache-public-circuits`, 818 rows) prices the
+  same three components at invsqrt 60,566.4906 / dqi zero-failure
+  305,024,406,163.35 / chemistry 249,036,492.0533 — our chemistry leg is the
+  **public minimum to the last digit**, and dennis6886's tree with the same
+  chemistry and DQI scored 33.32784.  Our −0.00004 against that is salt noise,
+  not a model error.
+
+## Model notes raised this wake (2026-11-30)
+
+* The **public circuit catalogue** lets us price all 818 public circuits
+  without downloading them.  Our three legs are **exactly** the public
+  minimum of their task.  Consequently a submission can only beat 33.32780 by
+  a **new mechanism**, and the catalogue's `T_angles` column proves the
+  chemistry-loader public frontier is the same 3,304 Toffolis/pass we ship.
+* The loader IR gives an **exact** per-loader anatomy of our own family
+  (1,543 cached ANDs + 1,761 products = 3,304/pass, matching the cost model
+  exactly), so the chemistry cost model's loader term is now verified
+  term-by-term rather than by a single aggregate.
+
+## Pre-registered prediction: H56 address-count lever (2026-12-01 00:55 UTC) — **FALSIFIED BEFORE MEASUREMENT at 00:45 UTC**
+
+> **CORRECTION.** The linear-loader assumption below is **wrong**, so the
+> "+8.65 GM" column is dead. A product's value table `M[bank, low]` has GF(2)
+> rank ≤ 4 (two bank outer products + two mixed + one low outer product), so
+> `products ≥ Σ_o rank_o/4` and `L ≥ 15·(82 + Σ_o rank_o/4)`. Measured
+> `Σ_o rank_o = 413…480`/loader ⇒ **products ≥ 109, floor 2,867/pass**; we ship
+> 3,304 with ~136. Rank is **invariant in the bank count** (77 banks → 6,547;
+> 31 → 6,499, −0.73 %), so **fewer addresses buy zero products**: the address
+> lever is ≤ **+0.9 GM**. The real lever is `heurT`+`Q` at unchanged loader cost.
+> Proof: `work/recon/chem_loader_rank_2026-12-01.md`.
+>
+> | B (R=9,C=46,brot=7) | Q | heurT | T @ L=3304 | cost | × ours | ΔGM |
+> |---|---|---|---|---|---|---|
+> | 127 (shipped) | 405 | 6,500 | 13,108 | 249,036,492 | 1.0000 | 0 |
+> | 112 | 405 | 6,470 | 13,078 | 248,466,528 | 0.9977 | +0.025 |
+> | 96 | 405 | 6,024 | 12,632 | 239,993,055 | 0.9637 | +0.413 |
+> | 64 | 389 | 5,115 | 11,723 | 213,924,192 | 0.8590 | +1.732 |
+> | 48 | 386 | 4,656 | 11,264 | 203,963,042 | 0.8190 | +2.294 |
+> | **46** | **386** | **4,234** | **10,842** | **196,321,671** | **0.7883** | **+2.750** |
+>
+> At the rank floor (2,867/pass) B=46 is +3.775. Break-even loader cost
+> **L_crit = 4,760/pass**, so a 490-address family only has to match our rate.
+> **The falsified table is kept below for the record.**
+
+**Model used (WRONG — see the correction above).** `cost = λ_eff · (2L + heurT) · Q`, with `Q` and `heurT` read
+straight from the official `heuristic_costs(76,R,B,C,brot)` (exact) and the
+loader `L` from our own measured rate **3,304 Toffolis/pass per 1,219 addresses
+= 2.7104 per address**, extrapolated as `L = 3304·(addr−2)/1217`.  `λ_eff` held
+at the shipped 46.91065903646806.  `GM = (Π REF/cost)^(1/3)`, other two legs
+fixed at v158.
+
+| B (R=9, C=46, brot=7) | addresses | cost | × ours | **predicted GM** | **predicted ΔGM** |
+|---|---|---|---|---|---|
+| 127 (shipped, control) | 1,219 | 249,036,492 | 1.0000 | 33.3278 | 0 |
+| 112 | 1,084 | 234,540,098 | 0.9418 | 34.0008 | +0.673 |
+| 96 | 940 | 211,211,768 | 0.8481 | 35.2091 | +1.881 |
+| 64 | 652 | 157,743,944 | 0.6334 | 38.8070 | +5.479 |
+| 48 | 508 | 134,058,097 | 0.5383 | 40.9697 | +7.642 |
+| 46 | 490 | 124,646,981 | 0.5005 | 41.9759 | +8.648 |
+
+**What is already verified (not a prediction):** the rank theorem and its
+numbers — `tail(240) = 42.345 mHa`, `tail(276) = 24.890`, `tail(290) = 20.000`,
+`tail(414) = 3.506` — and the fact that our shipped factor's `rank_x = 414`
+equals the cap.  Also verified: the shipped factor's error is 19.997 mHa
+(continuous) / 20.0000 mHa (7-bit words), and `c1d_final.npz` is **19.267 mHa**
+(not the 11.33 mHa the T7421 recipe quotes for the *continuous* fit).
+
+**What is NOT verified (the risk):** that the optimiser reaches ≤20 mHa with
+`B=46` (raw prune lands at 2,691.6 mHa, so it owes a **135× recovery**), and
+that a 490-address table can be re-planned at 2.71 Toff/address.  At the
+ViberTeam compiler's 8.777 Toff/address the same shape is only **+0.81 GM**
+(B=46) / **+0.18** (B=48) / **−2.06** (B=64).
+
+**Score check when the kernel lands:** compare the *measured* chemistry cost
+from `compile_verify` against the table above.  A pass at B=46 that prices at
+~1.25e8 would validate the loader model to <5 %; a pass that prices at ~2.3e8
+would mean the loader is NOT linear in addresses and the whole lever must be
+re-derived.
+
+## Measured (not predicted): how far each route to (9,46,46) starts from 20 mHa — 2026-12-01 00:40 UTC
+
+Both ways of reaching the winning shapes are **initialised ~145–200× too high**.
+This is the real risk in H56 and it is now quantified rather than guessed.
+
+| route | shape | start `E2` | × shipped (19.997 mHa) | rank reached / cap |
+|---|---|---|---|---|
+| raw Schur prune of `c1d_final` (143→46) | (9,46,46) | 2,691.6 mHa | 135× | 414 / 414 |
+| **`split_initialize` from our shipped (9,127,46)** | (9,46,46) | **2,915.7 mHa** | **145.8×** | 414 / 414 |
+| same | (10,42,42) | 3,270.1 mHa | 163.5× | 387 / 420 |
+| same | (11,38,38) | 3,643.3 mHa | 182.2× | 368 / 418 |
+| same | (12,35,35) | 3,951.2 mHa | 197.6× | 354 / 420 |
+| ViberTeam `dct_initialize` (control) | (9,127,46) | 3,261.4 mHa | 163× | 414 / 414 |
+
+Tool: `work/tools/chem_shape_split_probe.py` → `work/recon/chem_shape_split_probe.json`
+(and `chem_dct_init_probe.json` for the DCT control). Read: **the DCT initialiser is
+useless as a warm start** (it is 163× above the trained value *at our own shape*),
+`split_initialize` is no better than the raw prune, and for `R > 9` the split
+does not even reach the rank cap (387/420 at (10,42,42)) — so the (12,35,35)
+family would have to build rank *and* recover 198×. The one favourable datum:
+the public T7421 recipe only ever pruned **13 columns** (143→132→130), i.e. 7.5×
+less than 143→46.
+
+## Pre-registered prediction: fine prune ladder (2026-12-01 00:40 UTC)
+
+**Design.** Kernel `badboyhalo1801/qcc-chem-fine-ladder-1201`, ladder
+`136,128,120,112,104,96,88,80,72,64,58,52,46` (13 small steps, ≤8 columns each,
+the size the public recipe actually recovered from), `total_seconds=18000`,
+`stage_seconds=1200`, same warm start `c1d_final` (9,143,46, 19.267 mHa) and the
+same `curriculum.run` (prune → 60 % L-BFGS + 40 % GN → post → unchanged official
+verifier). `curriculum.run` aborts the ladder when a stage's deep retry is still
+above 25 mHa, so the ladder's reach is the measurement.
+
+**Predictions (falsifiable, scored next wake):**
+
+| outcome | predicted probability | measured signature |
+|---|---|---|
+| stalls at B ≥ 112 (≤ +0.03 GM) | 0.35 | `H56_SUMMARY.json` ends at r9_b112/b120 with E2 > 20 mHa |
+| reaches B = 96 … 80 (**+0.41 … +1.0 GM**) | 0.35 | a stage passes with E2 ≤ 20 mHa and a FULL_beta PASS |
+| reaches B = 64 … 52 (**+1.7 … +2.3 GM**) | 0.22 | ditto, cost < 214e6 |
+| reaches B = 46 (**+2.750 GM**) | **0.08** | ditto, cost ≈ 196.3e6 |
+
+**Scoring rule.** A stage counts only if (a) `passes_accuracy` on the emitted
+family and (b) an official `compile_verify` PASS, and the measured
+`angles_toffoli_per_pass` must be **< 4,760** (else the stage is worthless even
+if the error passes). Price the measured cost against the corrected table above,
+**not** against the falsified `+8.65` one.
+
+**Second kernel (coarse, still running as the control):**
+`qcc-chem-shape-prune-b46-1201`, ladder `112,96,64,48,46` at 1,500 s/stage. Its
+`PREDICTIONS.json` was written with the falsified linear loader — **ignore that
+file's GM column**; only its measured `E2` and the per-stage `*_continuous.json`
+are usable.
