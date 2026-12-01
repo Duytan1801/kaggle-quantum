@@ -8,6 +8,28 @@
 > lambda_eff 46.91432641685298, chemistry PASS 250,195,979.3541336).  H38
 > measure-first rewrite KILLED (0 candidates).  Details in the last section.
 
+## NEXT WAKE — do exactly this, in order
+
+1. `kaggle kernels status badboyhalo1801/qcc-chem-fine-ladder-1201` (the priority)
+   and `.../qcc-chem-shape-prune-b46-1201` (the coarse control).
+2. When COMPLETE: `kaggle kernels output <ref> -p /tmp/opencode/h56_<which>` then
+   `work/toolchain/venv/bin/python work/tools/score_h56_stage.py --out /tmp/opencode/h56_<which>`
+   → it prices every stage from the official `heuristic_costs` + the MEASURED
+   `angles_toffoli_per_pass` and applies the gate (`PASS ∧ L < 4,760/pass`).
+   **Ignore the coarse kernel's `PREDICTIONS.json` GM column** (falsified model).
+3. If a stage is gated:
+   `work/toolchain/venv/bin/python work/tools/build_chem_swap_tree.py --chem-dir <out>/r<R>_b<B>_c<C>/candidate_beta<7|8> --dst-tree work/trees/v159_chem_b<B> --label "v159 = v158 + H56 (R,B,C) chemistry"`
+   → 18-file tree + SHA table + local official chemistry PASS + predicted GM.
+   Then push a moat-lab kernel on that tree for the in-kernel receipt, run
+   `harness/submit_gate.sh <tree> <table> <receipt> v159 --submit`.
+4. If no stage is gated: record the measured E2 ladder in `work/CALIBRATION.md`
+   against the pre-registered probabilities (B≥112 0.35 / B=96…80 0.35 /
+   B=64…52 0.22 / B=46 0.08) and decide whether a longer-budget rerun at the
+   best stage is worth it.  **NO-SILENT-DAY deadline = 2026-12-01 05:28 UTC**
+   (24 h after v158); if nothing is gated by then, the recorded research reason
+   is the falsified loader model + the 145–200× initialisation gap + the
+   pre-registered ladder result.
+
 ## LATEST STATUS (2026-12-01 00:45 UTC) — H55 killed by proof; H56's loader model FALSIFIED by a GF(2) rank theorem (address lever ≤ +0.9 GM, the real lever is heurT+Q, +2.75 GM); kernel running
 
 * **A theorem about the target, not about our factor.**  `error_2 ≥ tail(R·min(B,C))`

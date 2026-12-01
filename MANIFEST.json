@@ -17,12 +17,12 @@
    "size": 41717
   },
   "state/KERNEL_WATCH.md": {
-   "sha256": "9dd910eee11158e2cb6dac6fa807f272486861f5e3860d91c49a1323407b957d",
-   "size": 118776
+   "sha256": "52efb6794a2f1332ba57448b7e955659eae68b85103b700d476c2f069d87cfac",
+   "size": 119553
   },
   "state/RESEARCH_STATE.md": {
-   "sha256": "cbde0339c478c66bf13c9d14983543ed8c508fd33157a4e2a75110404a68f024",
-   "size": 135371
+   "sha256": "b27653bafe06c67c3dc6aa470454b2ecee3a961ad8e4c638644a4ef07fda5351",
+   "size": 136941
   },
   "state/CALIBRATION.md": {
    "sha256": "a5998106f07f7c00b0ea5c28e8c9f90815db771c8940fb889e3cdc956c0df584",
@@ -367,6 +367,10 @@
   "tools/chem_oldload.py": {
    "sha256": "ee8f92281a629fe56579c2abdebf9e3bc8211b0e50112a43716f84be38c0ba4e",
    "size": 3541
+  },
+  "tools/build_chem_swap_tree.py": {
+   "sha256": "2097be22533d10fd7c7679e0d74f2e0806d8d268ad582c525430530c380cc19b",
+   "size": 5745
   },
   "tools/assemble_v129.py": {
    "sha256": "2170f2c46865fd52fa1d23fc62e78b6f1ccc56bd573965d919901fda8186ff55",
