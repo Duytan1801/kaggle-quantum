@@ -582,3 +582,23 @@ Toffoli/address ratio. The "loader re-plan worth +4.6…+7.8" row is therefore
    measure (salt, width, bilinear, Toffoli, 36 q floor). The composite GM is now
    chemistry-only.
 
+
+## 2026-12-01 03:3x — leverage re-rank after H56 kill + H58 closure
+
+**The top-4 gap is +0.49666 GM and every leg is now measured to its own frontier.**
+Exchange rates (unchanged): chemistry 1 loader Toffoli/pass = 0.001693 GM, 1 qubit of
+`Q` = 0.02743, `lambda_eff` 1 % = 0.11 GM; invsqrt 1 Toffoli/shot = 0.00676, 1 qubit ≈
+0.0016; DQI 1 qubit = 0.0247, 1,000 Toffolis/shot = 0.0352, 1 failed shot = −0.0508.
+
+| lever | what it would take | worth | status |
+|---|---|---:|---|
+| **chemistry loaders (H57)** | L 3,304 → ≤ 3,019/pass (−8.6 %) inside the hard 128-qubit cap, with no accuracy/quantisation/draw risk (npz untouched, only the 15 `.kmb` change) | **+0.497 = the whole gap** (+0.79 at the proven 2,867 floor) | **the only live lane.** Plan search inside the construction is exhausted (H51); the ThemBones engine is worse at this shape (≈3,570, cannot close `k=0`); needs a new synthesis formulation |
+| chemistry shape `(9,B≤64,46)` (H56) | a factorisation at ≤20 mHa with B ≤ 64 | +1.41 … +2.72 | **KILLED**: continuous E2 20.89 mHa at B=104 and 25.67 at B=96 |
+| chemistry `Λ` via the row gauge (H58) | any `Q ∈ O(46)` per bank | up to +1.6 in principle | **CLOSED**: the shipped basis is the gauge optimum (0/30 random restarts beat it) |
+| chemistry `Λ` via a new factorisation (H50) | a different `G = w w^T` at the same 20 mHa corner | +0.11 per 1 % of `lambda_eff` | at the public frontier (283/291/308); 48k-eval search gained 0.003 % |
+| all three legs, public-component swap | a public tree beating v158 | ≤ +0.00002 | nothing in the catalogue beats us (`manwithacat/vqcc-apache-public-circuits`: our three legs are each the public minimum to the last digit) |
+
+**Ranked goal: (1) H57 loader synthesis — the only route to the gap. (2) keep the
+public catalogue swept every wake (cheap, and it is the only way an adopted release
+can land). (3) nothing else: invsqrt, DQI, the DQI draw, `lambda_eff`, the address
+count, the shape, and the word table are all closed with measurements or proofs.**

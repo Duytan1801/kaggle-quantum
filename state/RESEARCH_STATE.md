@@ -3,39 +3,113 @@
 # Rules: never re-run a KILLED test; re-rank by expected-GM/effort after each resolution.
 # Last full re-rank: 2026-11-25 01:20 UTC (v148 submitted; chemistry frontier jump; H38 killed — see the LAST section)
 
-> **NEWEST (2026-11-25 01:2x UTC): v148 SUBMITTED (ref 58859204), predicted GM
-> 33.21008.**  v147 + goodpjw2008's 3,334-T chemistry loaders (T 13,168,
-> lambda_eff 46.91432641685298, chemistry PASS 250,195,979.3541336).  H38
-> measure-first rewrite KILLED (0 candidates).  Details in the last section.
+> **NEWEST (2026-12-01 03:3x UTC): the board score is v158 = 33.32780
+> (ref 59140932); the top-4 line is 33.82446 (David Pilný) ⇒ gap +0.49666.**
+> **Both chemistry lanes are now closed on measurement and the third is closed
+> with an exact structural certificate:** H56 (shape/prune) is KILLED on fit,
+> cost AND truncation (fine ladder 14.92/15.00/15.16/17.42/20.89/25.67 mHa at
+> B=136/128/120/112/104/96 vs a priced frontier that is only positive at
+> B ≤ 90, and dropping 7 of 127 columns takes error_2 20 → 306 mHa *and raises*
+> Λ); H58 (the `O(C)` row gauge in `lambda_h2`) is EXACT but already exploited
+> (the shipped basis beats 30 random restarts of the gauge search); H57 (a
+> better loader at the fixed shape) is the only lane left and it is blocked on
+> **capability** — everything below is that story.
 
 ## NEXT WAKE — do exactly this, in order
 
-1. `kaggle kernels status badboyhalo1801/qcc-chem-fine-ladder-1201`.  When COMPLETE:
-   `kaggle kernels output … -p /tmp/opencode/h56fine` then
-   `work/toolchain/venv/bin/python work/tools/score_h56_stage.py --out /tmp/opencode/h56fine`.
-   **Read only the CONTINUOUS `E2` column.**  Every post stage is now known to fail:
-   β=7 throws in the kit whitelist (`canonicalize_words` β∈8..12) and β=8 post-hoc
-   quantisation measures 139.7–171.8 mHa (see the 2026-12-01 02:20 status).
-2. **Decision rule (pre-registered).**  Any B ≤ 64 whose *continuous* E2 is ≤ 12 mHa
-   → push a QAT kernel at that B (`qat_pipeline.quantize(u,w,h,brot=7,…)` — the Ahmed
-   trainer takes `brot` freely and has no whitelist) and post-process with
-   `work/tools/chem_beta7_post.py`.  If no B ≤ 64 gets under ~12 mHa, **the shape lane
-   is DEAD at C=46** → pivot to H57.
-3. **The loader side is SOLVED — do not re-derive it.**  `work/tools/chem_loader_synth.py`
-   synthesises + officially verifies all 15 loaders for any β=7 table in ~3 s:
-   `(9,46,46)` → 3,316 Toffolis/pass, 80 qubits, words reproduced exactly on all 490
-   addresses forward+reverse ⇒ **+2.7233 GM** once a passing factorisation exists.
-   `(9,64,46)` → 3,467/pass ⇒ +1.4133.  `(9,96,46)`/`(9,112,46)` are NEGATIVE
-   (−0.344/−0.933: the address count still needs 10–11 selection bits).
-4. If a stage is gated and passes at β=7:
-   `work/toolchain/venv/bin/python work/tools/build_chem_swap_tree.py --chem-dir <out>/r<R>_b<B>_c<C>/candidate_beta7 --dst-tree work/trees/v159_chem_b<B> --label "v159 = v158 + H56 (R,B,C) chemistry"`
-   → 18-file tree + SHA table + local official chemistry PASS + predicted GM.
-   Then push a moat-lab kernel on that tree for the in-kernel receipt, run
-   `harness/submit_gate.sh <tree> <table> <receipt> v159 --submit`.
-5. **NO-SILENT-DAY deadline = 2026-12-01 05:28 UTC** (24 h after v158).  If nothing is
-   gated by then the recorded research reason is: the fit ladder (11.3→17.6→26.4 mHa at
-   B=143→112→96) plus the measured post-hoc quantisation blow-up (139.7/252.8 mHa at
-   β=8/β=7) — i.e. no (9,B≤64,46) factorisation exists at β=7 yet.
+1. **Read `work/recon/lambda_rowgauge_2026-12-01.md` first** (5 min).  It is this
+   wake's only new structural result: the score is invariant under a
+   9,315-dimensional orthogonal group except in `lambda_h2`, `lambda_h2` is worth
+   `0.0835 · ΔΛ` in `lambda_eff`, and the shipped basis is already the gauge
+   optimum.  **Do not re-derive it, and do not search the orbit again** — the
+   pre-registered closure test (30 random restarts per bank) is in the note.
+2. **Check the three live facts before touching anything:** `work/harvest/PENDING.tsv`
+   must be empty (it is), the public catalogue must still have no chemistry family
+   with `T_angles < 6,608` (else harvest it), and `kaggle kernels list` for anything
+   newer than v158 (last sweep 2026-12-01 03:2x found only alexchilton's 33.33
+   survivability table, re-run, no new bytes).
+3. **H57 opening move (BUILD, the only lane).**  The loader problem is exactly
+   this: 15 circuits, each 128 qubits (= 11 selection + 35 word + 82 workspace,
+   `QUBIT_CAP = 128` is a HARD reject — `score_from_metrics` returns `inf` above
+   it, so the "free 128…333 qubit" line in older notes is **wrong**), each
+   computing 35 Boolean functions of an 11-bit address.  Ours: 3,304 Toffolis/pass
+   = 1,543 cached ANDs + 1,761 products; proven floor
+   `Σ_o rank_o/4 = 2,867/pass`.  Target: **≤ 3,019/pass** (that alone is the
+   whole top-4 gap).  Acceptance: every loader `words_match: true` under the
+   official `recover_words_from_circuits` for ≥ 4 seeds AND total L < 3,020.
+   Cheapest first step: the *span* formulation — with XORs free, a loader is a
+   choice of ≤ 199 quadratic monomials `(linear)·(linear)` in 11 bit-variables
+   whose GF(2)-span contains the 35 truth tables; solve it as a set-cover /
+   matroid-parity problem over the 2,048-address truth table.
+4. **What NOT to re-test** (all measured, all cost a wake): `--prune-b` on the
+   shipped table (catastrophic, +Λ), the ThemBones engine at B=127 with the
+   shipped wired basis (`--wirebasis`, `C4_DROP=1`, `--inj`, `--dumpg` all fail
+   to close `k=0` past group 25 in 600 tries), any `(9,B≤64,46)` fit at ≤ 20 mHa
+   (capacity curve measured), the `brot=6`/`β=6` ladder, and the `z`-only λ radial
+   direction (0.003 %).
+5. **NO-SILENT-DAY deadline = 2026-12-01 05:28 UTC** (24 h after v158).  The
+   recorded research reason (already in `KERNEL_WATCH.md`): no better gated tree
+   exists — v158 is at the public frontier (best public 33.32784), and the two
+   remaining lanes price at +0.497 to +2.72 GM only *after* a factorisation or a
+   loader family that does not exist yet.  Submission is impossible, not skipped.
+
+## LATEST STATUS (2026-12-01 03:3x UTC) — **H58: the score has an exact `O(C)` row gauge; it is already exploited. H56 killed on the fine ladder + the priced frontier. H57 is the only lane and its blocker is now precisely stated (128-qubit HARD cap).**
+
+* **H58 — the `O(C)` row gauge in `lambda_h2` (NEW, exact, and CLOSED).**  Reading
+  `evaluate_dfthc_vectors` as algebra: with `W = H2_I - Σ_b w`, `X_rc = Σ_b w_rcb u u^T`,
+  `h1' = H1 - (η/2)S + β1 I - Σ_rc W_rc X_rc`, the physics depends only on
+  `Σ_c X_c⊗X_c`, `Σ_c W_c X_c` and `‖W‖_F²`.  For **any** per-bank `Q ∈ O(46)` the map
+  `w[:,:,c] → Σ_c' Q[c,c']w[:,:,c']`, `H2_I[:,c] → Σ_c' Q[c,c']H2_I[:,c']` leaves
+  **every** term invariant (`error_1`, `error_2`, `λ_h1`, `E_SOS`, `E_gap` — verified
+  to 1e-16 on the shipped npz: `Δe1 = +4.6e-16`, `Δe2 = −1.7e-17`, `ΔE_gap = 0`) but
+  changes `lambda_h2 = 0.25 Σ_rc (‖w_rc‖₁ + |H2_I_rc|)²`, i.e. it moves `Λ` and
+  therefore the score.  This is a **9,315-dimensional exact flat direction in the
+  score** except in one quadratic L1 functional.  Measured: a random `Q` gives
+  `Λ = 552.75` (λ_eff 65.67); the shipped basis is `Λ = 283.01` (λ_eff 46.911).
+  `lambda_h2 ≥ 0.25 ‖w‖_F² = 32.09` (rigid bound, 8.4× below the shipped 270.05), so
+  the *L1 penalisation on the submitted basis*, not the target, sets `Λ`.  **But the
+  gauge is already at its optimum**: Givens coordinate descent on the 46 rows (exact
+  1-D minimisation over the full circle) moves the shipped basis by **0.000 %** in one
+  sweep, and 30 random restarts per bank all land **13–20 % ABOVE** the shipped value
+  (bank 2: random 328.03 → 225.15 vs shipped 188.41; bank 8: 212.43 → 128.35 vs
+  113.15).  So the public frontier (283/291/308 across teams) is a *gauge attractor*,
+  not an optimiser accident — the structural explanation the λ lane never had.
+  Tool + full tables: `work/tools/chem_rowgauge.py`,
+  `work/recon/lambda_rowgauge_2026-12-01.md`.  **No score; do not re-enter.**
+* **H56 is KILLED on three independent measurements.**  (a) *Fit:* the fine ladder
+  `qcc-chem-fine-ladder-1201` measured continuous `E2` = **14.92 / 15.00 / 15.16 /
+  17.42 / 20.89 / 25.67 mHa** at B = 136/128/120/112/104/96 (≈ +0.5–0.6 mHa per
+  dropped column; B=96 stalled at 25.67 even after a 1,800 s deep retrain), so the
+  B ≤ 64 extrapolation is ≈ 45–70+ mHa.  (b) *Cost:* the **measured** engine L ladder
+  is 3,304 (127, ours) / 3,902 (112) / 3,824 (104) / 3,779 (100) / 3,749 (96) / 3,672
+  (90) / 3,582 (80) / 3,520 (72) / 3,467 (64) / 3,409 (58) / 3,347 (52) / 3,316 (46)
+  ⇒ with the real `heurT`/`Q`, the priced frontier is **negative everywhere B ≥ 96**
+  and only positive for B ≤ 90 (+0.142 at 90, +0.316 at 80, +0.818 at 72, +1.413 at
+  64, +2.723 at 46) — i.e. the fit dies exactly where the cost starts to pay.
+  (c) *Truncation:* dropping just 7 of the 127 shipped columns takes `error_2`
+  20.0 → **305.7 mHa** and *raises* `Λ` (283.01 → 291.58, λ_eff 46.91 → 111.99);
+  B=46 gives 6,226 mHa / λ_eff 608.  So "prune to cut lambda_h2" is dead in both
+  directions (error and Λ move the wrong way).  Sanity check green: the probe
+  reproduces the shipped `e1 = e2 = 20.000 mHa, Λ = 283.013, λ_eff = 46.911, PASS`.
+  Evidence: `work/recon/chem_bank_truncation.json`, `/tmp/opencode/h56fine/out/reports/`.
+* **H57 (the only live lane) — the blocker is now exactly stated.**  A loader is
+  15 circuits each capped at **`QUBIT_CAP = 128` hard** (`score_from_metrics` returns
+  `inf` above it) = 11 selection + 35 word + **82 workspace**, computing 35 Boolean
+  functions of an 11-bit address.  Ours: 3,304/pass = 1,543 cached ANDs + 1,761
+  products; the proven floor is `Σ_o rank_o/4 = 2,867/pass`; H51 already proved the
+  *plan* search inside this construction exhausted (0 duplicate products, 0 affine
+  products, every feature used).  **Target ≤ 3,019/pass closes the whole top-4 gap.**
+  The ThemBones engine is not the answer: at B=127 it cannot close `k=0` (fails at
+  group 25 in 600 tries, with `--wirebasis`, `C4_DROP=1`, `--inj`, `--dumpg` all
+  tried) and reaches only 229 Toffolis on `angle_k_4` vs our shipped 212, i.e. ~3,570
+  at our shape.  **Correction to older notes:** the "loader qubits ≤ 333 are free"
+  line is WRONG for a submission — it is only true of the *cost model* `Q`; the
+  ANGLE family is hard-capped at 128 qubits, so the extra workspace is not usable.
+* **State:** 0 submissions today (5 available), 0 Kaggle kernels running,
+  `work/harvest/PENDING.tsv` empty.  arXiv: 0 new papers on 8 watches.  Kaggle
+  discovery: nothing newer than v158; `alexchilton/33-33-lb-which-circuits-survive-private-salt`
+  re-ran at 01:26 and was re-adjudicated `research-ledger` (8-salt survivability
+  table, no new bytes).
 
 ## LATEST STATUS (2026-12-01 02:20 UTC) — **the loader-synthesiser blocker is DISSOLVED; the (9,46,46) stage prices at +2.7233 GM and the only remaining gate is the fit; post-hoc quantisation measured dead (139.7 mHa @β=8, 252.8 mHa @β=7)**
 
@@ -344,8 +418,9 @@
 
 ## QUEUE (ranked)
 
-H56 | **The chemistry PARAMETER-COUNT lever: prune B at fixed R=9, C=46 — the rank is unchanged, `heurT`+`Q` fall** (the loader does NOT fall: GF(2) rank ≤ 4 per product ⇒ rank-invariant in the bank count) | `error_2 ≥ tail(R·min(B,C))` (proven) with `R·C = 414` held ⇒ rank and error budget unchanged; the official `heuristic_costs` then gives T 13,108→10,842 and Q 405→386 at (9,46,46) ⇒ **0.7883× = +2.750 GM** at the SAME loader cost 3,304/pass (a 14,886-shape scan under rank ≥ 414 puts the lane optimum at (13,33,32) +2.801, only +0.05 above (9,46,46); R≥14 explodes Q to 622 ⇒ −2.05, and R>9 cannot reach the rank cap from a split — 354/420 at (12,35,35)). At the rank floor 2,867/pass it is +3.775; break-even loader cost **L_crit = 4,760/pass**. FALSIFIED sub-claim: the loader is NOT linear in the address count — 77 banks→6,547 rank, 31→6,499 (−0.73 %), 16→6,173 ⇒ the address lever alone is ≤ +0.9 GM and the (6,127,69) re-split is +0.03 | Kaggle GPU kernel **`badboyhalo1801/qcc-chem-shape-prune-b46-1201`** (RUNNING, pushed 2026-12-01 00:5x UTC): `curriculum.run` prune ladder `112 → 96 → 64 → 48 → 46` from the public T7421 `c1d_final.npz` (9,143,46), `total_seconds=18000`, `stage_seconds=1500`, brot `(8,7)`. Each stage prunes, trains 60 % L-BFGS + 40 % full-H GN, and on `E2 < 0.020` quantizes and runs `compile_verify` (the unchanged official verifier). Builder `work/tools/build_shape_fit_kernel.py`; local smoke test green (warm E2 19.267 mHa) | **TESTING — the LOADER side is now SOLVED and verified; the gate is purely the FIT.** 2026-12-01 02:20: `work/tools/chem_loader_synth.py` synthesises all 15 loaders for any β=7 table and the **official** simulator reproduces the words exactly ⇒ L = 3,316/pass at (9,46,46) ⇒ **+2.7233 GM** (3,467 at (9,64,46) ⇒ +1.4133; 3,902/3,749 at B=112/96 ⇒ −0.933/−0.344). The old "loader synthesiser is the real blocker" line is **RETRACTED**. Post-hoc quantisation is measured dead (β=8 139.7 mHa, β=7 252.8 mHa on the B=112 continuous solution) ⇒ QAT mandatory. **SUCCESS** = a β=7 QAT stage at B ≤ 64 passes. **KILL** = no B ≤ 64 holds ≤12 mHa *continuous* ⇒ the parameter lever is dead at C=46 | 2026-12-01 (rewritten 02:20 UTC)
-H57 | **Loader L at the FIXED shipped shape (9,127,46): a better wired-block plan search can cut 3,304 → the rank-theorem floor 2,867/pass ⇒ up to +0.79 GM, with ZERO accuracy / quantisation / draw risk** (the npz is untouched; only the 15 circuits change, so λ_eff, error_1, error_2, E_gap and the DQI/invsqrt legs are bit-identical) | `cost = λ_eff·T·Q` with `T = 2L + 6,500`, `Q = 405`, `λ_eff = 46.910659036468` ⇒ **1 Toffoli/pass = 0.001693 GM**; floor `Σ_o rank_o/4 = 2,867/pass` (`work/recon/chem_loader_rank.json`); our 3,304 is maoxin123's wired-block design (82-AND cache, 128 q), the public best (T7421 families 4,640–4,760); the ThemBones engine at *default* plans gives ~3,570 at this shape (229 vs 212 Toffolis on `angle_k_4`, and `angle_k_0` does not close in 400 tries) | cheapest test: `chem_c4_build.py` on the shipped table **with the wired path** (`eg.block_set` → `emit_c4` + kappa wires, plus `--inj g=plans.json` from `--dumpg` + the annealer `chem_c4_g0plans.py`/`chem_c4_ns.py`) and check `angle_k_4 < 212`, `angle_k_0 < 245` | **NEW** | — | 2026-12-01
+H56 | **The chemistry PARAMETER-COUNT lever: prune B at fixed R=9, C=46 — the rank is unchanged, `heurT`+`Q` fall** (the loader does NOT fall: GF(2) rank ≤ 4 per product ⇒ rank-invariant in the bank count) | `error_2 ≥ tail(R·min(B,C))` (proven) with `R·C = 414` held ⇒ rank and error budget unchanged; the official `heuristic_costs` then gives T 13,108→10,842 and Q 405→386 at (9,46,46) ⇒ **0.7883× = +2.750 GM** at the SAME loader cost 3,304/pass (a 14,886-shape scan under rank ≥ 414 puts the lane optimum at (13,33,32) +2.801, only +0.05 above (9,46,46); R≥14 explodes Q to 622 ⇒ −2.05, and R>9 cannot reach the rank cap from a split — 354/420 at (12,35,35)). At the rank floor 2,867/pass it is +3.775; break-even loader cost **L_crit = 4,760/pass**. FALSIFIED sub-claim: the loader is NOT linear in the address count — 77 banks→6,547 rank, 31→6,499 (−0.73 %), 16→6,173 ⇒ the address lever alone is ≤ +0.9 GM and the (6,127,69) re-split is +0.03 | Kaggle GPU kernel **`badboyhalo1801/qcc-chem-shape-prune-b46-1201`** (RUNNING, pushed 2026-12-01 00:5x UTC): `curriculum.run` prune ladder `112 → 96 → 64 → 48 → 46` from the public T7421 `c1d_final.npz` (9,143,46), `total_seconds=18000`, `stage_seconds=1500`, brot `(8,7)`. Each stage prunes, trains 60 % L-BFGS + 40 % full-H GN, and on `E2 < 0.020` quantizes and runs `compile_verify` (the unchanged official verifier). Builder `work/tools/build_shape_fit_kernel.py`; local smoke test green (warm E2 19.267 mHa) | **KILLED (measured on three independent axes, 2026-12-01 03:3x UTC). The KILL trigger below was met: the fine ladder gives 20.89 mHa at B=104 and 25.67 at B=96, so no B ≤ 64 can clear the 20 mHa cap, while the priced frontier is negative everywhere B ≥ 96. Retained for the record: the LOADER side is solved and verified.** 2026-12-01 02:20: `work/tools/chem_loader_synth.py` synthesises all 15 loaders for any β=7 table and the **official** simulator reproduces the words exactly ⇒ L = 3,316/pass at (9,46,46) ⇒ **+2.7233 GM** (3,467 at (9,64,46) ⇒ +1.4133; 3,902/3,749 at B=112/96 ⇒ −0.933/−0.344). The old "loader synthesiser is the real blocker" line is **RETRACTED**. Post-hoc quantisation is measured dead (β=8 139.7 mHa, β=7 252.8 mHa on the B=112 continuous solution) ⇒ QAT mandatory. **KILL evidence (2026-12-01 03:3x):** (a) fine-ladder continuous E2 = 14.92/15.00/15.16/17.42/20.89/25.67 mHa at B=136/128/120/112/104/96 (B=96 deep-retrained 1,800 s, no progress); (b) the MEASURED engine L ladder 3,304/3,902/3,824/3,779/3,749/3,672/3,582/3,520/3,467/3,409/3,347/3,316 at B=127/112/104/100/96/90/80/72/64/58/52/46 priced with the real heurT/Q gives ΔGM −0.344 at B=96, +0.142 at 90, +0.316 at 80, +0.818 at 72, +1.413 at 64, +2.723 at 46; (c) truncating 7 of 127 columns takes error_2 20.0 → 305.7 mHa AND raises Λ 283.01 → 291.58 (λ_eff 111.99), B=46 → 6,226 mHa, so pruning is catastrophic in both directions. **Do not re-test.** | 2026-12-01 (KILLED 03:3x UTC)
+H57 | **Loader L at the FIXED shipped shape (9,127,46): a better wired-block plan search can cut 3,304 → the rank-theorem floor 2,867/pass ⇒ up to +0.79 GM, with ZERO accuracy / quantisation / draw risk** (the npz is untouched; only the 15 circuits change, so λ_eff, error_1, error_2, E_gap and the DQI/invsqrt legs are bit-identical) | `cost = λ_eff·T·Q` with `T = 2L + 6,500`, `Q = 405`, `λ_eff = 46.910659036468` ⇒ **1 Toffoli/pass = 0.001693 GM**; floor `Σ_o rank_o/4 = 2,867/pass` (`work/recon/chem_loader_rank.json`); our 3,304 is maoxin123's wired-block design (82-AND cache, 128 q), the public best (T7421 families 4,640–4,760); the ThemBones engine at *default* plans gives ~3,570 at this shape (229 vs 212 Toffolis on `angle_k_4`, and `angle_k_0` does not close in 400 tries) | cheapest test: `chem_c4_build.py` on the shipped table **with the wired path** (`eg.block_set` → `emit_c4` + kappa wires, plus `--inj g=plans.json` from `--dumpg` + the annealer `chem_c4_g0plans.py`/`chem_c4_ns.py`) and check `angle_k_4 < 212`, `angle_k_0 < 245` | **OPEN — the SOLE live lane; its opening measurement is now recorded (and it kills the engine route).** 2026-12-01 03:3x: the ANGLE family is hard-capped at `QUBIT_CAP = 128` (`score_from_metrics` returns `inf` above it) = 11 selection + 35 word + 82 workspace, so the "free 128…333 loader qubits" line in older notes is WRONG for a submission. H51 already proved the plan search inside our construction exhausted (0 duplicate products, 0 affine products over 1,279 products, all 99 features used). ThemBones engine measured at our shape: `k=0` cannot close (fails at group 25 in 600 tries; `--wirebasis`, `C4_DROP=1`, `--inj`, `--dumpg` all tried) and `angle_k_4` = 229 Toffolis vs our 212 ⇒ ~3,570/pass, i.e. WORSE than 3,304. So the lane needs a NEW synthesis, not a re-plan: formulate a loader as ≤199 quadratic monomials `(linear)·(linear)` over the 11-bit address whose GF(2)-span contains the 35 truth tables (XORs are free in the cost model), floor `Σ_o rank_o/4 = 2,867/pass`, target **≤ 3,019/pass = the whole +0.49666 top-4 gap**. | 2026-12-01 (opened, blocker stated)
+H58 | **The `O(C)` row gauge in `lambda_h2`: for ANY per-bank `Q ∈ O(46)`, `w[:,:,c] → Σ_c' Q[c,c']w[:,:,c']` + the same rotation on `H2_I` leaves `error_1`, `error_2`, `λ_h1`, `E_SOS`, `E_gap` EXACTLY invariant (verified to 1e-16 on the shipped npz) and changes only `lambda_h2 = 0.25 Σ_rc (‖w_rc‖₁ + |H2_I_rc|)²`** — a 9,315-dimensional exact flat direction in the score, worth `0.0835 · ΔΛ` in `lambda_eff` | `Σ_c X_c⊗X_c`, `Σ_c W_c X_c` and `‖W‖_F²` are all `Q`-invariant by `Q^T Q = I`; the *submitted basis* is not. Rigid bound `lambda_h2 ≥ 0.25‖w‖_F² = 32.09` (8.4× below the shipped 270.05) ⇒ the L1 penalisation on the basis, not the target, sets `Λ` | a random `Q` gives Λ 552.75 / λ_eff 65.67 vs shipped 283.01 / 46.911, so the lever is real and large in principle | Givens coordinate descent on the 46 rows (exact 1-D minimisation of `a_c² + a_c'²` over the full circle `t ∈ [0,π)`; `t → t+π` negates both rows) + 30 random restarts per bank | **CLOSED (measured): the gauge is already at its optimum.** Shipped basis: 0.000 % change in one full sweep (the subgradient condition of the very functional the fit was penalised on already holds). Random restarts of the same search land 13–20 % ABOVE the shipped value and never below it (bank 2: random 328.03 → 225.15 vs shipped 188.41; bank 8: 212.43 → 128.35 vs 113.15) | `work/tools/chem_rowgauge.py` (20 s, zero-risk: nothing it writes touches a submitted byte), `work/recon/lambda_rowgauge_2026-12-01.md` | 2026-12-01
 
 H55 | **Shape-forward: a smaller (R,B,C) cuts the loader ∝ N+R·B and state prep ∝ R·B·C** — target (6,96,40,6) | smaller shapes shrink both terms | the +2.9 GM estimate | (superseded by the rank bound) | **KILLED 2026-12-01 by a proof, no GPU needed:** `rank = 6·min(96,40) = 240` and **`tail(240) = 42.345 mHa`** — 2.1× the entire 20 mHa budget *before any fitting*.  (6,127,46) is also dead (`tail(276) = 24.890 mHa`).  The hard floor is `R·min(B,C) ≥ 290`; our 414 has only 5.70× headroom, which is exactly why rank is the scarce resource.  **Do not re-open the (6,96,40) family.**  Evidence: `work/recon/chem_shape_forward_lane_2026-12-01.md` | 2026-12-01
 

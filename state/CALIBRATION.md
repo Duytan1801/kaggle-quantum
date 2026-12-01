@@ -805,3 +805,51 @@ loader cost assumed **invariant at 3,304/pass** (the rank theorem) and `L_crit =
 was wrong by **+18 %/−0.4 %** depending on the power-of-2 boundary, and the
 "continuous 17.6 mHa ⇒ a stage is close" reading was wrong by **8–14×** because the
 quantisation gap was never in the model. Both are now measured, not assumed.
+
+## 2026-12-01 03:3x — H56 falsified on the ladder; H58 discovered, pre-registered, and closed
+
+**H56 prediction vs measurement (pre-registered 2026-12-01 00:45, before the fine
+kernel landed):** fine-ladder `PASS` probabilities `B≥112 0.35 / B=96…80 0.35 /
+B=64…52 0.22 / B=46 0.08`, with the loader cost assumed invariant at 3,304/pass and
+`L_crit = 4,760`.
+
+**Measured (fine ladder, 13 stages, 18,000 s, all `CONTINUOUS_PARTIAL`):**
+continuous `E2` = 14.92 / 15.00 / 15.16 / 17.42 / **20.89** / **25.67** mHa at
+B = 136/128/120/112/104/96, and **zero** post-hoc β=8 quantisation passed
+(108.0 / 122.3 / 149.6 mHa at B = 136/128/120). So the realised PASS count is
+**0/6 stages**, against a predicted expected count of ≈ 1.0 (±). Two model errors
+dominated, both now measured:
+
+1. **The loader cost is NOT invariant in B** (again): the measured ladder is
+   non-monotone in the address-bit count, 3,304→3,902→3,824→3,779→3,749→3,672→
+   3,582→3,520→3,467→3,409→3,347→3,316 from B=127 down to 46. At B=112 the loader
+   alone costs −0.933 GM, which the "rank theorem keeps the loader fixed" reasoning
+   had set to zero.
+2. **The cost axis and the fit axis are anti-correlated.** Pricing the *measured* L
+   ladder against the *measured* `E2`: the frontier is negative for every
+   B ≥ 96 (−0.344 at 96, −0.399 at 100, −0.478 at 104, −0.933 at 112) and only
+   positive once `heurT` drops at B ≤ 90 (+0.142/+0.316/+0.818/+1.413/+2.723 at
+   90/80/72/64/46) — exactly where `E2` has already blown the 20 mHa cap. There is no
+   B where both conditions hold. **Calibration lesson: a cost lever and a fit lever
+   measured on different axes must be priced on a common grid before a GPU lane is
+   opened; two separate "it gets cheaper / it gets harder" curves are not evidence
+   that they cross.**
+
+**H58 (new mechanism, exploratory — no prior prediction).** Discovered by reading
+`evaluate_dfthc_vectors` as algebra: the score is invariant under a per-bank
+`Q ∈ O(46)` row rotation of `(w, H2_I)` in every term except `lambda_h2`. Verified
+exactly on the shipped npz (`Δe1 = +4.6e-16`, `Δe2 = −1.7e-17`, `ΔE_gap = 0`,
+`ΔΛ = +269.73` for a random `Q`).
+
+**Pre-registered before the closure test (03:15 UTC, written before the run):**
+"*H58 is CLOSED if, on the two banks with the largest `Σ_c a_c²` (bank 2 = 188.41,
+bank 7 = 119.55), 30 random-restart Givens descents per bank fail to beat the shipped
+cost by more than 0.1 %. It is LIVE if any restart beats the shipped cost by ≥ 1 %,
+which would price at ≥ +0.10 GM.*"
+
+**Measured:** bank 2 → **0/30 restarts beat 188.4083** (best-of-30 = 188.4083,
++0.000 %); bank 7 → 0/30 restarts beat 119.5489 (best-of-30 = 119.5489, +0.000 %); shipped 119.5489 never
+improved by a restart). Verdict: **CLOSED**, no score. The useful residue is
+structural rather than numerical: `Λ = 283` is the gauge optimum of an L1-penalised
+fit, which explains why every public refit lands at 283–308 — the λ lane was never
+an optimiser accident to be found by more search.
