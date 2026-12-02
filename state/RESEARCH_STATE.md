@@ -2575,3 +2575,77 @@ competition's OWN vocabulary — FeMoCo / ANGLE_k / projective chain — had **n
 6. **H64b** conditional routing. **CLOSED THIS WAKE:** H73 (BDD/FBDD family), H74 (invsqrt
    phase margin), H75 (ACC1 portability), the chemistry "zero-risk re-emit" probe
    (155 CCX of H72), and 2609.04160/2407.01671.
+
+### This wake (2026-12-02 06:4x–07:0x)
+
+**H76 | KILLED — the zero-amplitude word freedom gives no vanishing transition on OUR table.**
+`areebbb/qai-trim-the-loader-tune-the-circuit-33-40543` publishes a mechanism we never
+used: a word whose rotation is an identity is unconstrained by the physics, so it can be
+set to any value that makes the loader's XOR-transition cheaper (their V19 changed 2,261
+of 2,400 such words: 3,315 → 3,310 Toffolis/pass). Measured on our shipped table
+(`angle_words` 1,219 x 75): **3,609 of 91,425 words are 0 (3.95 %)**, so the freedom
+exists in kind — but **not one of the 17,066 transitions is all-zero**, and the decisive
+count is **0 of 17,066 addresses whose whole transition could be made to vanish by
+editing only zero-valued words**. Our transitions are *dense*: mean 17.5 differing bits
+of 35, minimum 6 over all 17,066, while the zero words cover only a handful of bits.
+⇒ the vanishing-transition form of the idea is dead on our table; it is a
+table-sparsity-dependent mechanism, not a general one. Evidence:
+`work/recon/zero_amplitude_word_freedom_2026-12-02.md`. **The construction-level form
+survives (H77) and is the one actually measured by a competitor.**
+
+**H77 | NEW, top of the loader lane — group product-sharing, measured by a competitor at +0.022 GM.**
+areebbb's ledger: *"re-solve products in groups of output bits and share them between
+groups"* → **13 fewer Toffolis/pass across ten batches, on the incumbent construction**
+(batch 2: 217 → 216; batches 8 and 13: residual dims 250 → 248 and 211 → 210 Toffolis;
+batch 14: −4 Toffolis by modifying 266 words of amplitude < 1e-10). Worked example, for
+the record: with `p = u AND v` a shared product and `y, z` two target bits,
+`CX(y,z); CCX(u,v,y); CX(y,z)` flips *both* bits to `y⊕p, z⊕p` — one Toffoli serving two
+output bits, which is the whole mechanism. **This is the first CONSTRUCTIBLE answer to
+H48/H72 that the frontier has priced.** It does not depend on the killed H76 freedom:
+it re-solves the *residual* in groups and shares the product directions the earlier
+output block already computed. *Cheapest discriminating test:* on our own workbench
+(`work/gens/.../chem/tools` + `work/tools/chem_loader_synth.py`), take the shipped
+`angle_k_2` block, enumerate its product set, and check whether **any product direction
+from the shipped k=2 plan can serve two output bits in the same residual** — the same
+identity areebbb used. Kill criterion: if no two output bits in any of our ten cheap
+residuals share a product direction, H77 is a table-construction mismatch like H76 and
+the lane closes to "needs a different construction, not a different plan". Success:
+≥1 shared direction per cheap loader ⇒ 13 Toffolis/pass ≈ **+0.022 GM** at zero
+accuracy risk (the npz is untouched; only the circuits change).
+
+**MODEL-DRIVEN SEARCH IS NOW LIVE — the user's standing complaint, fixed at the root.**
+`harness/need_search.py` (the "I need X → searched, pulled, scored" interface) was
+referenced by **nothing**: not wired into `campaign_wake.sh`, and **zero occurrences in
+`CONTINUE_PROMPT.md`**. No stage ran it and no prompt told the model it existed, so the
+only search was the fixed `mcp_queries.json` — and the prompt's own step 5 told the model
+to edit that file and wait a *wake* to research a decision it was making *now*. Built
+`harness/need_sweep.py` (**Stage 0.7**: reads `work/harvest/NEEDS.tsv` **and mines the
+"needs / capability-blocked" sentences out of the live `H<nn>` entries of this file**),
+plus `work/tools/needs_queue.py` (same contract as harvest/topics), plus a
+★ MODEL-DRIVEN SEARCH section in the wake prompt. **It paid for itself in the same
+wake:** the first model-driven run surfaced `areebbb/qai-trim-the-loader-tune-the-circuit-33-40543`,
+a loader-tuning kernel aimed straight at H72 that none of the 25 fixed queries had ever
+returned and that was **not in `PENDING.tsv`**. Two live defects in the tool itself were
+found by *running* it: the langsearch channel sent no `Authorization` header (every call
+401 → silently `[]`) and `clientInfo.version` was an int. Notes:
+`work/recon/model_driven_search_fix_2026-12-02.md`.
+
+**H77 TESTED AND KILLED WITH NUMBERS — the structural form is already ours, and the one new ingredient is absent.**
+`chem_c4_dump.py` on the SHIPPED `submission.npz`, `--k 2 --seeds 0-3 --tries 200`
+(BEST 155 products = 230 Toffolis; engine still 17 worse than the shipped 213).
+Three measurements decide areebbb's claim:
+1. *"one Toffoli serves two output bits"* (`CX(y,z); CCX(u,v,y); CX(y,z)` flips both bits
+   to `y⊕p, z⊕p`) — **155 / 155 of our products already are two-output-bit products**
+   (`[y1, A1, y2, A2, s, phase]`). Adoption gain 0.
+2. *"solve products in groups of output bits"* — **already: 4 groups of 5–7 outputs**
+   (39/38/43/35 products, 25 output coordinates). Adoption gain 0.
+3. *"the earlier output block supplies 45 product directions the next block can also
+   use"* — **0 / 310 product directions transfer between adjacent groups** (|g0|=78,
+   |g1|=76, |g2|=86, |g3|=70, all adjacent intersections empty). The priced transfer
+   does not exist in our decomposition.
+⇒ the structural content of H77 is already fully present in our shipped loaders, and the
+single genuinely new ingredient is measurably absent here. The 13 Toffolis/pass areebbb
+measured is a re-solve outcome on a different construction family, not a transferable
+structural fact about this table. What is left is exactly H48 again: a strictly better
+solve of the same groups (0 duplicate/affine products over 1,279 products per H51).
+Evidence: `work/recon/areebbb_group_product_share_h77_2026-12-02.md`.

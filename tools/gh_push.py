@@ -35,12 +35,26 @@ class GH:
         if payload is not None:
             hdrs["Content-Type"] = ctype or "application/json"
         r = urllib.request.Request(url, data=payload, method=method, headers=hdrs)
-        with urllib.request.urlopen(r) as resp:
-            self.n += 1
-            b = resp.read()
-            if raw:
-                return b, resp.status
-            return json.loads(b) if b else None
+        try:
+            with urllib.request.urlopen(r) as resp:
+                self.n += 1
+                b = resp.read()
+                if raw:
+                    return b, resp.status
+                return json.loads(b) if b else None
+        except urllib.error.HTTPError as e:
+            # 2026-12-02: the response body was DISCARDED, so every GitHub error
+            # surfaced as a bare "HTTP Error 422" with no message -- a failure
+            # that cannot be diagnosed. GitHub puts the actual reason
+            # ("Update is not a fast-forward", "tree is too large", ...) in the
+            # body. Print it and re-raise so the cause is always visible.
+            body = e.read().decode("utf-8", "ignore")[:600]
+            try:
+                msg = json.loads(body).get("message", body)
+            except Exception:                                 # noqa: BLE001
+                msg = body
+            print(f"GH API {method} {path} -> {e.code}: {msg}", file=sys.stderr, flush=True)
+            raise
     def blob(self, path):
         content = base64.b64encode(open(path, "rb").read()).decode()
         j = self.req("POST", "git/blobs", {"content": content, "encoding": "base64"})
