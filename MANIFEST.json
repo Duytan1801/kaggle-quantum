@@ -17,16 +17,16 @@
    "size": 41717
   },
   "state/KERNEL_WATCH.md": {
-   "sha256": "bd36b0210b87b72263425a5882a473c51380467fba9ad6dcc38312a018d8f43c",
-   "size": 132190
+   "sha256": "c172829b017318bdad7887f78eae66ac673f47061e06bb097f0af90e8e5916bd",
+   "size": 137350
   },
   "state/RESEARCH_STATE.md": {
-   "sha256": "0b713bc5f999374834472565943e84400d560029e60ca0e97dc4371aa522a6e7",
-   "size": 175889
+   "sha256": "14a5ae680757eda894d1d4243efba77788a49dc18168fe9f2e0ed77405e4392c",
+   "size": 184715
   },
   "state/CALIBRATION.md": {
-   "sha256": "a6914404b842e93f4fd53693786850de6c4a73ae5ec5d654379f1d728e821423",
-   "size": 58823
+   "sha256": "0eaf5364251df21c41972d22a2f4ecfa00574ed74c463f7d219dcf04be77714c",
+   "size": 60148
   },
   "state/GOALS.md": {
    "sha256": "164ded994a83f775a2ed9c58bc95c43a01f2a4c8389029e6a868bc8bf3b78d3c",
@@ -37,8 +37,8 @@
    "size": 350378
   },
   "harvest/watch.log": {
-   "sha256": "02108fa1b9e4747d45e54e7941b1b66e495313de6e64cba584e549108e6d3401",
-   "size": 841591
+   "sha256": "d0e222ffa564af79a985d4037583533d43670531a6c219add37e694b1d2c09fd",
+   "size": 841713
   },
   "harvest/PENDING.tsv": {
    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -56,13 +56,37 @@
    "sha256": "ff9d79fdbe96071916fd4b2eb214139178ee9b41bfd9782049fafc62a52e9a21",
    "size": 3386
   },
+  "harness/auto_harvest.py": {
+   "sha256": "3a714f9fac7d42a6ec4b1e747a8aa257bc27d017fb319208c699522184da4745",
+   "size": 28638
+  },
   "harness/submit_gate.sh": {
    "sha256": "5a880515dfdb950084f8ec15d9ab6602142c59f7ced79024bf3a5e26f9034a79",
    "size": 4217
   },
+  "harness/moat_daemon.sh": {
+   "sha256": "d037e32d81eb4121d68ce33561c2865b4652e178268ba9c2b088073d6230aeb2",
+   "size": 11157
+  },
+  "harness/mcp_pulse.py": {
+   "sha256": "ca266a14b19168599d1c02a7df9c84d4adb670e202d58c5efd06346fda43579d",
+   "size": 5494
+  },
+  "harness/test_wake_retry.sh": {
+   "sha256": "3b0df38545910bcabe71311187bf6cbce52ca6f07f283b097362e0342453aaec",
+   "size": 3005
+  },
+  "harness/adj_slices.sh": {
+   "sha256": "37f808b4884abee81650a7f60489f6330b17a03824a4a15c0c0f7cf1d74bae38",
+   "size": 852
+  },
   "harness/poll_score_58487983.sh": {
    "sha256": "d3c334c0227dc98ed9f3371c26c43fcb7887961595080559bfb9485bf8b1d981",
    "size": 656
+  },
+  "harness/mcp_queries.json": {
+   "sha256": "e5cab53dd3981e2c101a24d2069cac4928dd3bde4bbcda8f756f406838f54e17",
+   "size": 11125
   },
   "harness/run_capped.sh": {
    "sha256": "fc2ecbe3590ec43e36a56b8da86e09589a2a379eeddda03dbf77891c3f70f73c",
@@ -76,9 +100,45 @@
    "sha256": "3231755f4e78934c23bc7132c6a372f043c093d3b32f1dc58b883c920b275e94",
    "size": 1889
   },
+  "harness/gh_sync.sh": {
+   "sha256": "581535b75e20e5bf2f8a55953b1083dc3b87cd32a206d2475022b618762ef4b7",
+   "size": 6713
+  },
+  "harness/mcp_search.py": {
+   "sha256": "487b5d8ff789f33afa6a5237d4cdb8597354c26c3c6d75fba5ebf1f3809da79d",
+   "size": 16073
+  },
+  "harness/model_canary.sh": {
+   "sha256": "508f48e0ce5e15fc2c010ff020701f5dc25e054f557831576e73911f5c9a4882",
+   "size": 1533
+  },
+  "harness/poll_kernel.sh": {
+   "sha256": "ade341f75fcbf5cffdc371157c3b6ab2ae9184d1a8b88d106b1ac602a49ab184",
+   "size": 752
+  },
+  "harness/soft_oomd.py": {
+   "sha256": "407716691711908e770117384fe38c3f082b501c7b02fde7cce0f5ba43a09796",
+   "size": 10048
+  },
+  "harness/wake_agent.sh": {
+   "sha256": "c1fed923a0187ed509da2ce98ca30d94a0056852315eb577a5ce63df0bc8c5b2",
+   "size": 2058
+  },
+  "harness/invsqrt_salt_probe.sh": {
+   "sha256": "94ccb57d39ea47b1a258aa14a04434eb07d12214e9380653e66ae849941308ad",
+   "size": 3092
+  },
   "harness/poll_submission.sh": {
    "sha256": "6656cb3483e3d735560a59c06f8a7557c2ddd7837a25aef33e8f4f711445e800",
    "size": 712
+  },
+  "harness/need_search.py": {
+   "sha256": "9c239c8b15efa5a25a2d3703d35cb5e195cbfcecb04d35740d5fb47aef634a71",
+   "size": 21861
+  },
+  "harness/lit_sources.py": {
+   "sha256": "accee5ef1973ea2d50d30704654d5ced7016b3ea3200a2edc6fe37bc97e46bd7",
+   "size": 10752
   },
   "harness/watch_public.py": {
    "sha256": "9b6750d2923e8a4ac7bd01c38d0c1dfb4a152d7829c24c4043c27cfd45aeda6d",
@@ -87,6 +147,14 @@
   "harness/campaign_wake.sh": {
    "sha256": "aae0438a17dd32e6eb34ad1634284768b6db964e9afb4bf9548b757d77a04377",
    "size": 12852
+  },
+  "harness/poll_moat46.sh": {
+   "sha256": "759dc3cda53f4b573e1f5da87dc32abde176f78d5c16013cad2afb69995db76f",
+   "size": 672
+  },
+  "harness/mcp_auth_refresh.py": {
+   "sha256": "3904f661ff9064d566e66190ea8842fb6e30391305654f7d2680a8d3c55698fa",
+   "size": 6530
   },
   "tools/chem_h50.py": {
    "sha256": "ff6680ac4cd2a37163f0c910ed70a16306def7e2a3e74256b0ced1f50dfb17c4",

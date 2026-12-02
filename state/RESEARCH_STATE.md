@@ -2289,3 +2289,131 @@ Evidence: `work/recon/headroom_audit_jinusun_2026-12-02.md`.
 7. **CLOSED THIS WAKE, do not re-run:** chemistry weight refit (A1), chemistry `C` (A2), invsqrt
    dead-branch/rare-Toffoli scans (A3), invsqrt angle retune (A4), DQI qubit squeeze (A5),
    invsqrt qubit relabelling (A6). H63/H66/H67/H68 remain KILLED (measured).
+
+---
+
+## 2026-12-02 (wake 3) — the literature sensor was dead; fixed, and its first live sweep closed 4 leads
+
+### PIPELINE ROOT CAUSE (the user's standing complaint), fixed
+
+`harness/mcp_search.py` had **one** transport: `export.arxiv.org`, which now answers **403** for
+this IP on every request (Semantic Scholar 429; OpenAlex and Crossref both 200). `handle_search`
+swallowed the error and returned `[]`, so every wake wrote **"0 NEW candidates"** — the pipeline
+said *"nothing published"* while it was blind. Two aggravating bugs: the arXiv import sat outside
+the retry guard (a missing package killed the whole sweep), and a naive fallback floods a boolean
+query with Crossref junk.
+
+**Fix:** `harness/lit_sources.py` (OpenAlex primary + Crossref third tier, arXiv ids recovered from
+landing pages, abstracts reconstructed from the inverted index so triage needs no second call),
+a relevance guard (abstract required + ≥2 query keywords), the arXiv import moved inside the retry
+guard, and the census now records the **source** so a degraded transport is visible.
+
+**Measured: 1/19 → 19/19 queries with hits; 0 → 142 fresh candidates.**
+
+### The four verdicts (all closed except one)
+
+| paper | verdict |
+|---|---|
+| **2610.38189** ancilla-free randomized Toffoli | **CLOSED — no target.** Its mechanism is for gates on **≥4 qubits**; our opcodes top out at 3-qubit (CCZ/CCX/CSWAP, invsqrt 3q = 1,729) and our 14 scratch qubits are arithmetic registers, not Toffoli ancillas. Price check: 8 T/precision-bit vs **185.6 T per qubit** ⇒ ~60× too expensive. |
+| **2611.31585** smallest single Shor run | **CLOSED — same objective, wrong lever.** It minimises peak qubits × Toffolis (= our invsqrt score); the lever is Ekerå repetition (splitting bound **1.86×**), and our verifier fixes 64 shots/x. No symmetry group in our tables. |
+| **2611.08907** shared lookups + lazy residues | **CLOSED — measured on our bytes.** Shared decode worth `(k−1)(2^w−w−1)` in general, but our 15 loaders share only **4 of 3,304** CCX triples (887 occur in exactly one file) ⇒ merging saves **≤4 Toffolis**, not ~1,036. Lazy residues: the 6,608 T = 2×3,304 is **two applications**, not an uncompute — the decode CCX sit at the start (74/245 in the first tenth) and are unmirrored at the end (2 in the last tenth), with `HMR` cleanup. |
+| **2608.27430** factorized Boolean representations | **OPEN — READ QUEUE #1.** Trades wide ops for narrow ones **and reduces qubit count**; on-lane because chemistry **1 qubit = 32 Toffolis**. Not yet priced: our cost is flat in control count and `.kmb` caps at 3-qubit gates, so the representation-level gain may not survive translation. |
+
+### H70 (invsqrt Q ≤ 34) — literature check done, still open, still the top target
+
+The only paper that could have supplied the 2 qubits (ancilla-free Toffolis) does not apply, and
+the budget is unchanged: **34 qubits with ≤ +27.5 Toffolis**, exchange rate **1 qubit = 46.4
+Toffolis = 185.6 T**. New standing fact from the loader measurement: **1 chemistry qubit = 32
+Toffolis** (0.02754 vs 0.00085 GM) — the chemistry leg is the one where a *qubit-for-operation*
+trade pays, which is exactly what 2608.27430 claims to do.
+
+### Query bank
+
+Two lanes had no query at all. Added `ancilla-space-tradeoff` (invsqrt/H70) and
+`factorized-boolean` (chemistry-loader/H48). Bank is now 21 queries.
+
+### Re-ranked queue
+
+1. **H59** — yalickj's 407-unconditional-call artifact (+0.5069 GM ⇒ 33.9122). Still no artifact.
+2. **H70** — invsqrt at Q ≤ 34 with ≤ +27.5 Toffolis (+0.63 GM ⇒ #4). No literature recipe; must
+   be built. The only idle structure is q28/q32/q33 (22,564-op windows, identical, repaid into q35).
+3. **H71 (new)** — read 2608.27430's benchmark tables and price a factorized chemistry loader:
+   the trade is **1 qubit : 32 Toffolis**, and the loader owns 35 persistent + 82 temporary qubits
+   of the 405. Cheapest discriminating test: does the paper report a **circuit-level** qubit
+   reduction after translation, or only a representation-level one?
+4. **H66** — dqi double-node extraction (+1.04…+1.80 GM on paper), capability-blocked.
+5. **H64b** — conditional routing (arXiv 2610.22367); **H48** — bilinear-rank chemistry plan.
+6. **CLOSED THIS WAKE:** the four paper leads above. **H63/H66/H67/H68 remain KILLED.**
+
+---
+
+## 2026-12-02 (wake 4) — the sensor is now complete (find → read), and H71 closed with a re-pricing
+
+### Pipeline: the last two "cannot find / cannot read" root causes, fixed
+
+Wake 3 made the *pipeline sweep* multi-source. Two failures remained, both silent:
+
+1. **The model's own search was still blind.** `harness/need_search.py` — the interface for
+   "I need X" — kept the dead single arXiv transport with **no fallback**, so a model-initiated
+   need returned `[]` and looked like a completed search. Fixed: it now falls through to
+   OpenAlex/Crossref and logs `NO TRANSPORT returned hits for …` instead of returning an empty
+   result. Verified live: `403 → openalex → 4 fresh hits`.
+2. **Found papers could not be read.** `arxiv.download_paper` returns `HTTP 403` and
+   `arxiv.org/html/<id>` 404s, but `https://arxiv.org/pdf/<id>` serves the PDF in <1 s. Added
+   `lit_sources.fulltext()` (curl → `pdftotext` → `~/.cache/qcc/papers`, cached) and
+   `lit_sources.grep()`. Verified: 2608.27430 extracted to **49,435 chars**.
+3. **The fixes were not durable.** `gh_sync.sh` mirrored harness files from a hard-coded
+   whitelist that omitted `mcp_search.py`, `lit_sources.py`, `mcp_queries.json` and
+   `need_search.py` — a restart would have restored the blind sensor. Now a glob over
+   `harness/*.py|sh|json|md` with credential-name and `*.bak-*` exclusions.
+
+Query bank 21 → 22: added `classical-control-loading`, because the measured mechanism of our own
+loader (classically-controlled table writes) is the thing to search for, and it had no query.
+
+### H71 CLOSED — and it re-prices the whole chemistry leg
+
+**2608.27430** *Factorized Boolean representations*: the qubit reduction is **real at circuit
+level** (39/50 circuits improve, median **−28.1 %**; the 7 largest **−32.2 %**; ≤2 live
+auxiliaries, measurement-uncomputed so free in T; T −16.7 % pre-opt, −17.8 % after PyZX). It still
+cannot help us, for a structural reason:
+
+```
+chemistry Q = 83 (heuristic persistent) + 35 (angles persistent) + max(287, 82)
+            = 405
+```
+Our loader is 128 qubits, at `QUBIT_CAP=128`; its **82 temporary is below the 287 max** and its
+**35 persistent is `batch×brot=5×7`**. A 28 % loader qubit cut moves `Q` from 405 to **405**. Zero GM.
+And its T gain removes *wide* gates — our `.kmb` caps at 3 qubits, so it can only add gates.
+
+**2606.04038** *Boolean factoring*: claims up to 5× AND-count reduction vs EXORCISM-4 on ≤12
+variables, and our loader is a function of **11 address bits**. Measured anyway: the exact ANF is
+**537,856 monomials ≈ 2.42 M CCX** vs **3,304 CCX shipped** (~700×). The loader is **not an ESOP
+network** — it writes its table through **52,437 classically-controlled ops** (20,153 `Z if`,
+32,284 `CZ if`) that cost **no Toffoli**. AND-count is not our cost driver. Closed.
+
+Two supporting negatives: loader peak liveness is **124–128 of 128** (no relabelling slack), and
+**0 adjacent cancelling CCX** in all 3,304.
+
+### New standing fact: chemistry has exactly ONE lever, and it is now priced
+
+Fixed costs the verifier charges regardless of our bytes: heuristic 6,500 + inner prep 4,213 +
+givens 1,950 + outer prep 337 = **13,000 T**. Ours: **6,608 T** (2 passes over 3,304 CCX).
+`Q=405` fixed. So:
+
+> **1 loader CCX = 2 T = 0.0017 GM.  270 CCX (−8.2 %) = 540 T = +0.459 GM = the #4 line.**
+
+This is the smallest concrete prize on the board that needs no new algorithm class, but it needs a
+loader generator we do not have — and both papers that claimed to supply one optimize the wrong
+representation. **Chemistry is capability-blocked, not idea-blocked**, exactly like DQI.
+
+### Re-ranked queue
+
+1. **H59** — yalickj's 407-unconditional-call artifact (+0.5069 GM ⇒ 33.9122). Still no artifact.
+2. **H70** — invsqrt Q ≤ 34 with ≤ +27.5 Toffolis (+0.63 GM ⇒ #4). No literature recipe. Our
+   invsqrt already runs the classical-control moat (1,460 HMR, 3,601 conditional ops), so there is
+   no free conversion left.
+3. **H72 (new)** — chemistry loader CCX: 270 of 3,304 (−8.2 %) = +0.459 GM. Requires an own
+   generator; the ESOP/AND-count route is closed by measurement.
+4. **H66** — dqi double-node extraction (+1.04…+1.80 GM on paper), capability-blocked.
+5. **H64b** — conditional routing (arXiv 2610.22367); **H48** — bilinear-rank chemistry plan.
+6. **CLOSED THIS WAKE:** H71 (2608.27430) and 2606.04038. **H63/H66/H67/H68 remain KILLED.**

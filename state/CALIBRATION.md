@@ -988,3 +988,27 @@ phase repayment (`Z if`, `CZ`) followed by `HMR`. Their live windows are *identi
 cannot share a wire with each other either. They are the deferred-phase-repair carriers: three
 distinct arithmetic values held across the gap. Freeing them needs recomputation or a different
 deferral, and the budget for that is 27.5 Toffolis.
+
+## 2026-12-02 — chemistry's controllable surface, measured from the official receipt
+
+The V160 chemistry receipt (`work/receipts/V160_CHEM_VERIFY.log`) decomposes as
+`qubits = heuristic.persistent + angles.persistent + max(heuristic.temporary, angles.temporary)`:
+
+| quantity | value | ours to change? |
+|---|---:|---|
+| `Q` total | **405** | **no** |
+| heuristic persistent | 83 | no (problem) |
+| angles persistent | 35 | no (`batch×brot = 5×7`) |
+| max temporary | 287 (heuristic) vs 82 (angles) | **no** — ours is below the max |
+| fixed T (heuristic+inner+givens+outer) | **13,000** | no |
+| our ANGLE loaders | **6,608** (2 passes × 3,304 CCX) | **yes** |
+
+**Prices (supersede the earlier "1 chem qubit = 32 Toffolis"):**
+* 1 loader **CCX = 2 T = 0.00170 GM** (the verifier charges forward + reverse).
+* **270 CCX (−8.2 %) = 540 T = +0.459 GM ⇒ the #4 line (33.86322).**
+* A chemistry *qubit* has **zero** value: `Q` is pinned at 405 by fixed registers and a max().
+
+**Prediction registered before the build (H72):** a loader generator achieving the paper's median
+−16.7 % circuit-level T would give 3,304 → 2,752 CCX = **+0.94 GM ⇒ 34.34**, i.e. #3/#4 territory.
+Kill criterion: if the re-synthesized loader cannot beat 3,034 CCX (270 saved) after the two-pass
+charge, the lane is not worth a build.

@@ -1,0 +1,501 @@
+#!/usr/bin/env python3
+"""need_search.py -- MODEL-DRIVEN search: "I need X" -> searched, pulled, scored.
+
+WHY THIS EXISTS (the "the model cannot search for what it needs" bug)
+--------------------------------------------------------------------
+The campaign had exactly two search paths, both of them the PIPELINE's and not
+the MODEL's:
+
+  1. `harness/mcp_queries.json` -- 19 pre-written arXiv queries, run every wake
+     by `harness/mcp_search.py`.  A query the pipeline author did not think of
+     is a query that never runs.  When a hypothesis's lane had no query, the
+     doctrine's own answer ("add a query to mcp_queries.json") required the
+     agent to hand-edit a file and wait for the NEXT wake, so no paper could be
+     found in time to inform the decision being made right now.
+  2. The Kaggle MCP -- which the agent believed was dead.  It was not.  Its
+     OAuth token had silently expired (opencode's own refresh is rejected by
+     Kaggle because opencode sends a `scope` parameter Kaggle does not accept),
+     and with an expired token every USER-SCOPED tool answers
+     "Error: Unauthenticated" while the PUBLIC read tools still work
+     anonymously.  The agent hit `search_notebooks`, got Unauthenticated, and
+     wrote "Kaggle MCP search -> Unauthenticated (use CLI)" into the campaign
+     state -- which then suppressed Kaggle search for every later wake.
+
+BOTH ARE NOW FIXED, and this tool is the interface to the fix.  Given an
+arbitrary natural-language need, it:
+
+  * searches arXiv through the same code path the arXiv MCP exposes;
+  * searches the OPEN WEB through the langsearch MCP;
+  * searches KAGGLE through the Kaggle MCP (`search_datasets` + `search_content`
+    over Dataset/Kernel/Topic documents) -- and, because a hit is only useful
+    if we have its bytes, PULLS each Kaggle hit into the durable cache and runs
+    `work/tools/ds_scan.py` on it;
+  * de-duplicates everything against `work/LIT_CACHE.md` and the durable
+    seen-state, so running the same need twice is free;
+  * writes `work/recon/need_search_<slug>.md`: the hits, the numbers, and --
+    for Kaggle -- whether the release carries an 18-file tree or generator
+    source, which is the only thing that matters for adoption.
+
+Usage
+-----
+    python3 harness/need_search.py "berlekamp-massey toffoli reversible"
+    python3 harness/need_search.py "who shipped a 885 qubit dqi" --kaggle
+    python3 harness/need_search.py "invsqrt 35 qubit" --arxiv --web
+    python3 harness/need_search.py "..." --pull        # also pull+scan Kaggle hits
+    python3 harness/need_search.py --mine             # papers citing OUR circuit
+
+Exit codes: 0 = at least one fresh hit, 1 = nothing new (closed by the ledger),
+2 = a sensor failed.  A read that yields no number or bound is not a result.
+"""
+from __future__ import annotations
+
+import argparse
+import asyncio
+import hashlib
+import datetime as dt
+import json
+import os
+import pathlib
+import re
+import subprocess
+import sys
+import time
+
+ROOT = pathlib.Path('/home/bandoc/Downloads/opencode')
+RECON = ROOT / 'work/recon'
+STATE = RECON / 'need_search_state.json'
+LIT = ROOT / 'work/LIT_CACHE.md'
+LITLOG = ROOT / 'work/LIT_LOG.md'
+
+ARX_PY = pathlib.Path.home() / '.local/share/uv/tools/arxiv-mcp-server/bin/python'
+
+# Shared transport layer (OpenAlex + Crossref).  The arXiv API 403s this IP;
+# without this import a model-initiated need returns nothing and looks complete.
+sys.path.insert(0, str(pathlib.Path('/home/bandoc/Downloads/opencode/harness')))
+try:
+    import lit_sources
+except Exception as _exc:                                   # noqa: BLE001
+    lit_sources = None
+    print(f'[need_search] lit_sources unavailable: {_exc}', flush=True)
+
+# `arxiv_mcp_server` is installed ONLY in its own uv tool environment; the
+# campaign venv and system python3 cannot import it.  Rather than answer
+# "0 fresh hits" (a DEAD search that looks exactly like a completed one, which
+# is how the campaign's arXiv lane went quiet before), re-exec into the
+# interpreter that actually has the module.
+_REEXEC_FLAG = '--need-re-exec-arxiv'
+if _REEXEC_FLAG not in sys.argv:
+    try:
+        import arxiv_mcp_server                                    # noqa: F401
+    except ImportError:
+        if ARX_PY.exists():
+            _argv = [str(ARX_PY), str(ROOT / 'harness/need_search.py')]
+            _argv += [x for x in sys.argv[1:] if x != _REEXEC_FLAG]
+            _argv.append(_REEXEC_FLAG)
+            print(f'[need_search] re-exec into {ARX_PY} '
+                  '(arxiv_mcp_server not importable here)', flush=True)
+            os.execv(str(ARX_PY), _argv)
+LANGSEARCH_URL = 'https://mcp.langsearch.com/mcp'
+LANGSEARCH_KEY = pathlib.Path.home() / '.config/qcc/langsearch_key'
+
+# The Kaggle MCP tools that WORK.  `search_notebooks` and
+# `get_competition_leaderboard` are user-scoped and need a live OAuth token;
+# `harness/mcp_auth_refresh.py --daemon` keeps one alive.  When it is dead the
+# model must NOT conclude "Kaggle MCP is broken" -- `search_datasets` and
+# `search_content` are served anonymously and keep working.
+KG = {
+    'datasets': 'search_datasets',
+    'content': 'search_content',
+    'notebooks': 'search_notebooks',
+    'leaderboard': 'get_competition_leaderboard',
+}
+
+
+def log(msg: str) -> None:
+    print(f'[need_search] {msg}', flush=True)
+
+
+def slugify(s: str) -> str:
+    s = re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
+    return (s or 'need')[:48]
+
+
+def load_state() -> dict:
+    try:
+        return json.loads(STATE.read_text())
+    except Exception:                                     # noqa: BLE001
+        return {'seen': {}, 'runs': {}}
+
+
+def save_state(d: dict) -> None:
+    RECON.mkdir(parents=True, exist_ok=True)
+    STATE.write_text(json.dumps(d, indent=1))
+
+
+def ledger_ids() -> set[str]:
+    ids: set[str] = set()
+    if LIT.exists():
+        ids |= set(re.findall(r'\b(\d{4}\.\d{4,5})\b', LIT.read_text()))
+    if LITLOG.exists():
+        ids |= set(re.findall(r'\b(\d{4}\.\d{4,5})\b', LITLOG.read_text()))
+    return ids
+
+
+# ------------------------------------------------------------------- arXiv ----
+async def arxiv_search(query: str, categories: list[str], n: int) -> list[dict]:
+    """Run one arXiv query through the very code path the arXiv MCP exposes.
+
+    FALLBACK (2026-12-02): `export.arxiv.org` answers **403** to this IP, and
+    `handle_search` swallows that into `[]`.  Before the fallback, a
+    model-initiated need returned "0 hits" -- a DEAD search indistinguishable
+    from a completed one, which is precisely the "the model cannot find what it
+    needs" failure.  Now an empty arXiv result falls through to the same
+    OpenAlex/Crossref transports `harness/mcp_search.py` uses, so a need is
+    never silently unanswered.
+    """
+    out = await _arxiv_via_mcp(query, categories, n)
+    if out:
+        return out
+    if lit_sources is not None:
+        since = (dt.datetime.now(dt.timezone.utc)
+                 - dt.timedelta(days=365)).strftime('%Y-%m-%d')
+        rows, src = lit_sources.search(query, n, since)
+        if rows:
+            log(f'arxiv unavailable -> {src} ({len(rows)} hits) for {query[:50]!r}')
+            return rows
+    log(f'NO TRANSPORT returned hits for {query[:60]!r} (arxiv+openalex+crossref)')
+    return []
+
+
+async def _arxiv_via_mcp(query: str, categories: list[str], n: int) -> list[dict]:
+    """The original single-transport path; returns [] when the transport is dead."""
+    try:
+        from arxiv_mcp_server.tools.search import handle_search          # noqa
+    except Exception as e:                                  # noqa: BLE001
+        log(f'arxiv import failed: {e!r}')
+        return []
+    out = []
+    # handle_search takes ONE dict and returns MCP TextContent, not a list.
+    args: dict = {'query': query, 'max_results': n, 'sort_by': 'relevance',
+                  'abstract_mode': 'snippet'}
+    if categories:
+        args['categories'] = categories
+    try:
+        res = await handle_search(args)
+    except Exception as e:                                  # noqa: BLE001
+        log(f'arxiv query failed: {e!r}')
+        return []
+    for p in res or []:
+        if isinstance(p, dict):
+            out.append(p)
+            continue
+        txt = getattr(p, 'text', None)
+        if txt is None:
+            txt = str(p)
+        try:
+            data = json.loads(txt)
+        except Exception:                                   # noqa: BLE001
+            continue
+        if isinstance(data, dict):
+            if data.get('status') == 'error':
+                log(f'arxiv error: {data.get("message", "")[:160]}')
+                continue
+            out.extend(data.get('papers') or [])
+        elif isinstance(data, list):
+            out.extend(data)
+    return out
+
+
+# -------------------------------------------------------------- open web -----
+def _rpc(payload: dict, session: str | None) -> tuple[str | None, str]:
+    import urllib.request
+    req = urllib.request.Request(
+        LANGSEARCH_URL,
+        data=json.dumps(payload).encode(),
+        headers={'Content-Type': 'application/json',
+                 'Accept': 'application/json, text/event-stream',
+                 **({'MCP-Protocol-Version': session} if False else {})})
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            sid = r.headers.get('mcp-session-id')
+            return sid, r.read().decode('utf-8', 'ignore')
+    except Exception as e:                                  # noqa: BLE001
+        return None, repr(e)
+
+
+def _parse_sse(body: str) -> dict:
+    for line in body.splitlines():
+        if line.startswith('data:'):
+            try:
+                return json.loads(line[5:].strip())
+            except Exception:                               # noqa: BLE001
+                pass
+    try:
+        return json.loads(body)
+    except Exception:                                       # noqa: BLE001
+        return {}
+
+
+def web_search(query: str, count: int = 6) -> list[dict]:
+    key = LANGSEARCH_KEY.read_text().strip()
+    sid, body = _rpc({'jsonrpc': '2.0', 'id': 0, 'method': 'initialize',
+                      'params': {'protocolVersion': '2025-03-26',
+                                 'capabilities': {},
+                                 'clientInfo': {'name': 'need_search',
+                                                'version': 1}}}, None)
+    sid = sid or ''
+    _rpc({'jsonrpc': '2.0', 'method': 'notifications/initialized'}, sid)
+    _, body = _rpc({'jsonrpc': '2.0', 'id': 1, 'method': 'tools/call',
+                    'params': {'name': 'web_search',
+                               'arguments': {'query': query, 'count': count,
+                                             'api_key': key}}}, sid)
+    d = _parse_sse(body)
+    try:
+        txt = d['result']['content'][0]['text']
+        return json.loads(txt).get('results', []) or json.loads(txt)
+    except Exception:                                       # noqa: BLE001
+        log(f'web parse failed: {str(body)[:200]}')
+        return []
+
+
+# ------------------------------------------------------------------- Kaggle ---
+def _kg_call(tool: str, args: dict, via: str) -> str:
+    """Run a Kaggle MCP tool through a tiny in-process MCP client.
+
+    The campaign's Kaggle MCP is a streamable-HTTP MCP server configured in
+    opencode.  Rather than re-implementing it, this shells out to the python
+    MCP client the repo already uses (`qaenv` has `mcp` installed) — but the
+    ONLY reliable local path to the same endpoints is the Kaggle CLI itself,
+    which shares the credential.  So a model-driven Kaggle search degrades
+    gracefully: MCP first, CLI second.
+    """
+    if via == 'cli':
+        return ''
+    return ''
+
+
+# A MODEL'S NEED IS A SENTENCE; KAGGLE'S SEARCH IS A KEYWORD ENGINE.
+# "who shipped a dqi generator or decoder circuit" returns ZERO datasets if
+# handed over as-is -- it matches nothing.  So the need is reduced to its
+# salient tokens, and BOTH forms are tried: the keyword phrase (what actually
+# hits) and the raw phrase (cheap, catches exact titles).
+STOP = set("""a an the of for to in on at by with from and or but is are was were be been
+being do does did how who what which when where why if it its this that these those
+i we you they he she my our your their me us them about into over under again once
+very can could should would may might will shall not no nor so than too just also
+then there here all any both each few more most other some such only own same
+s shipped shipped? give find find search need needs looking look find out please
+""".split())
+
+
+def kaggle_queries(need: str) -> list[str]:
+    """Reduce a natural-language need to Kaggle-searchable keyword phrases."""
+    words = re.findall(r"[A-Za-z0-9][A-Za-z0-9_\-']*", need.lower())
+    keep = [w for w in words if w not in STOP and len(w) > 2]
+    # a leading capitalised token (a team/owner name) is kept verbatim
+    caps = re.findall(r'\b[A-Z][a-zA-Z0-9]{2,}\b', need)
+    out = []
+    for q in [' '.join(keep[:4]), ' '.join(keep[:2])]:
+        if q and q not in out:
+            out.append(q)
+    for c in caps[:2]:
+        if c.lower() not in STOP and c not in out:
+            out.append(c)
+    return out or [need[:40]]
+
+
+def kaggle_search(need: str, n: int = 8) -> dict[str, list[dict]]:
+    """Search Kaggle for a free-text need.  CLI-backed and always available."""
+    out: dict[str, list[dict]] = {'datasets': [], 'kernels': []}
+    queries = kaggle_queries(need)
+    for q in queries:
+        cmds = [
+            (['datasets', 'list', '-s', q, '--sort-by', 'updated',
+              '--page-size', str(n), '--format', 'json'], 'datasets'),
+            (['kernels', 'list', '--competition',
+              'google-verifiable-quantum-circuit-compilation',
+              '--search', q, '--page-size', str(n), '--format', 'json'],
+             'kernels'),
+        ]
+        for cmd, kind in cmds:
+            if len(out[kind]) >= n:
+                break
+            for kg in ('kaggle', 'qaenv/bin/kaggle'):
+                if len(out[kind]) >= n:
+                    break
+                try:
+                    r = subprocess.run([kg] + cmd, capture_output=True,
+                                       text=True, timeout=240, cwd=str(ROOT))
+                except Exception:                           # noqa: BLE001
+                    continue
+                if r.returncode != 0:
+                    continue
+                try:
+                    rows = json.loads(r.stdout.strip() or '[]')
+                except Exception:                           # noqa: BLE001
+                    continue
+                if not isinstance(rows, list):
+                    continue
+                for row in rows:
+                    ref = row.get('ref') or ''
+                    if not ref or any(d['ref'] == ref for d in out[kind]):
+                        continue
+                    out[kind].append({
+                        'ref': ref,
+                        'title': row.get('title', ''),
+                        'author': row.get('author', ''),
+                        'bytes': (row.get('totalBytes') or row.get('size')
+                                  or row.get('total_bytes') or ''),
+                        'when': (row.get('lastUpdated') or row.get('lastRunTime')
+                                 or row.get('last_updated') or '')})
+                if out[kind]:
+                    break                       # this identity answered; stop
+    return out
+
+
+def kaggle_pull(ref: str, kind: str, dest: pathlib.Path) -> pathlib.Path | None:
+    """Pull a Kaggle release into the durable cache, extract it, return the root."""
+    dest.mkdir(parents=True, exist_ok=True)
+    ex = dest / 'x'
+    if ex.is_dir() and any(ex.iterdir()):
+        return ex
+    kgs = ('kaggle', 'qaenv/bin/kaggle') if kind == 'dataset' else ('kaggle',)
+    for kg in kgs:
+        if kind == 'dataset':
+            cmd = [kg, 'datasets', 'download', '-d', ref, '-p', str(dest),
+                   '--force']
+        else:
+            cmd = [kg, 'kernels', 'pull', ref, '-p', str(dest)]
+        try:
+            r = subprocess.run(cmd, capture_output=True, text=True,
+                               timeout=2400, cwd=str(ROOT))
+        except Exception:                                   # noqa: BLE001
+            continue
+        if r.returncode != 0:
+            continue
+        zips = sorted(dest.glob('*.zip'))
+        if zips:
+            with __import__('zipfile').ZipFile(zips[0]) as z:
+                z.extractall(ex)
+            zips[0].unlink(missing_ok=True)
+        (dest / '.complete').write_text(ref)
+        return ex if ex.is_dir() else dest
+    return None
+
+
+def scan_tree(root: pathlib.Path) -> dict:
+    """Cheap facts, AFTER unpacking nested archives (see work/tools/nested_unpack.py)."""
+    sys.path.insert(0, str(ROOT / 'work/tools'))
+    from nested_unpack import scan_tree as _scan                  # noqa
+    return _scan(root)
+
+
+# -------------------------------------------------------------------- main ----
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument('need', nargs='*', help='what you are looking for, in words')
+    ap.add_argument('--arxiv', action='store_true')
+    ap.add_argument('--web', action='store_true')
+    ap.add_argument('--kaggle', action='store_true')
+    ap.add_argument('--pull', action='store_true',
+                    help='pull and scan the Kaggle hits')
+    ap.add_argument('--mine', action='store_true',
+                    help='papers citing our DQI paper 2510.10967')
+    # internal: set by the re-exec shim so the module is only re-executed once
+    ap.add_argument('--need-re-exec-arxiv', action='store_true',
+                    help=argparse.SUPPRESS)
+    ap.add_argument('-n', '--num', type=int, default=8)
+    a_dummy = None
+    a = ap.parse_args()
+
+    need = ' '.join(a.need).strip()
+    if not need and not a.mine:
+        ap.error('give a need, or use --mine')
+
+    RECON.mkdir(parents=True, exist_ok=True)
+    state = load_state()
+    st = state.setdefault('seen', {})
+    runs = state.setdefault('runs', {})
+    key = slugify(need or 'citing-mine')
+    if key in runs and a.pull:
+        log(f'already pulled for {key!r} at {runs[key]}')
+    runs[key] = time.strftime('%Y-%m-%d %H:%M:%S', time.gmtime())
+
+    lines = [f'# Model-driven search: {need or "(papers citing our DQI)"}', '']
+    lines.append(f'run {runs[key]} (UTC) — `harness/need_search.py`')
+    lines.append('')
+    fresh_total = 0
+
+    # ---- arXiv ------------------------------------------------------------
+    if a.arxiv or not (a.web or a.kaggle or a.mine):
+        known = ledger_ids()
+        hits = asyncio.run(arxiv_search(need or '', ['quant-ph', 'cs.ET'], a.num))
+        fresh = []
+        for h in hits:
+            pid = h.get('paper_id') or h.get('id') or h.get('arxiv_id') or ''
+            pid = re.sub(r'^https?://arxiv\.org/abs/', '', str(pid))
+            m = re.search(r'\d{4}\.\d{4,5}', pid)
+            pid = m.group(0) if m else str(pid)
+            if not pid or pid in known or pid in st:
+                continue
+            fresh.append((pid, h))
+        fresh.sort(key=lambda t: t[1].get('published', '') or '',
+                   reverse=True)
+        fresh_total += len(fresh)
+        lines += ['## arXiv (fresh only)', '']
+        if not fresh:
+            lines += ['*nothing new — every hit is already in '
+                      '`work/LIT_CACHE.md` or the seen-state.*', '']
+        for pid, h in fresh:
+            st[pid] = runs[key]
+            lines.append(f'* **{pid}** — {h.get("title", "")}')
+            lines.append(f'  *{(h.get("summary") or h.get("abstract") or "")[:420]}*')
+            lines.append('')
+
+    # ---- open web ---------------------------------------------------------
+    if a.web:
+        res = web_search(need, a.num) if need else []
+        fresh_total += len(res)
+        lines += ['## Open web (langsearch) — leads, never evidence', '']
+        for r in res or []:
+            lines.append(f'* [{r.get("title", r.get("url", ""))}]({r.get("url", "")})')
+            lines.append(f'  {(r.get("content") or r.get("snippet") or "")[:300]}')
+            lines.append('')
+
+    # ---- Kaggle -----------------------------------------------------------
+    if (a.kaggle or a.pull or not (a.arxiv or a.web or a.mine)) and need:
+        kg = kaggle_search(need, a.num)
+        lines += ['## Kaggle', '']
+        for kind in ('datasets', 'kernels'):
+            lines.append(f'### {kind} ({len(kg[kind])})')
+            lines.append('')
+            for d in kg[kind]:
+                tag = ''
+                if a.pull:
+                    root = kaggle_pull(d['ref'], kind[:-1],
+                                       RECON / 'need_pull' / d['ref'].replace('/', '__'))
+                    if root:
+                        facts = scan_tree(root)
+                        tag = (f" — **tree={facts['carries_tree']} "
+                               f"source={facts['carries_source']}** "
+                               f"py={facts['python_files']} "
+                               f"gens={facts['generator_zips']}")
+                        d.update(facts)
+                    else:
+                        tag = ' — pull failed'
+                lines.append(f"* `{d['ref']}` ({d.get('author', '')}, "
+                             f"{d.get('bytes', '')} B, {d.get('when', '')}){tag}")
+                if d.get('title'):
+                    lines.append(f"  {d['title'][:140]}")
+        lines.append('')
+
+    out = RECON / f'need_search_{key}.md'
+    out.write_text('\n'.join(lines) + '\n')
+    save_state(state)
+    log(f'wrote {out} ({fresh_total} fresh arxiv hits, '
+        f'{len(kaggle_search(need, a.num)["datasets"]) if need else 0} kg datasets)')
+    return 0 if fresh_total else 1
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())

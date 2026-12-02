@@ -1,0 +1,305 @@
+{
+ "_comment": "ON-LANE PAPER SEARCH BANK for harness/mcp_search.py.  Each entry is an arXiv query that the pipeline runs EVERY wake, so the agent always starts from a freshly searched candidate list instead of only the 8 narrow topic watches.  `days` = look-back window in days; `web` = also run this query through langsearch (costs tokens, so only the high-value ones).  Add a query here, never in code.",
+ "queries": [
+  {
+   "id": "loader-products",
+   "leg": "chemistry-loader",
+   "query": "Toffoli AND (minimization OR \"gate count\" OR synthesis) AND (Boolean OR reversible OR \"XOR\")",
+   "categories": [
+    "quant-ph",
+    "cs.ET"
+   ],
+   "max_results": 12,
+   "days": 120,
+   "web": true,
+   "why": "H57: the loader lane needs a smaller product set (123-131 products vs a 23-30 dim class space)."
+  },
+  {
+   "id": "algebraic-decomp",
+   "leg": "chemistry-loader",
+   "query": "(\"algebraic normal form\" OR \"rank decomposition\" OR \"tensor decomposition\" OR \"CP rank\") AND (Toffoli OR \"quantum circuit\") AND (minimization OR \"gate count\")",
+   "categories": [
+    "quant-ph",
+    "cs.ET"
+   ],
+   "max_results": 12,
+   "days": 180,
+   "web": true,
+   "why": "H57: our objective IS a GF(2) bilinear rank; any new decomposition result is a lever."
+  },
+  {
+   "id": "relative-phase-toffoli",
+   "leg": "chemistry-loader",
+   "query": "\"relative phase\" AND (Toffoli OR \"multiple control\")",
+   "categories": [
+    "quant-ph",
+    "cs.ET"
+   ],
+   "max_results": 10,
+   "days": 365,
+   "web": true,
+   "why": "H57: relative-phase Toffolis are cheaper per product; the loader needs exact CCX, so only useful if the phase cancels."
+  },
+  {
+   "id": "lutsynth-peephole",
+   "leg": "all",
+   "query": "(peephole OR \"circuit rewriting\" OR \"gate cancellation\" OR resynthesis) AND (quantum) AND (optimization OR \"gate count\")",
+   "categories": [
+    "quant-ph",
+    "cs.ET"
+   ],
+   "max_results": 12,
+   "days": 120,
+   "web": true,
+   "why": "Cross-leg: peephole rewrites on the shipped trees (invsqrt 1402 T, DQI 316 k T)."
+  },
+  {
+   "id": "qldpc-syndrome",
+   "leg": "dqi",
+   "query": "(\"LDPC\" OR \"surface code\" OR \"bivariate bicycle\") AND (syndrome OR decoder OR \"circuit-level distance\") AND (compile OR scheduling OR \"gate count\")",
+   "categories": [
+    "quant-ph",
+    "cs.ET"
+   ],
+   "max_results": 12,
+   "days": 120,
+   "web": true,
+   "why": "DQI leg = 900 q / 316 k Toffolis; syndrome-extraction compilation is the DQI mechanism."
+  },
+  {
+   "id": "decoded-interferometry",
+   "leg": "dqi",
+   "query": "\"decoded quantum interferometry\" OR (interferometric AND (eigenvalue OR \"tridiagonal\") AND quantum)",
+   "categories": [
+    "quant-ph"
+   ],
+   "max_results": 10,
+   "days": 365,
+   "web": false,
+   "why": "DQI: the verifier implements DQI; a better DQI construction is the only DQI mechanism."
+  },
+  {
+   "id": "amplitude-amplification",
+   "leg": "invsqrt",
+   "query": "(\"amplitude amplification\" OR \"state preparation\" OR \"amplitude estimation\") AND (circuit OR compilation) AND (depth OR \"gate count\" OR optimization)",
+   "categories": [
+    "quant-ph",
+    "cs.ET"
+   ],
+   "max_results": 12,
+   "days": 180,
+   "web": false,
+   "why": "invsqrt leg: 37 q / 1402 Toffoli; the leg is an amplitude-amplification/estimation chain."
+  },
+  {
+   "id": "measurement-based",
+   "leg": "invsqrt",
+   "query": "(\"measurement-based uncomputation\" OR \"based uncompute\" OR \"peephole uncomputation\") AND (qubits OR circuit)",
+   "categories": [
+    "quant-ph",
+    "cs.ET"
+   ],
+   "max_results": 10,
+   "days": 365,
+   "web": false,
+   "why": "invsqrt: our circuit is HMR/measurement-driven; uncomputation removal cuts Toffolis AND qubits."
+  },
+  {
+   "id": "chemistry-hamiltonian",
+   "leg": "chemistry",
+   "query": "(\"quantum chemistry\" OR Hamiltonian OR fermionic) AND (circuit OR \"state preparation\") AND (resource OR \"gate count\" OR compilation OR \"T-count\")",
+   "categories": [
+    "quant-ph",
+    "cs.ET"
+   ],
+   "max_results": 12,
+   "days": 120,
+   "web": true,
+   "why": "Chemistry leg: the score is lambda_eff * T * Q; better chemistry circuits move it."
+  },
+  {
+   "id": "tensor-contraction",
+   "leg": "chemistry",
+   "query": "(\"tensor network\" OR \"matrix product state\") AND (contraction OR \"hyperoptimized\") AND (cost OR complexity OR memory)",
+   "categories": [
+    "quant-ph",
+    "cs.DS",
+    "cs.CC"
+   ],
+   "max_results": 10,
+   "days": 120,
+   "web": false,
+   "why": "Chemistry: the full solve blew the 3 GB cap; contraction-order work may cut peak memory/time."
+  },
+  {
+   "id": "dyadic-rotation",
+   "leg": "all",
+   "query": "(dyadic OR \"binary approximation\") AND (phase OR rotation OR Rz) AND (quantum OR circuit) AND (error OR approximation OR synthesis)",
+   "categories": [
+    "quant-ph",
+    "cs.ET"
+   ],
+   "max_results": 10,
+   "days": 180,
+   "web": false,
+   "why": "All legs pay an angle-approximation tax; a cheaper angle class pays everywhere."
+  },
+  {
+   "id": "exact-cover-search",
+   "leg": "all",
+   "query": "(\"exact cover\" OR \"meet in the middle\" OR \"symbolic\" OR \"SAT\") AND (\"gate count\" OR synthesis) AND quantum",
+   "categories": [
+    "quant-ph",
+    "cs.ET",
+    "cs.AI"
+   ],
+   "max_results": 10,
+   "days": 120,
+   "web": false,
+   "why": "Our plan search is the bottleneck; a better exact search method is a direct H57 lever."
+  },
+  {
+   "id": "dqi-conditional-routing",
+   "leg": "dqi",
+   "query": "(\"conditional routing\" OR \"branch decoding\" OR \"history stack\") AND (Toffoli OR \"gate count\") AND (quantum OR reversible)",
+   "categories": [
+    "quant-ph",
+    "cs.ET"
+   ],
+   "max_results": 12,
+   "days": 365,
+   "web": true,
+   "why": "H63: the ONE unpriced literature mechanism for our DQI -- factor-2 cut on any branch-dependent multiply-accumulate (3n^2+17n-2 -> /2), arXiv 2610.22367.  Our extract/middle stages are exactly that shape."
+  },
+  {
+   "id": "dqi-hmr-uncompute",
+   "leg": "dqi",
+   "query": "(\"uncomputation\" OR \"dirty ancilla\" OR \"borrowed workspace\" OR \"measure and uncompute\") AND (Toffoli OR \"gate count\") AND (quantum OR reversible)",
+   "categories": [
+    "quant-ph",
+    "cs.ET"
+   ],
+   "max_results": 12,
+   "days": 365,
+   "web": true,
+   "why": "H64: the seed paper of our own competition (2610.23832) says uncomputing a temporary logical-AND wire can use HMR + classically-controlled CZ, saving 1 Toffoli per wire.  We need >=12,590 such pairs; the census is running."
+  },
+  {
+   "id": "dqi-additive-fft",
+   "leg": "dqi",
+   "query": "(\"additive FFT\" OR \"additive number theoretic transform\" OR \"additive DFT\") AND (reversible OR \"quantum circuit\" OR Toffoli OR ancilla)",
+   "categories": [
+    "quant-ph"
+   ],
+   "max_results": 12,
+   "days": 365,
+   "web": false,
+   "why": "H62: our DQI generator ships an additive_fft_phase_scan whose cost has ZERO literature coverage."
+  },
+  {
+   "id": "dqi-chien-forney",
+   "leg": "dqi",
+   "query": "(\"Chien search\" OR Forney OR \"syndrome decoding\") AND (reversible OR \"quantum circuit\") AND (Toffoli OR \"gate count\" OR ancilla)",
+   "categories": [
+    "quant-ph"
+   ],
+   "max_results": 12,
+   "days": 365,
+   "web": false,
+   "why": "H62: the scan/Forney stage of our DQI (46,379 Toffolis mean over 135 public DQIs, and closed-at-floor by the public ledger) has no published reversible cost model."
+  },
+  {
+   "id": "dqi-modular-arith",
+   "leg": "dqi",
+   "query": "(\"reversible\" OR \"quantum\") AND (\"modular inversion\" OR \"modular division\" OR \"continued fraction\") AND (\"gate count\" OR Toffoli OR ancilla)",
+   "categories": [
+    "quant-ph",
+    "cs.ET"
+   ],
+   "max_results": 12,
+   "days": 365,
+   "web": false,
+   "why": "H62: lane (b) proper -- our extract stage IS continued-fraction division over GF(2^12); the lane is EMPTY in arXiv (47 papers, all irrelevant)."
+  },
+  {
+   "id": "dqi-rev-lower-bound",
+   "leg": "dqi",
+   "query": "(\"reversible circuit\" OR \"quantum circuit\") AND (\"lower bound\" OR optimality) AND (\"modular arithmetic\" OR polynomial OR Euclidean)",
+   "categories": [
+    "quant-ph",
+    "cs.ET"
+   ],
+   "max_results": 12,
+   "days": 365,
+   "web": false,
+   "why": "H62: lower bounds for reversible modular arithmetic -- the only thing that can certify that the DQI lane is truly closed."
+  },
+  {
+   "id": "dqi-berlekamp-massey",
+   "leg": "dqi",
+   "query": "(\"Berlekamp-Massey\" OR \"half GCD\" OR \"half PEEA\") AND (Toffoli OR \"gate count\" OR reversible OR \"quantum circuit\")",
+   "categories": [
+    "quant-ph",
+    "cs.ET"
+   ],
+   "max_results": 12,
+   "days": 365,
+   "web": false,
+   "why": "H62: our key_equation_other stage (BM family) -- lane EMPTY (1 paper, a qudit code)."
+  },
+  {
+   "id": "ancilla-space-tradeoff",
+   "leg": "invsqrt",
+   "query": "(ancilla OR \"qubit count\" OR \"space-time tradeoff\" OR \"width\") AND (reversible OR \"quantum circuit\") AND (arithmetic OR adder OR \"square root\" OR division)",
+   "categories": [
+    "quant-ph",
+    "cs.ET"
+   ],
+   "max_results": 12,
+   "days": 365,
+   "web": true,
+   "why": "H70: the invsqrt score is Q*(Toffolis+T/4), linear in Q, so 2 qubits = +0.63 GM = #4; the relabelling optimum is already 36 (max-overlap 36), so only a new arithmetic layout can win. This lane had NO dedicated query until 2026-12-02."
+  },
+  {
+   "id": "factorized-boolean",
+   "leg": "chemistry-loader",
+   "query": "(\"factorized\" OR \"factored\" OR \"shared factors\") AND (Boolean OR \"reversible circuit\") AND (synthesis OR \"gate count\" OR qubit)",
+   "categories": [
+    "quant-ph",
+    "cs.LO",
+    "cs.ET"
+   ],
+   "max_results": 12,
+   "days": 365,
+   "web": true,
+   "why": "H48/H57: arXiv 2608.27430 claims factorized Boolean representations trade wide ops for narrow ones AND reduce qubit count; chemistry 1 qubit = 32 Toffolis, so a qubit-for-operation trade is the right shape. Watch for follow-ups."
+  },
+  {
+   "id": "classical-control-loading",
+   "leg": "chemistry-loader",
+   "query": "(\"classically controlled\" OR \"feed-forward\" OR \"measurement-based\") AND (\"table lookup\" OR QROM OR \"state preparation\" OR loading) AND (Toffoli OR \"T-count\" OR \"gate count\")",
+   "categories": [
+    "quant-ph",
+    "cs.ET"
+   ],
+   "max_results": 12,
+   "days": 365,
+   "web": true,
+   "why": "2026-12-02: the chemistry loaders load 35 bits x 1219 addresses with only 220 CCX because the table lives in 52,437 classically-controlled ops (free in T). That IS our moat; a paper that reduces the quantum part of a measurement/feed-forward loader attacks the only controllable 6,608 T on the chemistry leg (270 CCX = #4)."
+  }
+ ],
+ "web_queries": [
+  {
+   "id": "web-kaggle-frontier",
+   "query": "kaggle \"google-verifiable-quantum-circuit-compilation\" leaderboard submission score",
+   "count": 8,
+   "why": "Competitor announcements land on blogs before the radar sees them."
+  },
+  {
+   "id": "web-loader-news",
+   "query": "quantum circuit compilation Toffoli gate count reduction new method 2026",
+   "count": 6,
+   "why": "Broad catch-all for gate-count methods we do not have a query for."
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+#!/usr/bin/env bash
+# gh_sync.sh — mirror the campaign's durable state to GitHub (Duytan1801/kaggle-quantum).
+# WHY: /tmp/opencode is volatile and this campaign runs across compactions and
+# machine restarts. The repo is the durable, independently-checkable copy of:
+#   state/  ledgers + hypothesis queue + goals + doctrine + calibration
+#   harness/ wake prompt + mechanical gates (submit_gate.sh) + scripts
+#   tools/  work/tools scripts (the campaign's actual capability)
+#   trees/vN/ the GATED submission zip (exact submitted bytes) + sha table + receipt
+#
+# Usage: harness/gh_sync.sh [label]
+# Token: $GH_TOKEN, else ~/.config/qcc/gh_token (mode 600). Never committed.
+set -u
+PROJ=/home/bandoc/Downloads/opencode
+LABEL="${1:-sync}"
+S=/tmp/opencode/ghstage
+LOG=$PROJ/work/gh_sync.log
+
+export GH_TOKEN="${GH_TOKEN:-$(cat "$HOME/.config/qcc/gh_token" 2>/dev/null)}"
+if [ -z "${GH_TOKEN:-}" ]; then
+  echo "gh_sync: no token (set GH_TOKEN or create ~/.config/qcc/gh_token)" | tee -a "$LOG"
+  exit 1
+fi
+
+rm -rf "$S"; mkdir -p "$S/state" "$S/harness" "$S/tools" "$S/trees"
+
+# ---- state -----------------------------------------------------------------
+cp -f "$PROJ"/work/RESEARCH_STATE.md "$PROJ"/work/GOALS.md "$PROJ"/work/RESEARCH_DOCTRINE.md \
+      "$PROJ"/work/CALIBRATION.md "$PROJ"/RESEARCH.md "$PROJ"/KERNEL_WATCH.md "$PROJ"/MOAT_LOOP.md \
+      "$S/state/" 2>/dev/null
+[ -f "$PROJ/work/GITHUB_BACKUP.md" ] && cp -f "$PROJ/work/GITHUB_BACKUP.md" "$S/state/"
+
+# ---- harness ---------------------------------------------------------------
+# WHY a glob and not a whitelist: the whitelist silently omitted the SENSOR
+# (mcp_search.py, lit_sources.py, mcp_queries.json, need_search.py).  On
+# 2026-12-01 the arXiv transport started returning 403 and the pipeline wrote
+# "0 new candidates" every wake; the fix lived only in this working copy and a
+# restart would have restored the blind pipeline.  Anything that is code or
+# config must be mirrored automatically.
+#   NOT mirrored: *.log (campaign_wake.log is 22 MB of narration), *.bak-*
+#   (superseded), and anything matching *token*/*key*/*secret* (credentials
+#   live in ~/.config/qcc and must never enter the repo).
+for f in "$PROJ"/harness/*.py "$PROJ"/harness/*.sh "$PROJ"/harness/*.json \
+         "$PROJ"/harness/*.md; do
+  [ -f "$f" ] || continue
+  b=$(basename "$f")
+  case "$b" in
+    *.bak-*|*.log) continue ;;
+    *token*|*key*|*secret*) echo "gh_sync: refusing to mirror $b"; continue ;;
+  esac
+  cp -f "$f" "$S/harness/"
+done
+
+# ---- harvest (the durable public-release radar state) ----------------------
+# work/harvest/ holds the radar's ledger, the PENDING queue (the sensor the
+# wake prompt reads) and the author watch-list.  It must be in the mirror: it
+# is the state that stops us from re-discovering the same release forever.
+if [ -d "$PROJ/work/harvest" ]; then
+  mkdir -p "$S/harvest"
+  for f in PENDING.tsv SEEN.tsv AUTHORS.txt ADOPTED.tsv watch.log; do
+    [ -f "$PROJ/work/harvest/$f" ] && cp -f "$PROJ/work/harvest/$f" "$S/harvest/"
+  done
+fi
+
+# ---- tools -----------------------------------------------------------------
+for f in "$PROJ"/work/tools/*.py "$PROJ"/work/tools/*.sh; do
+  [ -f "$f" ] && cp -f "$f" "$S/tools/"
+done
+# the atlas toolkit is a DIRECTORY (qccscope, kmsim, splice_dp, refit) — the
+# glob above misses it, and it is the capability that made compiled-circuit
+# surgery possible.
+if [ -d "$PROJ/work/tools/atlas_tools" ]; then
+  mkdir -p "$S/tools/atlas_tools"
+  cp -rf "$PROJ/work/tools/atlas_tools/." "$S/tools/atlas_tools/" 2>/dev/null
+fi
+
+# ---- latest gated tree ----------------------------------------------------
+LATEST=$(ls -1 "$PROJ"/work/sha_tables/sha_table_v*.txt 2>/dev/null | sed 's|.*/sha_table_v||; s|\.txt$||' | sort -V | tail -1)
+if [ -n "${LATEST:-}" ]; then
+  V="v$LATEST"; mkdir -p "$S/trees/$V"
+  TREE=$(python3 - "$PROJ/work/sha_tables/sha_table_v${LATEST}.txt" <<'EOF'
+import json,sys
+print(json.load(open(sys.argv[1])).get("tree","")[:80])
+EOF
+)
+  # The gated zip is persisted by submit_gate.sh at work/trees/$V/submission.zip
+  # (the EXACT bytes that were submitted).  Fall back to the volatile gate_zip
+  # dirs only if that durable copy is missing.
+  ZIP="$PROJ/work/trees/$V/submission.zip"
+  [ -f "$ZIP" ] || ZIP=$(ls -1t /tmp/opencode/gate_zip.*/submission.zip 2>/dev/null | head -1)
+  if [ -n "$ZIP" ] && [ -f "$ZIP" ] && [ -f "$PROJ/work/sha_tables/sha_table_v${LATEST}.txt" ]; then
+    cp -f "$ZIP" "$S/trees/$V/submission.zip"
+    cp -f "$PROJ/work/sha_tables/sha_table_v${LATEST}.txt" "$S/trees/$V/SHA_TABLE.json"
+    R="$PROJ/work/trees/$V/RECEIPT.json"
+    [ -f "$R" ] || R=$(ls -1t /tmp/opencode/moat*/V*_RECEIPT.json /tmp/opencode/kernel_out*/V*_RECEIPT.json 2>/dev/null | head -1)
+    [ -f "$R" ] && cp -f "$R" "$S/trees/$V/RECEIPT.json"
+    echo "$TREE" > "$S/trees/$V/README.txt"
+  fi
+fi
+# ---- generator-source archives (durable copy of the public generator lanes) --
+# The q2026-v154 generator bundles are large (many small files); the original
+# .tar.gz archives are pushed as release assets instead of as tree blobs, so
+# the mirror keeps a re-extractable copy of every generator we own.
+GEN="$PROJ/work/gens/q2026_v154"
+if [ -d "$GEN" ]; then
+  mkdir -p "$S/gens/q2026_v154"
+  for t in "$GEN"/*.tar.gz; do
+    [ -f "$t" ] || continue
+    cp -f "$t" "$S/gens/q2026_v154/"
+  done
+  for d in "$GEN"/*/; do
+    [ -d "$d" ] || continue
+    n=$(basename "$d")
+    if [ -f "$GEN/$n/README.md" ] || [ -f "$GEN/$n/BUILD.json" ]; then
+      mkdir -p "$S/gens/q2026_v154/$n"
+      for f in README.md BUILD.json MANIFEST.json SHA256SUMS build.py; do
+        [ -f "$GEN/$n/$f" ] && cp -f "$GEN/$n/$f" "$S/gens/q2026_v154/$n/"
+      done
+    fi
+  done
+  if [ -f "$PROJ/work/recon/q2026_v154_generator_sources_2026-11-23.md" ]; then
+    cp -f "$PROJ/work/recon/q2026_v154_generator_sources_2026-11-23.md" "$S/gens/q2026_v154/"
+  fi
+fi
+
+# ---- manifest (sha of everything pushed) -----------------------------------
+python3 - "$S" > "$S/MANIFEST.json" <<'EOF'
+import hashlib, json, os, sys
+root = sys.argv[1]; out = {}
+for r, _, ns in os.walk(root):
+    if "__pycache__" in r or r == root: continue
+    for n in ns:
+        p = os.path.join(r, n); rel = os.path.relpath(p, root)
+        if rel == "MANIFEST.json": continue
+        h = hashlib.sha256()
+        with open(p, "rb") as f:
+            for c in iter(lambda: f.read(1 << 20), b""): h.update(c)
+        out[rel] = {"sha256": h.hexdigest(), "size": os.path.getsize(p)}
+json.dump({"files": out}, open(os.path.join(root, "MANIFEST.json"), "w"), indent=1)
+EOF
+
+python3 "$PROJ/work/tools/gh_push.py" "$S" Duytan1801/kaggle-quantum main "$LABEL" >> "$LOG" 2>&1
+RC=$?
+tail -2 "$LOG" | tee -a /dev/null
+exit $RC
