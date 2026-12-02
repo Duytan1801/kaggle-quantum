@@ -29,6 +29,18 @@ cp -f "$PROJ"/work/RESEARCH_STATE.md "$PROJ"/work/GOALS.md "$PROJ"/work/RESEARCH
       "$S/state/" 2>/dev/null
 [ -f "$PROJ/work/GITHUB_BACKUP.md" ] && cp -f "$PROJ/work/GITHUB_BACKUP.md" "$S/state/"
 
+# WHY LIT_CACHE + recon notes: the literature ledger is the campaign's
+# anti-rediscovery memory and the recon notes are the deep verdicts behind it.
+# They were NOT mirrored (only RESEARCH_STATE/KERNEL_WATCH/CALIBRATION were), so
+# the "durable, independently-checkable copy" was missing the one file the
+# protocol says to check before every search.  Mirror the ledger and the small
+# recon *.md notes only — work/recon/need_pull/ holds GBs of pulled trees.
+cp -f "$PROJ"/work/LIT_CACHE.md "$S/state/" 2>/dev/null
+mkdir -p "$S/recon"
+for f in "$PROJ"/work/recon/*.md; do
+  [ -f "$f" ] && cp -f "$f" "$S/recon/"
+done
+
 # ---- harness ---------------------------------------------------------------
 # WHY a glob and not a whitelist: the whitelist silently omitted the SENSOR
 # (mcp_search.py, lit_sources.py, mcp_queries.json, need_search.py).  On
