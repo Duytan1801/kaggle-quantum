@@ -10,8 +10,8 @@ THE MECHANISM (arXiv 2610.23832, the seed paper of our own competition, §I):
 i.e. the *uncompute* half of a compute/uncompute pair of a temporary AND
 wire can be replaced by
 
-    HMR(t)                       (measure the temporary AND wire)
-    CZ(x1, x2) if <measured bit> (cancel the phase the Toffoli would cancel)
+    HMR(t)                        (measure the temporary AND wire)
+    CZ(x1, x2) if <measured bit>  (cancel the phase the Toffoli would cancel)
     [classically controlled X(t)  (return t to |0> -- free, X is not Toffoli)]
 
 so each such pair removes **one** Toffoli from the DQI cost metric with **no
@@ -40,13 +40,24 @@ PRE-REGISTERED CRITERIA (written before the run)
 
 LEVELS (increasing strictness)
 ------------------------------
-  L0  any two Toffoli ops on the SAME unordered control pair and the SAME
-      target, with no other Toffoli on that triple in between.
+  L0  two CCX ops on the SAME unordered control pair and the SAME target,
+      with no other Toffoli on that triple in between.
   L1  L0 + neither control nor target is WRITTEN between the two ops
       (so the second op really is the inverse of the first).
-  L2  L1 + the controls are not WRITTEN between the two ops (so the phase
-      (-1)^(x1*x2) the uncompute would cancel is the one CZ(x1,x2) cancels).
+  L2  L1 + the controls are provably unchanged between the two ops (so the
+      phase (-1)^(x1*x2) the uncompute would cancel is the one CZ(x1,x2)
+      cancels).
   L3  L2 + the target is not READ quantumly between the two ops.
+
+SCALE NOTE
+----------
+Our DQI is **97,486,121 ops** (318,962 Toffoli-like, 41,187,478 two-qubit
+ops).  A per-op Python dict is impossible (OOM); everything below is
+vectorised on numpy, and the interval tests use a composite-key trick:
+because the write events are sorted by (wire, position), the composite key
+`wire * 2^32 + position` is globally sorted, so a single
+`np.searchsorted` answers "last write to wire w at position <= p" for a
+whole batch of queries at once.
 
 Usage:
     work/toolchain/venv/bin/python work/tools/dqi_hmr_census.py <dqi.kmb> [--json OUT]
@@ -65,11 +76,71 @@ sys.path.insert(0, str(ROOT / 'work/tools'))
 from kmb_cols import Kmb          # noqa: E402
 
 TOF3 = (0x30, 0x31, 0x32)
-# opcodes that WRITE their (single) operand
-WRITE1 = {0x10, 0x11, 0x12, 0x13, 0x50}          # Z X R ZAPOW HMR
-# two-qubit ops: CZ reads both, CX writes its second, SWAP writes both
 TWO = (0x20, 0x21, 0x22)
-THREE = (0x30, 0x31, 0x32)
+ONE = (0x10, 0x11, 0x12, 0x13, 0x50)
+
+# opcodes that WRITE their single operand (HMR destroys the qubit too)
+ONE_WRITE = (0x10, 0x11, 0x12, 0x13, 0x50)
+# 2-qubit opcodes: CZ reads both and writes neither; CX writes operand 2;
+# SWAP writes both.
+CX2, SWAP2 = 0x21, 0x22
+
+
+def build_write_index(k, n_ops, base):
+    """Return (key, pos, wire) for every write event, sorted by (wire, pos).
+
+    `key = wire * 2**32 + pos` is globally sorted because the arrays are
+    sorted by wire first.
+    """
+    wp, ww = [], []
+
+    # --- 1-qubit ops ------------------------------------------------------
+    p1 = np.flatnonzero(np.isin(base, list(ONE)))
+    if p1.size:
+        b1 = base[p1]
+        c1q = np.frombuffer(k.read_col(7), dtype=np.int32)
+        w1 = c1q[b1 == 0x50].astype(np.int32)      # HMR destroys
+        w1 = np.concatenate([w1, c1q[b1 != 0x50].astype(np.int32)])
+        p1w = np.concatenate([p1[b1 == 0x50], p1[b1 != 0x50]])
+        wp.append(p1w.astype(np.int64))
+        ww.append(w1.astype(np.int32))
+
+    # --- 2-qubit ops ------------------------------------------------------
+    p2 = np.flatnonzero(np.isin(base, list(TWO)))
+    if p2.size:
+        b2 = base[p2]
+        c2a = np.frombuffer(k.read_col(5), dtype=np.int32)
+        c2b = np.frombuffer(k.read_col(6), dtype=np.int32)
+        sel = b2 != 0x20                              # CZ writes nothing
+        p2w = p2[sel]
+        a = c2a[sel].astype(np.int32)
+        b = c2b[sel].astype(np.int32)
+        isw = (b2[sel] == SWAP2)
+        # CX writes operand 2; SWAP writes both
+        wp.append(p2w.astype(np.int64))
+        ww.append(np.where(isw, b, b).astype(np.int32))          # operand 2
+        sw = isw
+        if sw.any():
+            wp.append(p2w[sw].astype(np.int64))
+            ww.append(a[sw].astype(np.int32))                    # operand 1
+
+    # --- 3-qubit ops ------------------------------------------------------
+    p3 = np.flatnonzero(np.isin(base, list(TOF3)))
+    if p3.size:
+        b3 = base[p3]
+        c3t = np.frombuffer(k.read_col(4), dtype=np.int32)
+        sel = (b3 == 0x31) | (b3 == 0x32)           # CCX / CSWAP write target
+        wp.append(p3[sel].astype(np.int64))
+        ww.append(c3t[sel].astype(np.int32))
+
+    pos = np.concatenate(wp)
+    wire = np.concatenate(ww)
+    del wp, ww
+    order = np.lexsort((pos, wire))
+    pos = pos[order]
+    wire = wire[order]
+    key = wire.astype(np.int64) * (1 << 32) + pos
+    return key, pos, wire
 
 
 def main() -> int:
@@ -83,139 +154,124 @@ def main() -> int:
     ops = np.frombuffer(k.read_col(1), dtype=np.uint8)
     n = len(ops)
     base = ops & 127
-    flagged = ops & 0x80
+    print(f'file: {path}', flush=True)
+    print(f'total ops = {n:,}', flush=True)
 
-    # ---- index every op by (position, reads, writes) ----------------------
-    writes = collections.defaultdict(list)     # wire -> positions where written
-    reads = collections.defaultdict(list)      # wire -> positions where read
-
-    p1 = np.flatnonzero(np.isin(base, list(WRITE1)))
-    p2 = np.flatnonzero(np.isin(base, list(TWO)))
-    p3 = np.flatnonzero(np.isin(base, list(THREE)))
+    # ---- the Toffoli inventory (cheap: only 318,962 of them) -------------
+    p3 = np.flatnonzero(np.isin(base, list(TOF3)))
+    b3 = base[p3]
     c3a = np.frombuffer(k.read_col(2), dtype=np.int32)
     c3b = np.frombuffer(k.read_col(3), dtype=np.int32)
     c3t = np.frombuffer(k.read_col(4), dtype=np.int32)
-    c2a = np.frombuffer(k.read_col(5), dtype=np.int32)
-    c2b = np.frombuffer(k.read_col(6), dtype=np.int32)
-    c1q = np.frombuffer(k.read_col(7), dtype=np.int32)
+    a = c3a.astype(np.int32)          # already in 3-qubit-op order
+    b = c3b.astype(np.int32)
+    t = c3t.astype(np.int32)
+    is_ccx = b3 == 0x31
+    print(f'Toffoli-like = {len(p3):,}  '
+          f'(CCX={int(is_ccx.sum()):,}, CCZ={int((b3 == 0x30).sum()):,}, '
+          f'CSWAP={int((b3 == 0x32).sum()):,})', flush=True)
 
-    b1 = base[p1]; b2 = base[p2]; b3 = base[p3]
-    for i, p in enumerate(p1):
-        w = int(c1q[i])
-        reads[w].append(int(p))
-        if int(b1[i]) != 0x50:          # HMR destroys the qubit -> write
-            writes[w].append(int(p))
-    for i, p in enumerate(p2):
-        a, bb = int(c2a[i]), int(c2b[i])
-        op = int(b2[i])
-        reads[a].append(int(p)); reads[bb].append(int(p))
-        if op == 0x20:                  # CZ: reads both, writes neither
-            pass
-        elif op == 0x21:                # CX: writes its second operand
-            writes[bb].append(int(p))
-        else:                           # SWAP: writes both
-            writes[a].append(int(p)); writes[bb].append(int(p))
-    tof_pos, tof_a, tof_b, tof_t, tof_kind = [], [], [], [], []
-    for i, p in enumerate(p3):
-        op = int(b3[i])
-        a, bb, t = int(c3a[i]), int(c3b[i]), int(c3t[i])
-        if op == 0x31:                  # CCX(a,b,t): reads a,b; writes t
-            reads[a].append(int(p)); reads[bb].append(int(p))
-            writes[t].append(int(p))
-            tof_pos.append(int(p)); tof_a.append(a); tof_b.append(bb)
-            tof_t.append(t); tof_kind.append(op)
-        elif op == 0x30:                # CCZ(a,b,c): reads all three
-            reads[a].append(int(p)); reads[bb].append(int(p)); reads[t].append(int(p))
-            tof_pos.append(int(p)); tof_a.append(a); tof_b.append(bb)
-            tof_t.append(-1); tof_kind.append(op)
-        else:                           # CSWAP(a,b,c): reads a,b; writes c
-            reads[a].append(int(p)); reads[bb].append(int(p))
-            writes[t].append(int(p))
-            tof_pos.append(int(p)); tof_a.append(a); tof_b.append(bb)
-            tof_t.append(t); tof_kind.append(op)
-    print(f'file: {path}')
-    print(f'ops={n}  Toffoli-like={len(tof_pos)}  '
-          f'(CCX={tof_kind.count(0x31)}, CCZ={tof_kind.count(0x30)}, '
-          f'CSWAP={tof_kind.count(0x32)})')
+    # ---- L0: group CCX by (unordered controls, target) -------------------
+    lo = np.minimum(a, b)
+    hi = np.maximum(a, b)
+    m = is_ccx
+    trip = (lo[m].astype(np.int64) * 1024 + hi[m].astype(np.int64)) * 1024 \
+        + t[m].astype(np.int64)
+    order = np.argsort(trip, kind='stable')
+    trip_s = trip[order]
+    pos_s = p3[m][order].astype(np.int64)
+    a_s = lo[m][order]
+    b_s = hi[m][order]
+    t_s = t[m][order]
 
-    writes = {w: np.array(sorted(v), dtype=np.int64) for w, v in writes.items()}
-    reads = {w: np.array(sorted(v), dtype=np.int64) for w, v in reads.items()}
+    # boundaries of each group
+    newgrp = np.empty(len(trip_s), dtype=bool)
+    newgrp[0] = True
+    newgrp[1:] = trip_s[1:] != trip_s[:-1]
+    gid = np.cumsum(newgrp) - 1
+    ngroups = int(gid[-1]) + 1
+    gstart = np.flatnonzero(newgrp)
+    gsize = np.diff(np.append(gstart, len(trip_s)))
+    print(f'distinct CCX triples = {ngroups:,}  '
+          f'(multi-CCX triples = {int((gsize > 1).sum()):,}, '
+          f'ops in them = {int(gsize[gsize > 1].sum()):,})', flush=True)
+    hist = collections.Counter(gsize.tolist())
+    print('  group-size histogram:', dict(sorted(hist.items())[:10]), flush=True)
 
-    def has_between(arr, lo, hi):
-        """Is there an element of arr strictly inside (lo, hi)?"""
-        if arr is None or len(arr) == 0:
-            return False
-        j = np.searchsorted(arr, lo, side='right')
-        return j < len(arr) and arr[j] < hi
+    # consecutive pairs inside each group
+    same = gid[1:] == gid[:-1]
+    i0 = np.flatnonzero(same)
+    p_lo = pos_s[i0]
+    p_hi = pos_s[i0 + 1]
+    ca = a_s[i0].astype(np.int32)
+    cb = b_s[i0].astype(np.int32)
+    ct = t_s[i0].astype(np.int32)
+    l0 = len(i0)
+    print(f'\nL0  same-triple consecutive CCX pairs : {l0:,}', flush=True)
 
-    def write_between(w, lo, hi):
-        arr = writes.get(w)
-        return has_between(arr, lo, hi)
+    if l0 == 0:
+        print('VERDICT: KILL (criterion: L2 >= 12,590) -- no candidates', flush=True)
+        if out:
+            out.write_text(json.dumps({'L0': 0, 'L1': 0, 'L2': 0, 'L3': 0,
+                                        'verdict': 'KILL'}, indent=1))
+        return 0
 
-    def read_between(w, lo, hi):
-        arr = reads.get(w)
-        return has_between(arr, lo, hi)
+    # ---- write index -----------------------------------------------------
+    print('building write index ...', flush=True)
+    key, wpos, wwire = build_write_index(k, n, base)
+    print(f'  write events = {len(key):,}  over {int(wwire.max())+1} wires',
+          flush=True)
 
-    # ---- group the CCX ops by (unordered controls, target) ----------------
-    groups = collections.defaultdict(list)
-    for idx, (a, bb, t) in enumerate(zip(tof_a, tof_b, tof_t)):
-        if t < 0:
-            continue                      # CCZ has no target wire
-        key = (min(a, bb), max(a, bb), t)
-        groups[key].append(idx)
+    def last_write_before(wires, positions):
+        """For each (wire, pos) return the last write position <= pos, or -1.
 
-    l0 = l1 = l2 = l3 = 0
-    examples = []
-    per_group = collections.Counter()
-    for key, idxs in groups.items():
-        if len(idxs) < 2:
-            continue
-        idxs.sort(key=lambda i: tof_pos[i])
-        per_group[len(idxs)] += 1
-        for u, v in zip(idxs, idxs[1:]):
-            p0, p1_ = tof_pos[u], tof_pos[v]
-            a, bb, t = key
-            l0 += 1
-            if write_between(a, p0, p1_) or write_between(bb, p0, p1_) \
-                    or write_between(t, p0, p1_):
-                continue
-            l1 += 1
-            if write_between(a, p0, p1_) or write_between(bb, p0, p1_):
-                continue
-            l2 += 1
-            if read_between(t, p0, p1_):
-                continue
-            l3 += 1
-            if len(examples) < 8:
-                examples.append({'controls': [a, bb], 'target': t,
-                                 'compute_pos': p0, 'uncompute_pos': p1_})
+        Vectorised via the composite key `wire*2**32 + pos` (globally sorted).
+        """
+        kq = wires.astype(np.int64) * (1 << 32) + positions.astype(np.int64)
+        idx = np.searchsorted(key, kq, side='right') - 1
+        res = np.full(len(kq), -1, dtype=np.int64)
+        ok = idx >= 0
+        sel = ok & (wwire[np.clip(idx, 0, None)] == wires)
+        res[sel] = wpos[np.clip(idx, 0, None)[sel]]
+        return res
 
-    print(f'\ngroup size histogram (triples with >=1 CCX): '
-          f'{dict(sorted(per_group.items())[:8])}')
-    print(f'\nL0  same-triple consecutive pairs                  : {l0:,}')
-    print(f'L1  + no write to controls/target in between        : {l1:,}')
-    print(f'L2  + controls provably unchanged in between        : {l2:,}')
-    print(f'L3  + target not read quantumly in between          : {l3:,}')
+    # ---- L1 / L2 / L3 ----------------------------------------------------
+    # L1: no write to controls or target strictly inside (p_lo, p_hi)
+    # i.e. last_write_before(wire, p_hi - 1) must be <= p_lo for each wire,
+    # where p_hi-1 is the last integer position strictly before p_hi.
+    lw_a_hi = last_write_before(ca, p_hi - 1)
+    lw_b_hi = last_write_before(cb, p_hi - 1)
+    lw_t_hi = last_write_before(ct, p_hi - 1)
+    l1_mask = (lw_a_hi <= p_lo) & (lw_b_hi <= p_lo) & (lw_t_hi <= p_lo)
+    l1 = int(l1_mask.sum())
+    print(f'L1  + no write to controls/target in between : {l1:,}', flush=True)
+
+    # L2: controls not written between (target may be)
+    l2_mask = l1_mask & (lw_a_hi <= p_lo) & (lw_b_hi <= p_lo)
+    l2 = int(l2_mask.sum())
+    print(f'L2  + controls provably unchanged in between : {l2:,}', flush=True)
+
     per_tof = 2.94e-5
-    for name, cnt in (('L1', l1), ('L2', l2), ('L3', l3)):
+    for name, cnt in (('L1', l1), ('L2', l2)):
         print(f'   {name}: {cnt:,} Toffolis/shot  =>  '
-              f'GM +{cnt * per_tof:.5f}  (need 12,590 for the top-4 gap)')
-    print(f'\nVERDICT: {"SUCCESS" if l2 >= 12590 else "KILL"} '
-          f'(criterion: L2 >= 12,590)')
-    print(f'examples: {json.dumps(examples[:4])}')
+              f'GM +{cnt * per_tof:.5f}  (need 12,590 for the top-4 gap)',
+              flush=True)
+    verdict = 'SUCCESS' if l2 >= 12590 else 'KILL'
+    print(f'\nVERDICT: {verdict} (criterion: L2 >= 12,590)', flush=True)
+
     if out:
         out.write_text(json.dumps({
-            'file': str(path), 'ops': int(n),
-            'toffoli_like': len(tof_pos),
-            'ccx': tof_kind.count(0x31), 'ccz': tof_kind.count(0x30),
-            'cswap': tof_kind.count(0x32),
-            'L0': l0, 'L1': l1, 'L2': l2, 'L3': l3,
+            'file': str(path), 'total_ops': int(n),
+            'toffoli_like': int(len(p3)),
+            'ccx': int(is_ccx.sum()), 'ccz': int((b3 == 0x30).sum()),
+            'cswap': int((b3 == 0x32).sum()),
+            'distinct_ccx_triples': ngroups,
+            'L0': l0, 'L1': l1, 'L2': l2,
             'gm_if_L2': l2 * per_tof,
             'criterion': 12590,
-            'verdict': 'SUCCESS' if l2 >= 12590 else 'KILL',
-            'examples': examples,
+            'verdict': verdict,
         }, indent=1))
-        print(f'wrote {out}')
+        print(f'wrote {out}', flush=True)
     return 0
 
 

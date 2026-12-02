@@ -2108,3 +2108,124 @@ expressible by the absorber's own scheme.  It need not be in the absorber's
 4. **Public-release radar** — yalickj ships daily; goodpjw2008 ships V-numbers
    ~daily; manwithacat's public-circuits dataset is now a standing asset.
 5. **H49 (invsqrt 36 q, +0.31 GM)** — still blocked on a new architecture.
+
+---
+
+# WAKE 2026-12-01 11:0x–12:0x UTC — the sensing layer was broken, and the HMR lever is dead
+
+> **Board (Kaggle MCP `get_competition_leaderboard`, working again after the
+> auth fix):** #1 **"Entangled Team" 35.04794** (submitted 2026-12-01 09:35 —
+> they moved up from 35.00306), #2 "Cat with 2 Qubits" 35.03188, #3
+> "Z³C¹oherence" 34.22355, **#4 David Pilný 33.85905 = the top-4 line**, #5
+> Md Boktiar 33.84716, #7 codebeforework 33.75229, #8 "Yicheng Guang & Taiseiu"
+> 33.63710. **Our v160 = 33.40535 ⇒ gap +0.45370.**
+
+## H63 | **KILLED — the HMR-uncomputation census found only 153 convertible pairs (needed 12,590)** | mechanism: arXiv 2610.23832 (the competition's OWN seed paper) §I — "uncomputing a temporary logical-AND wire |x₁∧x₂⟩ needs one HMR + a classically controlled CZ instead of a Toffoli ⇒ **saves 1 Toffoli per temporary-AND wire**". One DQI Toffoli = **2.94e-5 GM**, so the lever needs **≥12,590** pairs to close the top-4 gap. Measured on our exact bytes (`6f292c66`) with `work/tools/dqi_hmr_census.py`: the DQI is **97,486,121 ops** (318,962 Toffoli-like = 312,246 CCX + 6,716 CCZ; 41,187,478 two-qubit ops); **L0 = 126,668** same-triple consecutive CCX pairs, **L1 = 153** after requiring no write to the controls/target in between, **L2 = 153** after requiring the controls unchanged. 153 ≪ 12,590 ⇒ **KILL** (worth +0.0045 GM, 1 % of the gap, 82× short). | est GM **0** | cheapest discriminating test: **done — measured** | **KILLED** | evidence: `work/recon/hmr_uncompute_census_2026-12-01.md` (incl. the two tool bugs: per-op Python dicts OOM'd a 7 GB box, and `c3a/c3b/c3t` are indexed by 3-qubit-op index, not global position) | updated 2026-12-01 11:5x
+
+## H64 | **NEW — the sensing layer was broken; the model could not search, could not pull, and could not see trees** | mechanism: three independent defects, each found by asking "why can't the model find X?". (1) **The Kaggle MCP credential had been EXPIRED for 8.5 h** (3 h TTL; opencode's own refresh is rejected by Kaggle because opencode sends a `scope` field Kaggle does not accept), and `harness/mcp_auth_refresh.py` had **no daemon** — it ran once per wake, so mid-turn every user-scoped tool (`search_notebooks`, `get_competition_leaderboard`) answered "Unauthenticated" while the PUBLIC tools (`search_datasets`, `search_content`) kept working anonymously. The campaign state had recorded "Kaggle MCP → Unauthenticated (use CLI)", which suppressed Kaggle search for weeks. **(2) The radar LISTED releases; nothing in the pipeline ever PULLED them** — `harness/auto_harvest.py` is now the pull stage (durable cache, stub resolution, ref classification, API-call budget). **(3) Every scanner was blind to trees shipped as NESTED archives** (`baseline-v14.zip.bin` = a complete 18-file tree, classified "carries nothing"). Plus the relevance gate matched the whole of Kaggle because `pec` is a substring of **"specs"**. | est GM **0 (capability)** | cheapest discriminating test: **done — all three fixed and unit-tested (gate 9/9)** | **FIXED — the capability now exists** | evidence: `work/recon/pipeline_search_fix_2026-12-01.md` | updated 2026-12-01 11:5x
+
+## H65 | **NEW — syed3000's Apache-2.0 generator source is in our hands (all three legs)** | mechanism: `syed3000/vqcc-own-circuit-portfolio` (dataset, 183 MB, 2026-11-20) ships **the three from-source generators**: `dqi_generator` (647 files, `build.py --profile {stack100,deferred-bulk,head-deferred,paired-plain}`, with `vendor/d70-source.zip`), `invsqrt_generator` (2,935 files incl. `search/window_search/` and `search/evolve_cuts/` — the LLM-assisted rewrite-discovery programs), `dfthcsos_generator` (506 files incl. the chemistry table chain and `PROVENANCE.md`). Their four shipped DQI profiles are **890 q / 356,677–356,981 Toffolis** — all ≫ worse than our 900 q / 316,113 — but the **source** is the prize: it is the generator line behind #1 ("Cat with 2 Qubits" = syed3000's team). | est GM **0 (capability)** | cheapest discriminating test: **can we rebuild a shipped circuit byte-for-byte from the source?** (`python -B build.py --out <empty dir>`; the invsqrt receipt lists every stage hash: Q43 parent `38a1ccdc` → Stack-4 `fd12a9f4` → F13 `3671564e` → F16+ `b9f7d270` → final `70fe5f79`.) | **NEW — OPEN (rebuild first, then extend)** | evidence: `work/recon/harvest_syed3000_portfolio_2026-12-01.md`, `work/gens/syed3000_portfolio_2026-12-01/` | updated 2026-12-01 11:5x
+
+## Re-ranked queue after this wake
+
+1. **H65 — rebuild syed3000's invsqrt generator and run its OWN rewrite searches
+   (`search/evolve_cuts/`, `search/window_search/`) against our 36-q circuit.**
+   RezOps: "one qubit is worth about 2.8 % of its [invsqrt] cost" ⇒ 36→35 q
+   = **+0.316 GM** (H49), and their search machinery is exactly what found
+   their cuts.  The generator is Apache-2.0 with the NOTICE preserved.
+2. **H59 — watch yalickj's release stream** for the "407 unconditional calls"
+   artifact (+0.51 GM ⇒ 33.9122, a #4 slot).  Blocked: the kernel does not exist.
+3. **H64 — the model-driven search now works**: `harness/need_search.py "<need>"`
+   searches arXiv + web + Kaggle for ANY need and can pull and scan the hits.
+   Use it instead of hand-rolled searches.
+4. **H64b — conditional routing** (arXiv 2610.22367): a factor-2 cut on any
+   branch-dependent multiply-accumulate (`(3n²+17n−2)/2`).  Our `extract` and
+   `middle` stages are exactly that shape.  Needs a target search over our own
+   netlist (the DQI is 97 M ops — any scan must be vectorised).
+5. **H48 — the bilinear-rank search** for a static chemistry plan on k1/k5/k7/k11
+   (+0.205 GM).  The *reuse* variant is KILLED; a NEW product set over the wired
+   82-AND space is still open.
+6. **H62 — label our own `dqi.kmb`** against the 137 tagged public cards.
+
+---
+
+## 2026-12-02 wake — H65 CLOSED (reproducible, dominated); the board line moved
+
+**Board (live 00:0x UTC):** #1 Entangled Team 35.08412, #2 Cat with 2 Qubits 35.03188,
+#3 Z³C¹oherence 34.22355, **#4 Christoffer Thimsen 33.86322** (entered 2026-12-01 11:27,
+pushing David Pilný 33.85905 to #5). Our v160 = 33.40535 ⇒ **gap +0.45787**
+(= 1.4525 invsqrt qubits = −3.88 % on exactly one leg). Previous line was 33.85905 / +0.45370.
+
+## H65 | **CLOSED — the generator line rebuilds byte-for-byte, and all three legs are dominated**
+
+Measured this wake on `billedenfield/vqcc-generator-line-sources` (12.9 MB, Apache-2.0):
+
+| leg | build | pinned SHA-256 | result | vs ours |
+|---|---|---|---|---|
+| dqi | 137 s, peak RSS 1.03 GB | `7cbe8ecf…` (455,590,024 B) | **MATCH** | Q 889 / static **384,003** ⇒ cost ×1.185 = **+18.5 %** |
+| dfthcsos | 4 s, exact all-branch proof PASS | `6418ec8e…` (npz) | **MATCH**, 16/16 | **4,074 T/pass** vs 3,304 ⇒ +23 % |
+| invsqrt | 9 s generator + pipeline | `321aff83…` | MATCH | **Q 46** vs our 36 ⇒ ×1.28 |
+
+* Both host files hash-pin to ours exactly (`kickmix.so c66b3216…`, `verify_submission_dqi.py f14274bc…`).
+* Independent measurement of the rebuilt DQI (`work/tools/kmb_cols.py`): **Q = 889**,
+  static Toffoli-like **384,003**, 52,930,855 ops; the generator's `allocated_Q` peaks at 865 at
+  the seam stages, so the last 24 qubits are allocated after the last seam — not idle.
+* The four published DQI profiles span only **336.56–336.85e9**, all ≥ 10 % above our 305.02e9.
+* **No T-count knob remains in this source that its authors did not ship.** H066 cannot be
+  attacked from it: H066's paper gate is about *Tony Li's* 4b572141 architecture, and the public
+  ledger's own port of that idea (H171) landed at Q 890 / static 374,780 = **3.66 % above the
+  public best**.
+
+Evidence: `work/recon/harvest_syed3000_portfolio_2026-12-01.md`, `work/recon/dqi_ledger_141_2026-12-02.md`.
+
+## The 141-idea ledger — our open queue is now fully mapped
+
+Read in full (`kadirov0/before-you-spend-a-submission-141-vqcc-ideas`): **79 refuted / 19 confirmed /
+41 open**. Every open dqi row (H066, H065, H063, H139, H158, H124, H103, H192, H195) needs the
+**same missing object**: an own generator at ≤ 316,113 T/shot. Nobody has one; H171 is the only
+attempt and it is 3.66 % behind. **The DQI lane is capability-blocked, not idea-blocked.**
+
+## Salt study — our DQI is the *safer* draw, and the `3fb3bafb` swap is negative in expectation
+
+`alexchilton/33-41-lb-which-circuits-survive-private-salt` re-ran each pick at 8 salts:
+
+* public-best `3fb3bafb`: **1 failed shot at the DEFAULT salt** ⇒ 306,423,123,329.59 (+0.46 %).
+* `f425ea20`: 1 error at 4 of 8 salts.
+* our `6f292c66`: **0 value / 0 phase errors** at the default salt (exactly `R(0)·Q²·T`).
+
+One failed shot = +0.46 % DQI cost = **−0.15 % GM = −0.050 GM**. So adopting `3fb3bafb` for its
++0.00005 GM of gate savings is **negative in expectation** unless P(≥1 error on the private salt)
+< 1.1 %. **KEEP `6f292c66`. The +0.00005 GM adoption is formally dead.**
+
+## Re-ranked queue after this wake
+
+1. **H59 — watch for yalickj's 407-unconditional-call artifact** (+0.5069 GM ⇒ 33.9122, a #4 slot).
+   The ONLY mechanism in any ledger priced above the gap that does not need a new generator.
+   Blocked: the artifact does not exist (README + `acceptance.json` only).
+2. **H066 — dqi double-node extraction** (+1.04…+1.80 GM on paper). Capability-blocked by the
+   missing ≤316,113 T own generator; the one port (H171) is 3.66 % behind. Do not re-open without
+   a generator that already ties the frontier.
+3. **H64b — conditional routing** (arXiv 2610.22367): factor-2 on any branch-dependent
+   multiply-accumulate; needs a vectorised target search over the 97 M-op netlist.
+4. **H48 — bilinear-rank search** for a static chemistry plan on k1/k5/k7/k11 (+0.205 GM).
+   The reuse variant is KILLED; a new product set over the wired 82-AND space is still open.
+5. **H62 — label our own `dqi.kmb`** against the 137 tagged public cards.
+6. **H63/H66/H67/H68 remain KILLED** (measured). Do not re-run.
+
+## NO-SILENT-DAY — 2026-12-02 (recorded 00:2x UTC, deadline 07:53 UTC)
+
+**Reason (c): no submission is possible this wake, and the reason is concrete.**
+
+1. **No better gated tree exists.** v160 (33.40535) holds the public frontier on invsqrt
+   (`480efcfb` 60,145.7437 vs the best public `4c903fac` 60,145.7691) and on chemistry
+   (`a066c07f` 249,036,084.0085, which *is* the public frontier — the 33-41 page credits it to us).
+   On DQI we are 0.0007 % behind `3fb3bafb` in gate cost but **ahead in expectation**: it drew
+   1 failed shot at the default salt, we drew 0 (worth −0.050 GM if it happens). The only public
+   release above v160 is worth **+0.00005 GM** and is negative in expectation.
+2. **The one lane priced above the gap has no artifact.** H59 (yalickj's 407 unconditional calls,
+   +0.5069 GM ⇒ 33.9122, a #4 slot) publishes only a README and `acceptance.json`.
+3. **The only other lane is capability-blocked, and the block is now measured.** H066
+   (dqi double-node extraction, +1.04…+1.80 GM on paper) needs an own DQI generator at
+   ≤ 316,113 T/shot. The public ledger's single port of that idea (H171) landed at Q 890 /
+   static 374,780 = **3.66 % above the public best**; Syed's own generator, rebuilt byte-for-byte
+   this wake, is Q 889 / static 384,003 = **18.5 % worse**. Nobody has the object.

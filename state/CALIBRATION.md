@@ -901,3 +901,32 @@ Their own "92 门是…第一个整数门数" checks out: 92 × 29.25 = 2,691 To
 
 **33.9122 is above the top-4 line (33.85905)** ⇒ the full 407-call lever is a
 #4 slot.  It is the only mechanism in this wake priced above +0.05 GM.
+
+---
+
+## 2026-12-02 — the top-4 line moved; the DQI salt risk is priced; the `3fb3bafb` swap is dead
+
+**Prediction check (v159/v160).** Predicted 33.40286 / 33.40538, measured **33.40284 / 33.40535**
+(refs 59194322 / 59196109). Error **−2e-5 / −3e-5** on both ⇒ the score model is calibrated to
+the leaderboard's 5 decimals. No recalibration needed.
+
+**New top-4 line.** Christoffer Thimsen entered at **33.86322** (2026-12-01 11:27 UTC) and pushed
+David Pilný (33.85905) to #5. The line we must beat is therefore **33.86322**, not 33.85905:
+gap = **+0.45787** (was +0.45370), i.e. **1.4525 invsqrt qubits** at +0.31514/qubit, or −3.88 %
+on exactly one leg.
+
+**Priced: one failed DQI shot.** From alexchilton's 8-salt study, one failed shot in 102,400
+raises the DQI cost by 0.46 % (measured twice, on `3fb3bafb` and on `f425ea20`), which moves the
+geometric mean by **−0.15 % = −0.050 GM**. Cross-check against our own formula:
+`R(1/102400)/R(0) = 1.00466`, and `(1/1.00466)^(1/3) = 0.99845` ⇒ −0.155 % ⇒ −0.052 GM. **Agrees
+to 4 %.** This is now a standing conversion rate: **1 failed DQI shot = −0.050 GM**.
+
+**Consequence.** `3fb3bafb` is 2.14e6 cheaper than our `6f292c66` (+0.00005 GM) but drew 1 failed
+shot at the default salt while ours drew 0. Adopting it is **negative in expectation** unless
+P(≥1 error) < 1.1 %. Closed: keep `6f292c66`; the +0.00005 GM swap is not a submission.
+
+**Priced: the generator-line rebuild.** The rebuilt Syed DQI (Q 889, static 384,003) prices at
+`(889/900)² × (384,003/316,113) = 1.185` ⇒ **−0.056 GM** against v160. Its chemistry (4,074 T/pass
+vs 3,304) prices at +23 % on that leg ⇒ **−0.085 GM**. Its invsqrt (Q 46 vs 36) at ×1.28 ⇒
+**−0.11 GM**. None is a candidate; all three rebuild byte-for-byte, which is the prize-eligibility
+fact we wanted.

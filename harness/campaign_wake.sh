@@ -133,6 +133,31 @@ else
   log "public radar fresh (age ${radar_age}s) — reusing work/harvest/PENDING.tsv"
 fi
 
+# ---- Stage 0.4: PUBLIC-RELEASE PULL (the radar's missing second half) --------
+# The radar LISTED releases and wrote them to work/harvest/PENDING.tsv; nothing
+# in the pipeline ever pulled them.  That was the whole reason a public tree
+# could not be adopted on the wake it was found: `kaggle kernels pull` is a
+# MANUAL, foreground, /tmp-scratch step the agent performs ad hoc, and a Kaggle
+# notebook here is a front-end that reads /kaggle/input/<dataset> -- its payload
+# (the 18-file tree, and the three from-source generators) lives in the DATASET.
+# The agent who only pulled the notebook got a 2,921-byte stub and closed the
+# release as out of scope.
+#
+# harness/auto_harvest.py closes that hole: it pulls the queued kernels AND
+# datasets into a durable work/harvest/cache/, follows each kernel's
+# /kaggle/input/<ref> to its carrier dataset (bounded BFS), and writes
+#   work/harvest/cache/MANIFEST.tsv   per-ref facts (bytes, files, tree, gens)
+#   work/harvest/cache/PULLABLE.tsv   ONLY the refs that carry something real
+# under an explicit API-call budget so listing can never again starve pulling.
+if [ -f "$PROJ/harness/auto_harvest.py" ]; then
+  PULL_START=$(date +%s)
+  timeout 2400 python3 "$PROJ/harness/auto_harvest.py" --once --budget 30 >>"$LOG" 2>&1 \
+    || log "public-release pull FAILED (rc=$?) — agent can still pull by hand"
+  log "public-release pull done in $(( $(date +%s) - PULL_START ))s (pullable=$(grep -c . "$PROJ/work/harvest/cache/PULLABLE.tsv" 2>/dev/null || echo 0))"
+else
+  log "public-release pull skipped (harness/auto_harvest.py missing)"
+fi
+
 # ---- Stage 0.45: Kaggle MCP OAuth refresh ----------------------------------
 # The Kaggle MCP's access token lives in opencode's credential store and has a
 # 3 h TTL.  opencode's own refresh attempt sends a `scope` parameter, which

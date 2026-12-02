@@ -88,11 +88,62 @@ VALID_DATASET_SORTS = {'hottest', 'votes', 'updated', 'active', 'published'}
 
 # The global dataset sweep sees ALL of Kaggle, not just the competition.  Only
 # QCC-looking releases may enter the queue or the author watch-list — otherwise
-# the queue fills with unrelated datasets and the author list explodes.
-QCC_RE = re.compile(
-    r'qcc|vqcc|quantum|circuit|invsqrt|inverse.?sqrt|dqi|dfthc|reversib|'
-    r'compil|toffoli|qubit|chemistr|atlas|frontier|portfolio|syndrome|'
-    r'decoder|mbuc|pec|amplitude|rotation|shor|qaoa|ising', re.I)
+# the queue floods with unrelated datasets and the author list explodes.
+#
+# FIX 2026-12-01 -- the old pattern contained the bare fragment `pec`, which is
+# a substring of "specs", "specification", "specificity", "specialists".  Every
+# `*hardware-specs` / `*phone-inspection-dataset` / `*santa-2026-frontier-
+# programs` release on Kaggle therefore matched the relevance gate, entered
+# PENDING.tsv and made the wake agent adjudicate noise.  Bare fragments must be
+# replaced by whole-word tokens; the ambiguous generic words (frontier, atlas,
+# portfolio, amplitude, rotation) are kept but demoted behind an explicit
+# NEGATIVE gate below, so they can only fire together with a real QCC token.
+QCC_CORE_RE = re.compile(
+    r'\b(?:v?qcc|quantum|invsqrt|inverse[ _-]?sqrt|dqi|dfthc|toffoli|qubit|'
+    r'chemistry|reversible|compil\w+|syndrome|decoder|mbuc|shor|qaoa|ising|'
+    r'eigenvalue|statevector|state[ _-]?preparation|'
+    r'vqe|qaoa|hamiltonian)\b', re.I)
+QCC_ANY_RE = re.compile(
+    r'qcc|vqcc|quantum|invsqrt|inverse.?sqrt|dqi|dfthc|reversib|'
+    r'toffoli|qubit|chemistr|syndrome|decoder|mbuc|'
+    r'hamiltonian|tensor[ _-]?network|fermion|molecular', re.I)
+# Surfaces that mention a core token but are plainly not this competition.
+NEG_RE = re.compile(
+    r'\b(?:hardware|spec(?:s|ification)?|budget|phone|santa|mars|lora|'
+    r'loan|salary|census|species|traffic|retail|churn|fraud|calorie|'
+    r'titanic|housing|tumor|lung|covid|nba|soccer|crypto|stock|'
+    r'divine|hiep|ngon|sutra|scripture|psalm)\b', re.I)
+# Kernels are exempt from the relevance gate (their titles are often garbage
+# but they may still embed a tree), so they get their own explicit
+# out-of-scope list instead.
+KERNEL_OUT_RE = re.compile(
+    r'\b(?:santa|hiep|ngon|divine|psalm|sutra)\b', re.I)
+
+
+def qcc_relevant(ref: str, title: str) -> bool:
+    """Is this release plausibly one of ours?
+
+    Two tiers.  A CORE token alone is enough (they are unambiguous).  The weak
+    generic tokens (frontier, atlas, portfolio, rotation, amplitude) need a
+    core token somewhere in ref+title, and anything the negative gate claims is
+    rejected outright -- that is what stops `*hardware-specs`.
+    """
+    s = f'{ref} {title or ""}'
+    if NEG_RE.search(s):
+        # A negative keyword can still be overridden by an explicit core token
+        # in the ref itself (e.g. `qcc-frontier-programs` is ours).
+        return bool(QCC_CORE_RE.search(ref))
+    return bool(QCC_CORE_RE.search(s) or QCC_ANY_RE.search(s))
+
+
+def kernel_relevant(ref: str, title: str) -> bool:
+    """Kernels keep the old permissive rule, minus an explicit out-of-scope list.
+
+    A competition kernel's title is often meaningless but it may still embed a
+    tree, so it is NOT filtered by the QCC token rules.  It IS filtered when
+    it is provably a different competition's release (Santa 2026, etc).
+    """
+    return not KERNEL_OUT_RE.search(f'{ref} {title or ""}')
 
 # The agent reads this file, so it must stay readable.
 MAX_QUEUE = 400
@@ -178,7 +229,7 @@ class Ledger:
         # adapters).  Without this gate the queue flooded to 1200 rows of which
         # only 340 were ours.
         if not (kind == 'kernel' and source.startswith('comp-kernels')):
-            if not (QCC_RE.search(ref) or QCC_RE.search(title or '')):
+            if not qcc_relevant(ref, title):
                 return
         key = f'{kind}|{ref}|{version}'
         if key in self.seen:
@@ -282,7 +333,7 @@ def poll_once(led: Ledger, fast: bool = False) -> int:
             if not ref:
                 continue
             title = row.get('title', '') or ''
-            if not QCC_RE.search(ref) and not QCC_RE.search(title):
+            if not qcc_relevant(ref, title):
                 continue          # not ours — never pollute the queue or authors
             ver = row.get('lastUpdated') or ''
             au = ref.split('/')[0]
@@ -299,7 +350,7 @@ def poll_once(led: Ledger, fast: bool = False) -> int:
             if not ref:
                 continue
             title = row.get('title', '') or ''
-            if not QCC_RE.search(ref) and not QCC_RE.search(title):
+            if not qcc_relevant(ref, title):
                 continue
             ver = row.get('lastUpdated') or ''
             au = ref.split('/')[0]
