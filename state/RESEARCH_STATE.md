@@ -2229,3 +2229,63 @@ One failed shot = +0.46 % DQI cost = **−0.15 % GM = −0.050 GM**. So adopting
    ≤ 316,113 T/shot. The public ledger's single port of that idea (H171) landed at Q 890 /
    static 374,780 = **3.66 % above the public best**; Syed's own generator, rebuilt byte-for-byte
    this wake, is Q 889 / static 384,003 = **18.5 % worse**. Nobody has the object.
+
+---
+
+## 2026-12-02 (later) — the frontier is a verified local optimum: six lanes closed
+
+`jinusun/vqcc-lb-33-40543-frontier-headroom-audit` (adjudicated this wake) ran five measured
+audits **on the exact frontier bytes** with the three unmodified verifiers, and we added a sixth.
+Note that two of the three audited circuits *are* ours (`a066c07f` chem is byte-identical;
+`480efcfb` invsqrt is 0.0254 cheaper than their `4c903fac`), so the map transfers to v160.
+
+| # | lane | priced | verdict |
+|---|---|---:|---|
+| A1 | chemistry weight refit, words fixed | ≈ 0 | **KKT point** — no feasible descent < 0.1 ppm of λ_eff |
+| A2 | chemistry `C` 46→45 (free: `C` is not in any circuit) | **+0.066** | **INFEASIBLE** — best rank-45 error_2 0.02035 > 0.020 |
+| A3 | invsqrt dead / implied / linear / rare Toffolis | 0 (needs 66.9) | **0 removable**, exhaustive over all 3,133,452 inputs; all 67 rare-input trials fail |
+| A4 | invsqrt angle retune | 0 | **28 inputs tie within 1 ppm** at the min margin ⇒ already minimax-balanced |
+| A5 | DQI qubit squeeze | +0.02477 / q | **peak stays 900 for 4.3 M of 132 M ops** — no free qubit |
+| A6 | invsqrt qubit relabelling (**ours**) | **+0.31514 / q** | **max-overlap = 36** ⇒ optimal relabelling saves **0** |
+
+**A6 is the important one and it is new.** The invsqrt score is `Q × (Toffolis + T/4)`, linear in
+Q, so **−2 q = +0.63 GM = a #4 slot** (33.40535 + 0.63 = 34.03). That is the largest single lever
+left in the whole campaign. But `kmb_qubit_pressure.py` on our `480efcfb` returns
+`scratch max-overlap 36` — all 36 qubits simultaneously live, and interval graphs are perfect, so
+**no relabelling can save a qubit**. The 2 qubits must come from *construction*: 22 input + 14
+scratch, fully overlapping.
+
+**Aggregate:** the entire cheap-headroom map of the frontier is worth **at most +0.066 GM and is
+infeasible**. The gap to #4 is **+0.45787** — 7× larger. Six open rows are now closed on
+measurement. Every remaining lane requires a **new circuit family**, and the capability check
+(H65) measured our own generator line at +18.5 % / +15.6 % / +23 % behind the frontier, the same
+conclusion the public ledger reached at H171 (+3.66 %).
+
+**Exact prices for the two levers that matter (both are "new circuit" levers):**
+* invsqrt: **2 qubits**, or **66.9 Toffolis**, or **267.6 T** ⇒ #4.
+* chemistry: **C 45 with error_2 ≤ 0.020** ⇒ +0.066 (not enough alone).
+
+Evidence: `work/recon/headroom_audit_jinusun_2026-12-02.md`.
+
+## Re-ranked queue after the six closures
+
+1. **H59 — yalickj's 407-unconditional-call artifact** (+0.5069 GM ⇒ 33.9122, a #4 slot). Still the
+   only mechanism in any ledger priced above the gap that does not need a new circuit. Still no
+   artifact (README + `acceptance.json` only). **Watch.**
+2. **H66 — dqi double-node extraction** (+1.04…+1.80 GM on paper). Capability-blocked: needs an own
+   generator at ≤ 316,113 T/shot; the one port (H171) is 3.66 % above the public best.
+3. **NEW H70 — an invsqrt at Q ≤ 34 with Toffolis ≤ 1,461.** +0.63 GM ⇒ **#4** (34.03). The 14
+   scratch qubits must be reduced by 2 *by construction* (A6 proves relabelling cannot: max-overlap
+   is exactly 36). **The budget is exact: 34 qubits with ≤ +27.5 Toffolis on today's 1,433.75.**
+   Exchange rate: **1 qubit = 46.4 Toffolis = 185.6 T** (dcost/dQ = C = 1,670.715, dcost/dToffoli =
+   Q = 36). The only idle structure in the circuit is q28/q32/q33 — genuine quantum working bits,
+   each untouched for **22,564 consecutive ops** and each ending in a phase repayment + `HMR`;
+   their windows are identical so they cannot share a wire with each other. This is the sharpest
+   target the campaign has had: one number, one budget.
+4. **H64b — conditional routing** (arXiv 2610.22367): factor-2 on any branch-dependent
+   multiply-accumulate; needs a vectorised target search over the 97 M-op netlist.
+5. **H48 — bilinear-rank search** for a static chemistry plan on k1/k5/k7/k11 (+0.205 GM).
+6. **H62 — label our own `dqi.kmb`** against the 137 tagged public cards.
+7. **CLOSED THIS WAKE, do not re-run:** chemistry weight refit (A1), chemistry `C` (A2), invsqrt
+   dead-branch/rare-Toffoli scans (A3), invsqrt angle retune (A4), DQI qubit squeeze (A5),
+   invsqrt qubit relabelling (A6). H63/H66/H67/H68 remain KILLED (measured).

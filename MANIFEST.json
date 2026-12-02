@@ -17,40 +17,40 @@
    "size": 41717
   },
   "state/KERNEL_WATCH.md": {
-   "sha256": "7f305800c6f81a0b959b91cd31bdec7270564ed130a217465b6726a0687568c0",
-   "size": 130115
+   "sha256": "bd36b0210b87b72263425a5882a473c51380467fba9ad6dcc38312a018d8f43c",
+   "size": 132190
   },
   "state/RESEARCH_STATE.md": {
-   "sha256": "a0a090b3d92b88f950c00a8053db5ffed4afaccb9b9261c307830b440f8d7c72",
-   "size": 171537
+   "sha256": "0b713bc5f999374834472565943e84400d560029e60ca0e97dc4371aa522a6e7",
+   "size": 175889
   },
   "state/CALIBRATION.md": {
-   "sha256": "71ef4860b9ef9a086c4b26b137489ae0c9935599c01dd1d6ce9583f77d24b1d3",
-   "size": 54930
+   "sha256": "a6914404b842e93f4fd53693786850de6c4a73ae5ec5d654379f1d728e821423",
+   "size": 58823
   },
   "state/GOALS.md": {
    "sha256": "164ded994a83f775a2ed9c58bc95c43a01f2a4c8389029e6a868bc8bf3b78d3c",
    "size": 45574
   },
   "harvest/ADOPTED.tsv": {
-   "sha256": "cb00c3e59930f3db0f559f07711ef3c10072320b7183626fd24a79ff8002bcb4",
-   "size": 349345
+   "sha256": "0adb917ed864e28a9d9eb711937c6ce0658684dc49832ba0d7e68077dcd7682c",
+   "size": 350378
   },
   "harvest/watch.log": {
-   "sha256": "82f25ce9dcecf7e76b97c819b21a05061e7ed619ed23d09ea2ffa5483c038f36",
-   "size": 841469
+   "sha256": "02108fa1b9e4747d45e54e7941b1b66e495313de6e64cba584e549108e6d3401",
+   "size": 841591
   },
   "harvest/PENDING.tsv": {
    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
    "size": 0
   },
   "harvest/SEEN.tsv": {
-   "sha256": "5e39af4b876a0bdc9cabbe85dd55326fca0c112ddfccbc09f2b208016128e7b1",
-   "size": 164170
+   "sha256": "8b83ceec48232b723294b4db9b47b3c217c20bdd189774dde2d2bc87f7fe5276",
+   "size": 164253
   },
   "harvest/AUTHORS.txt": {
-   "sha256": "f01ca87b149c94071e5e089f3f3e8cf5b1d680563bc0dfa514524360954dd06d",
-   "size": 2920
+   "sha256": "6dd81fd3f64c43a9f6ab583d48e45c1e4175b5c55ca35b287c217df1cbf8c2b1",
+   "size": 2928
   },
   "harness/harvest_kernels.sh": {
    "sha256": "ff9d79fdbe96071916fd4b2eb214139178ee9b41bfd9782049fafc62a52e9a21",

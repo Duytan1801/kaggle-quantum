@@ -930,3 +930,61 @@ P(≥1 error) < 1.1 %. Closed: keep `6f292c66`; the +0.00005 GM swap is not a su
 vs 3,304) prices at +23 % on that leg ⇒ **−0.085 GM**. Its invsqrt (Q 46 vs 36) at ×1.28 ⇒
 **−0.11 GM**. None is a candidate; all three rebuild byte-for-byte, which is the prize-eligibility
 fact we wanted.
+
+---
+
+## 2026-12-02 (later) — the frontier's cheap headroom is priced: +0.066 max, and it is infeasible
+
+An independent team (`jinusun`) ran five measured audits on the exact frontier bytes; we added a
+sixth. All six are negative, and the aggregate is the calibration datum that matters:
+
+**The entire cheap-headroom map of the public frontier is worth at most +0.066 GM, and that item
+(Audit 2) is infeasible.** The gap to #4 is +0.45787. **The gap is 7× the whole map.**
+
+**New standing prices, derived and cross-checked:**
+
+| lever | price | derivation |
+|---|---:|---|
+| invsqrt −1 qubit | **+0.31514 GM** | score = Q·C, GM ∝ Q^(−1/3): 33.40535/(3·36) = 0.3093; measured lever 0.31514 |
+| invsqrt −2 qubits | **+0.63 GM** | ⇒ 34.03 = **#4** |
+| invsqrt −1 Toffoli-equiv (1 C unit) | **+0.006664 GM** | 33.40535/(3·1670.715) |
+| invsqrt −267 T | **+0.45787 GM** | T/4 enters C ⇒ 267 T = 66.8 C units |
+| **invsqrt exchange rate** | **1 qubit = 46.4 Toffolis = 185.6 T** | dcost/dQ = C = 1670.715; dcost/dT_tof = Q = 36; dcost/dT_zpow = Q/4 = 9 |
+| chemistry C 46→45 | +0.066 GM | 0.6 % of chem cost, per the audit's own cost model |
+| chemistry error_2 gate slack | 4e-11 | the table sits *on* the 0.020 boundary |
+| DQI −1 qubit | +0.02477 GM | GM ∝ Q^(−2/3): 33.40535·(2/3)/900 |
+
+**The two levers that close the gap, stated exactly** (both are *new circuit* levers, not edits):
+1. **invsqrt at Q ≤ 34** (build, don't relabel — see below).
+2. chemistry `C` 45 **with** error_2 ≤ 0.020 (+0.066 alone, so it needs a partner).
+
+**Why relabelling cannot deliver the 2 qubits — measured, not argued.** Interval-graph liveness on
+our own `480efcfb` gives `scratch max-overlap = 36`, i.e. all 36 qubits are simultaneously live at
+some operation. Interval graphs are perfect, so max-overlap *is* the chromatic number *is* the
+optimal wire assignment: **the relabelling optimum is exactly the current 36.** The 2 qubits must
+come from reducing the 14 scratch qubits by construction.
+
+**Exhaustiveness datum worth keeping.** The invsqrt Toffoli census is now exhaustive: a bit-packed
+simulator over **all 3,133,452 inputs** classified every Toffoli-like gate (dead / implied / linear
+/ rare) and tried all 67 rare-input edits with phases included — **0 removable**. So the 1,433.75
+Toffoli-like is irreducible on these bytes, and the gap's 66.9 Toffoli-equivalents cannot come
+from there.
+
+**Also calibrated:** the chemistry weights are a KKT point at fixed words (no feasible descent
+< 0.1 ppm of λ_eff), and the DQI peak liveness stays at 900 for 4.3 M of 132 M operations.
+
+**The exchange rate is the useful new number: 1 invsqrt qubit = 46.4 Toffolis = 185.6 T.**
+Because `score = Q·(Toffolis + T/4)`, a qubit is worth exactly `C = 1,670.715` of cost while a
+Toffoli is worth `Q = 36`. So any restructure that saves a qubit for **≤ 46 Toffolis** is free
+money, and the two-qubit prize has a hard budget: **34 qubits with ≤ +27.5 extra Toffolis closes
+the gap** (`34·(1433.75+27.5+236.97) = 57,738 = 60,145.74/1.0417`).
+
+**Where the 2 qubits would have to come from — measured on our own bytes.** All 36 qubits are
+live at op 263 and every one of them is touched 165–4,432 times spread over the whole circuit, so
+there is no spare wire. The *only* idle structure in the 34,979-op circuit is three qubits —
+**q28, q32, q33 — each untouched for 22,564 consecutive ops** (touched in ops 118–3,000 and again
+at 8,745–11,660, then silent until 34,800–34,979), 165–211 touches each, each ending in a
+phase repayment (`Z if`, `CZ`) followed by `HMR`. Their live windows are *identical*, so they
+cannot share a wire with each other either. They are the deferred-phase-repair carriers: three
+distinct arithmetic values held across the gap. Freeing them needs recomputation or a different
+deferral, and the budget for that is 27.5 Toffolis.
