@@ -17,14 +17,14 @@ cat > $T/bin/opencode <<'STUB'
 #!/usr/bin/env bash
 # records which model was asked and what happened
 S=$T_STATE; N=$(cat $S 2>/dev/null || echo 0); N=$((N+1)); echo $N > $S
-if echo "$@" | grep -q "minimax-m3.1-flash"; then echo "$MODEL_B" >> $S.b; else echo "$MODEL_A" >> $S.a; fi
+if echo "$@" | grep -q "step-5-preview"; then echo "$MODEL_B" >> $S.b; else echo "$MODEL_A" >> $S.a; fi
 case "${T_MODE:-ok}" in
   ok) echo "wake ok"; exit 0 ;;
-  a_quota) if echo "$@" | grep -q "minimax-m3.1-flash"; then echo "wake ok via B"; exit 0; fi
+  a_quota) if echo "$@" | grep -q "step-5-preview"; then echo "wake ok via B"; exit 0; fi
           echo "Error: Free usage limit reached" >&2; exit 1 ;;
-  a_429) if echo "$@" | grep -q "minimax-m3.1-flash"; then echo "wake ok via B"; exit 0; fi
+  a_429) if echo "$@" | grep -q "step-5-preview"; then echo "wake ok via B"; exit 0; fi
          echo "Error: Provider request failed with HTTP 429: Too Many Requests" >&2; exit 1 ;;
-  b_429) if echo "$@" | grep -q "minimax-m3.1-flash"; then
+  b_429) if echo "$@" | grep -q "step-5-preview"; then
           echo "Error: Provider request failed with HTTP 429: Too Many Requests" >&2; exit 1
         else echo "Error: Free usage limit reached" >&2; exit 1; fi ;;
   deadsession) if [ "$N" -ge 2 ]; then echo "wake ok"; exit 0; fi
@@ -39,7 +39,7 @@ run_case() {
   rm -f $T_STATE $T_STATE.a $T_STATE.b; touch $T_STATE.a $T_STATE.b
   local t0=$(date +%s)
   ( export PROJ=$T/proj LOCK=$T/lock.$name OC=$T/bin/opencode LOG=$T/log.$name
-    export MODEL_A="opencode/deepseek-v4.1-flash-free" MODEL_B="nvidia/minimaxai/minimax-m3.1-flash#thinking"
+    export MODEL_A="opencode/hy4-flash-free" MODEL_B="nvidia/stepfun-ai/step-5-preview#max"
     export WAKE_TIMEOUT=10 RETRY_BASE=1 RETRY_CAP=2 A_429_TRIES=2
     timeout "$tmo" bash $T/proj/harness/campaign_wake.sh >/dev/null 2>&1 )
   local rc=$?; local dt=$(( $(date +%s) - t0 ))

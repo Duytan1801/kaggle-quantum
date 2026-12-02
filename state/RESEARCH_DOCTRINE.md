@@ -134,3 +134,35 @@ Source: deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-desig
     paper (one-line verdict there, deep notes in `work/recon/lit_<topic>_<date>.md`). A paper with
     a verdict is closed — re-opening it requires a NEW mechanism, not a new search. A read that
     yields no number or bound is not a result.
+
+29. **A bound must name the construction it covers, and a structural direction may not be
+    killed on paper alone.** (Adopted 2026-12-02 from competition topic 761758, "How do you
+    direct AI agents toward algorithm-level changes?".) Two competitors reported that their
+    agents ruled out three directions *on paper* in a few hours — one of them even derived
+    that the lookup-table family needs ≥54 qubits — and that the bound was correct but only
+    held for ONE algorithm: the next day a 46-qubit circuit on a different algorithm
+    appeared. Therefore:
+    - every floor we record must say **which construction** it covers (we now write "the
+      1,433.75 Toffoli floor is for the shipped bytes", "the 36-qubit floor is for
+      relabelling", "the 1,219-leaf floor is for any decision-tree representation");
+    - a **structural** direction (a different algorithm, a different representation) is
+      closed only by a **built circuit + a measurement**, or by a bound that is
+      *algorithm-complete*. A paper estimate is not a kill; it is a hypothesis with a
+      measurement attached. Local/relabelling directions may still be closed on paper
+      (they are exact), and the chemistry loader's loader-family bound (BDD leaves) IS
+      algorithm-complete for every decision-tree construction.
+30. **Structural width is won by stacking many small changes, not by one big one.**
+    (Same source.) The invsqrt width fell 46 → 37 through *algorithm* changes, and "the width
+    only comes down when many small changes land together — looked at one by one, none of them
+    saves anything". So: do not wait for a single −2-qubit idea; run several independent
+    *structural* variants and keep the ones that stack. Every structural variant must be
+    *built* (rule 29), and the campaign must keep ≥2 structural variants alive per leg rather
+    than one.
+31. **A sensor that is not polled reads exactly like "nothing published".** (Adopted
+    2026-12-02 after the third such failure: the dead arXiv transport, the silent
+    `need_search` fallback, the blind ledger dedupe — and now the *competition forum*,
+    which carried the wake's highest-value intel and which no harness script had ever
+    queried.) Three public surfaces must be polled every wake: papers (`mcp_search.py`),
+    kernels+datasets (the Kaggle MCP sweep) and **forum topics** (`topics_search.py`,
+    Stage 0.6). When a surface has no queue, it is *unmonitored*, not *empty* — and the
+    fix is always to build the sensor, never to write "nothing new" in the log.

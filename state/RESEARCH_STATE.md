@@ -2478,3 +2478,100 @@ only candidate sections and to key on the arXiv id, not the column. **58 → 72 
 live sweep's un-adjudicated pool dropped 120 → 85** (the 35 removed were all already-closed
 papers). Same failure class as the dead arXiv transport and the silent `need_search` fallback:
 the sensor reported "nothing new" while re-showing old results.
+
+---
+
+## WAKE 2026-12-02 04:0x–05:0x — **THREE NEW LANES CLOSED WITH NUMBERS; THE COMPETITION FORUM IS NOW A SENSOR**
+
+Board (2026-12-02 02:50 UTC, downloaded): #1 Entangled Team 35.08412 · #2 Cat with 2 Qubits
+35.03188 · #3 Z³C¹oherence 34.22355 · **#4 Christoffer Thimsen 33.86322** · #5 David Pilný
+33.85905 · **ours 33.40535 (rank 261 / 4,044 teams)**. Gap to #4 = **+0.45787 GM**. Our last
+submission is v160 at 2026-12-01 07:53 UTC (21 h ago); 5 submissions/day available, 0 used
+today.
+
+### H72 RESTATED — the 270 CCX is now two exactly-measured sub-targets
+The chemistry loader's 15 files split cleanly: **k0/k1/k5/k7/k11 cost 240–245 CCX, the other
+ten cost 205–213** (measured per file from column 1 of each `.kmb`, opcode `0x31`). Total
+3,304. The 5-file excess = **155 CCX = +0.2635 GM**.
+- **Content is NOT the reason** (measured): every loader has **1,219 distinct 5-word tuples**
+  and 114–128 distinct values per word column — the 5 expensive loaders are statistically
+  identical to the cheap ones.
+- **But the emitter we own cannot reach them.** ThemBones' `chem_c4_build.py` (the only
+  loader engine in `work/gens/`) closes the *cheap* loaders at **155 products / 229 CCX** —
+  **16–17 CCX WORSE** than the shipped 213 — and **fails to close the 5 expensive ones at
+  all: 10/10 failures at `--tries 4000` × seeds {0,1}**, each on a different generic group
+  (25, 26, 27, 28, 29). A closure that moves group with the seed and never closes is
+  structural, not a budget artefact. ⇒ the 240-CCX construction is a **fallback for groups
+  C-4 cannot solve**, not a free choice.
+- ⇒ **the −270 CCX splits into 155 CCX (hard-group closures) + 115 CCX (a 10.3 % plan-quality
+  gap: the shipped k2 plan needs ≈139 products where our engine's best is 155)**, and
+  **2609.04160** shows exact Toffoli-count minimization is **NP-hard** ⇒ both need a
+  *structure-specific* construction, i.e. **H48 (lower-rank bilinear factorisation) is the
+  only remaining loader lane**. Evidence: `work/recon/chem_loader_plan_gap_2026-12-02.md`.
+
+### H73 | **CLOSED — the decision-diagram phase-oracle family is structurally impossible**
+arXiv 2407.01671 (FBDD phase oracle): a Boolean f with a weighted FBDD of N nodes gives
+`|x>→e^{iθf(x)}|x>` in **O(N) Toffoli + N−1 ancillas**. Measured on our exact table
+(`work/tools/bdd_loader_bound.py`): **MOBDD 2,443 nodes / loader (1,219 leaves + 1,224
+internal)**, Σ single-output BDD nodes ≈ **9,700 / loader**, against our 205–245 CCX. The
+leaf count is *forced* — the table has **1,219 distinct 35-bit outputs**, so any decision-tree
+representation needs ≥1,219 leaves ⇒ **N−1 ≥ 1,218 ancillas vs the 128-qubit loader cap**
+(our loaders sit exactly at `QUBIT_CAP`) and **O(N) ≳ 2,443 Toffoli vs our ~220**. ⇒ dead,
+and it is *algorithm-complete* for every decision-tree construction (doctrine rule 29).
+Evidence: `work/recon/lit_loader_constructions_2026-12-02.md`.
+
+### H74 | **CLOSED — the invsqrt phase-margin lever is worth ≤ +0.031 GM**
+The verifier derives the rotation price from the circuit's **own realised margin**:
+`eps = π·min_margin/2^64/n_rot`, `t = n_rot·(0.56·log2(1/eps)+5.3)`, `T_PER_TOFFOLI = 4`.
+From our own numbers (C = 1,670.715 = 1,433.7493 Toffoli + 236.97 Toff-equiv ⇒ t = 947.9 T
+over n_rot = 33) the implied margin is **0.5086 × tol(max_x)**, so it can be doubled **at
+most once**. Each doubling = 33 × 0.56 = 18.5 T = **4.62 Toffoli-equivalents = +0.031 GM**
+(topic 761431 says the same number independently), and the angle LP on the file is already
+optimal. ⇒ **the margin ceiling is +0.031 GM, and it needs exact angles.** Closed.
+
+### H75 | **CLOSED — ACC1 (the DQI shared denominator) is not portable to our bytes**
+David Pilný's ACC1 keeps one 24-qubit register alive across the forward/reverse and kills
+the per-node scale replay + normalisation: **−31,600 DQI Toffolis/shot for +24 qubits**
+(⇒ +0.52 GM if portable: −31.6k T = +1.116, +24 q = −0.594). Priced on OUR base
+(900 q / 318,972 T) it would be 924 q / 287,372 T = **−5.0 % DQI cost**. But the only port
+is onto **SomeJoint's 892-qubit / 454,252-Toffoli base** (the ACC1 notebook ships their kit),
+which is **37 % worse** than ours before the change. Our decoder is Tony Li's, and its
+generator is `.kmx.xz` compiled stages — not editable source. ⇒ **closed: wrong lineage.**
+
+### PIPELINE — **the third public surface now exists** (`harness/topics_search.py`)
+The competition FORUM carried this wake's highest-value intel (ACC1's numbers, the frontier
+table, "how do you direct AI agents toward algorithm-level changes") and **no harness script
+had ever polled it** — the fourth instance of "a missing sensor reads exactly like nothing
+published" (dead arXiv transport, silent `need_search`, blind ledger dedupe, missing forum).
+Built: `harness/topics_search.py` (Kaggle CLI `competitions topics list` + `topic-messages`,
+paginated; durable dedupe on topic id; bodies cached to `work/recon/topics_cache/<id>.md`),
+`work/tools/topics_queue.py` (`done <id> <verdict> <note>` — the same contract as
+`harvest_queue.py`), Stage 0.6 wired into `harness/campaign_wake.sh`, and the wake prompt
+updated with a step 2b. **157 topics found, 157 adjudicated** (107 out-of-scope / 31
+adopted-knowledge / 19 research-ledger), queue back to 0. Doctrine rules **29–31** added
+(build-before-kill for structural directions; a bound must name its construction; stack many
+small structural changes; a missing sensor is unmonitored, not empty).
+
+### Literature
+**57 verdict rows** appended to `work/LIT_CACHE.md` §1 (ledger ids parsed **72 → 123**): 10
+read with numbers (2609.04160, 2407.01671, 2503.03227, 2606.15113, 2611.33938, 2603.28259,
+plus 4 Crossref DOIs) and 47 off-lane closed with a concrete mismatch each. Three **new
+queries** added to `harness/mcp_queries.json` (22 → 25): `competition-task-vocab` (the
+competition's OWN vocabulary — FeMoCo / ANGLE_k / projective chain — had **no query at all**),
+`decision-diagram-oracle`, `reversible-synthesis-bound`.
+
+### Re-ranked queue (every top row is capability-blocked; the order is unchanged)
+1. **H59** — yalickj 407-call artifact (+0.5069 GM ⇒ 33.9122). No artifact; WATCH.
+2. **H70** — invsqrt Q ≤ 34 (+0.63 GM ⇒ #4). Capability-blocked: needs a Q≤34 generator.
+   *New this wake:* syed3000's own invsqrt generator (1.1 GB dataset
+   `syed3000/vqcc-own-circuit-portfolio`) rebuilds the **43-qubit / 72,440** line — 41/41 of
+   its search results are Q=43, so the harvested generator is **13 qubits wider** than ours
+   and is not the missing capability.
+3. **H72** — chemistry loader −270 CCX (+0.459 GM). Capability-blocked: needs H48.
+4. **H66** — DQI double-node (+1.04…+1.80 GM on paper). Capability-blocked.
+5. **H48** — bilinear-rank chemistry plan (the retired probe stays retired: 2609.04160 shows
+   the general problem is NP-hard, so H48 must exploit *our* table's structure, not solve
+   exactly).
+6. **H64b** conditional routing. **CLOSED THIS WAKE:** H73 (BDD/FBDD family), H74 (invsqrt
+   phase margin), H75 (ACC1 portability), the chemistry "zero-risk re-emit" probe
+   (155 CCX of H72), and 2609.04160/2407.01671.

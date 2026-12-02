@@ -8027,3 +8027,371 @@ You have been rate limited. Wait a little while before retrying.
 2026-12-02 01:46:15 pass done: pending=2 (new 1) authors=238
 2026-12-02 02:05:31 pass done: pending=2 (new 2) authors=238
 2026-12-02 02:15:47 pass done: pending=4 (new 2) authors=238
+2026-12-02 02:26:01 pass done: pending=5 (new 2) authors=238
+2026-12-02 02:36:13 pass done: pending=0 (new 0) authors=238
+2026-12-02 02:46:25 pass done: pending=0 (new 0) authors=238
+2026-12-02 02:56:39 pass done: pending=1 (new 1) authors=238
+2026-12-02 03:16:07 pass done: pending=2 (new 1) authors=238
+2026-12-02 03:26:19 pass done: pending=2 (new 0) authors=238
+2026-12-02 03:36:30 pass done: pending=2 (new 0) authors=238
+2026-12-02 03:46:43 pass done: pending=2 (new 0) authors=238
+2026-12-02 03:56:55 pass done: pending=2 (new 0) authors=238
+2026-12-02 04:07:08 pass done: pending=3 (new 1) authors=238
+2026-12-02 04:26:17 pass done: pending=5 (new 2) authors=238
+2026-12-02 04:36:30 pass done: pending=4 (new 0) authors=238
+2026-12-02 04:46:45 pass done: pending=6 (new 2) authors=238
+2026-12-02 04:56:58 pass done: pending=7 (new 1) authors=238
+2026-12-02 05:07:13 pass done: pending=6 (new 0) authors=238
+2026-12-02 05:17:27 pass done: pending=6 (new 0) authors=238
+2026-12-02 05:37:01 pass done: pending=6 (new 0) authors=238
+2026-12-02 05:47:14 pass done: pending=7 (new 1) authors=238
+2026-12-02 05:57:27 pass done: pending=7 (new 0) authors=238
+2026-12-02 06:07:41 pass done: pending=7 (new 0) authors=238
+2026-12-02 06:17:56 pass done: pending=8 (new 1) authors=239
+2026-12-02 06:28:09 pass done: pending=9 (new 1) authors=239
+2026-12-02 06:47:47 pass done: pending=14 (new 5) authors=239
+2026-12-02 06:58:00 pass done: pending=15 (new 2) authors=239
+2026-12-02 07:08:12 pass done: pending=16 (new 1) authors=239
+2026-12-02 07:18:34 pass done: pending=17 (new 1) authors=239
+2026-12-02 07:28:49 pass done: pending=21 (new 4) authors=239
+2026-12-02 07:39:02 pass done: pending=20 (new 0) authors=239
+2026-12-02 07:55:37 POLL-FAILED (rc=1): kaggle kernels list --user rishabhbafnaiiitd --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:55:38 POLL-FAILED (rc=1): kaggle datasets list --user rithvikredrouthu --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:55:39 POLL-FAILED (rc=1): kaggle kernels list --user rithvikredrouthu --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:55:40 POLL-FAILED (rc=1): kaggle datasets list --user royalacecat --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:55:41 POLL-FAILED (rc=1): kaggle kernels list --user royalacecat --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:55:42 POLL-FAILED (rc=1): kaggle datasets list --user ruijiezhao666 --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:55:43 POLL-FAILED (rc=1): kaggle kernels list --user ruijiezhao666 --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:55:43 POLL-FAILED (rc=1): kaggle datasets list --user rupam2020 --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:55:44 POLL-FAILED (rc=1): kaggle kernels list --user rupam2020 --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:55:45 POLL-FAILED (rc=1): kaggle datasets list --user sachchidanandadaki --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:55:46 POLL-FAILED (rc=1): kaggle kernels list --user sachchidanandadaki --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:55:47 POLL-FAILED (rc=1): kaggle datasets list --user sajid0559 --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:55:47 POLL-FAILED (rc=1): kaggle kernels list --user sajid0559 --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:55:48 POLL-FAILED (rc=1): kaggle datasets list --user salmanfarsi786 --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:55:49 POLL-FAILED (rc=1): kaggle kernels list --user salmanfarsi786 --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:55:50 POLL-FAILED (rc=1): kaggle datasets list --user samf6969 --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:55:50 POLL-FAILED (rc=1): kaggle kernels list --user samf6969 --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:55:52 POLL-FAILED (rc=1): kaggle datasets list --user santiagocorrea802 --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:55:53 POLL-FAILED (rc=1): kaggle kernels list --user santiagocorrea802 --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:55:54 POLL-FAILED (rc=1): kaggle datasets list --user saoifjoihf --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:55:55 POLL-FAILED (rc=1): kaggle kernels list --user saoifjoihf --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:55:56 POLL-FAILED (rc=1): kaggle datasets list --user sethdowden --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:55:56 POLL-FAILED (rc=1): kaggle kernels list --user sethdowden --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:55:57 POLL-FAILED (rc=1): kaggle datasets list --user shade012 --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:55:58 POLL-FAILED (rc=1): kaggle kernels list --user shade012 --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:55:59 POLL-FAILED (rc=1): kaggle datasets list --user shiraleesakaria --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:00 POLL-FAILED (rc=1): kaggle kernels list --user shiraleesakaria --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:00 POLL-FAILED (rc=1): kaggle datasets list --user sittlohgilliand --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:02 POLL-FAILED (rc=1): kaggle kernels list --user sittlohgilliand --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:03 POLL-FAILED (rc=1): kaggle datasets list --user sjhageman --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:04 POLL-FAILED (rc=1): kaggle kernels list --user sjhageman --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:05 POLL-FAILED (rc=1): kaggle datasets list --user skagumire --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:06 POLL-FAILED (rc=1): kaggle kernels list --user skagumire --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:06 POLL-FAILED (rc=1): kaggle datasets list --user soniciumquantumlab --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:07 POLL-FAILED (rc=1): kaggle kernels list --user soniciumquantumlab --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:08 POLL-FAILED (rc=1): kaggle datasets list --user soumit676444 --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:09 POLL-FAILED (rc=1): kaggle kernels list --user soumit676444 --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:10 POLL-FAILED (rc=1): kaggle datasets list --user specstream --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:10 POLL-FAILED (rc=1): kaggle kernels list --user specstream --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:11 POLL-FAILED (rc=1): kaggle datasets list --user srinath2495 --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:12 POLL-FAILED (rc=1): kaggle kernels list --user srinath2495 --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:13 POLL-FAILED (rc=1): kaggle datasets list --user starfallhour --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:13 POLL-FAILED (rc=1): kaggle kernels list --user starfallhour --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:14 POLL-FAILED (rc=1): kaggle datasets list --user sujans07 --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:15 POLL-FAILED (rc=1): kaggle kernels list --user sujans07 --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:16 POLL-FAILED (rc=1): kaggle datasets list --user sujansuresh7 --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:17 POLL-FAILED (rc=1): kaggle kernels list --user sujansuresh7 --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:17 POLL-FAILED (rc=1): kaggle datasets list --user suravimandalgmail --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:19 POLL-FAILED (rc=1): kaggle kernels list --user suravimandalgmail --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:20 POLL-FAILED (rc=1): kaggle datasets list --user syed3000 --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:21 POLL-FAILED (rc=1): kaggle kernels list --user syed3000 --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:23 POLL-FAILED (rc=1): kaggle datasets list --user syehsyoh --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:24 POLL-FAILED (rc=1): kaggle kernels list --user syehsyoh --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:25 POLL-FAILED (rc=1): kaggle datasets list --user taylorclark637 --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:26 POLL-FAILED (rc=1): kaggle kernels list --user taylorclark637 --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:26 POLL-FAILED (rc=1): kaggle datasets list --user teddybrown414 --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:27 POLL-FAILED (rc=1): kaggle kernels list --user teddybrown414 --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:28 POLL-FAILED (rc=1): kaggle datasets list --user thinlcquch --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:29 POLL-FAILED (rc=1): kaggle kernels list --user thinlcquch --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:30 POLL-FAILED (rc=1): kaggle datasets list --user thomasgamet --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:32 POLL-FAILED (rc=1): kaggle kernels list --user thomasgamet --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:33 POLL-FAILED (rc=1): kaggle datasets list --user tonylica --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:34 POLL-FAILED (rc=1): kaggle kernels list --user tonylica --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:35 POLL-FAILED (rc=1): kaggle datasets list --user topeseun100 --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:37 POLL-FAILED (rc=1): kaggle kernels list --user topeseun100 --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:37 POLL-FAILED (rc=1): kaggle datasets list --user toshiaki517 --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:38 POLL-FAILED (rc=1): kaggle kernels list --user toshiaki517 --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:39 POLL-FAILED (rc=1): kaggle datasets list --user uniquedomains --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:40 POLL-FAILED (rc=1): kaggle kernels list --user uniquedomains --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:41 POLL-FAILED (rc=1): kaggle datasets list --user varianceofx --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:41 POLL-FAILED (rc=1): kaggle kernels list --user varianceofx --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:42 POLL-FAILED (rc=1): kaggle datasets list --user vibekaggler --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:43 POLL-FAILED (rc=1): kaggle kernels list --user vibekaggler --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:44 POLL-FAILED (rc=1): kaggle datasets list --user victorzhong0110 --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:45 POLL-FAILED (rc=1): kaggle kernels list --user victorzhong0110 --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:47 POLL-FAILED (rc=1): kaggle datasets list --user vigneshsindhe --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:48 POLL-FAILED (rc=1): kaggle kernels list --user vigneshsindhe --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:49 POLL-FAILED (rc=1): kaggle datasets list --user vitphmnguyn --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:50 POLL-FAILED (rc=1): kaggle kernels list --user vitphmnguyn --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:51 POLL-FAILED (rc=1): kaggle datasets list --user vumaniacom --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:52 POLL-FAILED (rc=1): kaggle kernels list --user vumaniacom --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:53 POLL-FAILED (rc=1): kaggle datasets list --user wenbodai --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:55 POLL-FAILED (rc=1): kaggle kernels list --user wenbodai --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:55 POLL-FAILED (rc=1): kaggle datasets list --user wenimohamed --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:56 POLL-FAILED (rc=1): kaggle kernels list --user wenimohamed --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:57 POLL-FAILED (rc=1): kaggle datasets list --user whyithastobesix --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:56:58 POLL-FAILED (rc=1): kaggle kernels list --user whyithastobesix --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:57:00 POLL-FAILED (rc=1): kaggle datasets list --user woofery --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:57:01 POLL-FAILED (rc=1): kaggle kernels list --user woofery --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:57:01 POLL-FAILED (rc=1): kaggle datasets list --user xerneas --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:57:02 POLL-FAILED (rc=1): kaggle kernels list --user xerneas --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:57:03 POLL-FAILED (rc=1): kaggle datasets list --user xianyu3 --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:57:04 POLL-FAILED (rc=1): kaggle kernels list --user xianyu3 --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:57:05 POLL-FAILED (rc=1): kaggle datasets list --user yalickj --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:57:05 POLL-FAILED (rc=1): kaggle kernels list --user yalickj --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:57:06 POLL-FAILED (rc=1): kaggle datasets list --user yatinintelligence --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:57:07 POLL-FAILED (rc=1): kaggle kernels list --user yatinintelligence --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:57:08 POLL-FAILED (rc=1): kaggle datasets list --user yoyobar --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:57:09 POLL-FAILED (rc=1): kaggle kernels list --user yoyobar --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:57:10 POLL-FAILED (rc=1): kaggle datasets list --user yusuketogashi --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:57:12 POLL-FAILED (rc=1): kaggle kernels list --user yusuketogashi --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:57:13 POLL-FAILED (rc=1): kaggle datasets list --user yuxuanzhqqq --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:57:13 POLL-FAILED (rc=1): kaggle kernels list --user yuxuanzhqqq --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:57:14 POLL-FAILED (rc=1): kaggle datasets list --user z111666 --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:57:16 POLL-FAILED (rc=1): kaggle kernels list --user z111666 --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:57:16 POLL-FAILED (rc=1): kaggle datasets list --user zarazinsfuss --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:57:17 POLL-FAILED (rc=1): kaggle kernels list --user zarazinsfuss --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:57:18 POLL-FAILED (rc=1): kaggle datasets list --user zhuangbility --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:57:19 POLL-FAILED (rc=1): kaggle kernels list --user zhuangbility --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:57:19 POLL-FAILED (rc=1): kaggle datasets list --user zhurunda --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:57:20 POLL-FAILED (rc=1): kaggle kernels list --user zhurunda --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:57:21 POLL-FAILED (rc=1): kaggle datasets list --user zsyver --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:57:22 POLL-FAILED (rc=1): kaggle kernels list --user zsyver --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-02 07:57:22 pass done: pending=23 (new 3) authors=239

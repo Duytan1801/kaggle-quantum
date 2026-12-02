@@ -7,7 +7,6 @@ T=${1:-75}
 OUT=/tmp/opencode/canary
 rm -rf $OUT; mkdir -p $OUT
 MODELS=(
-  "opencode/deepseek-v4.1-flash-free"
   "opencode/hy4-flash-free"
   "opencode/flint-40b-free"
   "opencode/beam-free"

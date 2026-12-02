@@ -9,7 +9,11 @@ files, it does not restate them.
 ```bash
 cd /home/bandoc/Downloads/opencode
 cat work/recon/mcp_search.md        # ACTIVE search results — FRESH paper candidates (READ FIRST)
+cat work/recon/mcp_topics.md        # COMPETITION-FORUM radar — new discussion topics (READ FIRST)
+cat work/recon/need_sweep.md        # NEED-DRIVEN search: what YOUR queue asked for and what was found
 cat work/harvest/PENDING.tsv          # PUBLIC RELEASES not yet adjudicated (see below)
+cat work/harvest/TOPICS.tsv            # discussion topics not yet adjudicated (see below)
+cat work/harvest/NEEDS.tsv             # the needs YOU registered for model-driven search
 tail -40 work/RESEARCH_STATE.md   # live hypothesis queue (ranked, with kill criteria)
 tail -25 work/GOALS.md            # leverage map + ranked goals
 tail -15 KERNEL_WATCH.md          # operational log + last status
@@ -30,8 +34,8 @@ writes **`work/recon/mcp_search.md`** — the fresh candidate list, with the
 abstract snippet that decides whether to read it.
 
 **Therefore this wake is RESEARCH-FIRST:**
-1. Read `work/recon/mcp_search.md` (the fresh candidates) and
-   `work/recon/mcp_alerts.md` (the watches) FIRST.
+1. Read `work/recon/mcp_search.md` (the fresh candidates), `work/recon/mcp_alerts.md`
+   (the watches) and **`work/recon/mcp_topics.md` (new competition-FORUM topics)** FIRST.
 2. Triage with `arxiv.get_abstract` (cheap) → download only what is on-lane →
    read with `arxiv.read_paper_section` / `search_paper_text`.
 3. **A read that yields no number or bound is not a result.** Write the concrete
@@ -45,6 +49,57 @@ abstract snippet that decides whether to read it.
    searches harder. A lane with no query is a lane that is not researched.
 6. Only after the literature step, advance the top hypothesis in
    `work/RESEARCH_STATE.md`.
+
+## ★ MODEL-DRIVEN SEARCH — **search for what YOU need, right now, in this turn**
+
+The fixed query list above (`harness/mcp_queries.json`) is a *safety net*, not your
+search. It is a list of queries a pipeline author thought of once, and a query nobody
+thought of never runs. **You have a tool that searches for whatever you actually need:**
+
+```bash
+python3 harness/need_search.py "<what you are looking for, in plain words>"
+python3 harness/need_search.py "<your need>" --arxiv --web --kaggle   # all three
+python3 harness/need_search.py "<your need>" --pull                   # also pull+scan Kaggle hits
+python3 harness/need_search.py --mine                                 # papers citing our circuit
+```
+
+It hits **arXiv** (with an automatic fallback to Crossref/OpenAlex when the arXiv API
+403s this IP), the **open web** (langsearch), and **Kaggle** (datasets + competition
+kernels — where other people's solutions actually live). Results land in
+`work/recon/need_search_<slug>.md`, deduped against `work/LIT_CACHE.md`, so re-running
+the same need is free.
+
+**Use it whenever you need something.** Concretely, this means — and this is the
+behaviour that was missing for weeks:
+
+- A hypothesis is **blocked / capability-blocked** ("needs H48", "needs a Q≤34
+  generator", "needs a better plan search") → **run it now**: search for the missing
+  capability, not for the hypothesis's name. Do NOT wait for the next wake.
+- You want to know whether **someone else already solved** your blocker
+  (a paper, a kernel, a dataset, a constructor, a repo) → **run it now**. A 2026-12-02
+  run of `need_search.py "who published a shorter chemistry loader construction"`
+  surfaced `areebbb/qai-trim-the-loader-tune-the-circuit-33-40543`, a loader-tuning
+  kernel that the fixed query list had never returned.
+- You are about to write "I did not know a paper existed" → that sentence is now a
+  **bug in your process, not a reason**. Search first.
+- You find yourself editing `harness/mcp_queries.json` to get a paper for a decision
+  you are making *this turn* → that is the old, slow path. Use `need_search.py`.
+
+**Register your needs so the pipeline sweeps them for you.** Append to
+`work/harvest/NEEDS.tsv` (tab-separated, same contract as `PENDING.tsv`/`TOPICS.tsv`):
+
+```
+<the need, in words><TAB><which hypothesis needs it / why>
+```
+
+Stage 0.7 of the wake pipeline (`harness/need_sweep.py`) reads that file, converts
+each row into several search phrasings, runs `need_search.py` on all of them, and
+writes `work/recon/need_sweep.md` — a ranked digest of *need → what the search found*,
+ready before this turn starts. A need with no results is closed by re-running it;
+mark it done by removing the row.
+
+**A read that yields no number or bound is not a result** — and a *search* that is
+never run looks exactly like a world with nothing in it.
 
 - Call `arxiv.check_alerts` yourself if the alerts file is stale or empty, and
   `arxiv.search_papers` / `get_abstract` whenever a hypothesis is blocked.
@@ -88,6 +143,20 @@ abstract snippet that decides whether to read it.
      queued is how a release gets rediscovered forever; marking it is how we learn.
    - If the queue is large, triage by title/version string (a higher published score in
      the title, e.g. "28.23163", outranks a generic one) and by publication date.
+2b. **DISCUSSION-TOPIC QUEUE — the third public surface.**
+   `work/harvest/TOPICS.tsv` holds every competition **forum topic** the radar has not
+   seen adjudicated yet (`harness/topics_search.py`, Stage 0.6 of the wake pipeline).
+   The forum carries the frontier's own score decomposition and mechanism write-ups
+   (RezOps briefings, the Atlas of Dead Ends, "what is one qubit worth", prize-eligibility
+   rulings) — on 2026-12-02 the wake's highest-value intel (ACC1's shared denominator,
+   −31.6k DQI Toffolis for +24 qubits) was ONLY here, and no sensor had ever polled it.
+   - Bodies are cached in `work/recon/topics_cache/<id>.md`; the triage excerpt is in
+     `work/recon/mcp_topics.md`.
+   - Adjudicate through the tool only:
+     `work/toolchain/venv/bin/python work/tools/topics_queue.py done <id> <verdict> <note>`
+     (verdicts: `adopted-knowledge` / `research-ledger` / `out-of-scope`).
+   - A topic with a mechanism and numbers is a **literature input**: give it a row in
+     `work/LIT_CACHE.md` and deep notes in `work/recon/lit_<topic>_<date>.md`.
 3. Public tree changed? → full adoption gate (sha table → snapshot dataset → moat-lab
    SHA_TABLE patch → push → on FULL PASS submit). Otherwise:
 4. Take the **top `TESTING`/`NEW` hypothesis** in `work/RESEARCH_STATE.md` and advance its

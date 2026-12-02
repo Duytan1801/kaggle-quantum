@@ -1012,3 +1012,19 @@ The V160 chemistry receipt (`work/receipts/V160_CHEM_VERIFY.log`) decomposes as
 −16.7 % circuit-level T would give 3,304 → 2,752 CCX = **+0.94 GM ⇒ 34.34**, i.e. #3/#4 territory.
 Kill criterion: if the re-synthesized loader cannot beat 3,034 CCX (270 saved) after the two-pass
 charge, the lane is not worth a build.
+
+---
+
+## 2026-12-02 wake — predictions vs actual
+
+| # | prediction (pre-registered) | measured | verdict |
+|---|---|---|---|
+| P-2026-12-02-01 | The chemistry loader's five expensive files (k0/k1/k5/k7/k11 at 240–245 CCX) can be **re-emitted with the cheaper construction** of their ten siblings (205–213), i.e. **−155 CCX = +0.20…0.24 GM "with zero risk"** (opened 2026-12-01 04:1x) | The only loader engine we own closes the *cheap* loaders at 155 products / **229 CCX (16–17 WORSE than shipped)** and **fails to close the five hard ones at all: 10/10 failures at `--tries 4000` × seeds {0,1}**, each on a different generic group (25–29) | **KILLED — the probe was not zero-risk and the gain is not reachable.** The 240-CCX construction is a fallback for groups C-4 cannot solve, not a free choice. H72's −270 CCX splits 155 (hard-group closures) + 115 (10.3 % plan-quality gap), both needing a better plan search than NP-hard in general (2609.04160) ⇒ H48 only |
+| P-2026-12-02-02 | The FBDD/decision-diagram phase-oracle construction (2407.01671) could beat 3,304 CCX/pass because its cost is O(N) with N = the decision-diagram size of the address→angle function | **MOBDD 2,443 nodes / loader (1,219 leaves + 1,224 internal), Σ single-output BDD ≈ 9,700 / loader**, against 205–245 CCX; **N−1 ≥ 1,218 ancillas vs the 128-qubit loader cap**; the 1,219-leaf lower bound is *forced* by 1,219 distinct 35-bit outputs | **KILLED — structurally impossible** (algorithm-complete for every decision-tree construction) |
+| P-2026-12-02-03 | ACC1's shared denominator (−31,600 DQI Toffolis/shot for +24 qubits ⇒ +0.52 GM) is portable to our 900-qubit / 318,972-Toffoli decoder | The only port lands on SomeJoint's **892-qubit / 454,252-Toffoli** base — **37 % worse than ours before the change**; our decoder (Tony Li's) ships as compiled `.kmx.xz` stages, not editable source | **KILLED — wrong lineage.** ACC1 = +0.52 GM on their base, but unreachable from ours |
+| P-2026-12-02-04 | The invsqrt phase margin can be traded for T-gates (the verifier prices rotations from the circuit's realised margin) | Margin implied by our own numbers = **0.5086 × tol(max_x)** ⇒ it can be doubled **at most once** ⇒ **+4.62 Toffoli-equivalents = +0.031 GM**, and the angle LP on the file is already optimal | **KILLED at ≤ +0.031 GM** (a real but sub-threshold lever; topic 761431 independently prices the same 4.62) |
+
+**Exchange-rate checks (all reproduced this wake):** 1 CCX = 2 T = 0.0017 GM; 155 CCX =
++0.2635 GM; 270 CCX = +0.4590 GM; 1 invsqrt qubit = +0.31514 GM (independently confirmed by
+kadirov0's calculator, topic 763814: +0.315); 1 DQI qubit = +0.02477 GM (confirmed +0.025);
+1,000 DQI T = +0.03530 GM (confirmed +0.035).

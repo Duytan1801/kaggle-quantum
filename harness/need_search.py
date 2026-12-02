@@ -96,7 +96,11 @@ if _REEXEC_FLAG not in sys.argv:
                   '(arxiv_mcp_server not importable here)', flush=True)
             os.execv(str(ARX_PY), _argv)
 LANGSEARCH_URL = 'https://mcp.langsearch.com/mcp'
-LANGSEARCH_KEY = pathlib.Path.home() / '.config/qcc/langsearch_key'
+# 2026-12-02: `KEY_PATH` is the name `_rpc` uses for the Authorization header;
+# `LANGSEARCH_KEY` is the legacy name kept because `web_search` still reads it.
+# They are the SAME file — one key, two spellings, which is how the header went
+# missing for weeks.
+LANGSEARCH_KEY = KEY_PATH = pathlib.Path.home() / '.config/qcc/langsearch_key'
 
 # The Kaggle MCP tools that WORK.  `search_notebooks` and
 # `get_competition_leaderboard` are user-scoped and need a live OAuth token;
@@ -208,13 +212,29 @@ async def _arxiv_via_mcp(query: str, categories: list[str], n: int) -> list[dict
 
 # -------------------------------------------------------------- open web -----
 def _rpc(payload: dict, session: str | None) -> tuple[str | None, str]:
+    """One streamable-HTTP MCP round trip.
+
+    2026-12-02 fix — the open-web channel was DEAD and looked like "no results":
+
+      * the Authorization header was never sent.  langsearch is a keyed remote
+        MCP (`opencode.json` sends `Authorization: Bearer {file:.../langsearch_key}`),
+        so without it EVERY call answered `401 Unauthoricated` and `_parse_sse`
+        turned that into `[]` — a silent dead search, exactly the failure class
+        the campaign keeps paying for.
+      * `clientInfo.version` was the int `1`; the MCP schema requires a string, so
+        even with auth the initialize was rejected (`"expected": "string"`).
+
+    Both verified fixed: with the header + a string version the initialize returns
+    `serverInfo langsearch 1.0.0` and `tools/call web_search` returns results.
+    """
     import urllib.request
-    req = urllib.request.Request(
-        LANGSEARCH_URL,
-        data=json.dumps(payload).encode(),
-        headers={'Content-Type': 'application/json',
-                 'Accept': 'application/json, text/event-stream',
-                 **({'MCP-Protocol-Version': session} if False else {})})
+    headers = {'Content-Type': 'application/json',
+               'Accept': 'application/json, text/event-stream'}
+    if KEY_PATH.exists():
+        headers['Authorization'] = f'Bearer {KEY_PATH.read_text().strip()}'
+    req = urllib.request.Request(LANGSEARCH_URL,
+                                 data=json.dumps(payload).encode(),
+                                 headers=headers)
     try:
         with urllib.request.urlopen(req, timeout=120) as r:
             sid = r.headers.get('mcp-session-id')
@@ -237,18 +257,16 @@ def _parse_sse(body: str) -> dict:
 
 
 def web_search(query: str, count: int = 6) -> list[dict]:
-    key = LANGSEARCH_KEY.read_text().strip()
     sid, body = _rpc({'jsonrpc': '2.0', 'id': 0, 'method': 'initialize',
                       'params': {'protocolVersion': '2025-03-26',
                                  'capabilities': {},
                                  'clientInfo': {'name': 'need_search',
-                                                'version': 1}}}, None)
+                                                'version': '1.0.0'}}}, None)
     sid = sid or ''
     _rpc({'jsonrpc': '2.0', 'method': 'notifications/initialized'}, sid)
     _, body = _rpc({'jsonrpc': '2.0', 'id': 1, 'method': 'tools/call',
                     'params': {'name': 'web_search',
-                               'arguments': {'query': query, 'count': count,
-                                             'api_key': key}}}, sid)
+                               'arguments': {'query': query, 'count': count}}}, sid)
     d = _parse_sse(body)
     try:
         txt = d['result']['content'][0]['text']
@@ -463,8 +481,10 @@ def main() -> int:
             lines.append('')
 
     # ---- Kaggle -----------------------------------------------------------
+    kg_datasets = 0
     if (a.kaggle or a.pull or not (a.arxiv or a.web or a.mine)) and need:
         kg = kaggle_search(need, a.num)
+        kg_datasets = len(kg['datasets'])
         lines += ['## Kaggle', '']
         for kind in ('datasets', 'kernels'):
             lines.append(f'### {kind} ({len(kg[kind])})')
@@ -493,7 +513,7 @@ def main() -> int:
     out.write_text('\n'.join(lines) + '\n')
     save_state(state)
     log(f'wrote {out} ({fresh_total} fresh arxiv hits, '
-        f'{len(kaggle_search(need, a.num)["datasets"]) if need else 0} kg datasets)')
+        f'{kg_datasets} kg datasets)')
     return 0 if fresh_total else 1
 
 

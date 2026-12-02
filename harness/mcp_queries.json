@@ -286,6 +286,46 @@
    "days": 365,
    "web": true,
    "why": "2026-12-02: the chemistry loaders load 35 bits x 1219 addresses with only 220 CCX because the table lives in 52,437 classically-controlled ops (free in T). That IS our moat; a paper that reduces the quantum part of a measurement/feed-forward loader attacks the only controllable 6,608 T on the chemistry leg (270 CCX = #4)."
+  },
+  {
+   "id": "competition-task-vocab",
+   "leg": "all",
+   "query": "(\"dfthcsos\" OR \"ANGLE_k\" OR \"FeMoCo\" OR \"inverse square root\" OR \"projective chain\") AND (quantum OR circuit OR Toffoli)",
+   "categories": [
+    "quant-ph",
+    "cs.ET"
+   ],
+   "max_results": 12,
+   "days": 365,
+   "web": true,
+   "why": "2026-12-02: the bank had NO query for the competition's own task vocabulary, so competitor write-ups about OUR exact task (e.g. topic 761496 'FeMoCo ANGLE loaders', the 'projective chain' DQI decoder) were invisible to the paper sensor. A lane with no query is a lane that is not researched."
+  },
+  {
+   "id": "decision-diagram-oracle",
+   "leg": "chemistry-loader",
+   "query": "(\"decision diagram\" OR \"binary decision diagram\" OR BDD OR FBDD) AND (\"state preparation\" OR oracle OR \"phase oracle\") AND (Toffoli OR \"gate count\" OR ancilla)",
+   "categories": [
+    "quant-ph",
+    "cs.ET"
+   ],
+   "max_results": 12,
+   "days": 365,
+   "web": true,
+   "why": "H73: the decision-diagram phase-oracle family (arXiv 2407.01671) is now CLOSED for our loader by a 1,219-leaf / 2,442-ancilla bound, but a WEIGHTED or multi-output variant with a different ancilla profile must be swept, not assumed."
+  },
+  {
+   "id": "reversible-synthesis-bound",
+   "leg": "all",
+   "query": "(\"exact synthesis\" OR \"optimal reversible circuit\" OR \"gate-count minimization\" OR \"circuit complexity\") AND (reversible OR \"classical reversible\") AND (NP-hard OR \"lower bound\" OR \"decision tree\")",
+   "categories": [
+    "quant-ph",
+    "cs.ET",
+    "cs.CC"
+   ],
+   "max_results": 12,
+   "days": 365,
+   "web": true,
+   "why": "2609.04160 (2026-12-02): exact Toffoli/CNOT-count minimization is NP-hard, so H48 must exploit structure rather than solve exactly. This query keeps the bound literature swept so we learn which construction CLASSES are impossible instead of re-deriving it."
   }
  ],
  "web_queries": [

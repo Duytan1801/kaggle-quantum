@@ -1,6 +1,10 @@
 dataset|aakashhowlader/no-bodies-mix17-vqcc-33-17035|2026-11-23T05:24:57.197000
 dataset|abcode80/qcc-trio-verifier-pack|2026-11-06T20:12:32.277000
 dataset|abdelrazeksheta/faultsense-ai-multidomain-fault-inspection|2026-11-22T08:10:43.020000
+dataset|adisak/vqcc-dqi-failed-shot-audit-48-salts|2026-12-02T06:38:42.870000
+dataset|adisak/vqcc-femoco-table-fit-negative-results|2026-12-02T06:55:38.990000
+dataset|adisak/vqcc-local-edit-audit-of-public-circuits|2026-12-02T06:15:27.033000
+dataset|adisak/vqcc-public-leaderboard-dynamics-aggregates|2026-12-02T05:51:46.263000
 dataset|ahmedberatozer/casmi26-spectrum-model-long|2026-10-25T15:33:39.057000
 dataset|ahmedberatozer/vqcc-v10-general-xor-components|2026-10-28T18:46:04.363000
 dataset|ahmedberatozer/vqcc-v11-reachable-angle-portfolio|2026-10-29T09:40:57.800000
@@ -161,6 +165,7 @@ dataset|ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation|2026-11-28T08:
 dataset|ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation|2026-11-28T19:26:18.427000
 dataset|ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation|2026-11-30T09:03:39.230000
 dataset|ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation|2026-12-01T15:26:14.463000
+dataset|ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation|2026-12-02T06:57:55.880000
 dataset|ghazarosbarseghyan91/vqcc-combo-candidates|2026-11-18T06:11:56.807000
 dataset|ghazarosbarseghyan91/vqcc-combo-candidates|2026-11-19T05:50:34.317000
 dataset|ghazarosbarseghyan91/vqcc-combo-candidates|2026-11-20T11:23:27.863000
@@ -543,6 +548,7 @@ dataset|manwithacat/vqcc-apache-public-circuits|2026-11-30T05:29:47.587000
 dataset|manwithacat/vqcc-apache-public-circuits|2026-11-30T17:31:17.853000
 dataset|manwithacat/vqcc-apache-public-circuits|2026-12-01T05:58:35.003000
 dataset|manwithacat/vqcc-apache-public-circuits|2026-12-01T19:57:59.993000
+dataset|manwithacat/vqcc-apache-public-circuits|2026-12-02T07:35:17.233000
 dataset|manwithacat/vqcc-bilinear-agent-evaluation|2026-10-31T23:15:32.900000
 dataset|manwithacat/vqcc-chemistry-negative-results|2026-11-18T18:09:14.117000
 dataset|manwithacat/vqcc-chemistry-negative-results|2026-11-20T17:26:20
@@ -618,12 +624,14 @@ dataset|ozertuu/quantum-sim-linalg-cache|2026-11-30T00:48:16.130000
 dataset|ozertuu/quantum-sim-linalg-cache|2026-11-30T09:48:25.443000
 dataset|ozertuu/quantum-sim-linalg-cache|2026-11-30T19:59:23.473000
 dataset|ozertuu/quantum-sim-linalg-cache|2026-12-01T22:12:13.253000
+dataset|ozertuu/quantum-sim-linalg-cache|2026-12-02T04:45:36.447000
 dataset|pablodiegoo/gga-benchmark-telemetry-atlas|2026-11-24T21:44:39.307000
 dataset|pablodiegoo/gga-benchmark-telemetry-atlas|2026-11-28T15:15:47.080000
 dataset|pablodiegoo/google-quantum-compilation-verified-circuits-atlas|2026-11-28T15:08:06.503000
 dataset|pablodiegoo/google-quantum-compilation-verified-circuits-atlas|2026-11-29T07:01:17.173000
 dataset|pablodiegoo/google-quantum-compilation-verified-circuits-atlas|2026-11-30T09:45:46.323000
 dataset|pablodiegoo/google-quantum-compilation-verified-circuits-atlas|2026-12-01T06:49:57.350000
+dataset|pablodiegoo/google-quantum-compilation-verified-circuits-atlas|2026-12-02T06:44:49.167000
 dataset|pablodiegoo/nfl-bdb-2027-kinematic-valuation-atlas|2026-11-07T17:54:57.730000
 dataset|pablodiegoo/nfl-bdb-2027-kinematic-valuation-atlas|2026-11-28T15:15:39.710000
 dataset|pablodiegoo/ple-physical-engineering-verifier-benchmark-atlas|2026-11-28T15:03:26.777000
@@ -649,6 +657,7 @@ dataset|prvsiyan/vqcc-frontier-components|2026-11-30T17:57:33.717000
 dataset|prvsiyan/vqcc-frontier-components|2026-12-01T05:39:58.487000
 dataset|prvsiyan/vqcc-frontier-components|2026-12-01T09:50:00.713000
 dataset|prvsiyan/vqcc-frontier-components|2026-12-01T21:53:07.683000
+dataset|prvsiyan/vqcc-frontier-components|2026-12-02T05:42:47.470000
 dataset|prvsiyan/vqcc-hw12-chemistry-circuits-snapshot|2026-11-02T23:47:05.680000
 dataset|prvsiyan/vqcc-measured-cswap-rewrite|2026-11-08T19:17:20.367000
 dataset|prvsiyan/vqcc-verified-best-of-circuits-1104|2026-11-04T19:51:46.537000
@@ -848,6 +857,11 @@ kernel|adilshamim8/google-quantum-ai-101|2026-11-21T03:55:50.200000
 kernel|adilshamim8/google-quantum-ai-101|2026-11-21T07:43:49.930000
 kernel|adilshamim8/google-quantum-ai-101|2026-11-23T03:48:35.393000
 kernel|adilshamim8/google-quantum-ai-101|2026-11-29T04:15:39.277000
+kernel|adisak/vqcc-16-000-exact-edits-zero-gains|2026-12-02T06:30:29.783000
+kernel|adisak/vqcc-chemistry-four-fitting-ideas-that-failed|2026-12-02T07:07:26.553000
+kernel|adisak/vqcc-dqi-failed-shot-lottery-two-pick-hedging|2026-12-02T06:49:29.820000
+kernel|adisak/vqcc-how-the-medal-lines-move-lb-dynamics|2026-12-02T06:07:50.543000
+kernel|adisak/vqcc-tutorial-exact-chemistry-loader-simulation|2026-12-02T07:18:25.670000
 kernel|ahmedberatozer/casmi26-lotus-npatlas-build|2026-10-21T17:24:51.283000
 kernel|ahmedberatozer/quantum-ai-df-thc-group-compression|2026-11-06T20:13:34.513000
 kernel|ahoirg/qcc-invk6-k6c|2026-11-19T01:55:08.300000
@@ -861,6 +875,7 @@ kernel|aiokajima/quantum-goodpjw-3313877-reproduction-public|2026-11-22T04:01:11
 kernel|aiokajima/quantum-goodpjw-3321179-reproduction-public|2026-11-25T08:52:59.980000
 kernel|aiokajima/quantum-goodpjw-3324213-reproduction-public|2026-11-25T20:54:06.397000
 kernel|aiokajima/quantum-goodpjw-3325226-reproduction-public|2026-11-26T02:54:47.903000
+kernel|aiokajima/quantum-goodpjw-3340543-reproduction-public|2026-12-02T02:54:01.897000
 kernel|aiokajima/quantum-junmiao-2819w-reproduction-public|2026-11-18T14:54:56.573000
 kernel|aiokajima/quantum-kirill-2494140-reproduction-v1-public|2026-11-07T09:11:02.383000
 kernel|aiokajima/quantum-pramit-281277-reproduction-public|2026-11-17T02:53:34.137000
@@ -908,6 +923,7 @@ kernel|alexchilton/33-33-lb-which-circuits-survive-private-salt|2026-11-30T19:24
 kernel|alexchilton/33-33-lb-which-circuits-survive-private-salt|2026-12-01T01:26:41.683000
 kernel|alexchilton/33-40-lb-which-circuits-survive-private-salt|2026-12-01T08:14:17.997000
 kernel|alexchilton/33-41-lb-which-circuits-survive-private-salt|2026-12-01T19:21:29.533000
+kernel|alexchilton/33-41-lb-which-circuits-survive-private-salt|2026-12-02T07:24:25.377000
 kernel|almondlabs/almond-labs-qcc-31-69054-demonstrable-advantage|2026-11-20T19:50:34.373000
 kernel|almondlabs/almond-labs-qcc-31-69692-demonstrable-advantage|2026-11-20T23:19:16.277000
 kernel|almondlabs/almond-labs-qcc-31-70105-demonstrable-advantage|2026-11-20T23:57:45.767000
@@ -1110,6 +1126,8 @@ kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-11-30T04
 kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-11-30T05:05:45.323000
 kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-11-30T05:12:06.647000
 kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-12-01T05:37:49.760000
+kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-12-02T06:26:16.093000
+kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-12-02T06:32:01.510000
 kernel|dfenglei/vqcc-v6-28190-verified|2026-11-19T07:13:51.363000
 kernel|dmitriigluzdov/casmi-26-from-spectra-to-structures|2026-10-21T14:37:15.207000
 kernel|dmitriigluzdov/casmi-26-the-data-behind-spectra-to-structures|2026-10-28T06:23:11.877000
@@ -1204,6 +1222,7 @@ kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-11-
 kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-11-30T17:33:12.083000
 kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-12-01T10:33:59.187000
 kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-12-01T16:31:01.743000
+kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-12-02T04:17:08.347000
 kernel|ghazarosbarseghyan91/vqcc-end-to-end|2026-11-13T20:45:58.597000
 kernel|ghazarosbarseghyan91/vqcc-goodpjw-13106-t-clean-dqi-v30-gate|2026-11-27T13:20:44.113000
 kernel|ghazarosbarseghyan91/vqcc-submit-salt-battery|2026-11-25T18:09:23.053000
@@ -1236,6 +1255,7 @@ kernel|goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-3278|2026-11-30T04:34:24.
 kernel|goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-3279|2026-11-30T10:30:27.820000
 kernel|goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-40293|2026-12-01T05:59:52.917000
 kernel|goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-4029|2026-12-01T05:59:52.917000
+kernel|goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-40544|2026-12-02T04:08:25.043000
 kernel|goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-4054|2026-12-01T18:01:17.040000
 kernel|goodpjw2008/santa-2026-source-aware-frontier-lb-130-841|2026-11-23T05:42:27.043000
 kernel|goodpjw2008/santa-2026-source-aware-frontier-lb-130-844|2026-11-23T05:23:53.257000
@@ -1348,6 +1368,7 @@ kernel|junmiaotiao/qcc-28-181-public-frontier-combo-u|2026-11-17T23:12:18.110000
 kernel|junmiaotiao/qcc-28-19-public-frontier-combo-w|2026-11-18T04:16:57.473000
 kernel|junmiaotiao/qcc-28-23-public-frontier-combo-y|2026-11-19T06:16:21.733000
 kernel|junmiaotiao/qcc-portfolio-assembly|2026-12-01T16:40:06.937000
+kernel|junmiaotiao/qcc-portfolio-assembly|2026-12-02T02:55:45.783000
 kernel|kadirov0/before-you-spend-a-submission-141-vqcc-ideas|2026-12-01T09:51:19.440000
 kernel|kadirov0/the-atlas-of-dead-ends-141-hypotheses-we-tested|2026-11-25T19:21:30.760000
 kernel|kadirov0/vqcc-33-40-anatomy-what-each-qubit-is-worth|2026-12-01T09:51:02.493000
@@ -1420,8 +1441,10 @@ kernel|lestep/vqcc-hybrid-v36|2026-12-01T10:43:49.267000
 kernel|lestep/vqcc-hybrid-v36|2026-12-01T11:30:33.173000
 kernel|lestep/vqcc-hybrid-v36|2026-12-02T00:49:41.753000
 kernel|lestep/vqcc-hybrid-v36|2026-12-02T01:08:55.783000
+kernel|lestep/vqcc-hybrid-v36|2026-12-02T01:47:49.350000
 kernel|lestep/vqcc-hybrid-v36|2026-12-02T01:53:29.450000
 kernel|lestep/vqcc-hybrid-v36|2026-12-02T02:08:30.827000
+kernel|lestep/vqcc-hybrid-v36|2026-12-02T02:23:05.303000
 kernel|letusassume/verifiable-quantum-circuit-compilation-three-smal|2026-11-27T06:40:00.760000
 kernel|linxinshihuang/atlascat-identities-and-exposure-grains|2026-11-26T03:52:51.333000
 kernel|linxinshihuang/atlascat-identities-and-exposure-grains|2026-11-26T03:57:06.227000
@@ -1704,6 +1727,8 @@ kernel|ozertuu/google-quantum-ai-vqcc-33-32786-sota-apex|2026-11-30T20:00:30.260
 kernel|ozertuu/google-quantum-ai-vqcc-33-32786-sota-apex|2026-12-01T00:51:28.103000
 kernel|ozertuu/google-quantum-ai-vqcc-33-32800-sota-apex|2026-11-30T09:49:28.577000
 kernel|ozertuu/google-quantum-ai-vqcc-33-40543-sota-apex|2026-12-01T22:14:27.270000
+kernel|ozertuu/google-quantum-ai-vqcc-33-40544-sota-apex|2026-12-02T04:46:25.657000
+kernel|ozertuu/google-quantum-ai-vqcc-33-40544-sota-apex|2026-12-02T04:48:24.577000
 kernel|ozertuu/quantum-ai-fast-runner-starter-notebook|2026-11-18T17:37:18.403000
 kernel|ozertuu/santa-2026-138-867-1-sota-verified-portfolio|2026-11-19T08:45:52.510000
 kernel|ozertuu/santa-2026-138-872-1-sota-verified-portfolio|2026-11-19T08:21:46.370000
@@ -1779,6 +1804,8 @@ kernel|pablodiegoo/google-quantum-compilation-starter-notebook|2026-11-29T16:58:
 kernel|pablodiegoo/google-quantum-compilation-starter-notebook|2026-11-30T06:47:32.453000
 kernel|pablodiegoo/google-quantum-compilation-starter-notebook|2026-12-01T06:50:35.563000
 kernel|pablodiegoo/google-quantum-compilation-starter-notebook|2026-12-01T07:38:22.907000
+kernel|pablodiegoo/google-quantum-compilation-starter-notebook|2026-12-02T06:44:43.693000
+kernel|pablodiegoo/google-quantum-compilation-starter-notebook|2026-12-02T07:18:53.487000
 kernel|pablodiegoo/google-quantum-salt-survival-toffoli-audit|2026-11-28T15:23:50.447000
 kernel|pablodiegoo/google-quantum-salt-survival-toffoli-audit|2026-12-01T06:50:38.280000
 kernel|pablodiegoo/santa-2026-clean-frontier-family-audit|2026-11-28T15:31:51.420000
@@ -1809,6 +1836,7 @@ kernel|prvsiyan/verifier-guided-quantum-circuit-optimization|2026-11-30T05:43:34
 kernel|prvsiyan/verifier-guided-quantum-circuit-optimization|2026-11-30T19:29:33.983000
 kernel|prvsiyan/verifier-guided-quantum-circuit-optimization|2026-12-01T07:26:08.163000
 kernel|prvsiyan/verifier-guided-quantum-circuit-optimization|2026-12-01T20:36:55.657000
+kernel|prvsiyan/verifier-guided-quantum-circuit-optimization|2026-12-02T07:20:19.600000
 kernel|radheshversharma/notebook77dad68819|2026-11-21T19:23:54.617000
 kernel|ramprasadatluri/llm-speculative-decoding-rollback-early-warning|2026-11-22T02:39:40.137000
 kernel|ranjeet258/qcc-1124-ten-published-decoder-rewrites|2026-11-24T08:47:36.390000
@@ -1940,6 +1968,7 @@ kernel|thomasgamet/quantum-attempt-reset|2026-11-21T02:17:37.340000
 kernel|thomasgamet/quantum-attempt-reset|2026-11-21T03:48:05.913000
 kernel|thomasgamet/quantum-attempt-reset|2026-11-23T03:11:00.007000
 kernel|thomasgamet/quantum-attempt-reset|2026-11-24T21:08:35.153000
+kernel|thomasgamet/quantum-attempt-reset|2026-12-02T02:20:47.700000
 kernel|tonylica/quantum-ai-32-85306-ready|2026-11-21T00:32:25.477000
 kernel|topeseun100/quantum-circuit-compilation-original-work-sprint|2026-11-12T02:24:43.650000
 kernel|topeseun100/quantum-circuit-compilation-original-work-sprint|2026-11-21T00:45:09.103000

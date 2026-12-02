@@ -2,10 +2,17 @@
 # campaign_wake.sh — the campaign's wake supervisor.
 #
 # MODEL CHAIN (handpicked by the user — exactly two models, quality order):
-#   A = opencode/deepseek-v4.1-flash-free          (primary)
-#   B = nvidia/minimaxai/minimax-m3.1-flash#thinking (on A's quota)
+#   A = opencode/hy4-flash-free                    (primary)
+#   B = nvidia/stepfun-ai/step-5-preview#max       (on A's quota)
 #   B is retried FOREVER on 429/quota until it answers — the campaign must never
 #   die because a provider throttled us.
+#
+#   2026-12-02 B-CHANGE: B was nvidia/minimaxai/minimax-m3.1-flash#thinking until
+#   04:58 UTC, then it refused every request (the log's "retry in 120s (forever)"
+#   line is that) — minimax-m3.1 is at end-of-life, so the chain had NO live
+#   fallback and every wake after 04:58 could only be served by A. Switched to
+#   step-5-preview (active, free; effort dial none|minimal|low|medium|high|xhigh|max,
+#   pinned to #max per the user) instead of a #thinking suffix.
 #
 # Design rules (learned from the 2026-11-18 all-day outage):
 #   * A quota  → switch to B (once).
@@ -27,8 +34,8 @@ LOCK=${LOCK:-/tmp/opencode/harness/campaign_wake.lock}
 STOPFILE=${STOPFILE:-$PROJ/harness/STOP_WAKE}
 OC=${OC:-/home/bandoc/.opencode/bin/opencode}
 
-MODEL_A=${MODEL_A:-opencode/deepseek-v4.1-flash-free}
-MODEL_B=${MODEL_B:-nvidia/minimaxai/minimax-m3.1-flash#thinking}
+MODEL_A=${MODEL_A:-opencode/hy4-flash-free}
+MODEL_B=${MODEL_B:-nvidia/stepfun-ai/step-5-preview#max}
 # quota = the provider/account is spent (switch model); 429 = throttled (retry)
 QUOTA_RE='usage limit|daily limit|insufficient_quota|quota exceeded|monthly limit|subscription required|end of life|reached its end'
 SOFT_RE='HTTP 429|Too Many Requests|429:|rate limit|rate_limit'
@@ -104,6 +111,26 @@ sleep_backoff() {  # $1 = current backoff → echoes next
   [ "$b" -gt "$RETRY_CAP" ] && b=$RETRY_CAP
   echo "$b"
 }
+
+# ---- Stage 0.7: NEED-DRIVEN SEARCH (the model's own needs, swept for it) -----
+# Every other stage searches what the PIPELINE author thought of.  This one
+# searches what the MODEL needs: it reads work/harvest/NEEDS.tsv (the needs the
+# model registers itself) plus the live H<nn> entries of work/RESEARCH_STATE.md
+# (whose "needs X / capability-blocked by X" sentences ARE the search needs),
+# expands each into phrasings, runs harness/need_search.py on them, and writes
+#   work/recon/need_sweep.md   need -> what the search found
+# which the wake prompt tells the model to read FIRST.  A blocked hypothesis can
+# therefore be researched in the SAME wake it is found, not the next one.
+# Best-effort by contract: a failure is written into the digest as a FAILED row.
+if [ -f "$PROJ/harness/need_sweep.py" ]; then
+  NEED_START=$(date +%s)
+  timeout "${NEED_SWEEP_TIMEOUT:-1800}" python3 "$PROJ/harness/need_sweep.py" \
+    --max-needs "${NEED_MAX:-10}" >>"$LOG" 2>&1 \
+    || log "need sweep FAILED (rc=$?) — agent can still run need_search.py by hand"
+  log "need sweep done in $(( $(date +%s) - NEED_START ))s -> work/recon/need_sweep.md"
+else
+  log "need sweep skipped (harness/need_sweep.py missing)"
+fi
 
 log "wake START session=$SESSION A=$MODEL_A B=$MODEL_B"
 
@@ -195,6 +222,28 @@ if [ -x "$MCP_PY" ] && [ -f "$PROJ/harness/mcp_pulse.py" ]; then
   log "MCP pulse done in $(( $(date +%s) - MCP_START ))s"
 else
   log "MCP pulse skipped (interpreter or script missing)"
+fi
+
+# ---- Stage 0.6: competition-DISCUSSION radar --------------------------------
+# The third public surface.  The arXiv sweep finds papers and the Kaggle MCP sweep
+# finds kernels/datasets, but the competition FORUM carries the frontier's own score
+# decomposition and mechanism write-ups (the 2026-12-02 wake's highest-value intel —
+# ACC1's shared denominator, the deferred-phase-repair brief, the "how do you direct
+# AI agents toward algorithm-level changes" thread — all lived there and NO harness
+# script polled them: a missing sensor reads exactly like "nothing published".
+# harness/topics_search.py lists every competition topic through the Kaggle CLI
+# (kaggle competitions topics list / topic-messages), dedupes against
+# work/harvest/TOPICS.tsv + TOPICS_ADOPTED.tsv, caches the bodies and writes
+#   work/recon/mcp_topics.md
+# which the agent reads and adjudicates through work/tools/topics_queue.py.
+# Best-effort: never abort the wake.
+if [ -x "$MCP_PY" ] && [ -f "$PROJ/harness/topics_search.py" ]; then
+  TOP_START=$(date +%s)
+  timeout 900 "$MCP_PY" "$PROJ/harness/topics_search.py" >>"$LOG" 2>&1 \
+    || log "Topics radar FAILED (rc=$?) — continuing (agent can call kaggle topics list itself)"
+  log "Topics radar done in $(( $(date +%s) - TOP_START ))s"
+else
+  log "Topics radar skipped (interpreter or script missing)"
 fi
 
 # ---- Stage 1: primary model A ----------------------------------------------
