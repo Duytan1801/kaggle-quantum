@@ -1,6 +1,5 @@
+kernel	cosmorin/quantum-ozertuu-reproduction-lb-33-40543	2026-12-02 09:00:35	Quantum ozertuu Reproduction LB 33.40543	cosmorin	2026-12-02T08:11:35.730000	user:cosmorin
 kernel	manwithacat/the-real-150k-was-the-friends-we-made	2026-12-02 08:07:23	The Real $150K Was the Friends We Made	manwithacat	2026-12-02T07:49:36.153000	comp-kernels
-dataset	manwithacat/vqcc-apache-public-circuits	2026-12-02 07:53:45	VQCC public circuits (Apache-2.0)	manwithacat	2026-12-02T07:35:17.233000	user:manwithacat
-kernel	alexchilton/33-41-lb-which-circuits-survive-private-salt	2026-12-02 07:28:36	33.41 LB | Which Circuits Survive Private Salt?	alex chilton	2026-12-02T07:24:25.377000	comp-kernels
 kernel	prvsiyan/verifier-guided-quantum-circuit-optimization	2026-12-02 07:28:36	Verifier-Guided Quantum Circuit Optimization	prvsiyan	2026-12-02T07:20:19.600000	comp-kernels
 kernel	pablodiegoo/google-quantum-compilation-starter-notebook	2026-12-02 07:28:36	Google Quantum Compilation Starter Notebook	Pablo Diego Pereira	2026-12-02T07:18:53.487000	comp-kernels
 kernel	adisak/vqcc-tutorial-exact-chemistry-loader-simulation	2026-12-02 07:28:36	VQCC Tutorial: Exact Chemistry Loader Simulation	Adisak Sukul	2026-12-02T07:18:25.670000	comp-kernels
@@ -8,7 +7,6 @@ kernel	adisak/vqcc-chemistry-four-fitting-ideas-that-failed	2026-12-02 07:49:25	
 dataset	ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation	2026-12-02 07:08:03	VQCC 33.29009 portfolio and ablation parts	ghazarosbarseghyan91	2026-12-02T06:57:55.880000	global-updated
 dataset	adisak/vqcc-femoco-table-fit-negative-results	2026-12-02 07:18:20	VQCC FeMoCo Table-Fit Negative Results	adisak	2026-12-02T06:55:38.990000	global-published
 kernel	adisak/vqcc-dqi-failed-shot-lottery-two-pick-hedging	2026-12-02 07:49:25	VQCC: DQI Failed-Shot Lottery & Two-Pick Hedging	adisak	2026-12-02T06:49:29.820000	user:adisak
-dataset	pablodiegoo/google-quantum-compilation-verified-circuits-atlas	2026-12-02 06:57:49	Google Quantum Verified Circuits Atlas	pablodiegoo	2026-12-02T06:44:49.167000	global-updated
 dataset	adisak/vqcc-dqi-failed-shot-audit-48-salts	2026-12-02 06:57:51	VQCC DQI Failed-Shot Audit (48 Salts)	adisak	2026-12-02T06:38:42.870000	global-published
 kernel	dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction	2026-12-02 06:38:11	Quantum Circuits 21.37712 | Fused DQI Reproduction	奶龙	2026-12-02T06:32:01.510000	comp-kernels
 kernel	adisak/vqcc-16-000-exact-edits-zero-gains	2026-12-02 06:38:35	VQCC: 16,000 Exact Edits, Zero Gains	adisak	2026-12-02T06:30:29.783000	user:adisak

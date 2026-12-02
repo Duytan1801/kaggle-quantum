@@ -2649,3 +2649,35 @@ measured is a re-solve outcome on a different construction family, not a transfe
 structural fact about this table. What is left is exactly H48 again: a strictly better
 solve of the same groups (0 duplicate/affine products over 1,279 products per H51).
 Evidence: `work/recon/areebbb_group_product_share_h77_2026-12-02.md`.
+
+### This wake (2026-12-02 08:5x–16:2x)
+
+**H78 | NEW — ship DQI `4b572141` instead of `6f292c66`; the salt lottery, measured.**
+Two new public releases pin the frontier's own multi-salt evidence
+(`pablodiegoo/google-quantum-compilation-verified-circuits-atlas`,
+`alexchilton/33-41-lb-which-circuits-survive-private-salt`). The atlas's
+`quantum_multi_salt_stability_audit.csv` marks our shipped DQI **`6f292c66` as
+`safe_for_private_eval = 0`** — 1 value error at the default salt, cost
+306,425,274,449.67, ratio 79.75662. **Our own official receipt agrees to the cent**
+(`V160_RECEIPT.json`: `value_errors: 1`, `score: 306425274449.66595`), which means the
+public board's 33.40535 was drawn on a **lucky** private salt (305,024,406,163,
+zero failed shots) — a draw, not a property. The atlas also calls `6f78ecdd` "safe at 6
+salts", but **our own measurement of that file is 4 value errors and 309,694,874,626**
+(`V147_RECEIPT_FAIL_DQI4ERRORS.json`), so the frontier ledger has a stale row and our
+instrument does not.
+The circuit we actually want is one we **already own**: `4b572141` at
+**305,041,647,011.40 with ZERO value and ZERO phase errors in 102,400 shots**
+(V140–V144, V146 receipts; bytes still at `work/trees/v140_apache_invsqrt/dqi.kmb`).
+On the DQI ratio (`REF_DQI = 24,439,463,583,672.93`): `6f292c66` at its lucky draw is
+80.1225, `6f292c66` at the default salt is 79.7566, `4b572141` is 80.1193. So the swap is
+**+0.0506 GM whenever the private salt draws a failed shot** and **−0.0004 GM when it
+does not**; break-even is **P = 0.79 %**, and the atlas's own 8-salt study of the analogous
+frontier circuits found a failed shot at **1/8 to 4/8 salts** (12.5–50 %). The bytes are a
+pure one-leg swap (invsqrt `480efcfb` and chemistry `a066c07f` untouched, receipts carry
+over). Evidence: `work/recon/dqi_salt_lottery_swap_2026-12-02.md`.
+**Pre-registered test (running now, a BUILD not a PROBE — 102,400 shots x ~2 h per run):**
+the unchanged official DQI verifier on BOTH files at 4 non-default salts, counting failed
+shots; script `/tmp/opencode/h78salt/b1.sh`, results
+`/tmp/opencode/h78salt/ACTIVE`. Kill criterion: `6f292c66` draws 0 failed shots at all 4
+salts while `4b572141` draws any. Success: `4b572141` 0 failed shots at all 4 while
+`6f292c66` draws ≥ 1.

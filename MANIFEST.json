@@ -21,12 +21,12 @@
    "size": 41717
   },
   "state/KERNEL_WATCH.md": {
-   "sha256": "8c8fd9faeb1b0d0ff0b2b7a5f5b250803fdda667ddbc4c6703285c8e775bf174",
-   "size": 152396
+   "sha256": "adff0f13dc03360e13f9c07ba66723f9ba99db10006041689693e2974fb3d3bf",
+   "size": 156524
   },
   "state/RESEARCH_STATE.md": {
-   "sha256": "d8d0e8351267f6564a4ee370727d1b79a0224034c419b107e514d361f14d67fa",
-   "size": 202597
+   "sha256": "c94cedfb85588f7daaad6e1888f12a52687934a85f3ccdb02eddd9e633e5a7f0",
+   "size": 204897
   },
   "state/CALIBRATION.md": {
    "sha256": "e414aa96b5472423f948ecaaddd7d60a91ececa8e43cdc10a4043a8935a0074b",
@@ -37,20 +37,20 @@
    "size": 45574
   },
   "harvest/ADOPTED.tsv": {
-   "sha256": "c3a26dfca3c89db38ef21f6e15314b291c698cbae30417d8ab0797f237317227",
-   "size": 357860
+   "sha256": "180fb7e74c0590009fa7c8cd80765d4a506c43abd9e1296426c3a55fbb167a69",
+   "size": 360291
   },
   "harvest/watch.log": {
-   "sha256": "243edd56f95f8a53c32a32fedc5c9368803fc4904cc6878ba8aa07cbb863b8f8",
-   "size": 878643
+   "sha256": "ce9d95e6143c8e83def7e8db59d399f4f08cc7041e324a77cbdffd9b363f6734",
+   "size": 878891
   },
   "harvest/PENDING.tsv": {
-   "sha256": "1f889cab39687de84b13647068a88a718f7e4f5539fc9f809fb30c1c9d2e8c9f",
-   "size": 4049
+   "sha256": "b1bfcb8130e35a5d8f33993bab7e1eabf41fd1723b66e27f9a0aa1d09d334d05",
+   "size": 3690
   },
   "harvest/SEEN.tsv": {
-   "sha256": "61a94f8cbe27438dba18645074959a7ba3d4219e5bb3fc3c11ed80a8d8e515ff",
-   "size": 167346
+   "sha256": "fb38b0d139962b287ddc382860eebdc6355070373b99ee4848c01916f150e2ec",
+   "size": 167430
   },
   "harvest/AUTHORS.txt": {
    "sha256": "5bd573d6c12cff75cbce351e2c8fb61e794376927e3df1e0d48929d91333d03d",
@@ -1960,6 +1960,10 @@
    "sha256": "8560fcc1b2e0484393e7551654973dedbd0fbec1143993f5be4e611f35598946",
    "size": 16652
   },
+  "recon/dqi_salt_lottery_swap_2026-12-02.md": {
+   "sha256": "5e1a771f0e7966ba46afa0cb97b715822209b2e20fbb6491f19191698040a6c0",
+   "size": 5238
+  },
   "recon/public_harvest_2026-11-22_v139.md": {
    "sha256": "07ba2feb57645899bd3a4e47e8ff063ddfb6d67e93280cb322df3f319c3cc79f",
    "size": 7490
@@ -2231,6 +2235,10 @@
   "recon/need_search_native-chemistry-888q-source-bank.md": {
    "sha256": "a9f4b6127a98122882c1e8235a6d518f93b35968032c4219d843f0ff0b3d06b8",
    "size": 1258
+  },
+  "recon/need_search_dataset-or-notebook-carrying-the-salt-safe-dqi-c.md": {
+   "sha256": "dd9f126afd24c9e6a649ee5a05938d4e3e00f4ebcdf0900a5eff5eea43ea01e5",
+   "size": 7344
   },
   "recon/lit_factorized_boolean_2026-12-02.md": {
    "sha256": "e4b2e4eb74fdfc633898083ce5c480f7246fda0bd6014de686d4094a99c291ca",
