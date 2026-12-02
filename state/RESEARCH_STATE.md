@@ -2417,3 +2417,64 @@ representation. **Chemistry is capability-blocked, not idea-blocked**, exactly l
 4. **H66** — dqi double-node extraction (+1.04…+1.80 GM on paper), capability-blocked.
 5. **H64b** — conditional routing (arXiv 2610.22367); **H48** — bilinear-rank chemistry plan.
 6. **CLOSED THIS WAKE:** H71 (2608.27430) and 2606.04038. **H63/H66/H67/H68 remain KILLED.**
+
+## 2026-12-02 (wake 5) — H70 relabelling closed, H72's third route closed, 3 papers closed
+
+### H70 | **CLOSED as a relabelling task — Q=36 is a structural floor; only a new generator can move it**
+Naive interval liveness said peak 36 at op 263; the audit's concern was that this ignores `HMR`
+resets, which end a value's life. Recomputed with `HMR` (0x50) as a segment boundary: **1,485
+segments, peak STILL 36, at op 318** — where the 22 x-register bits and all 14 scratch are
+simultaneously live. The q28/q32/q33 "22,564-op silent gap" (ops 11,689→34,252) is real but opens
+**11,400 ops after the peak**, so freeing those qubits cannot lower it. Interval graphs are
+perfect ⇒ relabelling optimum = max overlap = **exactly 36**.
+⇒ The +0.63 GM Q≤34 line needs an **invsqrt generator we do not own** (`480efcfb` is a public
+artifact; our generators build 39 q and 46 q). **H70 = capability-blocked.**
+
+### H72 | **third structural route closed — 0 redundant controls in 3,304 CCX**
+Tested the "implied monomial" class: if `u ≡ c1·c2` and a later gate is `CCX(u,c1→t)`, then
+`u·c1 = c1c2c1 = c1c2 = u` ⇒ the gate is a free `CX(u→t)`. Sound write-tracking detector over all
+15 loaders (set `last_def` only on a CCX target, clear on any write, require controls untouched):
+**0 / 3,304 redundant.** Reason: qubits 46+ are **data/word bits** written many times, not held
+monomial ancillae — the loader is reversible arithmetic, not a monomial accumulator.
+⇒ With adjacent-cancel (0) and hoisting (0) already measured, the 3,304 CCX is a **measured local
+optimum** for these bytes. **H72 = capability-blocked (own loader generator).**
+
+### Papers closed (numbers in `work/LIT_CACHE.md` §1 + `work/recon/lit_quadratic_oracle_2026-12-02.md`)
+- **2610.41142** encoded addition: **4n data qubits vs 2n binary**, conversion "not cheap"; its
+  measurement-based uncomputation only cuts **depth** (free for us) ⇒ DEAD.
+- **2611.37725** StQP reversible oracle: smallest **5,310 Toffoli / 1,942 qubits**, quadratic
+  scaling (κ_k 19.7–30.0), 15×–4,000× our qubit cap ⇒ DEAD.
+- **2603.16527** log-depth polynomial **amplitude** prep: wrong primitive (we need a phase oracle),
+  depth-free objective, O(n) ancillae ⇒ DEAD.
+
+### Re-ranked queue (unchanged order — every top row is now capability-blocked)
+1. **H59** — yalickj 407-call artifact (+0.5069 GM ⇒ 33.9122). No artifact; WATCH.
+2. **H70** — invsqrt Q ≤ 34 (+0.63 GM ⇒ #4). **Capability-blocked: needs a Q≤34 generator.**
+3. **H72** — chemistry loader −270 CCX (+0.459 GM). **Capability-blocked: needs a loader generator.**
+4. **H66** — DQI double-node (+1.04…+1.80 GM on paper). Capability-blocked (≤316,113 T generator).
+5. **H64b** conditional routing; **H48** bilinear-rank chemistry plan (probe tool retired).
+6. **CLOSED THIS WAKE:** H70 (relabelling), H72 (redundant-control route), 2610.41142,
+   2611.37725, 2603.16527. **H63/H66/H67/H68 remain KILLED.**
+
+### H72 addendum — the generator's own decomposition loses even after perfect merging
+We hold the dfthcsos generator (`plans/angle_k_*.json` + `emit_plan.py`). Each plan is a
+**bilinear decomposition** over a 15-row basis (`independent_columns: 426`, `products: 213`).
+Measured across all 15 plans: **2,945 products, 2,492 distinct `(l1,l2)` pairs, 453 duplicates**
+(mergeable at 1 CCX each). Ground-truth CCX on the bytes: **shipped `a066c07f` = 3,304**,
+**generator line = 4,028**. ⇒ `4,028 − 453 = 3,575 > 3,304`: a perfect duplicate merge still
+leaves the only decomposition we own **271 CCX worse**. A cheaper loader needs a lower-rank
+**bilinear factorization (H48)**, which the retired probe cannot compute.
+**Autosymmetry test:** the address→angle function has **0 XOR-symmetry directions** on all 1,219
+valid addresses ⇒ not autosymmetric, not dimension-reducible (`doi:10.1145/3845812` closed).
+**Papers closed with numbers this wake:** 2607.28260 (91,425 entries / 3,304 CCX = 27.7/CCX;
+Clifford+T vs CCX=2T mismatch), 2609.20854, 2608.09578, 2605.15476, 2210.14892, 2607.24195.
+
+### PIPELINE (capability) — anti-rediscovery dedupe was blind to 2/3 ledger row formats, fixed
+`harness/mcp_search.py::arxiv_ids_in_ledger()` read only §1 and required a status code at a
+fixed column index. The ledger uses 6-col, 5-col and 3-col row layouts, and verdicts also live in
+§7, so **every paper closed since the format changed was re-surfaced as a candidate each wake**
+(parsed set stuck at 58; 9 spot-checked closed papers all MISSING). Fixed to treat §2/§3 as the
+only candidate sections and to key on the arXiv id, not the column. **58 → 72 ids parsed; the
+live sweep's un-adjudicated pool dropped 120 → 85** (the 35 removed were all already-closed
+papers). Same failure class as the dead arXiv transport and the silent `need_search` fallback:
+the sensor reported "nothing new" while re-showing old results.

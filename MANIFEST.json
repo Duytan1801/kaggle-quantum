@@ -17,12 +17,12 @@
    "size": 41717
   },
   "state/KERNEL_WATCH.md": {
-   "sha256": "4b45fcd7f5a2b12a030f7e12b96b06de414b26f536f125281429bba545ca58bb",
-   "size": 138404
+   "sha256": "0c6d9b9492c540a290597878d742e2dcd0397bf20a0f61c957e764893b1e7404",
+   "size": 142287
   },
   "state/RESEARCH_STATE.md": {
-   "sha256": "14a5ae680757eda894d1d4243efba77788a49dc18168fe9f2e0ed77405e4392c",
-   "size": 184715
+   "sha256": "a1af155e001c0ffed65ac8f191f355288b6128845e385efdde87bacc8c6369bf",
+   "size": 189624
   },
   "state/CALIBRATION.md": {
    "sha256": "0eaf5364251df21c41972d22a2f4ecfa00574ed74c463f7d219dcf04be77714c",
@@ -33,20 +33,20 @@
    "size": 45574
   },
   "harvest/ADOPTED.tsv": {
-   "sha256": "93699801f276965740a63e59997181c60cc49785b852e87e9313a9f1dc9a6c5e",
-   "size": 351956
+   "sha256": "d9d68250049407518baa7df53c85df7fe40e4736eb54dbf891cdfb5b01455343",
+   "size": 353306
   },
   "harvest/watch.log": {
-   "sha256": "d5c39c6ea91491af0576514bae9ead3107e2dcac1621ba482e3d7c89ba48ccfd",
-   "size": 841835
+   "sha256": "92a873de079ef1acec16e03d9d94e733d7628040806524ec877d8a3ee6cd127f",
+   "size": 842201
   },
   "harvest/PENDING.tsv": {
-   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-   "size": 0
+   "sha256": "a61ef5fbda416d8dfcbb207564fcbe6d17493c1de5707e3d51ddabc044a7268a",
+   "size": 419
   },
   "harvest/SEEN.tsv": {
-   "sha256": "9d663d150dfea42eabea5dc2f0f32ab4847255c6ac71334ce017507765107b08",
-   "size": 164461
+   "sha256": "de8d3b0626ccb07fb93226d062739e5b606af9b03421b0b025936903ea110405",
+   "size": 164868
   },
   "harvest/AUTHORS.txt": {
    "sha256": "6dd81fd3f64c43a9f6ab583d48e45c1e4175b5c55ca35b287c217df1cbf8c2b1",
@@ -105,8 +105,8 @@
    "size": 6713
   },
   "harness/mcp_search.py": {
-   "sha256": "487b5d8ff789f33afa6a5237d4cdb8597354c26c3c6d75fba5ebf1f3809da79d",
-   "size": 16073
+   "sha256": "589981dc775b70b48e97e933d888a0f2678ea4fd73cd402d625108c11b1e2ee9",
+   "size": 16578
   },
   "harness/model_canary.sh": {
    "sha256": "508f48e0ce5e15fc2c010ff020701f5dc25e054f557831576e73911f5c9a4882",

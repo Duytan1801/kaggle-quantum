@@ -76,28 +76,35 @@ except Exception as _exc:                          # noqa: BLE001
 def arxiv_ids_in_ledger() -> set[str]:
     """Every arXiv id that has a VERDICT in the literature ledger.
 
-    Only the verdict table (§1 "Papers with a verdict") counts: §2 (read queue)
-    and §3 (identified, not fetched) are *candidates*, not verdicts, so those
-    papers must stay in the candidate pool until the agent adjudicates them.
+    Only §2 (read queue) and §3 (identified, not fetched) are *candidates*, not
+    verdicts: those papers must stay in the candidate pool until the agent
+    adjudicates them. Every other section is adjudicated — §1 is the verdict
+    table, and §7 (public-release surfaces already harvested) also carries paper
+    verdicts because harvests and paper closures share one table there.
+
+    Two silent-dedupe bugs were fixed here on 2026-12-02:
+      (a) the old code only read §1, so verdicts written into §7 were re-surfaced
+          forever;
+      (b) the old code required a status code in a *fixed column* (cells[3]),
+          which the 5-column and 3-column row layouts do not have, so every paper
+          closed in those formats was re-surfaced forever.
     """
     ids: set[str] = set()
     if not LIT_CACHE.exists():
         return ids
     text = LIT_CACHE.read_text(errors='replace')
-    start = text.find('## 1. Papers with a verdict')
-    if start < 0:
+    if '## 1. Papers with a verdict' not in text:
         return set()
-    end = text.find('\n## 2.', start)
-    section = text[start:end if end > 0 else len(text)]
-    for line in section.splitlines():
-        if not line.strip().startswith('|'):
+    skip = False
+    for line in text.splitlines():
+        if line.startswith('## '):
+            # §2 and §3 hold *candidates*; everything else is adjudicated.
+            skip = line.startswith('## 2.') or line.startswith('## 3.')
             continue
-        cells = [c.strip() for c in line.strip().strip('|').split('|')]
-        if len(cells) < 4:
+        if skip or not line.strip().startswith('|'):
             continue
-        # status column must be one of the ledger's status codes
-        if cells[3].upper().split()[0] not in ('READ', 'ABS', 'CACHED', 'ID', 'DEAD'):
-            continue
+        # A table row in an adjudicated section that names an arXiv id IS a
+        # verdict for that id. Key on the id, never on the column position.
         ids.update(re.findall(r'\b(\d{4}\.\d{4,5})\b', line))
     return ids
 

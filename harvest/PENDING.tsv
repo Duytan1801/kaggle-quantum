@@ -1,0 +1,3 @@
+kernel	lestep/vqcc-hybrid-v36	2026-12-02 02:15:34	VQCC  Hybrid V36	Leonid Stepanov	2026-12-02T02:08:30.827000	comp-kernels
+kernel	rdaccel/qcc-33-32790-reproduction-areebbb	2026-12-02 02:15:34	QCC 33.32790 reproduction (areebbb)	RD_Accel	2026-12-02T02:03:19.847000	comp-kernels
+dataset	rdaccel/qcc-33-32790-bundle-areebbb	2026-12-02 02:03:14	QCC 33.32790 bundle (areebbb)	rdaccel	2026-12-02T02:02:23.430000	user:rdaccel
