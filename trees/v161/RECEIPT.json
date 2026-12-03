@@ -1,0 +1,71 @@
+{
+ "portfolio": "v161_aaronflouro_3362172",
+ "shas_ok": true,
+ "verdict": "V161-RECEIPT-PASS (all three legs measured with the UNMODIFIED official verifiers this wake, 2026-12-02 ~23:5x UTC)",
+ "verifiers": [
+  "invsqrt/verify_submission_invsqrt.py",
+  "dqi/verify_submission_dqi.py",
+  "dfthcsos/verify.py"
+ ],
+ "verifies": {
+  "invsqrt": {
+   "status": "PASS",
+   "score": 60127.786384860774,
+   "num_qubits": 36,
+   "toffoli_count": 1433.2505200833618,
+   "max_toffoli_count": 1762,
+   "t_count": 4.499895876616269,
+   "rotation_count": 33.0,
+   "rotation_eps": 3.0347127157720326e-13,
+   "reaction_depth": 1640,
+   "num_ops": 35426,
+   "verified_shots": 200540928,
+   "worst_error_over_tolerance": 0.9988234118645649,
+   "worst_x": 484,
+   "circuit_sha256": "19ac00a3612d1d20489b842bd9b4796d2a7f8e174d67fe924612db7b58aca7e1"
+  },
+  "dfthcsos": {
+   "status": "PASS",
+   "score": 244318102.78399584,
+   "lambda_eff": 46.865644404544625,
+   "toffoli_count": 12872.0,
+   "num_qubits": 405,
+   "brot": 7,
+   "batch_size": 5,
+   "num_circuits": 15,
+   "heuristic_toffoli": 6422,
+   "angles_toffoli": 6450.0,
+   "error_1": 0.01999995002440484,
+   "error_2": 0.019999761942192947,
+   "E_gap": 3.914899000625155,
+   "submission_sha256": "9868aa694cf6d314"
+  },
+  "dqi": {
+   "status": "PASS",
+   "score": 305041647011.3978,
+   "num_qubits": 900,
+   "toffoli_count": 316131.2216,
+   "value_errors": 0,
+   "phase_errors": 0,
+   "verified_shots": 102400,
+   "effective_error_rate": 0.0008660587301657926,
+   "repetition_factor": 1.1912604648115832,
+   "circuit_sha256": "4b5721411adc239f"
+  }
+ },
+ "provenance": {
+  "source": "aaronflouro/vqcc-33-62172-bundle (Apache-2.0, public submission ref 59261581, public score 33.62172)",
+  "invsqrt": "Aaron Flouro 19ac00a3 (Apache-2.0 bundle)",
+  "dqi": "4b572141 = the tonylica-derived family we shipped ourselves as v135-v146",
+  "chemistry": "aaronflouro v33.62172 loaders (3,225 CCX/pass) + table/words/weights 9868aa69"
+ },
+ "measured": "2026-12-02T23:58:17+00:00",
+ "ratios": {
+  "invsqrt": 34.539342932441315,
+  "dqi": 80.11844881876,
+  "dfthcsos": 13.7345515951483
+ },
+ "predicted_gm": 33.62175374606637,
+ "v160_gm": 33.405381825580484,
+ "gm_gain": 0.2163719204858836
+}

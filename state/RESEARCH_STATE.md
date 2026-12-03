@@ -2681,3 +2681,48 @@ shots; script `/tmp/opencode/h78salt/b1.sh`, results
 `/tmp/opencode/h78salt/ACTIVE`. Kill criterion: `6f292c66` draws 0 failed shots at all 4
 salts while `4b572141` draws any. Success: `4b572141` 0 failed shots at all 4 while
 `6f292c66` draws ≥ 1.
+
+### This wake (2026-12-02 17:0x) — the DQI lane is CLOSED, and three local-edit routes re-closed with 25,000 more trials
+
+**H78 KILLED (twice).** Last wake I proposed swapping our shipped DQI `6f292c66` for
+`4b572141` on the strength of `4b572141`'s *clean default-salt receipt*. Our own H21 probe had
+already measured that same file at 4 extra salts — **1 failed shot at 3 of them** — so the clean
+receipt was a draw, not a property, and I had made exactly the error the doctrine warns about
+(a measurement at one seed is a draw, not a result). The frontier's
+`adisak/vqcc-dqi-failed-shot-audit-48-salts` (240 official-verifier runs: 48 salts x 5 files)
+now settles it at scale: **P(k=0) is 0.500–0.542 for every file**, E[ratio] spans 79.848–79.899,
+and the spread across ALL files is **0.064 % of the DQI ratio while ONE failed shot costs
+0.457 %** — the lottery is ~8x the entire spread between files. Our `6f292c66` already has the
+best clean ratio in the family (80.1230, tied with `3fb3bafb`'s 80.1233) and the 2nd-best mean
+Toffoli count. **No byte-swap in this family is worth +0.00004 GM.**
+**H22 blocked by arithmetic.** The only genuinely cleaner public family is syed3000's D70
+(decoders at 0 value/0 phase errors over 102,400 shots in four independent profiles) — but at
+890 q / 356,677–356,981 T / **336.5–336.8B** it is ratio 72.616 vs our 80.123, i.e.
+**−1.114 GM**. A 10 % worse DQI leg to remove a 0.051 GM lottery is not a trade, and our own
+decoder's generator ships compiled `.kmx.xz`.
+⇒ **the DQI leg is at its public floor; the ~−0.05 GM expected private penalty is a property of
+the task, not of our bytes**, and every team shipping this family carries it.
+Evidence: `work/recon/dqi_lane_closed_48salts_2026-12-02.md`,
+`work/recon/dqi_salt_lottery_corrected_2026-12-02.md`.
+
+**The frontier's atlas row is a projection dressed as a measurement (third instance).**
+`pablodiegoo`'s audit calls `6f78ecdd` "safe at 6 salts" at 305,033,672,024 with six columns of
+zeros. That number is **our own V147 4-error score projected to the k=0 repetition factor**
+(309,694,874,626.0435 x 1.1912604648/1.2094640498 = 305,033,672,024.33; agreement 1.1e-12), and
+the 48-salt audit shows the real file failing at **24 of 48** salts with E[k] = 0.62. A
+projection with zeros in the measurement columns looks exactly like six clean measurements.
+
+**Three local-edit routes re-closed with 25,000 more trials** (`adisak/vqcc-16-000-exact-edits-zero-gains`,
+an independent negative-result audit on Apache-2.0 public bytes):
+| route | trials | passed |
+|---|---|---|
+| single-gate + 2/3/4-window edits on the invsqrt | **16,263** | **0** (worst error/tolerance >= 850,000) |
+| drop one of the 8 smallest rotation lanes + LP refit | 8 | **0** |
+| relocate any rotation lane to any other wire/time | 33 x (all placements) | **0** |
+| chemistry loader single moves | **9,912** | **0** (cheapest deletion damages 470 table cells) |
+| chemistry loader span replacements | **3,304** | **0** |
+This independently confirms our own H38 kill ("0 adjacent cancelling CCX"), the loader-floor
+result, and the rotation-lane closure — on files and with a trial count we did not run.
+**Caveat, recorded:** its dependency bound ("37 qubits needed at 6,796 gate positions ⇒ 36
+qubits impossible by reordering") is for the **37-qubit `75e43352`** design. It does **not**
+apply to our 36-qubit `480efcfb`, and the notebook says so itself. H70 is untouched.
