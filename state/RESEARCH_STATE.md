@@ -2835,3 +2835,38 @@ offers a free extra try (swap a commuting CX pair in the invsqrt → same math, 
 draw). It is valuable only to a team holding a FAILED draw. We hold the clean 33.62172 outcome,
 and over 48 salts `4b572141` is clean in 26/48 (P=0.542), so
 `E[redraw] = 0.542*33.62172 + 0.458*33.571 = 33.5985 = -0.023 GM`. Do not spend a slot.
+
+### 2026-12-03 07:1x — strategy pass: H79 KILLED by the capability audit; H72 is the sole live lane
+
+**H79 KILLED (not "capability-blocked").** The four-agent strategy pass
+(`work/recon/audit_capability_gaps_2026-12-03.md`) establishes that the Q899 rebuild
+needs two digest-pinned `.kmb` parents (`b1b0c8fd…` / `e3301792…`) plus matching
+`.stages.json` selectors and the source tree that regenerates them. **None exists
+locally**, and the one external source link 404s. A full corpus scan by digest
+found zero matches. By doctrine rule 32 a lane may not be labelled capability-blocked
+without a build of the missing artifact in the same wake, so H79 is **KILLED with the
+artifact evidence**, not carried as a priced row. Its +0.1300 GM is removed from the
+two-lane sum: H72 alone (+0.3439 GM) no longer spans the +0.45669 GM gap to #4.
+
+**H72 is now the ONLY priced lane, and it needs a new algorithm.** The same audit:
+every engine we own closes **0/5 hard loaders, twice**, on both the old and the new
+words. The capability that would unblock it is "a structured product-plan search
+combining exact matroid-parity pricing + relation-space/group search + the C-4
+emitter, verified on k=0,1,5,7,11". That is not buildable as a finished algorithm in
+one wake, but a one-day *attempt* can be assembled from owned subroutines. It is now
+the active build (`work/ACTIVE_BUILD.md`).
+
+**The harness was fixed in this wake** (answering the user's standing demand):
+`harness/research_daemon.py` on a 30-min systemd timer derives needs directly from
+the live hypothesis queue, searches, pulls Kaggle hits, **calls the pulled modules' CLIs**
+and writes `work/recon/active_research.md`; `work/tools/evo_intake.py` turns verdicts
+into `PROPOSED` candidates (330 inserted, idempotent on re-run); `qcc-evo@.service`
+keeps a restart-safe build worker alive across wakes (it claimed candidate #6 and is
+RUNNING); `work/tools/receipt_from_tree.py` is the generic three-leg official-verifier
+harness; Stage 0.8 wires intake+worker into the wake; and the wake prompt now makes
+BUILD step 1 and caps the release queue at 10 rows. Doctrine rules 32–34 redefine
+CONFIRMED, ban the capability-blocked escape hatch, and make findings executable.
+Audit evidence: `work/recon/audit_pipeline_gaps_2026-12-03.md`,
+`work/recon/audit_decision_process_2026-12-03.md`,
+`work/recon/audit_capability_gaps_2026-12-03.md`,
+`work/recon/lit_breakthrough_methods_2026-12-03.md`.

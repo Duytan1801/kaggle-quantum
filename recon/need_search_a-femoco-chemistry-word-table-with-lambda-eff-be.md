@@ -1,17 +1,10 @@
 # Model-driven search: a FeMoCo chemistry word table with lambda_eff below 46.865644 at T 12872 or fewer Toffoli per pass
 
-run 2026-12-03 01:46:28 (UTC) — `harness/need_search.py`
+run 2026-12-03 05:43:37 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
-* **2510.07223** — Multi-qubit Toffoli with exponentially fewer T gates
-  *Prior work of Beverland et al. has shown that any exact Clifford+$T$ implementation of the $n$-qubit Toffoli gate must use at least $n$ $T$ gates. Here we show how to get away with exponentially fewer $T$ gates, at the cost of incurring a tiny $1/\mathrm{poly}(n)$ error that can… [truncated]*
-
-* **2410.00899** — Quantum schoolbook multiplication with fewer Toffoli gates
-  *This paper presents a method for constructing quantum circuits for schoolbook multiplication using controlled add-subtract circuits, asymptotically halving the Toffoli count compared to traditional controlled-adder-based constructions. Controlled n-qubit add-subtract circuits, wh… [truncated]*
-
-* **2004.05117** — A Jordan-Wigner gadget that reduces T count by more than 6x for quantum chemistry applications
-  *Quantum computers have the potential to be a profoundly transformative technology, particularly in the context of quantum chemistry. However, running a chemistry application that is demonstrably useful currently requires a prohibitive number of logical operations. For example, th… [truncated]*
+*nothing new — every hit is already in `work/LIT_CACHE.md` or the seen-state.*
 
 ## Kaggle
 
@@ -21,7 +14,7 @@ run 2026-12-03 01:46:28 (UTC) — `harness/need_search.py`
   VQCC FeMoCo Angle Words
 * `ahmedberatozer/df-thc-group-compression-factorization` (, 89735330 B, 2026-10-26T15:31:57.537000)
   DF-THC Group Compression Factorization
-* `ozertuu/quantum-sim-linalg-cache` (, 159307329 B, 2026-12-02T21:07:11.050000)
+* `ozertuu/quantum-sim-linalg-cache` (, 159318636 B, 2026-12-03T05:12:36.067000)
   Quantum Sim Linalg Cache
 * `manwithacat/vqcc-chemistry-negative-results` (, 8219516 B, 2026-12-02T17:03:41.563000)
   VQCC Negative Results
@@ -47,6 +40,6 @@ run 2026-12-03 01:46:28 (UTC) — `harness/need_search.py`
   24.94 LB: Verified Three-Task Portfolio
 * `ahmedberatozer/quantum-ai-df-thc-group-compression` (Ahmed Berat Özer,  B, 2026-11-06T20:13:34.513000)
   Quantum AI - DF-THC Group Compression
-* `areebbb/qai-trim-the-loader-tune-the-circuit-33-62285` (Areeb Ali,  B, 2026-12-03T00:21:23.227000)
-  QAI | Trim the Loader, Tune the Circuit | 33.62285
+* `areebbb/qai-trim-the-loader-tune-the-circuit-33-62307` (Areeb Ali,  B, 2026-12-03T02:16:16.120000)
+  QAI | Trim the Loader, Tune the Circuit | 33.62307
 

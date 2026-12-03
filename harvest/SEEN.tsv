@@ -435,6 +435,8 @@ dataset|jackvd/dqi-dual-moment-decoder|2026-12-03T04:07:45.517000
 dataset|jackvd/dqi-dual-moment-decoder|2026-12-03T04:18:57.427000
 dataset|jackvd/dqi-dual-moment-decoder|2026-12-03T04:45:08.940000
 dataset|jackvd/dqi-dual-moment-decoder|2026-12-03T05:18:03.553000
+dataset|jackvd/dqi-dual-moment-decoder|2026-12-03T05:40:31.460000
+dataset|jackvd/dqi-dual-moment-decoder|2026-12-03T06:13:04.720000
 dataset|jezzlin/vqcc-6a16-adaptive-refit-1129|2026-11-29T13:09:12.740000
 dataset|jezzlin/vqcc-bori-hybrid-20261117|2026-11-16T05:04:18.580000
 dataset|jezzlin/vqcc-dqi-ccc2-native-v2-20261117|2026-11-17T11:43:57.810000
@@ -1174,6 +1176,7 @@ kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-12-02T06
 kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-12-02T20:46:54.253000
 kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-12-03T03:55:51.493000
 kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-12-03T04:19:43.143000
+kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-12-03T05:52:03.767000
 kernel|dfenglei/vqcc-v6-28190-verified|2026-11-19T07:13:51.363000
 kernel|dmitriigluzdov/casmi-26-from-spectra-to-structures|2026-10-21T14:37:15.207000
 kernel|dmitriigluzdov/casmi-26-the-data-behind-spectra-to-structures|2026-10-28T06:23:11.877000
@@ -1273,6 +1276,7 @@ kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-12-
 kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-12-02T09:52:04.440000
 kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-12-02T19:21:11.670000
 kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-12-02T22:48:32.090000
+kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-12-03T05:44:28.493000
 kernel|ghazarosbarseghyan91/vqcc-end-to-end|2026-11-13T20:45:58.597000
 kernel|ghazarosbarseghyan91/vqcc-goodpjw-13106-t-clean-dqi-v30-gate|2026-11-27T13:20:44.113000
 kernel|ghazarosbarseghyan91/vqcc-submit-salt-battery|2026-11-25T18:09:23.053000
@@ -1923,6 +1927,7 @@ kernel|prvsiyan/verifier-guided-quantum-circuit-optimization|2026-12-01T20:36:55
 kernel|prvsiyan/verifier-guided-quantum-circuit-optimization|2026-12-02T07:20:19.600000
 kernel|prvsiyan/verifier-guided-quantum-circuit-optimization|2026-12-02T17:08:38.280000
 kernel|prvsiyan/verifier-guided-quantum-circuit-optimization|2026-12-03T01:34:50.283000
+kernel|prvsiyan/verifier-guided-quantum-circuit-optimization|2026-12-03T05:53:41.657000
 kernel|radheshversharma/notebook77dad68819|2026-11-21T19:23:54.617000
 kernel|radheshversharma/notebook77dad68819|2026-12-02T19:38:40.973000
 kernel|ramprasadatluri/llm-speculative-decoding-rollback-early-warning|2026-11-22T02:39:40.137000

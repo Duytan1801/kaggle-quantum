@@ -8,10 +8,12 @@ files, it does not restate them.
 ## Re-orient (bounded reads only — never dump whole files)
 ```bash
 cd /home/bandoc/Downloads/opencode
-cat work/recon/mcp_search.md        # ACTIVE search results — FRESH paper candidates (READ FIRST)
-cat work/recon/mcp_topics.md        # COMPETITION-FORUM radar — new discussion topics (READ FIRST)
+cat work/ACTIVE_BUILD.md             # THE lane you are building — resume this BEFORE any queue
+cat work/recon/active_research.md    # autonomous daemon's findings (runs every 30 min, without you)
+cat work/recon/mcp_search.md        # ACTIVE search results — FRESH paper candidates
+cat work/recon/mcp_topics.md        # COMPETITION-FORUM radar — new discussion topics
 cat work/recon/need_sweep.md        # NEED-DRIVEN search: what YOUR queue asked for and what was found
-cat work/harvest/PENDING.tsv          # PUBLIC RELEASES not yet adjudicated (see below)
+cat work/harvest/PENDING.tsv          # PUBLIC RELEASES — a SENSOR feeding lanes, capped at 10 rows/wake
 cat work/harvest/TOPICS.tsv            # discussion topics not yet adjudicated (see below)
 cat work/harvest/NEEDS.tsv             # the needs YOU registered for model-driven search
 tail -40 work/RESEARCH_STATE.md   # live hypothesis queue (ranked, with kill criteria)
@@ -124,8 +126,20 @@ never run looks exactly like a world with nothing in it.
   `~/.config/qcc/gh_token` (never write it anywhere else).
 
 ## This wake
+
+**STEP 1 IS THE BUILD, NOT THE QUEUE.** Read `work/ACTIVE_BUILD.md` and execute its
+"next command" before touching any release. A CONFIRMED lane (a priced gap >= +0.05 GM
+with a named build target) outranks every queue row: a +0.0003 GM verdict does not
+outrank a +0.34 GM lane. Resume the durable build; switch lanes only when the build
+is COMPLETE or KILLED by a measurement of a BUILT circuit. One failed probe closes
+that probe — never the lane, and never a second probe on new words. The autonomous
+loop (`work/recon/active_research.md`, `harness/research_daemon.py` on a 30-min timer,
+and the `qcc-evo@` build workers with `work/evo/runs/supervisor.json`) has been
+working while you were away: triage its candidates FIRST if a `.done` marker exists.
+Report "new circuits built: N" before verdicts.
+
 1. `kaggle competitions submissions` — if PENDING, arm a background poller, keep working.
-2. **PUBLIC-RELEASE QUEUE — check this FIRST, every wake.**
+2. **PUBLIC-RELEASE QUEUE — a SENSOR feeding lanes, capped at 10 rows/wake.**
    `work/harvest/PENDING.tsv` is the radar's durable queue: every new/updated public
    **kernel or dataset** seen since you last adjudicated it. The radar was DEAD on its
    dataset channel until 2026-11-19 (invalid `--sort-by` keys → silent failure), so

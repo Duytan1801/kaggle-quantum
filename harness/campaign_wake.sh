@@ -132,6 +132,40 @@ else
   log "need sweep skipped (harness/need_sweep.py missing)"
 fi
 
+# ---- Stage 0.8: discovery -> build-lane adapter + persistent build worker ---
+# Architecture audit G1/G2 (work/recon/audit_pipeline_gaps_2026-12-03.md):
+# the verdict queues were terminal states and the restart-safe evo worker was
+# invoked by NOTHING (grep in harness/: zero hits).  2,113 verdicts produced 0
+# new circuits.  This stage makes a finding a PROPOSED candidate and keeps a
+# build worker alive across wakes, with a durable heartbeat the wake reads.
+if [ -f "$PROJ/work/tools/evo_intake.py" ]; then
+  timeout 180 "$PROJ/work/toolchain/venv/bin/python" \
+    "$PROJ/work/tools/evo_intake.py" --since 24h >>"$LOG" 2>&1 \
+    || log "evo intake FAILED (rc=$?) — findings stay in the verdict queues"
+  log "evo intake done -> work/evo/evo.sqlite3"
+fi
+if [ -f /home/bandoc/.config/systemd/user/qcc-evo@.service ]; then
+  for leg in invsqrt chemistry dqi; do
+    if ! systemctl --user is-active "qcc-evo@$leg" >/dev/null 2>&1; then
+      systemctl --user start "qcc-evo@$leg" >/dev/null 2>&1 || true
+    fi
+  done
+  python3 - "$PROJ/work/evo/runs/supervisor.json" <<'EOF' >>"$LOG" 2>&1 || true
+import json,sys,datetime as dt,subprocess,pathlib
+out={'updated_utc':dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'),'legs':{}}
+for leg in ('invsqrt','chemistry','dqi'):
+    try:
+        r=subprocess.run(['systemctl','--user','is-active',f'qcc-evo@{leg}'],
+                         capture_output=True,text=True,timeout=10)
+        out['legs'][leg]={'active':r.stdout.strip()=='active','state':r.stdout.strip()}
+    except Exception as e:
+        out['legs'][leg]={'active':False,'state':repr(e)[:80]}
+for mark in pathlib.Path(sys.argv[1]).parent.glob('*.done'):
+    out[mark.stem]='done'
+pathlib.Path(sys.argv[1]).write_text(json.dumps(out,indent=1))
+EOF
+fi
+
 log "wake START session=$SESSION A=$MODEL_A B=$MODEL_B"
 
 # ---- Stage 0: refresh the public-release radar ----------------------------
