@@ -2726,3 +2726,91 @@ result, and the rotation-lane closure — on files and with a trial count we did
 **Caveat, recorded:** its dependency bound ("37 qubits needed at 6,796 gate positions ⇒ 36
 qubits impossible by reordering") is for the **37-qubit `75e43352`** design. It does **not**
 apply to our 36-qubit `480efcfb`, and the notebook says so itself. H70 is untouched.
+
+### This wake (2026-12-03 00:0x-01:0x) — v161 ADOPTED AND SUBMITTED; the board moved underneath us and we caught it
+
+**v161 SUBMITTED (ref 59275441, zip sha `a9daa4fb54f08189`, GATE-OK).** Adopted
+`aaronflouro/vqcc-33-62172-bundle` (Apache-2.0, public ref 59261581, published 33.62172).
+All three legs measured PASS with the unmodified official verifiers this wake, then gated:
+invsqrt `19ac00a3` 60,127.786384860774 @36q (v160 `480efcfb` 60,145.74372813685) ·
+chemistry `9868aa69` lambda_eff **46.865644404544625**, T **12,872**, Q 405 =
+244,340,458.16 (v160 `a066c07f` 249,036,084.0084954, **-1.89 %**), error_1 0.01999995,
+error_2 0.01999976, E_gap 3.914899 · DQI `4b572141` 305,041,647,011.3978 @900q with
+**0 value / 0 phase errors in 102,400 shots** (v160 `6f292c66` draws 1 value error at the
+default salt = 306,425,274,449.67). Predicted GM **33.62175** vs v160 **33.40538** =
+**+0.21637 GM**; the published 33.62172 for the same bytes validates the prediction to
+0.00003 GM. Board (snapshot 2026-12-03T00:08:15 UTC, before it scored): **#1 Entangled Team
+35.16799 · #2 Cat with 2 Qubits 35.03188 · #3 Z3C1oherence 34.22355 · #4 codebeforework
+33.94019**; our v161 ranks **~203 of 4,102**, so the gap to #4 is now **+0.31844 GM**
+(halved from +0.45787).
+
+**The frontier's +0.2175 GM jump is a TABLE gain, not a loader gain.** aaronflouro's
+chemistry is better because (i) their word table is rank **C = 45**, not 46 — `W` is
+`(9,127,45)` against our old `(9,127,46)` — and (ii) the refit (channel-gauge rotations,
+SQP, Newton-CG) that goes with it gives lambda_eff 46.865644 vs our 46.910582. Their
+loaders are 3,225 CCX/pass against our 3,304, so the loader family is not where the gain
+came from. **jinusun's "the weights are a KKT point" audit was correct about ITS words and
+wrong as a general statement**: on a different table there IS descent, and it is worth
+~1.9 % of a leg.
+
+**H72 RESTATED on the v161 words, and the opportunity GREW** (`work/recon/h72_restated_v161_words.md`).
+New census off the shipped bytes:
+
+    k:   0    1    2    3    4    5    6    7    8    9   10   11   12   13   14
+    CCX: 245  240  205  200  205  240  205  240  205  199  199  239  205  199  199  = 3,225
+
+Five loaders (k=0,1,5,7,11) hold **1,204 CCX**; the ten cheap siblings are 199-205 with mean
+**202.1**. ⇒ the **excess is 193.5 CCX** (it was 155.5 on the v160 words), because the new
+table made the cheap loaders cheaper while the five hard ones stayed put. Priced on the v161
+receipt with the exact cube-root exchange rate: **1 loader CCX = +0.001742 GM; the 193.5-CCX
+excess = +0.3367 GM; the full 358 CCX to the 2,867 rank floor = +0.6476 GM.** The gap to #4
+is +0.31844, so **this is the ONE lane on the board whose sub-target alone spans it** — the
+public pool's ceiling is 33.62285, only +0.0011 GM above us, so the gap to #4 is not
+reachable by adoption at all.
+
+**Rank route probed and closed for truncation.** `W` truncated 45 -> 44 gives
+error_1 2.2367, error_2 0.3864, E_gap 29.715, lambda_eff 128.93 against the 0.020 rail
+(so a naive truncation is dead by 19x); 43 and 42 are worse. A proper constrained refit at
+C=44 is a BUILD worth only **+0.066 LB ~ +0.0007 GM** by the cost model, so it is not worth
+a lane. The rank route is already taken by the frontier at C=45.
+
+**Remaining ranked queue (every row priced):**
+1. **H48/H72 — re-plan the five hard loaders (k=0,1,5,7,11) on the v161 words: 193.5 CCX = +0.3367 GM = the whole gap to #4.** Blocker unchanged and now precisely named: our engine closes the cheap loaders at 230 CCX (16-17 WORSE than the 199-205 shipped) and closes 0/5 of the hard ones. Cheapest tests: (a) census the five groups' product decompositions on the NEW words and re-test the cross-group direction transfer H77 measured as 0/310 on the old words; (b) re-run the plan search at high tries with the new words.
+2. **H79 — test whether the frontier's 35.16799 is reachable at all.** The public pool's ceiling is 33.62285 and the top of the board is +1.546 GM above us with no public release near it, so the top is running private mechanism work. Cheap test: the two datasets the model-driven search surfaced and I have not opened (`asteriospanoras/qcc-circuit-atlas`, 750 MB, "Circuit Atlas + Verified Refit Toolkit"; `manwithacat/vqcc-private-dqi-candidates`, 62 MB, "Quantum Voodoo") — a scan for a sub-900-qubit DQI or a sub-12,872T chemistry.
+3. **H59/H70/H66** remain capability-blocked with the same measured reasons.
+
+**H79 | NEW, and it is the most valuable thing the model-driven search has ever turned up — a published Q899 DQI decoder at 301.53B (0/0 errors) = +0.1284 GM.**
+`jackvd/dqi-dual-moment-decoder` (Apache-2.0, v9; found by `need_search.py "a public DQI circuit below 900 qubits"`, which is exactly the question this campaign had been open on since H22). It is a research archive, not a circuit: the tape is NOT public (`jackvd/quantum-ai-bests` v270 is not listed) but the **source is, with cold-reproduction instructions**. Its ledger measures:
+| circuit | width | stock score | mean paid gates | errors (102,400 shots) |
+|---|---|---|---|---|
+| Claude Q899 Gamma, receiver122 + 97-chart | **899** | **301,530,267,549.80** | 313,187.77 | **0 value / 0 phase** |
+| Q899 two-wave (native sha `710960df…`) | 899 | 301,529,172,643.80 | 313,187.15 | 0 / 0 |
+| **ours, v161 = 4b572141** | **900** | **305,041,647,011.40** | 316,131.22 | 0 / 0 |
+Priced on REF_DQI = 24,439,463,583,672.93: our ratio 80.1184, theirs **81.0370** ⇒
+**(81.0370/80.1184)^(1/3) − 1 = +0.382 % of GM = +0.1284 GM**, which is **40 % of the
++0.31844 GM gap to #4**. It wins by two multiplying effects: one qubit narrower (DQI cost is
+Q^2·T ⇒ +0.223 %) and fewer mean paid gates (313,187 vs 316,131 ⇒ +0.93 %).
+**Cost to get it:** a cold rebuild from the pinned Apache-2.0 source (rebuild the routed
+arithmetic parent + reference selector, check both input digests, extract the pinned A007
+tree, compile the native coefficient planner, enforce the 80M-instruction limit), then our
+OWN official-verifier receipt at 102,400 shots / batch 256 / log2-delta −128. The README says
+two independent parent paths give byte-identical tapes, so the rebuild is deterministic. This
+is a **BUILD, not a PROBE** (its own guard budget is 5–9 GB).
+**Caveats pre-registered:** (a) the 301.53B numbers are *theirs*, from their repository
+verifier — nothing is claimed until our own unmodified-verifier receipt exists; (b) the ledger
+records **inherited low-weight directed failures** (36 directed cases at weights 0–17 return
+corrupted syndromes), which do not affect the stock score but may interact with the salt draw.
+
+### The only priced route on the board that clears the gap to #4
+
+| lane | value | status |
+|---|---|---|
+| **H79 — rebuild the Q899 DQI decoder** | **+0.1284 GM** | source public, tape cold-rebuildable, needs our own receipt |
+| **H48/H72 — re-plan the 5 hard loaders (k=0,1,5,7,11) on the v161 words: 193.5 CCX excess** | **+0.3367 GM** | needs a plan search strictly better than ThemBones C-4 on those five groups |
+| **sum** | **+0.4651 GM** | ⇒ predicted GM **34.087**, which is **above #4 (33.94019)** |
+
+Neither lane alone is certain. Together they are the only route that clears it, and **neither
+depends on a public release**: the DQI lane is a rebuild of published source, and the loader
+lane is original synthesis on words we already hold. The public pool's ceiling is 33.62285
+(+0.0011 GM above our v161), so **adoption alone cannot reach #4** — that is now a measured
+fact, not an opinion.

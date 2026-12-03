@@ -21,12 +21,12 @@
    "size": 41717
   },
   "state/KERNEL_WATCH.md": {
-   "sha256": "393ec8f7cb6a9e72e067ba4608b59d221d73278e56d02229a27beb1dc426661e",
-   "size": 162364
+   "sha256": "c422ce5c545b05c9009a028a64b6b223bcb1e52d7a80ae958aac542c9ff824a3",
+   "size": 166276
   },
   "state/RESEARCH_STATE.md": {
-   "sha256": "61d204c0cb0b4f0898e6846e16a9f6f45bb6298197c42dd77ccd97613f1cfb4e",
-   "size": 208365
+   "sha256": "4472329ad78138506055530d27bb3d5c7b76cec4f2363852359579ccff108697",
+   "size": 215956
   },
   "state/CALIBRATION.md": {
    "sha256": "e414aa96b5472423f948ecaaddd7d60a91ececa8e43cdc10a4043a8935a0074b",
@@ -37,24 +37,24 @@
    "size": 45574
   },
   "harvest/ADOPTED.tsv": {
-   "sha256": "6b063a699006b7a3685f2dedf83a5226d75f0295e93c20f268dbcabace839979",
-   "size": 369724
+   "sha256": "865e897689b5ef5a58a2dafafd9b9901401726d7acac9e0f33d9d6e0454c8783",
+   "size": 376027
   },
   "harvest/watch.log": {
-   "sha256": "edd2a6c6b6fd41fd71ef5cb64e4407f2ea71407320f640f9e068093f95e48027",
-   "size": 972217
+   "sha256": "ee1e90d2d0e1697db30fe312585fb95fb9c5fce407a34daecc87579d9394e9af",
+   "size": 972338
   },
   "harvest/PENDING.tsv": {
-   "sha256": "62c4f32731d276ff7d2458ec633a04cf8dce3aeae14942cfadddc37c245094a2",
-   "size": 5826
+   "sha256": "1359f3d3e6879d8bc133961f41c6dc0ebcc661b0459bf335cddcd5886c933428",
+   "size": 1499
   },
   "harvest/SEEN.tsv": {
-   "sha256": "ddc3219d08772afbc6beb0d659620e309526f59b48517626e131b354b2b6cc2f",
-   "size": 171028
+   "sha256": "295c75d665878beb2471f9fe167554b1af4876a437fe338475ea1a77ccd4d1d8",
+   "size": 171393
   },
   "harvest/AUTHORS.txt": {
-   "sha256": "ef7992544acd9ca6b4b6329e71ef379034e8a22fa8326d5d69dcc7ade19ffa2b",
-   "size": 1053
+   "sha256": "32f86cdfddd22e9e24aec66847dd4d171f840a89491b9bd9ec009668751af648",
+   "size": 1065
   },
   "harness/harvest_kernels.sh": {
    "sha256": "ff9d79fdbe96071916fd4b2eb214139178ee9b41bfd9782049fafc62a52e9a21",
@@ -2036,6 +2036,10 @@
    "sha256": "1c4b05abbb9457108eac0e47964c9fc2481dc372f88a4219cb252477f718f1c0",
    "size": 3661
   },
+  "recon/q899_decoder_finding.md": {
+   "sha256": "0f4c28e2be6b7963c5237b2c76326a09a540b35f8e52b0aaef55818e681ebe85",
+   "size": 4259
+  },
   "recon/manwithacat_release_sweep_2026-11-30.md": {
    "sha256": "baddbe94e3cfbe88db0dea2ac60b27aa82c420d65a408681fc49b4b05913ec7d",
    "size": 20740
@@ -2315,6 +2319,10 @@
   "recon/public_harvest_2026-11-21_v138.md": {
    "sha256": "a0e02d38047f421cc251724cc71bdf696004c9b0aa375b907827d89d5030e296",
    "size": 5102
+  },
+  "recon/h72_restated_v161_words.md": {
+   "sha256": "bea5f6437f12ad7acea62c8c05085e457557767f2f0182ebf2822d34943930ed",
+   "size": 4064
   },
   "recon/acc1_gf12_code_archaeology_2026-11-30.md": {
    "sha256": "47d8ed0814ea58a971991b1c85ac829c03845f1eeea92459aa3257a5e64ee90d",

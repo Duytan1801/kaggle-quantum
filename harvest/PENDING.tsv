@@ -1,35 +1,9 @@
-dataset	jackvd/dqi-dual-moment-decoder	2026-12-03 00:07:51	DQI Dual Moment Decoder	jackvd	2026-12-03T00:03:13.020000	global-updated
-kernel	manwithacat/the-real-150k-was-the-friends-we-made	2026-12-02 23:57:36	The Real $150K Was the Friends We Made	manwithacat	2026-12-02T23:49:14.677000	comp-kernels
-dataset	manwithacat/vqcc-apache-public-circuits	2026-12-02 23:57:37	VQCC public circuits (Apache-2.0)	manwithacat	2026-12-02T23:33:20.437000	global-updated
-kernel	asteriospanoras/qcc-lb-33-32790-and-how-we-reached-here	2026-12-02 23:47:21	QCC | LB:33.32790 and how we reached here	Asterios Panoras	2026-12-02T23:26:02.093000	comp-kernels
-kernel	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	2026-12-02 23:47:21	VQCC EDA, errors, ablation, explainability, etc	Ghazaros Barseghyan	2026-12-02T22:48:32.090000	comp-kernels
-dataset	ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation	2026-12-02 23:47:25	VQCC 33.29009 portfolio and ablation parts	ghazarosbarseghyan91	2026-12-02T22:44:59.450000	search:qcc
-kernel	ozertuu/google-quantum-ai-vqcc-33-62285-sota-apex	2026-12-02 23:47:21	Google Quantum AI VQCC 33.62285 SOTA Apex	Ertuğrul Özer	2026-12-02T21:08:01.053000	comp-kernels
+kernel	areebbb/qai-trim-the-loader-tune-the-circuit-33-62285	2026-12-03 00:28:17	QAI | Trim the Loader, Tune the Circuit | 33.62285	Areeb Ali	2026-12-03T00:21:23.227000	comp-kernels
+kernel	adilshamim8/google-quantum-ai-101	2026-12-03 00:28:17	Google Quantum AI 101	Adil Shamim	2026-12-03T00:20:53.710000	comp-kernels
+kernel	jinusun/vqcc-lb-33-62285-frontier-headroom-audit	2026-12-03 00:28:17	VQCC | LB 33.62285 | Frontier + Headroom Audit	jindata	2026-12-03T00:20:11.117000	comp-kernels
 dataset	ozertuu/quantum-sim-linalg-cache	2026-12-02 23:47:28	Quantum Sim Linalg Cache	ozertuu	2026-12-02T21:07:11.050000	search:quantum circuit
-kernel	aiokajima/quantum-ozertuu-3362252-reproduction-public	2026-12-02 23:47:21	Quantum Ozertuu 3362252 Reproduction Public	AI OKAJIMA	2026-12-02T21:05:24.587000	comp-kernels
-kernel	dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction	2026-12-02 23:47:21	Quantum Circuits 21.37712 | Fused DQI Reproduction	奶龙	2026-12-02T20:46:54.253000	comp-kernels
-kernel	areebbb/qai-trim-the-loader-tune-the-circuit-33-62252	2026-12-02 23:47:21	QAI | Trim the Loader, Tune the Circuit | 33.62252	Areeb Ali	2026-12-02T20:42:24.387000	comp-kernels
-kernel	goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-62285	2026-12-02 23:47:21	QCC | Shorter Chemistry Loaders | LB 33.62285	goodpjw2008	2026-12-02T20:33:44.077000	comp-kernels
-dataset	prvsiyan/vqcc-frontier-components	2026-12-02 23:47:26	VQCC verified components, V60 and tables	prvsiyan	2026-12-02T20:06:14.007000	search:vqcc
 kernel	lucifer19/black-cat-quantum-heist-three-locks	2026-12-02 23:47:21	🐈‍⬛⚛️ Black Cat Quantum Heist | Three Locks	Adaptive Agent Systems	2026-12-02T20:01:41.527000	comp-kernels
-kernel	mizeroluckygall/quantum-circuits-33-6225-flouro-loaders-refit	2026-12-02 23:47:21	Quantum Circuits | 33.6225 Flouro Loaders + Refit	Mizero Lucky Gall	2026-12-02T19:49:17.327000	comp-kernels
-kernel	radheshversharma/notebook77dad68819	2026-12-02 23:47:21	notebook77dad68819	radheshver sharma	2026-12-02T19:38:40.973000	comp-kernels
 kernel	alexchilton/33-62-lb-which-circuits-survive-private-salt	2026-12-02 23:47:21	33.62 LB | Which Circuits Survive Private Salt?	alex chilton	2026-12-02T19:23:52.907000	comp-kernels
-kernel	kozykappa/vqcc-33-6225-bundle-dqi-3fb3bafb-swap	2026-12-02 23:47:21	VQCC 33.6225 | Bundle + DQI 3fb3bafb Swap	Kydyrbek Kozykorpesh	2026-12-02T19:21:18.700000	comp-kernels
-kernel	mos3santos/quantum-ai-vqcc-33-62172	2026-12-02 23:47:21	 Quantum AI VQCC -33.62172	Márcio Santos	2026-12-02T18:44:47.557000	comp-kernels
 kernel	jinusun/vqcc-lb-33-40551-frontier-headroom-audit	2026-12-02 23:47:21	VQCC | LB 33.40551 | Frontier + Headroom Audit	jindata	2026-12-02T17:51:31.567000	comp-kernels
-kernel	lestep/vqcc-hybrid-v36	2026-12-02 23:47:21	VQCC  Hybrid V36	Leonid Stepanov	2026-12-02T17:15:13.153000	comp-kernels
 kernel	prvsiyan/verifier-guided-quantum-circuit-optimization	2026-12-02 23:47:21	Verifier-Guided Quantum Circuit Optimization	prvsiyan	2026-12-02T17:08:38.280000	comp-kernels
 dataset	manwithacat/vqcc-chemistry-negative-results	2026-12-02 23:47:26	VQCC Negative Results	manwithacat	2026-12-02T17:03:41.563000	search:vqcc
-kernel	mos3santos/circuit-optimization-test	2026-12-02 23:47:21	Circuit Optimization TEST	Márcio Santos	2026-12-02T16:39:36.643000	comp-kernels
-kernel	rovettabgastna/vqcc-28-70796-syed-v17-independent-audit	2026-12-02 23:47:21	VQCC 28.70796 - Syed v17 Independent Audit	- Rovetta B. Gastón A. 	2026-12-02T15:34:44.117000	comp-kernels
-kernel	konradbhopenottaken/qcc-best-per-task-merge-lb-33-31051	2026-12-02 23:47:21	QCC | Best-per-task merge | LB 33.31051	The Loose Goose	2026-12-02T15:04:32.740000	comp-kernels
-dataset	konradbhopenottaken/qcc-light-mu-selector-dqi	2026-12-02 23:47:25	QCC light MU selector DQI	konradbhopenottaken	2026-12-02T15:03:01.270000	search:qcc
-kernel	aiokajima/quantum-goodpjw-3340544-reproduction-public	2026-12-02 23:47:21	Quantum Goodpjw 3340544 Reproduction Public	AI OKAJIMA	2026-12-02T14:57:49.273000	comp-kernels
-kernel	mateusmarquesdosreis/quantum-circuit-compilation-anatomy-of-the-sample	2026-12-02 23:47:21	Quantum circuit compilation: anatomy of the sample	Mateus	2026-12-02T14:45:27.600000	comp-kernels
-kernel	wenbodai/qcc-33-40471-verified-three-task-portfolio	2026-12-02 23:47:21	QCC 33.40471 verified three-task portfolio	wenbodai	2026-12-02T13:56:35.033000	comp-kernels
-kernel	junmiaotiao/qcc-portfolio-assembly	2026-12-02 23:47:21	QCC Portfolio Assembly	tiraJoon	2026-12-02T13:54:37.707000	comp-kernels
-kernel	mos3santos/vqcc-fast-runner-33-40544	2026-12-02 23:47:21	VQCC Fast Runner -  33.40544	Márcio Santos	2026-12-02T13:22:35.097000	comp-kernels
-kernel	rdaccel/qcc-33-40543-reproduction-areebbb	2026-12-02 23:47:21	QCC 33.40543 reproduction (areebbb)	RD_Accel	2026-12-02T12:20:58.060000	comp-kernels
-dataset	rdaccel/qcc-33-40543-bundle-areebbb	2026-12-02 23:47:25	QCC 33.40543 bundle (areebbb)	rdaccel	2026-12-02T12:17:39.620000	search:qcc
-kernel	ghazarosbarseghyan91/vqcc-dqi-paired-shot-study-3	2026-12-02 23:47:21	vqcc-dqi-paired-shot-study-3	Ghazaros Barseghyan	2026-12-02T09:39:29.183000	comp-kernels
