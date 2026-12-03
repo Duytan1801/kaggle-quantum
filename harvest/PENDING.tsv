@@ -1,9 +1,0 @@
-kernel	areebbb/qai-trim-the-loader-tune-the-circuit-33-62285	2026-12-03 00:28:17	QAI | Trim the Loader, Tune the Circuit | 33.62285	Areeb Ali	2026-12-03T00:21:23.227000	comp-kernels
-kernel	adilshamim8/google-quantum-ai-101	2026-12-03 00:28:17	Google Quantum AI 101	Adil Shamim	2026-12-03T00:20:53.710000	comp-kernels
-kernel	jinusun/vqcc-lb-33-62285-frontier-headroom-audit	2026-12-03 00:28:17	VQCC | LB 33.62285 | Frontier + Headroom Audit	jindata	2026-12-03T00:20:11.117000	comp-kernels
-dataset	ozertuu/quantum-sim-linalg-cache	2026-12-02 23:47:28	Quantum Sim Linalg Cache	ozertuu	2026-12-02T21:07:11.050000	search:quantum circuit
-kernel	lucifer19/black-cat-quantum-heist-three-locks	2026-12-02 23:47:21	🐈‍⬛⚛️ Black Cat Quantum Heist | Three Locks	Adaptive Agent Systems	2026-12-02T20:01:41.527000	comp-kernels
-kernel	alexchilton/33-62-lb-which-circuits-survive-private-salt	2026-12-02 23:47:21	33.62 LB | Which Circuits Survive Private Salt?	alex chilton	2026-12-02T19:23:52.907000	comp-kernels
-kernel	jinusun/vqcc-lb-33-40551-frontier-headroom-audit	2026-12-02 23:47:21	VQCC | LB 33.40551 | Frontier + Headroom Audit	jindata	2026-12-02T17:51:31.567000	comp-kernels
-kernel	prvsiyan/verifier-guided-quantum-circuit-optimization	2026-12-02 23:47:21	Verifier-Guided Quantum Circuit Optimization	prvsiyan	2026-12-02T17:08:38.280000	comp-kernels
-dataset	manwithacat/vqcc-chemistry-negative-results	2026-12-02 23:47:26	VQCC Negative Results	manwithacat	2026-12-02T17:03:41.563000	search:vqcc
