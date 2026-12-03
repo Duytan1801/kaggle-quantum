@@ -41,16 +41,16 @@
    "size": 385155
   },
   "harvest/watch.log": {
-   "sha256": "00ae9a65b7a295b116cda5e7db63f2a00db2aace6ccae429ab137db33fa1241d",
-   "size": 974251
+   "sha256": "1b15daa9cb736671ebe40af7ed39d0548ffb814277028b2b24c0dff898fc6624",
+   "size": 974371
   },
   "harvest/PENDING.tsv": {
-   "sha256": "6e150ddd80d7b26cdc66693cf477b7b0155e611596b6d132d6e8c20f82b0e84d",
-   "size": 700
+   "sha256": "7a2db28a77637ee1f657f020c84c779057ceac47e16257f409fed9c20e633bd2",
+   "size": 823
   },
   "harvest/SEEN.tsv": {
-   "sha256": "475691454fd3a5a19042d56ce72adbfd7e015a021fb518349bc46db8596d71e3",
-   "size": 175254
+   "sha256": "a4fec71a77ae7e7e81f2dcc9b3e9015d5b0205e8a89523c34da797adbbdf881e",
+   "size": 175377
   },
   "harvest/AUTHORS.txt": {
    "sha256": "377b48a9926535025eeaa3d4fc4a9ba9f42e2b6059827777dc8528933fba345e",
@@ -211,6 +211,10 @@
   "tools/nb_lint.py": {
    "sha256": "4fbaba0078794bdc512a11e36ef0641a9a85c7b004f8962665ecd29411a9ce14",
    "size": 2457
+  },
+  "tools/hard_loader_search.py": {
+   "sha256": "88b0ae14e5be4a0fb2b5879bb04cb314d366bfd5df0676da6baf975998409785",
+   "size": 7666
   },
   "tools/chem_wtriv.py": {
    "sha256": "c168304fd51959b03220b3f62fc1f96ee7fa2c9ffe41fb234ee122791779f5e5",
@@ -2021,7 +2025,7 @@
    "size": 4291
   },
   "recon/active_research.md": {
-   "sha256": "d398b0c5d8f694d0ddb9361c20b8b09f60269646308c3ae4d8e7a754fe875803",
+   "sha256": "b4f8480c943a6b93b3d93cb4f724c2cac603246a8656b86feb53c83e54ea1213",
    "size": 681
   },
   "recon/lit_paper_sensor_fix_2026-12-02.md": {
@@ -2047,6 +2051,10 @@
   "recon/need_search_the-tonylica-dqi-generator-sources-decoder-stage.md": {
    "sha256": "1757636f3464eb40ec4b87d32324633cf29fe8ff5288695d1afe9050edd91d47",
    "size": 6143
+  },
+  "recon/h72_plan_space_search_2026-12-03.md": {
+   "sha256": "4b479243028644456c212420faed7bbc0efa258ca654ec186601e7c9656b973c",
+   "size": 2120
   },
   "recon/chem_loader_plan_gap_2026-12-02.md": {
    "sha256": "1a708adfd81fd1d636c608cccecb2acc466d425927f49c2c28aaf5de929ff800",

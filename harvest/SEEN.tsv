@@ -437,6 +437,7 @@ dataset|jackvd/dqi-dual-moment-decoder|2026-12-03T04:45:08.940000
 dataset|jackvd/dqi-dual-moment-decoder|2026-12-03T05:18:03.553000
 dataset|jackvd/dqi-dual-moment-decoder|2026-12-03T05:40:31.460000
 dataset|jackvd/dqi-dual-moment-decoder|2026-12-03T06:13:04.720000
+dataset|jackvd/dqi-dual-moment-decoder|2026-12-03T06:34:11.330000
 dataset|jezzlin/vqcc-6a16-adaptive-refit-1129|2026-11-29T13:09:12.740000
 dataset|jezzlin/vqcc-bori-hybrid-20261117|2026-11-16T05:04:18.580000
 dataset|jezzlin/vqcc-dqi-ccc2-native-v2-20261117|2026-11-17T11:43:57.810000
@@ -1516,6 +1517,7 @@ kernel|lestep/vqcc-hybrid-v36|2026-12-02T02:23:05.303000
 kernel|lestep/vqcc-hybrid-v36|2026-12-02T17:15:13.153000
 kernel|lestep/vqcc-hybrid-v36|2026-12-03T00:15:09.877000
 kernel|lestep/vqcc-hybrid-v36|2026-12-03T03:53:59.867000
+kernel|lestep/vqcc-hybrid-v36|2026-12-03T06:22:38.653000
 kernel|letusassume/verifiable-quantum-circuit-compilation-three-smal|2026-11-27T06:40:00.760000
 kernel|linxinshihuang/atlascat-identities-and-exposure-grains|2026-11-26T03:52:51.333000
 kernel|linxinshihuang/atlascat-identities-and-exposure-grains|2026-11-26T03:57:06.227000
