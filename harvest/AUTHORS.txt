@@ -26,7 +26,6 @@ c6519219f598
 codeatlantis
 codrin18
 cosmorin
-dariushafshar
 darkgobelin
 dennis6886
 dmitriigluzdov
@@ -45,7 +44,6 @@ jeffemerson
 jezzlin
 jinusun
 junmiaotiao
-kadirov0
 kirilltym
 konradbhopenottaken
 kozykappa
@@ -70,7 +68,6 @@ pablodiegoo
 prami
 pramitdas
 prvsiyan
-radheshversharma
 ratnachand
 rdaccel
 rishabhbafnaiiitd

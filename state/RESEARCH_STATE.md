@@ -2814,3 +2814,24 @@ depends on a public release**: the DQI lane is a rebuild of published source, an
 lane is original synthesis on words we already hold. The public pool's ceiling is 33.62285
 (+0.0011 GM above our v161), so **adoption alone cannot reach #4** — that is now a measured
 fact, not an opinion.
+
+### 2026-12-03 05:1x — H72's cheapest test on the v161 words CLOSED with numbers
+
+Ran `chem_loader_synth.py` on the NEW v161 table, 600 tries per loader, production C-4 engine.
+**All five hard loaders (k=0,1,5,7,11) failed to close**, and the ten cheap ones came out at
+**225–232 Toffolis against the shipped 199–205** — 20–30 worse, the same gap as on the old words.
+So the blocker is neither the word table nor the try budget but the plan search itself. Re-running
+the same engine on the new words — the cheapest discriminating test — is closed; H72 now
+explicitly needs a **new synthesis algorithm**, not another run. Evidence:
+`work/recon/h72_engine_new_words_2026-12-03.md`.
+
+**Board correction (05:00:15 UTC snapshot):** v161 actually scored **33.62172** — the **clean**
+DQI draw — at **rank 383**. The bar moved up again: **#4 is now ZihangL1 34.07841** (was
+codebeforework 33.94019), so the gap is **+0.45669 GM**. The two priced lanes sum +0.4739 GM
+⇒ predicted 34.0956, clearing #4 by only **+0.017 GM**.
+
+**DECLINED with arithmetic: the salt redraw.** `kozykappa/vqcc-33-6232-private-salt-survivors-audit`
+offers a free extra try (swap a commuting CX pair in the invsqrt → same math, new SHA, new shot
+draw). It is valuable only to a team holding a FAILED draw. We hold the clean 33.62172 outcome,
+and over 48 salts `4b572141` is clean in 26/48 (P=0.542), so
+`E[redraw] = 0.542*33.62172 + 0.458*33.571 = 33.5985 = -0.023 GM`. Do not spend a slot.

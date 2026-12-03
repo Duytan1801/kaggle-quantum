@@ -9119,3 +9119,28 @@ You have been rate limited. Wait a little while before retrying.
 2026-12-03 00:18:15 pass done: pending=37 (new 2) authors=89
 2026-12-03 00:28:29 pass done: pending=9 (new 3) authors=90
 2026-12-03 00:42:08 pass done: pending=10 (new 1) authors=90
+2026-12-03 00:52:21 pass done: pending=1 (new 1) authors=90
+2026-12-03 01:02:34 pass done: pending=3 (new 2) authors=90
+2026-12-03 01:12:47 pass done: pending=5 (new 2) authors=90
+2026-12-03 01:23:02 pass done: pending=6 (new 1) authors=90
+2026-12-03 01:33:15 pass done: pending=8 (new 2) authors=90
+2026-12-03 01:47:14 pass done: pending=9 (new 2) authors=90
+2026-12-03 01:57:26 pass done: pending=10 (new 1) authors=90
+2026-12-03 02:07:39 pass done: pending=9 (new 0) authors=90
+2026-12-03 02:17:51 pass done: pending=10 (new 1) authors=90
+2026-12-03 02:28:04 pass done: pending=13 (new 3) authors=90
+2026-12-03 02:38:18 pass done: pending=13 (new 1) authors=90
+2026-12-03 02:51:58 pass done: pending=12 (new 0) authors=90
+2026-12-03 03:02:11 pass done: pending=12 (new 0) authors=90
+2026-12-03 03:12:25 pass done: pending=12 (new 0) authors=90
+2026-12-03 03:22:39 pass done: pending=13 (new 1) authors=90
+2026-12-03 03:32:54 pass done: pending=15 (new 2) authors=90
+2026-12-03 03:43:06 pass done: pending=15 (new 1) authors=90
+2026-12-03 03:56:34 EXCEPTION: OSError(28, 'No space left on device')
+2026-12-03 04:09:57 EXCEPTION: OSError(28, 'No space left on device')
+2026-12-03 04:23:19 EXCEPTION: OSError(28, 'No space left on device')
+2026-12-03 04:36:49 EXCEPTION: OSError(28, 'No space left on device')
+2026-12-03 04:50:26 pass done: pending=33 (new 1) authors=87
+2026-12-03 05:00:44 pass done: pending=23 (new 0) authors=87
+2026-12-03 05:11:01 pass done: pending=3 (new 3) authors=87
+2026-12-03 05:21:14 pass done: pending=6 (new 3) authors=87

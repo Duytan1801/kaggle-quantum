@@ -1,6 +1,6 @@
 # Competition-discussion radar — Kaggle forum topics
 
-Generated 2026-12-02 23:48 UTC by `harness/topics_search.py`. 158 topic(s) exist; **1 NEW**, **1 still un-adjudicated**.
+Generated 2026-12-03 01:51 UTC by `harness/topics_search.py`. 158 topic(s) exist; **1 NEW**, **2 still un-adjudicated**.
 
 ## NEW this wake
 
@@ -74,4 +74,5 @@ The plateau moved up again, by about 0.0025 poi
 
 | id | posted | title | excerpt |
 |---|---|---|---|
+| 764217 | 2026-12-02T17:09:39 | RezOps Briefing: Entangled Team reaches 35.17, one more deferred repai | Numbers are labelled: observed (leaderboard), author-reported (the author's official-verifier run), or re-verified by us (the unchanged official verifier, run locally at its default salt). Window: 01 Dec 17:00 UTC to 02  |
 | 764217 | 2026-12-02T17:09:39 | RezOps Briefing: Entangled Team reaches 35.17, one more deferred repai | Numbers are labelled: observed (leaderboard), author-reported (the author's official-verifier run), or re-verified by us (the unchanged official verifier, run locally at its default salt). Window: 01 Dec 17:00 UTC to 02  |

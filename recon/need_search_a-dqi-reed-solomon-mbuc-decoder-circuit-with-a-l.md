@@ -1,6 +1,6 @@
 # Model-driven search: a DQI Reed-Solomon MBUC decoder circuit with a lower per-shot failure rate than 1e-5 at equal clean cost, from the public tonylica generator or from our own synthesis
 
-run 2026-12-03 00:10:54 (UTC) — `harness/need_search.py`
+run 2026-12-03 01:45:53 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -14,16 +14,18 @@ run 2026-12-03 00:10:54 (UTC) — `harness/need_search.py`
   Reference DQI Decoder — Extended Euclidean
 * `alexchilton/uncompute-dqi-port` (, 299482 B, 2026-10-24T10:46:50.370000)
   uncompute dqi port
-* `jackvd/dqi-dual-moment-decoder` (, 3728918 B, 2026-12-03T00:03:13.020000)
+* `jackvd/dqi-dual-moment-decoder` (, 4567367 B, 2026-12-03T01:30:14.217000)
   DQI Dual Moment Decoder
-* `manwithacat/vqcc-apache-public-circuits` (,  B, 2026-12-02T23:33:20.437000)
+* `manwithacat/vqcc-hedge-wizardry` (, 542182245 B, 2026-12-03T01:07:02.540000)
+  VQCC Hedge Wizardry
+* `prvsiyan/vqcc-frontier-components` (, 159319066 B, 2026-12-03T00:13:26.240000)
+  VQCC verified components, V60 and tables
+* `manwithacat/vqcc-apache-public-circuits` (, 10576312188 B, 2026-12-02T23:33:20.437000)
   VQCC public circuits (Apache-2.0)
 * `ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation` (, 960775717 B, 2026-12-02T22:44:59.450000)
   VQCC 33.29009 portfolio and ablation parts
 * `ozertuu/quantum-sim-linalg-cache` (, 159307329 B, 2026-12-02T21:07:11.050000)
   Quantum Sim Linalg Cache
-* `prvsiyan/vqcc-frontier-components` (, 159312162 B, 2026-12-02T20:06:14.007000)
-  VQCC verified components, V60 and tables
 * `manwithacat/vqcc-chemistry-negative-results` (, 8219516 B, 2026-12-02T17:03:41.563000)
   VQCC Negative Results
 * `konradbhopenottaken/qcc-light-mu-selector-dqi` (, 85887684 B, 2026-12-02T15:03:01.270000)
@@ -52,8 +54,6 @@ run 2026-12-03 00:10:54 (UTC) — `harness/need_search.py`
   QCC 33.25906 bundle (goodpjw2008)
 * `rithvikredrouthu/qcc-milestone-generators` (, 16183240 B, 2026-11-26T00:25:21.797000)
   QCC milestone generators
-* `arsen123/qcc-hash-pinned-verification-harness` (, 101101 B, 2026-11-24T19:38:30.713000)
-  QCC Decoder Ablation: 409600 Paired Shots
 ### kernels (5)
 
 * `evgendvorkin/google-quantum-ai-deep-eda-with-analogies` (Дворкин Евгений Владимирович,  B, 2026-12-01T19:41:05.803000)

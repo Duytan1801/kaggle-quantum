@@ -1,0 +1,5 @@
+dataset	jackvd/dqi-dual-moment-decoder	2026-12-03 05:21:04	DQI Dual Moment Decoder	jackvd	2026-12-03T05:18:03.553000	global-updated
+kernel	ozertuu/google-quantum-ai-vqcc-33-62335-sota-apex	2026-12-03 05:21:03	Google Quantum AI VQCC 33.62335 SOTA Apex	Ertuğrul Özer	2026-12-03T05:13:25.567000	comp-kernels
+dataset	ozertuu/quantum-sim-linalg-cache	2026-12-03 05:21:04	Quantum Sim Linalg Cache	ozertuu	2026-12-03T05:12:36.067000	global-updated
+kernel	ozertuu/google-quantum-ai-vqcc-33-62317-sota-apex	2026-12-03 05:10:46	Google Quantum AI VQCC 33.62317 SOTA Apex	Ertuğrul Özer	2026-12-03T05:08:38.200000	comp-kernels
+kernel	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-62335	2026-12-03 05:10:46	QCC | Past the One-Norm Kink | LB 33.62335	goodpjw2008	2026-12-03T04:49:17.097000	comp-kernels

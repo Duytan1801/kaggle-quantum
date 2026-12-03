@@ -2161,3 +2161,26 @@ To search for one, try 'kaggle search <query>'.
 2026-12-03 00:44:49	areebbb/qai-trim-the-loader-tune-the-circuit-33-62285	adopted-knowledge	the 33.62285-cohort loader notes; its loader census is the 3,225 CCX/pass I measured off the adopted bytes.
 2026-12-03 00:44:49	adilshamim8/google-quantum-ai-101	out-of-scope	a starter/tutorial notebook with no circuit bytes.
 2026-12-03 00:44:49	lucifer19/black-cat-quantum-heist-three-locks	research-ledger	not yet pulled; recorded as a TODO for the next wake (the title suggests a novel multi-lock construction, which is the kind of original mechanism work the board's top is running).
+2026-12-03 05:00:49	kozykappa/vqcc-33-6232-private-salt-survivors-audit	adopted-knowledge	pulled + read (20 cells). A credited fork of alexchilton's 33.62 set, byte-identical circuits, with an exhaustive Toffoli audit over all 3,133,452 inputs and a score-safe REDRAW file (one commuting CX pair swapped in the invsqrt -> same math, new submission SHA, new board shot draw). DECLINED FOR US WITH ARITHMETIC: our v161 scored 33.62172, the CLEAN DQI draw, and over 48 salts 4b572141 is clean in 26/48 (P=0.542), so E[redraw] = 0.542*33.62172 + 0.458*33.571 = 33.5985 = -0.023 GM. The trick is valuable only to a team holding a FAILED draw. Also records its exhaustive invsqrt Toffoli audit methodology.
+2026-12-03 05:00:49	taylorclark637/starter-notebook-ecoherence-qel-quantum	out-of-scope	starter notebook, no circuit bytes.
+2026-12-03 05:00:49	taylorclark637/starter-notebook-invsqrt-v21-leg-75e43352	out-of-scope	starter notebook for the old 37q invsqrt 75e43352; no bytes above our v161.
+2026-12-03 05:00:49	quantum047/all-notebooks	research-ledger	a bulk 'all notebooks' dataset; not yet pulled, recorded as a TODO rather than left stale in the queue.
+2026-12-03 05:00:49	quantum047/osaitik	out-of-scope	unrelated dataset.
+2026-12-03 05:00:49	thomasgamet/quantum-attempt-reset	research-ledger	an attempt/reset harness, no circuit bytes.
+2026-12-03 05:01:01	jackvd/dqi-dual-moment-decoder	research-ledger	adjudicated this wake; see work/harvest/ADOPTED.tsv for the full note.
+2026-12-03 05:01:01	jinusun/vqcc-lb-33-62317-slack-tightened-chem-audit	adopted-knowledge	adjudicated this wake; see work/harvest/ADOPTED.tsv for the full note.
+2026-12-03 05:01:01	jinusun/vqcc-lb-33-62285-frontier-headroom-audit	research-ledger	adjudicated this wake; see work/harvest/ADOPTED.tsv for the full note.
+2026-12-03 05:01:01	ozertuu/google-quantum-ai-vqcc-33-62315-sota-apex	dominated	adjudicated this wake; see work/harvest/ADOPTED.tsv for the full note.
+2026-12-03 05:01:01	ozertuu/quantum-sim-linalg-cache	research-ledger	adjudicated this wake; see work/harvest/ADOPTED.tsv for the full note.
+2026-12-03 05:01:01	areebbb/qai-trim-the-loader-tune-the-circuit-33-62307	dominated	adjudicated this wake; see work/harvest/ADOPTED.tsv for the full note.
+2026-12-03 05:01:01	alexchilton/33-62-lb-which-circuits-survive-private-salt	research-ledger	adjudicated this wake; see work/harvest/ADOPTED.tsv for the full note.
+2026-12-03 05:01:01	prvsiyan/verifier-guided-quantum-circuit-optimization	research-ledger	adjudicated this wake; see work/harvest/ADOPTED.tsv for the full note.
+2026-12-03 05:01:01	asteriospanoras/qcc-lb-33-62285-and-how-we-reached-here	research-ledger	adjudicated this wake; see work/harvest/ADOPTED.tsv for the full note.
+2026-12-03 05:01:01	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	research-ledger	adjudicated this wake; see work/harvest/ADOPTED.tsv for the full note.
+2026-12-03 05:01:01	manwithacat/vqcc-apache-public-circuits	research-ledger	adjudicated this wake; see work/harvest/ADOPTED.tsv for the full note.
+2026-12-03 05:01:01	manwithacat/vqcc-hedge-wizardry	research-ledger	adjudicated this wake; see work/harvest/ADOPTED.tsv for the full note.
+2026-12-03 05:01:01	manwithacat/vqcc-hedge-wizardry-notebook	research-ledger	adjudicated this wake; see work/harvest/ADOPTED.tsv for the full note.
+2026-12-03 05:01:01	prvsiyan/vqcc-frontier-components	research-ledger	adjudicated this wake; see work/harvest/ADOPTED.tsv for the full note.
+2026-12-03 05:01:01	dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction	research-ledger	adjudicated this wake; see work/harvest/ADOPTED.tsv for the full note.
+2026-12-03 05:01:01	manwithacat/the-real-150k-was-the-friends-we-made	research-ledger	adjudicated this wake; see work/harvest/ADOPTED.tsv for the full note.
+2026-12-03 05:01:01	lestep/vqcc-hybrid-v36	research-ledger	adjudicated this wake; see work/harvest/ADOPTED.tsv for the full note.
