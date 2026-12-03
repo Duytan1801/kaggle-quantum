@@ -1,6 +1,6 @@
 # Model-driven search: a FeMoCo chemistry word table with lambda_eff below 46.865644 at T 12872 or fewer Toffoli per pass
 
-run 2026-12-03 05:43:37 (UTC) — `harness/need_search.py`
+run 2026-12-03 07:44:09 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 

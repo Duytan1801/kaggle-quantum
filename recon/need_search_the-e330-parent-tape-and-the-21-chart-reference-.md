@@ -1,6 +1,6 @@
 # Model-driven search: the e330 parent tape and the 21-chart reference selector for the Q899 rebuild
 
-run 2026-12-03 05:43:57 (UTC) — `harness/need_search.py`
+run 2026-12-03 07:44:30 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 

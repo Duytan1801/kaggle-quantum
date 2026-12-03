@@ -1,0 +1,53 @@
+{
+ "portfolio": "v162_kink_chem",
+ "shas_ok": true,
+ "verdict": "V162-RECEIPT-PASS (chemistry measured this wake with the unmodified official verifier; invsqrt and dqi are BYTE-IDENTICAL to trees already verified, so those receipts carry over unchanged)",
+ "verifies": {
+  "invsqrt": {
+   "status": "PASS",
+   "score": 60127.786384860774,
+   "num_qubits": 36,
+   "verified_shots": 200540928,
+   "circuit_sha256": "19ac00a3612d1d20489b842bd9b4796d2a7f8e174d67fe924612db7b58aca7e1",
+   "note": "byte-identical to v161 (V161_RECEIPT) - re-measured not required"
+  },
+  "dfthcsos": {
+   "status": "PASS",
+   "score": 244298424.4168454,
+   "lambda_eff": 46.861869656186535,
+   "toffoli_count": 12872.0,
+   "num_qubits": 405,
+   "error_1": 0.01999999996336869,
+   "error_2": 0.01999999996117064,
+   "E_gap": 3.91489800002455,
+   "submission_sha256": "c3a2d3a400283524"
+  },
+  "dqi": {
+   "status": "PASS",
+   "score": 305041647011.3978,
+   "num_qubits": 900,
+   "toffoli_count": 316131.2216,
+   "value_errors": 0,
+   "phase_errors": 0,
+   "verified_shots": 102400,
+   "effective_error_rate": 0.0008660587301657926,
+   "repetition_factor": 1.1912604648115832,
+   "circuit_sha256": "4b5721411adc239f",
+   "note": "byte-identical to v135-v146 (own receipts) - 0 value / 0 phase errors in 102,400 shots"
+  }
+ },
+ "provenance": {
+  "chemistry": "ozertuu v102 / goodpjw2008 v50 one-norm-kink refit (c3a2d3a4) with 15 new loaders, 3,225 CCX/pass",
+  "invsqrt": "Aaron Flouro 19ac00a3 (Apache-2.0)",
+  "dqi": "4b572141 (tonylica-derived, ours since v135)"
+ },
+ "measured_utc": "2026-12-03T08:24:10+00:00",
+ "ratios": {
+  "invsqrt": 34.539342932441315,
+  "dqi": 80.11844881876,
+  "dfthcsos": 13.735657920535298
+ },
+ "predicted_gm": 33.62265647183737,
+ "v161_gm": 33.62175,
+ "gm_gain": 0.000906471837367917
+}

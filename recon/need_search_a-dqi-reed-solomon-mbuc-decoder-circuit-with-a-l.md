@@ -1,96 +1,10 @@
 # Model-driven search: a DQI Reed-Solomon MBUC decoder circuit with a lower per-shot failure rate than 1e-5 at equal clean cost, from the public tonylica generator or from our own synthesis
 
-run 2026-12-03 05:48:37 (UTC) — `harness/need_search.py`
+run 2026-12-03 07:43:53 (UTC) — `harness/need_search.py`
 
-## Open web (langsearch) — leads, never evidence
+## arXiv (fresh only)
 
-* [A New VLSI Architecture for a Single-Chip-Type Reed-Solomon Decoder](https://ipnpr.jpl.nasa.gov/progress_report/42-96/96D.html)
-  A New VLSI Architecture for a Single-Chip-Type Reed-Solomon Decoder
-
-Abstract
-
-This article describes a new very-large-scale integration (VLSI) architecture for implementing Reed-Solomon (RS) decoders that can correct both errors and erasures. This new architecture implements a Reed-Solomon decoder 
-
-* [软件无线电设计中ASIC、FPGA和DSP的选择策略](http://www.shenghan.net/zixun/13_3.html)
-  在5,000个时钟周期中,TMS320C6203可解码204个字节的Reed-Solomon代码字。为实现所需的数据吞吐量,在300 MHz频率下,CPU必须实现近50%的利用率,而消耗的功率约为1.53W。
-
-与此相反,在Xilinx XCV100E上实现的Reed-Solomon解码器设计消耗的功率仅为200mW。这是一个巨大的改进,可以与商用Reed-Solom电感器制作on ASIC(差模电感器如Advanced Hardware Architectures公司的AHA4011C)具备的性能相媲美。
-
-器件选择
-
-表3总结了上述结果。表中每类器件按1至5的标度主观地设定功率极限,1表示
-
-* [Noureldin](https://research.google/people/noureldin)
-  Noureldin
-
-Research Areas
-
-Authored Publications
-
-Sort By
-
-Verifiable Quantum Advantage via Optimized DQI Circuits
-
-Dmitri Maslov
-
-Stephen Jordan arXiv:2510.10967 (2025)
-
-Preview abstract Decoded Quantum Interferometry (DQI) provides a framework for superpolynomial quantum speedups by reducing certa
-
-* [Abstract](https://www.ijcaonline.org/proceedings/icwet/number1/2061-aca98/)
-  journal = { International Conference and Workshop on Emerging Trends in Technology },
-
-issue_date = { None 2011 },
-
-volume = { ICWET },
-
-number = { 1 },
-
-month = { None },
-
-year = { 2011 },
-
-issn = 0975-8887,
-
-pages = { 12-14 },
-
-numpages = 3,
-
-url = { /proceedings/icwet/number1/2061-aca98/ },
-
-publ
-
-* [](https://iraj.in/journal/IJEEDC/abstract.php?paper_id=8981)
-  Paper Title
-
-Design and Implementation of Reed Soloman Encoder and Decoder
-
-Abstract
-
-Reed-Solomon (RS) codes are widely used to identify and correct errors in transmission and storage system. When Reed-Solomon codes are used for high reliable systems, the designer should also take into account the 
-
-* [ASIC Implementation Of Reed Solomon Codec For Burst Error Detection And Correction](https://www.ijert.org/asic-implementation-of-reed-solomon-codec-for-burst-error-detection-and-correction)
-  Open Access
-Total Downloads : 497
-Authors : Sangeeta Singh, S. Sujana
-Paper ID : IJERTV2IS4965
-Volume & Issue : Volume 02, Issue 04 (April 2013)
-Published (First Online): 24-04-2013
-ISSN (Online) : 2278-0181
-Publisher Name : IJERT
-License: This work is licensed under a Creative Commons Attribution 4
-
-* [](https://eejournal.ktu.lt/index.php/elt/citationstylelanguage/get/vancouver?issueId=516&publicationId=15019&submissionId=17222)
-  Arslan E, Pal K, Herencsar N, Metin B. Design of Novel CMOS DCCII with Reduced Parasitics and its All-Pass Filter Applications. ELEKTRON ELEKTROTECH [Internet]. 2016 Dec. 8 [cited 2026 Sep. 28];22(6):46-50. Available from: https://eejournal.ktu.lt/index.php/elt/article/view/17222
-
-* [Remote Control Decimal Decoder (CB24833E)](https://www.incbtech.com/circuit-bench/27053-remote-control-decimal-decoder-cb24833e.html)
-  Remote Control Decimal Decoder (CB24833E)
-
-To work with the above circuits, this decoder provides an output of 10. The circuit is from an August 1984 Radio Electronics. See the above circuits.
-
-This circuit receives, through a coil, audio signals emitted by another coil connected to the...
-
-An oscil
+*nothing new — every hit is already in `work/LIT_CACHE.md` or the seen-state.*
 
 ## Kaggle
 
@@ -100,14 +14,14 @@ An oscil
   Reference DQI Decoder — Extended Euclidean
 * `alexchilton/uncompute-dqi-port` (, 299482 B, 2026-10-24T10:46:50.370000)
   uncompute dqi port
-* `jackvd/dqi-dual-moment-decoder` (, 6793596 B, 2026-12-03T05:40:31.460000)
+* `prvsiyan/vqcc-frontier-components` (, 159322488 B, 2026-12-03T07:11:48)
+  VQCC verified components, V60 and tables
+* `jackvd/dqi-dual-moment-decoder` (, 7321827 B, 2026-12-03T07:03:51.980000)
   DQI Dual Moment Decoder
 * `ozertuu/quantum-sim-linalg-cache` (, 159318636 B, 2026-12-03T05:12:36.067000)
   Quantum Sim Linalg Cache
 * `manwithacat/vqcc-apache-public-circuits` (, 10579197321 B, 2026-12-03T03:35:50.527000)
   VQCC public circuits (Apache-2.0)
-* `prvsiyan/vqcc-frontier-components` (, 159289289 B, 2026-12-03T03:13:53.443000)
-  VQCC verified components, V60 and tables
 * `manwithacat/vqcc-hedge-wizardry` (, 542182245 B, 2026-12-03T01:07:02.540000)
   VQCC Hedge Wizardry
 * `ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation` (, 960775717 B, 2026-12-02T22:44:59.450000)
@@ -140,7 +54,7 @@ An oscil
   QCC 33.25906 bundle (goodpjw2008)
 * `rithvikredrouthu/qcc-milestone-generators` (, 16183240 B, 2026-11-26T00:25:21.797000)
   QCC milestone generators
-### kernels (8)
+### kernels (5)
 
 * `evgendvorkin/google-quantum-ai-deep-eda-with-analogies` (Дворкин Евгений Владимирович,  B, 2026-12-01T19:41:05.803000)
   🧠 Google Quantum AI | Deep EDA with Analogies
@@ -152,10 +66,4 @@ An oscil
   DQI | Exact 42-AND Arithmetic + Full Verification
 * `avikdas567/fiat-shamir-quantum-subroutine-spacetime-co-design` (Avik Das,  B, 2026-11-15T18:46:02.507000)
   Fiat-Shamir Quantum Subroutine Spacetime Co-Design
-* `adilshamim8/google-quantum-ai-101` (Adil Shamim,  B, 2026-12-03T00:20:53.710000)
-  Google Quantum AI 101
-* `shadab80k/kickmix-quantum-circuit-optimization` (Mohd Shadab,  B, 2026-11-16T11:29:24.633000)
-  Kickmix Quantum Circuit Optimization
-* `davidrolandpalsson/invsqrt-verifiable-quantum-circuit-compilation` (World Champ,  B, 2026-11-20T18:58:40.660000)
-  invsqrt — Verifiable Quantum Circuit Compilation
 

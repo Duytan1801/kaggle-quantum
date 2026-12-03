@@ -438,6 +438,9 @@ dataset|jackvd/dqi-dual-moment-decoder|2026-12-03T05:18:03.553000
 dataset|jackvd/dqi-dual-moment-decoder|2026-12-03T05:40:31.460000
 dataset|jackvd/dqi-dual-moment-decoder|2026-12-03T06:13:04.720000
 dataset|jackvd/dqi-dual-moment-decoder|2026-12-03T06:34:11.330000
+dataset|jackvd/dqi-dual-moment-decoder|2026-12-03T07:03:51.980000
+dataset|jackvd/dqi-dual-moment-decoder|2026-12-03T07:59:08.033000
+dataset|jackvd/dqi-dual-moment-decoder|2026-12-03T08:23:02.917000
 dataset|jezzlin/vqcc-6a16-adaptive-refit-1129|2026-11-29T13:09:12.740000
 dataset|jezzlin/vqcc-bori-hybrid-20261117|2026-11-16T05:04:18.580000
 dataset|jezzlin/vqcc-dqi-ccc2-native-v2-20261117|2026-11-17T11:43:57.810000
@@ -569,6 +572,7 @@ dataset|manwithacat/vqcc-apache-public-circuits|2026-12-02T07:35:17.233000
 dataset|manwithacat/vqcc-apache-public-circuits|2026-12-02T20:05:34.037000
 dataset|manwithacat/vqcc-apache-public-circuits|2026-12-02T23:33:20.437000
 dataset|manwithacat/vqcc-apache-public-circuits|2026-12-03T03:35:50.527000
+dataset|manwithacat/vqcc-apache-public-circuits|2026-12-03T07:37:20.877000
 dataset|manwithacat/vqcc-bilinear-agent-evaluation|2026-10-31T23:15:32.900000
 dataset|manwithacat/vqcc-chemistry-negative-results|2026-11-18T18:09:14.117000
 dataset|manwithacat/vqcc-chemistry-negative-results|2026-11-20T17:26:20
@@ -687,6 +691,7 @@ dataset|prvsiyan/vqcc-frontier-components|2026-12-02T05:42:47.470000
 dataset|prvsiyan/vqcc-frontier-components|2026-12-02T20:06:14.007000
 dataset|prvsiyan/vqcc-frontier-components|2026-12-03T00:13:26.240000
 dataset|prvsiyan/vqcc-frontier-components|2026-12-03T03:13:53.443000
+dataset|prvsiyan/vqcc-frontier-components|2026-12-03T07:11:48
 dataset|prvsiyan/vqcc-hw12-chemistry-circuits-snapshot|2026-11-02T23:47:05.680000
 dataset|prvsiyan/vqcc-measured-cswap-rewrite|2026-11-08T19:17:20.367000
 dataset|prvsiyan/vqcc-verified-best-of-circuits-1104|2026-11-04T19:51:46.537000
@@ -963,6 +968,7 @@ kernel|alexchilton/33-41-lb-which-circuits-survive-private-salt|2026-12-02T07:24
 kernel|alexchilton/33-62-lb-which-circuits-survive-private-salt|2026-12-02T19:23:52.907000
 kernel|alexchilton/33-62-lb-which-circuits-survive-private-salt|2026-12-03T01:24:30.123000
 kernel|alexchilton/33-62-lb-which-circuits-survive-private-salt|2026-12-03T02:19:43.790000
+kernel|alexchilton/33-62-lb-which-circuits-survive-private-salt|2026-12-03T07:22:56.617000
 kernel|almondlabs/almond-labs-qcc-31-69054-demonstrable-advantage|2026-11-20T19:50:34.373000
 kernel|almondlabs/almond-labs-qcc-31-69692-demonstrable-advantage|2026-11-20T23:19:16.277000
 kernel|almondlabs/almond-labs-qcc-31-70105-demonstrable-advantage|2026-11-20T23:57:45.767000
@@ -1484,6 +1490,8 @@ kernel|kozykappa/vqcc-33-40-verifier-guided-cheapest-set-lean|2026-12-02T01:38:0
 kernel|kozykappa/vqcc-33-6225-bundle-dqi-3fb3bafb-swap|2026-12-02T19:21:18.700000
 kernel|kozykappa/vqcc-33-6232-private-salt-survivors-audit|2026-12-02T19:21:18.700000
 kernel|kozykappa/vqcc-33-6232-private-salt-survivors-audit|2026-12-03T04:34:10.720000
+kernel|kozykappa/vqcc-33-6234-frontier-48-dead-toffolis-audit|2026-12-03T07:24:43.773000
+kernel|kozykappa/vqcc-33-6234-frontier-archive-audit-try|2026-12-03T07:24:43.773000
 kernel|kozykappa/vqcc-shorter-loaders-verified-post-processing|2026-11-29T06:56:29.453000
 kernel|kozykappa/vqcc-tests|2026-11-25T04:06:44.377000
 kernel|kozykappa/vqcc-tests|2026-11-27T14:57:48.307000
@@ -1518,6 +1526,7 @@ kernel|lestep/vqcc-hybrid-v36|2026-12-02T17:15:13.153000
 kernel|lestep/vqcc-hybrid-v36|2026-12-03T00:15:09.877000
 kernel|lestep/vqcc-hybrid-v36|2026-12-03T03:53:59.867000
 kernel|lestep/vqcc-hybrid-v36|2026-12-03T06:22:38.653000
+kernel|lestep/vqcc-hybrid-v36|2026-12-03T07:10:54.047000
 kernel|letusassume/verifiable-quantum-circuit-compilation-three-smal|2026-11-27T06:40:00.760000
 kernel|linxinshihuang/atlascat-identities-and-exposure-grains|2026-11-26T03:52:51.333000
 kernel|linxinshihuang/atlascat-identities-and-exposure-grains|2026-11-26T03:57:06.227000
@@ -1635,6 +1644,7 @@ kernel|manwithacat/the-real-150k-was-the-friends-we-made|2026-12-02T07:49:36.153
 kernel|manwithacat/the-real-150k-was-the-friends-we-made|2026-12-02T20:20:28.500000
 kernel|manwithacat/the-real-150k-was-the-friends-we-made|2026-12-02T23:49:14.677000
 kernel|manwithacat/the-real-150k-was-the-friends-we-made|2026-12-03T03:55:38.220000
+kernel|manwithacat/the-real-150k-was-the-friends-we-made|2026-12-03T07:51:04.620000
 kernel|manwithacat/vqcc-agent-toolkit-tour|2026-11-15T19:03:15.273000
 kernel|manwithacat/vqcc-hedge-wizardry-notebook|2026-11-18T12:30:22.747000
 kernel|manwithacat/vqcc-hedge-wizardry-notebook|2026-11-19T20:25:07.780000

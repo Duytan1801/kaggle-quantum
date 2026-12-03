@@ -1,6 +1,6 @@
 # MCP paper cache — papers already downloaded (do NOT re-read)
 
-Generated 2026-12-03 05:44 UTC from `/home/bandoc/.arxiv-mcp-server/papers` (35 papers).
+Generated 2026-12-03 08:10 UTC from `/home/bandoc/.arxiv-mcp-server/papers` (36 papers).
 
 | arXiv id | published | title |
 |---|---|---|
@@ -21,6 +21,7 @@ Generated 2026-12-03 05:44 UTC from `/home/bandoc/.arxiv-mcp-server/papers` (35 
 | 2510.07627 | 2025-10-08 | Asymptotic Gate Count Bounds for Ancilla-Free Single-Qubit Synthesis with Arithmetic Gates |
 | 2506.20624 | 2025-06-25 | Leveraging Phase Polynomials for Quantum Circuit Optimization |
 | 2504.18334 | 2025-04-25 | Quantum Circuit Design for Decoded Quantum Interferometry |
+| 2504.08066 | 2025-04-10 | The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search |
 | 2502.06264 | 2025-02-10 | Flip Graphs for Polynomial Multiplication |
 | 2401.08950 | 2024-01-17 | Synthesizing Toffoli-optimal quantum circuits for arbitrary multi-qubit unitaries |
 | 2310.06140 | 2023-10-09 | NP-Hardness of Tensor Network Contraction Ordering |
