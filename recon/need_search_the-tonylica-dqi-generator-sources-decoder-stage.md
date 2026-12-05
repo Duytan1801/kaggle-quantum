@@ -1,6 +1,6 @@
 # Model-driven search: the tonylica dqi generator sources: decoder stages, selector, stages.json for the 900-qubit MBUC decoder
 
-run 2026-12-03 07:44:00 (UTC) — `harness/need_search.py`
+run 2026-12-05 00:25:14 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -30,14 +30,14 @@ run 2026-12-03 07:44:00 (UTC) — `harness/need_search.py`
   CLIMATE PERNAMBUCO - INMT
 ### kernels (5)
 
-* `evgendvorkin/google-quantum-ai-deep-eda-with-analogies` (Дворкин Евгений Владимирович,  B, 2026-12-01T19:41:05.803000)
+* `evgendvorkin/google-quantum-ai-deep-eda-with-analogies` (Дворкин Евгений Владимирович,  B, 2026-12-03T14:13:36.503000)
   🧠 Google Quantum AI | Deep EDA with Analogies
 * `asteriospanoras/qcc-lb-33-62285-and-how-we-reached-here` (Asterios Panoras,  B, 2026-12-03T01:00:20.653000)
   QCC | LB:33.62285 and how we reached here
-* `prvsiyan/verifier-guided-quantum-circuit-optimization` (prvsiyan,  B, 2026-12-03T05:53:41.657000)
+* `prvsiyan/verifier-guided-quantum-circuit-optimization` (prvsiyan,  B, 2026-12-03T22:30:59.667000)
   Verifier-Guided Quantum Circuit Optimization
 * `mizeroluckygall/quantum-circuits-33-135-verifier-guided-refit` (Mizero Lucky Gall,  B, 2026-11-21T19:19:40.657000)
   Quantum Circuits | 33.135 Verifier-Guided Refit
-* `pablodiegoo/google-quantum-compilation-starter-notebook` (Pablo Diego Pereira,  B, 2026-12-02T07:18:53.487000)
+* `pablodiegoo/google-quantum-compilation-starter-notebook` (Pablo Diego Pereira,  B, 2026-12-03T15:47:32.680000)
   Google Quantum Compilation Starter Notebook
 

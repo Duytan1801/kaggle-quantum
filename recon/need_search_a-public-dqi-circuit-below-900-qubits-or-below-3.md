@@ -1,6 +1,6 @@
 # Model-driven search: a public DQI circuit below 900 qubits or below 316000 Toffoli per shot for the Reed-Solomon MBUC decoder
 
-run 2026-12-03 07:44:06 (UTC) — `harness/need_search.py`
+run 2026-12-05 00:25:21 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -10,7 +10,9 @@ run 2026-12-03 07:44:06 (UTC) — `harness/need_search.py`
 
 ### datasets (15)
 
-* `manwithacat/vqcc-apache-public-circuits` (, 10579197321 B, 2026-12-03T03:35:50.527000)
+* `asteriospanoras/qcc-circuit-atlas` (, 1198676136 B, 2026-12-04T22:31:18.880000)
+  QCC Circuit Atlas + Verified Refit Toolkit
+* `manwithacat/vqcc-apache-public-circuits` (, 10587942084 B, 2026-12-03T07:37:20.877000)
   VQCC public circuits (Apache-2.0)
 * `manwithacat/vqcc-hedge-wizardry` (, 542182245 B, 2026-12-03T01:07:02.540000)
   VQCC Hedge Wizardry
@@ -18,8 +20,6 @@ run 2026-12-03 07:44:06 (UTC) — `harness/need_search.py`
   VQCC DQI Failed-Shot Audit (48 Salts)
 * `manwithacat/vqcc-private-dqi-candidates` (, 62713041 B, 2026-12-01T05:05:47.200000)
   VQCC Quantum Voodoo
-* `asteriospanoras/qcc-circuit-atlas` (, 750457565 B, 2026-11-20T21:24:45.673000)
-  QCC Circuit Atlas + Verified Refit Toolkit
 * `arizalfirdaus123/vqcc-tuned-circuit-portfolio` (, 55140255 B, 2026-11-18T09:15:39.150000)
   VQCC Tuned Circuit Portfolio
 * `lucifer19/black-cat-credited-portfolio` (, 625399235 B, 2026-11-16T18:15:23.937000)
@@ -44,11 +44,11 @@ run 2026-12-03 07:44:06 (UTC) — `harness/need_search.py`
 
 * `alexchilton/24-94-lb-verified-three-task-portfolio` (alex chilton,  B, 2026-11-15T05:03:20.680000)
   24.94 LB: Verified Three-Task Portfolio
-* `evgendvorkin/google-quantum-ai-deep-eda-with-analogies` (Дворкин Евгений Владимирович,  B, 2026-12-01T19:41:05.803000)
+* `evgendvorkin/google-quantum-ai-deep-eda-with-analogies` (Дворкин Евгений Владимирович,  B, 2026-12-03T14:13:36.503000)
   🧠 Google Quantum AI | Deep EDA with Analogies
 * `heliosli/public-dataset-pipeline-v2-updated` (Heliosli,  B, 2026-11-15T13:32:50.667000)
   Public Dataset Pipeline — v2 Updated
-* `manwithacat/the-real-150k-was-the-friends-we-made` (manwithacat,  B, 2026-12-03T03:55:38.220000)
+* `manwithacat/the-real-150k-was-the-friends-we-made` (manwithacat,  B, 2026-12-03T07:51:04.620000)
   The Real $150K Was the Friends We Made
 * `ahmedberatozer/quantum-ai-df-thc-group-compression` (Ahmed Berat Özer,  B, 2026-11-06T20:13:34.513000)
   Quantum AI - DF-THC Group Compression

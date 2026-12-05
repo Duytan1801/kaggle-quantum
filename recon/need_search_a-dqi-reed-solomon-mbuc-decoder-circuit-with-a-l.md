@@ -1,6 +1,6 @@
 # Model-driven search: a DQI Reed-Solomon MBUC decoder circuit with a lower per-shot failure rate than 1e-5 at equal clean cost, from the public tonylica generator or from our own synthesis
 
-run 2026-12-03 07:43:53 (UTC) — `harness/need_search.py`
+run 2026-12-05 00:25:07 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -14,32 +14,32 @@ run 2026-12-03 07:43:53 (UTC) — `harness/need_search.py`
   Reference DQI Decoder — Extended Euclidean
 * `alexchilton/uncompute-dqi-port` (, 299482 B, 2026-10-24T10:46:50.370000)
   uncompute dqi port
-* `prvsiyan/vqcc-frontier-components` (, 159322488 B, 2026-12-03T07:11:48)
+* `prvsiyan/vqcc-frontier-components` (, 159247689 B, 2026-12-04T23:22:54.440000)
   VQCC verified components, V60 and tables
-* `jackvd/dqi-dual-moment-decoder` (, 7321827 B, 2026-12-03T07:03:51.980000)
-  DQI Dual Moment Decoder
-* `ozertuu/quantum-sim-linalg-cache` (, 159318636 B, 2026-12-03T05:12:36.067000)
+* `asteriospanoras/qcc-circuit-atlas` (, 1198676136 B, 2026-12-04T22:31:18.880000)
+  QCC Circuit Atlas + Verified Refit Toolkit
+* `ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation` (, 1438645627 B, 2026-12-04T06:05:53.023000)
+  VQCC 33.29009 portfolio and ablation parts
+* `ozertuu/quantum-sim-linalg-cache` (, 159243920 B, 2026-12-04T03:27:19.790000)
   Quantum Sim Linalg Cache
-* `manwithacat/vqcc-apache-public-circuits` (, 10579197321 B, 2026-12-03T03:35:50.527000)
+* `manwithacat/vqcc-chemistry-negative-results` (, 8220249 B, 2026-12-03T17:21:04.427000)
+  VQCC Negative Results
+* `evgendvorkin/proba-2` (, 159397280 B, 2026-12-03T14:07:30.103000)
+  SOL | Quantum Circuit Atlas
+* `pablodiegoo/google-quantum-compilation-verified-circuits-atlas` (, 15485 B, 2026-12-03T12:34:14.483000)
+  Google Quantum Verified Circuits Atlas
+* `manwithacat/vqcc-apache-public-circuits` (, 10587942084 B, 2026-12-03T07:37:20.877000)
   VQCC public circuits (Apache-2.0)
 * `manwithacat/vqcc-hedge-wizardry` (, 542182245 B, 2026-12-03T01:07:02.540000)
   VQCC Hedge Wizardry
-* `ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation` (, 960775717 B, 2026-12-02T22:44:59.450000)
-  VQCC 33.29009 portfolio and ablation parts
-* `manwithacat/vqcc-chemistry-negative-results` (, 8219516 B, 2026-12-02T17:03:41.563000)
-  VQCC Negative Results
 * `konradbhopenottaken/qcc-light-mu-selector-dqi` (, 85887684 B, 2026-12-02T15:03:01.270000)
   QCC light MU selector DQI
 * `rdaccel/qcc-33-40543-bundle-areebbb` (, 159300423 B, 2026-12-02T12:17:39.620000)
   QCC 33.40543 bundle (areebbb)
-* `pablodiegoo/google-quantum-compilation-verified-circuits-atlas` (, 14074 B, 2026-12-02T06:44:49.167000)
-  Google Quantum Verified Circuits Atlas
 * `adisak/vqcc-dqi-failed-shot-audit-48-salts` (, 4517 B, 2026-12-02T06:38:42.870000)
   VQCC DQI Failed-Shot Audit (48 Salts)
 * `rdaccel/qcc-33-32790-bundle-areebbb` (, 159302120 B, 2026-12-02T02:02:23.430000)
   QCC 33.32790 bundle (areebbb)
-* `evgendvorkin/proba-2` (, 159372889 B, 2026-12-01T19:27:09.217000)
-  SOL | Quantum Circuit Atlas
 * `codrin18/vqcc-private-circuits` (, 34702936 B, 2026-12-01T17:11:59.047000)
   VQCC private circuits
 * `b05204047elias/vqcc-dqi-889q-source-tree` (, 17798110 B, 2026-12-01T05:16:18.800000)
@@ -56,7 +56,7 @@ run 2026-12-03 07:43:53 (UTC) — `harness/need_search.py`
   QCC milestone generators
 ### kernels (5)
 
-* `evgendvorkin/google-quantum-ai-deep-eda-with-analogies` (Дворкин Евгений Владимирович,  B, 2026-12-01T19:41:05.803000)
+* `evgendvorkin/google-quantum-ai-deep-eda-with-analogies` (Дворкин Евгений Владимирович,  B, 2026-12-03T14:13:36.503000)
   🧠 Google Quantum AI | Deep EDA with Analogies
 * `kozykappa/vqcc-33-32790-tightness-audit` (Kydyrbek Kozykorpesh,  B, 2026-11-30T17:39:48.797000)
   VQCC | 33.32790 + Tightness Audit

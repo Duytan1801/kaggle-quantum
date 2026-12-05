@@ -1,6 +1,6 @@
 # Model-driven search: a FeMoCo chemistry word table with lambda_eff below 46.865644 at T 12872 or fewer Toffoli per pass
 
-run 2026-12-03 07:44:09 (UTC) — `harness/need_search.py`
+run 2026-12-05 00:25:25 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -14,9 +14,9 @@ run 2026-12-03 07:44:09 (UTC) — `harness/need_search.py`
   VQCC FeMoCo Angle Words
 * `ahmedberatozer/df-thc-group-compression-factorization` (, 89735330 B, 2026-10-26T15:31:57.537000)
   DF-THC Group Compression Factorization
-* `ozertuu/quantum-sim-linalg-cache` (, 159318636 B, 2026-12-03T05:12:36.067000)
+* `ozertuu/quantum-sim-linalg-cache` (, 159243920 B, 2026-12-04T03:27:19.790000)
   Quantum Sim Linalg Cache
-* `manwithacat/vqcc-chemistry-negative-results` (, 8219516 B, 2026-12-02T17:03:41.563000)
+* `manwithacat/vqcc-chemistry-negative-results` (, 8220249 B, 2026-12-03T17:21:04.427000)
   VQCC Negative Results
 * `adisak/vqcc-femoco-table-fit-negative-results` (, 7014 B, 2026-12-02T06:55:38.990000)
   VQCC FeMoCo Table-Fit Negative Results
@@ -40,6 +40,6 @@ run 2026-12-03 07:44:09 (UTC) — `harness/need_search.py`
   24.94 LB: Verified Three-Task Portfolio
 * `ahmedberatozer/quantum-ai-df-thc-group-compression` (Ahmed Berat Özer,  B, 2026-11-06T20:13:34.513000)
   Quantum AI - DF-THC Group Compression
-* `areebbb/qai-trim-the-loader-tune-the-circuit-33-62307` (Areeb Ali,  B, 2026-12-03T02:16:16.120000)
-  QAI | Trim the Loader, Tune the Circuit | 33.62307
+* `evgendvorkin/google-quantum-ai-deep-eda-with-analogies` (Дворкин Евгений Владимирович,  B, 2026-12-03T14:13:36.503000)
+  🧠 Google Quantum AI | Deep EDA with Analogies
 

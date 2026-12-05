@@ -21,12 +21,12 @@
    "size": 41717
   },
   "state/KERNEL_WATCH.md": {
-   "sha256": "16b8a62005143bca9f06a5c669855205d67e505ac4035684fb3251b47e3bffb0",
-   "size": 180591
+   "sha256": "97ffb4ca6c5f96a8e7f6722cd8cd0df97351063b1622347aeb4e946c6602c32d",
+   "size": 183029
   },
   "state/RESEARCH_STATE.md": {
-   "sha256": "8aa57e6fa7933005281c54a6abc58958e6dc18045d42754a2ac4a4c9e18aaca2",
-   "size": 219886
+   "sha256": "4ece5edc7ce4c146535471aeae1f03b55ff7893ddd85ac5401c6bc224f05ada6",
+   "size": 221391
   },
   "state/CALIBRATION.md": {
    "sha256": "e414aa96b5472423f948ecaaddd7d60a91ececa8e43cdc10a4043a8935a0074b",
@@ -37,24 +37,24 @@
    "size": 45574
   },
   "harvest/ADOPTED.tsv": {
-   "sha256": "2be4ad77e8b6c7518a082d25a87d831fa39af3b44a49179aae1034159bc73224",
-   "size": 387598
+   "sha256": "e7bd7ef14c51a244db59398c03fb4d5bace3dadfd2c9e212a06398fba23f97f7",
+   "size": 396580
   },
   "harvest/watch.log": {
-   "sha256": "4d2717046c310fa3e83ce4bf8a425974955455bcd9bea32b4cdc65ba17a84d14",
-   "size": 974974
+   "sha256": "98752e4fad5dbee6f923aace2131cf367035cd16776ef3a33aeb3f3257a7fe1c",
+   "size": 976178
   },
   "harvest/PENDING.tsv": {
    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
    "size": 0
   },
   "harvest/SEEN.tsv": {
-   "sha256": "b3e337f57d873e8ee0c0c38233c526259b1d1c69261b59220eca4bed23c29c3e",
-   "size": 176117
+   "sha256": "dca5bf7ab38a838f416eab963927d5fd9c827c3f9502ef7aef00f0dc27136439",
+   "size": 180676
   },
   "harvest/AUTHORS.txt": {
-   "sha256": "377b48a9926535025eeaa3d4fc4a9ba9f42e2b6059827777dc8528933fba345e",
-   "size": 1025
+   "sha256": "2d56e02650e61889cf704b08749bce4fe98e163ff750a3906310f36b650f6463",
+   "size": 1157
   },
   "harness/harvest_kernels.sh": {
    "sha256": "ff9d79fdbe96071916fd4b2eb214139178ee9b41bfd9782049fafc62a52e9a21",
@@ -1129,8 +1129,8 @@
    "size": 6573
   },
   "tools/evo_intake.py": {
-   "sha256": "47298aee8e66eee80e6ad0b443d360c1db0b447db893ea504eb06e0126edbbb2",
-   "size": 7534
+   "sha256": "15790ef38deca76c5f1438481811113f2e5d6f4edeb0c35034878f12428ddd9f",
+   "size": 8023
   },
   "tools/build_snapshot_v132.py": {
    "sha256": "ff56d3ca60283da18de21951984201dad4889031a3831acfca6c406bc6ba4d32",
@@ -2016,6 +2016,10 @@
    "sha256": "1b1d02da9ba11da70fe5d1eda7ba9821ec35749b6c7ae7c35720e38ffd34b2e9",
    "size": 6408
   },
+  "recon/mcp_search_2026-12-03T1003.md": {
+   "sha256": "2afc333c69fc86a9d546232ba1f2c3f330c9d398f60ee1908782bd890154c170",
+   "size": 83964
+  },
   "recon/pipeline_search_fix_2026-12-01.md": {
    "sha256": "607d9adeb2e7e7138ea1818d6c61024d244743325fe0708a30361e2047a1f52b",
    "size": 8362
@@ -2025,8 +2029,8 @@
    "size": 4291
   },
   "recon/active_research.md": {
-   "sha256": "1002a93b0148b802c6ab3587dd377adba4a3f7297e10c97856b8ad58964dc296",
-   "size": 681
+   "sha256": "da5eafc6a3dd3994a89bbb9aef0c6f88184cf917b2d751c8ec274f572b8f8a41",
+   "size": 682
   },
   "recon/lit_paper_sensor_fix_2026-12-02.md": {
    "sha256": "d5feab8f27dbf0dc2fe76761f162dea07eb94ce5c25b7f54ad9e4a82b5da6205",
@@ -2049,7 +2053,7 @@
    "size": 7360
   },
   "recon/need_search_the-tonylica-dqi-generator-sources-decoder-stage.md": {
-   "sha256": "c1871f83f8b62d17497b854ed2cdd5b48cd8e0750714fba8f421245359fdf7f9",
+   "sha256": "86ed1dc5db0ac33b380e8a47f906df7e4142a73a327c9ba4758a68571e3b2d53",
    "size": 2382
   },
   "recon/h72_plan_space_search_2026-12-03.md": {
@@ -2081,7 +2085,7 @@
    "size": 20740
   },
   "recon/need_search_the-e330-parent-tape-and-the-21-chart-reference-.md": {
-   "sha256": "4999923db4921ddb1dbc62cf3d7202dd3bc7bef75a47309a67782ac075e82a39",
+   "sha256": "5fb9b99dd310751faa298a57c6e80860f1e8743b5772c98bbeb567ab7724bb6e",
    "size": 314
   },
   "recon/tonylica_dqi_generator_harvest_2026-11-30.md": {
@@ -2101,7 +2105,7 @@
    "size": 4327
   },
   "recon/need_sweep.md": {
-   "sha256": "2a9f5f91de9a038863b94db0a10c0c7f7426fb59a413e5b29c3715940d49bcd0",
+   "sha256": "df7c7be2ca50700c8f2ce567c37527c93484b3cfaad88a2eca2c5727671fc3be",
    "size": 4077
   },
   "recon/mcp_search_2026-12-01T0529.md": {
@@ -2113,8 +2117,8 @@
    "size": 2007
   },
   "recon/mcp_alerts.md": {
-   "sha256": "72b6e4b8f2932532160836f5f51441a93a96ecdde858ceee79608faff61f2539",
-   "size": 2354
+   "sha256": "ac52aedf96bba475b22d9db1db7f259e9927279f073d6c78cc10df4df1fb7a85",
+   "size": 4322
   },
   "recon/need_search_who-shipped-a-dqi-generator-or-decoder-circuit.md": {
    "sha256": "ce1ef17b347d4931dd4772f420e38721f53f2beacfdc7496a62ec4db99bc37ee",
@@ -2145,8 +2149,8 @@
    "size": 85013
   },
   "recon/need_search_a-dqi-reed-solomon-mbuc-decoder-circuit-with-a-l.md": {
-   "sha256": "b157d4451a178cf6579801c149d02bb7cadd529d82c6a9ea9f30166c154bee70",
-   "size": 3822
+   "sha256": "76ea0cacef3484ce3ce52f989fbbd1643146de0274ed1ed72d907502923adfa2",
+   "size": 3855
   },
   "recon/looped_research_patterns_2026-12-03.md": {
    "sha256": "9b16f755e792ff63be0479c2ceebbc13546a90c97f602435c9b091b8664cd24c",
@@ -2249,8 +2253,8 @@
    "size": 5251
   },
   "recon/mcp_topics.md": {
-   "sha256": "f4229f1245966078368131fbd10c08ba6ed2dadfb2a69a052d0b0cd96261e89c",
-   "size": 3421
+   "sha256": "37b0638579546b05343388eafce7c006eb6a7f555ef4179f777d87bf20b63491",
+   "size": 10377
   },
   "recon/need_search_dqi-decoder-generator-source-900-qubit-316113-to.md": {
    "sha256": "4c9b04d9090299c3c83ad0c90b5a384d946598e182ec5e23ecdcf0e5d649c91e",
@@ -2269,8 +2273,16 @@
    "size": 4055
   },
   "recon/mcp_paper_cache.md": {
-   "sha256": "c41ea286db494889afdebb973b66f944c76fa54cd150748ea87ebe18f5e83909",
+   "sha256": "bb63810b58b755f5a30141ac2a41eb54c814b4b1be70e4ffd521ebd9e8a3e56a",
    "size": 3696
+  },
+  "recon/mcp_alerts_2026-12-05T0026.md": {
+   "sha256": "ac52aedf96bba475b22d9db1db7f259e9927279f073d6c78cc10df4df1fb7a85",
+   "size": 4322
+  },
+  "recon/mcp_alerts_2026-12-03T1002.md": {
+   "sha256": "dc83a6333e0ae90d0cdc5d71e09b527ac72e649867f4ef70a3d4a7c98e8b21bd",
+   "size": 2354
   },
   "recon/need_search_who-published-a-shorter-chemistry-loader-constru.md": {
    "sha256": "1701778354a0353308bba05d03171138e77f5438059d3dfd2428d13deca110bf",
@@ -2305,8 +2317,8 @@
    "size": 3132
   },
   "recon/need_search_a-femoco-chemistry-word-table-with-lambda-eff-be.md": {
-   "sha256": "ebe16b72885e95b5553fd54f18b46096d98ae04199ea35ae1f3e62d202e80aad",
-   "size": 2309
+   "sha256": "0648879140ccf1a3bd029d576dbcfc5a550d6a8eb6fee621d2102d465a746ca7",
+   "size": 2353
   },
   "recon/q2026_v154_generator_sources_2026-11-23.md": {
    "sha256": "f85db2aff2841efdb69ef50bafe067b971f5de852ad39193dcf8a50ad1eae273",
@@ -2369,8 +2381,8 @@
    "size": 6203
   },
   "recon/mcp_search.md": {
-   "sha256": "11ec0a1ede334b5816f1205bf0b090a18ce4452205498b8fa6f179134809f00d",
-   "size": 85013
+   "sha256": "b3a986bda52bd30edf345940493628af30b8434b8f8164abdf01f033e732e66f",
+   "size": 85158
   },
   "recon/h2_q45_cap18_second_loader.md": {
    "sha256": "3552fcbde37f3cff36dbae624161f03a6ee2643034940b0a821ff14ee05c483c",
@@ -2405,8 +2417,8 @@
    "size": 4064
   },
   "recon/need_search_a-public-dqi-circuit-below-900-qubits-or-below-3.md": {
-   "sha256": "59cd6b2e78ad80654dc40ecc6775e7cd7f7e61387a067ee0cf4294b1fb918319",
-   "size": 2922
+   "sha256": "a85dca4fcec0326f727f8ecef6eb090f8648f0eda32cd3ab35a4cc6ba7bde622",
+   "size": 2923
   },
   "recon/acc1_gf12_code_archaeology_2026-11-30.md": {
    "sha256": "47d8ed0814ea58a971991b1c85ac829c03845f1eeea92459aa3257a5e64ee90d",
@@ -2464,6 +2476,10 @@
    "sha256": "f69a413906bb19cefde0a3559036111f716825383b64b9c4c02b368dc2e3fb2a",
    "size": 2354
   },
+  "recon/mcp_search_2026-12-05T0027.md": {
+   "sha256": "b3a986bda52bd30edf345940493628af30b8434b8f8164abdf01f033e732e66f",
+   "size": 85158
+  },
   "recon/hmr_uncompute_census_2026-12-01.md": {
    "sha256": "6bb9ceae0dd3e5a96f2e8d66896e82653cb50d7d0183e93f41f7b61456ca59e1",
    "size": 4475
@@ -2477,8 +2493,8 @@
    "size": 94940
   },
   "recon/need_search_cold-rebuild-the-q899-dqi-decoder-from-jackvd-s-.md": {
-   "sha256": "6774c3b66c8187f998fdba37a110483ab2f7f63c92058662e5c21e4f65994a9d",
-   "size": 3700
+   "sha256": "156ad467a0dcefc49cc2b92b3a23a6a3d7c124d764570cd4ec32f5055c9f5e98",
+   "size": 3721
   },
   "recon/top_teams.md": {
    "sha256": "2716a0af04847af4d22d7a1c8f48cb5c9c3f3d829634f16015ad09840cb6936a",

@@ -142,7 +142,17 @@ def intake(since: float | None = None, ref: str | None = None) -> list[int]:
         config = {'provenance': prov, 'artifacts': hits[:6],
                   'verdict_note': note[:300], 'raw': raw,
                   'intake_utc': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')}
-        status = ('PROPOSED' if not hits[0].startswith('NEEDS_SPEC') else 'NEEDS_SPEC')
+        # evo_eval.build() accepts ONLY {artifact, isr, syed, dqi_edit}. A
+        # verdict that names an existing .kmb is an 'artifact'; everything else
+        # needs a builder to be authored, so it is NEEDS_SPEC -- never PROPOSED
+        # with builder=None (that is the 'unknown builder None' worker crash).
+        kmb = next((h for h in hits if h.endswith('.kmb')), None)
+        if kmb:
+            config['builder'] = 'artifact'
+            config['kmb'] = kmb
+        else:
+            config['builder'] = None
+        status = ('PROPOSED' if kmb else 'NEEDS_SPEC')
         # candidates.name is UNIQUE in evo_engine; the same public ref can be
         # adjudicated several times, so disambiguate by provenance hash while
         # keeping the human-readable name readable.

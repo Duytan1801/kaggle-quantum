@@ -2870,3 +2870,29 @@ Audit evidence: `work/recon/audit_pipeline_gaps_2026-12-03.md`,
 `work/recon/audit_decision_process_2026-12-03.md`,
 `work/recon/audit_capability_gaps_2026-12-03.md`,
 `work/recon/lit_breakthrough_methods_2026-12-03.md`.
+
+### 2026-12-03 10:1x — the board diverged from the public pool; the rank floor is now the ONLY lane
+
+Board snapshot `...publicleaderboard-2026-12-03T10:07:32.csv`: #1 Entangled Team
+35.16799 · #2 Cat with 2 Qubits 35.03188 · **#3 Z3C1oherence 34.38385** (moved up
++0.1603 in one day) · **#4 David Pilný 34.09100** · #5 ZihangL1 34.07841. Our v162
+**scored 33.62262** (predicted 33.62266 — a 0.00004 calibration), rank **409**.
+
+**The public pool's ceiling is 33.62335, i.e. +0.468 GM BELOW #4.** The top of the
+board is running work that is not released. Adoption is therefore *exhausted as a
+strategy* — this is the first measured statement of that, and it changes what a wake
+should do.
+
+Remaining levers, priced at the exact cube-root rate on the v162 bytes:
+
+| lever | GM | needs |
+|---|---|---|
+| DQI `3fb3bafb` clean-ratio swap | **+0.00068** | a swap — but E[ratio] 79.874 < our 79.890, so it is WORSE in expectation and declined |
+| chemistry heuristic 6,422 → 6,000 | +0.37567 | a new (lower-rank) factorisation |
+| **loaders 3,225 → 2,867 (rank floor)** | **+0.64758** | **a new synthesis algorithm** |
+| one-norm-kink refit | (+0.00091) | taken as v162 |
+
+**Only the rank floor spans the +0.46834 GM gap.** It is the active build
+(`work/ACTIVE_BUILD.md`): a new *relation generator* for the five hard loader groups,
+not a re-parameterisation of ThemBones C-4 (whose closure failure is structural —
+48/48 plan-space trials, `work/recon/h72_plan_space_search_2026-12-03.md`).

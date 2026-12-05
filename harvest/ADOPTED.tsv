@@ -2200,3 +2200,56 @@ To search for one, try 'kaggle search <query>'.
 2026-12-03 08:27:47	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	research-ledger	EDA/analysis, no circuit bytes.
 2026-12-03 08:27:47	lestep/vqcc-hybrid-v36	research-ledger	fifth adjudication; lestep's re-verification harness, no new bytes.
 2026-12-03 08:27:47	prvsiyan/verifier-guided-quantum-circuit-optimization	adopted-knowledge	read in full (50 cells) — the cheapest-verified-set ENGINE; its policy ('DQI ranked by mean cost over 5 salts') is now our receipt_from_tree.py ranking. Scored 33.40548 on the OLD components; run on v162 components it reproduces our score.
+2026-12-03 10:09:27	ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation	dominated	33.29009 portfolio, dominated by our v162 33.62262 by +0.33 GM.
+2026-12-03 10:09:27	cosmorin/quantum-ozertuu-reproduction-lb-33-62285	dominated	a reproduction of the 33.62285 cohort; its chemistry is what we already shipped as v162 (c3a2d3a4) and its DQI pick is worse in expectation.
+2026-12-03 10:09:27	jackvd/dqi-dual-moment-decoder	research-ledger	read in full (835 files) during the H79 build; parent .kmb inputs absent, source link 404 -> rebuild blocked. BM/dual-moment method notes recorded in work/recon/audit_capability_gaps_2026-12-03.md.
+2026-12-03 10:09:27	shidqitaufiq/shidqitaufiqsetyabudi	out-of-scope	unrelated starter notebook, no circuit bytes.
+2026-12-05 00:33:58	joplo74/vqcc-opus195-linux	research-ledger	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:58	chenshiyo/33-62-or-0-four-numbers-that-survive-the-salt	adopted-knowledge	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:58	lestep/vqcc-hybrid-v36	out-of-scope	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:58	prvsiyan/vqcc-frontier-components	adopted-knowledge	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:58	asteriospanoras/qcc-circuit-atlas	adopted-knowledge	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:58	avazaku/gauge-prox-sign-copy-qrom	research-ledger	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:58	ranjeet258/qcc-final-verified-v31	research-ledger	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:58	mos3santos/quantum-ai-vqcc-33-62344	dominated	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:58	alexchilton/33-62-lb-which-circuits-survive-private-salt	adopted-knowledge	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:58	mzishran/google-quantum-ai-chemistry-refit-frontier	adopted-knowledge	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:58	thomasgamet/quantum-attempt-reset	out-of-scope	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:58	nicks037/eigenos-quantum-vqcc-our-own-build	research-ledger	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:58	danielvking/vqcc-loader-cost-decoded-words-gauge	research-ledger	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:58	znidhal/verifiable-quantum-circuit-compilation	research-ledger	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:58	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-62344	dominated	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:58	kozykappa/vqcc-33-62344-where-the-frontier-is-tight	dominated	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:58	michelemil/ecdsa-fail	research-ledger	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:58	jinusun/vqcc-lb-33-62344-slack-step-kink-audit	dominated	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:58	ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation	adopted-knowledge	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:58	dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction	research-ledger	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:58	manwithacat/vqcc-invsqrt-the-square-root-stage-opened-up	research-ledger	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:58	monya1/vqcc-chemistry-multi-task-bottleneck-audit	research-ledger	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:58	mizeroluckygall/quantum-circuits-33-62344-one-norm-kink-refit	dominated	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:58	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	adopted-knowledge	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:58	ozertuu/google-quantum-ai-vqcc-33-62344-sota-apex	dominated	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:58	ozertuu/quantum-sim-linalg-cache	research-ledger	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:58	areebbb/qai-trim-the-loader-tune-the-circuit-33-62344	dominated	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:58	knightfork/quantum-circuit-compilation-toffoli-and-zip-checks	research-ledger	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:59	leksik/vqcc-december-public-portfolio-check	research-ledger	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:59	atakanaldemir/qcc-cost-surface-and-phase-checks	research-ledger	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:59	prvsiyan/verifier-guided-quantum-circuit-optimization	research-ledger	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:59	ranjeet258/qcc-dec04-public-chemistry-tuning	research-ledger	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:59	evgendvorkin/spectra-to-structures-deep-eda-molecular-clues	adopted-knowledge	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:59	manwithacat/vqcc-negative-results	adopted-knowledge	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:59	manwithacat/vqcc-chemistry-negative-results	adopted-knowledge	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:59	pablodiegoo/google-quantum-compilation-starter-notebook	out-of-scope	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:59	evgendvorkin/google-quantum-ai-deep-eda-with-analogies	adopted-knowledge	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:59	evgendvorkin/proba-2	research-ledger	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:59	ranjeet258/qcc-dec03-exact-control-fold	research-ledger	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:59	ghazarosbarseghyan91/vqcc-28-23441-verified-portfolio	research-ledger	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:59	pablodiegoo/google-quantum-compilation-verified-circuits-atlas	adopted-knowledge	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:59	jackvd/dqi-dual-moment-decoder	research-ledger	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:59	ocodata/post-quantum-readiness-2026-12	research-ledger	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:59	areebbb/qai-trim-the-loader-tune-the-circuit-33-62335	dominated	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:59	areebbb/qai-trim-the-loader-tune-the-circuit-33-62307	research-ledger	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:59	ghazarosbarseghyan91/vqcc-goodpjw-13106-t-clean-dqi-v30-gate	research-ledger	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:59	mizeroluckygall/quantum-circuits-33-62335-archive-audit	dominated	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:59	danielvking/dqi-submitted-27-11042	research-ledger	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
+2026-12-05 00:33:59	knightfork/product-retention-133-free-toffolis-lb-25-40767	research-ledger	triaged in the 2026-12-05 NO-SILENT-DAY sweep; full note in work/harvest/ADOPTED.tsv.
