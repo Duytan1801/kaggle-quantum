@@ -6,6 +6,8 @@ set -u
 T=${1:-75}
 OUT=/tmp/opencode/canary
 rm -rf $OUT; mkdir -p $OUT
+# 2026-12-05: the campaign chain is EXCLUSIVELY the hy4 / step-5 pair.
+# EOL minimax-m3.1 and the unused deepseek fallback were removed.
 MODELS=(
   "opencode/hy4-flash-free"
   "opencode/flint-40b-free"
@@ -16,9 +18,7 @@ MODELS=(
   "opencode/inkling-2-small-free"
   "opencode/nemotron-3.5-super-vl-free"
   "opencode/big-pickle"
-  "nvidia/minimaxai/minimax-m3.1-flash#thinking"
   "nvidia/z-ai/glm-5.3-flash"
-  "nvidia/deepseek-ai/deepseek-v4.1-flash"
   "nvidia/stepfun-ai/step-5-preview"
 )
 probe() {

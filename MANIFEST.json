@@ -21,12 +21,12 @@
    "size": 41717
   },
   "state/KERNEL_WATCH.md": {
-   "sha256": "eb56446dec214a7b4d68c19bac83d1b6f15d8cec0c351f672eeb0afcefcca5be",
-   "size": 190119
+   "sha256": "e1beafd89862d5be185f3ccd485ab34028489a50bf366f3adeb11f5075625e16",
+   "size": 190960
   },
   "state/RESEARCH_STATE.md": {
-   "sha256": "76fde24e1cca691c192e076fdf01a5d23b18681c93258619d2f9db71af2f5e25",
-   "size": 226089
+   "sha256": "3cd5e79e8858758b2df58a263a6a660bfa12289bab2d95e50c38fd76647419ee",
+   "size": 227628
   },
   "state/CALIBRATION.md": {
    "sha256": "e414aa96b5472423f948ecaaddd7d60a91ececa8e43cdc10a4043a8935a0074b",
@@ -41,8 +41,8 @@
    "size": 401371
   },
   "harvest/watch.log": {
-   "sha256": "a0378367da2680750c7e4b39cfc87d6ddcaa844ea9829c16f371446802ce078d",
-   "size": 1011710
+   "sha256": "75dae476c35deb47aa4267bce9432d952614620771bbee86a16efb640f2f73b5",
+   "size": 1011832
   },
   "harvest/PENDING.tsv": {
    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -125,8 +125,8 @@
    "size": 16578
   },
   "harness/model_canary.sh": {
-   "sha256": "668d26bda2d8272ca0ab504f0177b71e44b4a86e184c50195ad4282b73e66cf4",
-   "size": 1495
+   "sha256": "3d136e1fd6a80592be3f3c75463b1e8b2a0e8a60db3df7748a3ef80881f02588",
+   "size": 1540
   },
   "harness/poll_kernel.sh": {
    "sha256": "ade341f75fcbf5cffdc371157c3b6ab2ae9184d1a8b88d106b1ac602a49ab184",
@@ -161,8 +161,8 @@
    "size": 19324
   },
   "harness/campaign_wake.sh": {
-   "sha256": "209782f91921af1fc110f6acd2e7b0afe111e77835675a8c1f5a10bd9a34f4df",
-   "size": 17650
+   "sha256": "da4896e53f4cd94bd92bfae50b58d71306cde8cfd590ea71470c1a30f08f6d89",
+   "size": 17654
   },
   "harness/poll_moat46.sh": {
    "sha256": "759dc3cda53f4b573e1f5da87dc32abde176f78d5c16013cad2afb69995db76f",
@@ -2037,7 +2037,7 @@
    "size": 2354
   },
   "recon/active_research.md": {
-   "sha256": "271d528f62960fe4fac3cb8cef41005969ca274025da70c8474664368ad8147f",
+   "sha256": "0a6d7f7b02d7822abe8240f03b1d3eb44eefcc841b2030d20e5834f0d97e065c",
    "size": 919
   },
   "recon/lit_paper_sensor_fix_2026-12-02.md": {

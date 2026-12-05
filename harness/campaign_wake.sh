@@ -2,7 +2,7 @@
 # campaign_wake.sh — the campaign's wake supervisor.
 #
 # MODEL CHAIN (handpicked by the user — exactly two models, quality order):
-#   A = opencode/hy4-flash-free                    (primary)
+#   A = opencode/hy4-flash-free#high              (primary)
 #   B = nvidia/stepfun-ai/step-5-preview#max       (on A's quota)
 #   B is retried FOREVER on 429/quota until it answers — the campaign must never
 #   die because a provider throttled us.
@@ -34,7 +34,7 @@ LOCK=${LOCK:-/tmp/opencode/harness/campaign_wake.lock}
 STOPFILE=${STOPFILE:-$PROJ/harness/STOP_WAKE}
 OC=${OC:-/home/bandoc/.opencode/bin/opencode}
 
-MODEL_A=${MODEL_A:-opencode/hy4-flash-free}
+MODEL_A=${MODEL_A:-opencode/hy4-flash-free#high}
 MODEL_B=${MODEL_B:-nvidia/stepfun-ai/step-5-preview#max}
 # quota = the provider/account is spent (switch model); 429 = throttled (retry)
 QUOTA_RE='usage limit|daily limit|insufficient_quota|quota exceeded|monthly limit|subscription required|end of life|reached its end'

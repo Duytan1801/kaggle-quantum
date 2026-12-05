@@ -2950,3 +2950,27 @@ Its verdicts are decisive about what is *actually* closed:
 ⇒ **H80 is the one unclosed chemistry lever: search the angle-word encoding (not the rank, not the loader construction).** Our words are 7-bit (`brot=7`, values 0..127) and λ_eff is computed from the decoded angles; a different integer→angle map that reproduces the Hamiltonian within both 20 mHa residuals and the E_gap floor would change λ_eff and the loader cost together. This is a from-source fit problem, not a byte swap, and it is outside every closure we measured.
 
 Pre-registered cheapest test: take the v162 table's `angle_words` (1,219 x 75), re-quantise one batch under an alternative monotonic 7-bit code, refit `W`/`H2_I`, and require **both** `error_1`, `error_2 <= 0.02` and `E_gap >= 3.914898` under the unmodified `evaluate_words`; keep only if λ_eff < 46.861532730627 (the best public). Kill criterion: no alternative code passes both gates at 7 bits with a lower λ_eff. Evidence: `work/recon/lit_chemistry_negative_results_2026-12-05.md` (to be written with the ledger rows).
+
+### 2026-12-05 08:0x — H80's cheapest test CLOSED: a monotone alternative 7-bit word code is infeasible even with joint refit
+
+Pre-registered test for H80 (the one unclosed chemistry route, from PM-09 of
+`manwithacat/vqcc-chemistry-negative-results`): re-quantise the v162 angle words
+under an alternative monotonic 7-bit code and require both residuals ≤0.02 and
+E_gap ≥3.914898 under the unmodified official metric.
+
+Results:
+* no-joint-refit: linear (identity) reproduces baseline exactly (λ 46.8618696562,
+  both errors at the rail); `sqrt` gives λ 571.39, error_1 **65.76 mHa**, error_2
+  12.02 mHa; `square` gives λ 780.80, error_1 **87.29 mHa**, error_2 16.75 mHa.
+* **with joint refit** (`chem_factor_refit_fixed.py`, 8 outer × 120 inner L-BFGS,
+  379 s, `DFTHC_DATA`/`PYTHONPATH` wiring required): `sqrt` converges to
+  λ_eff **601.91**, error_1 **66.03 mHa**, error_2 12.21 mHa. error_1 does not
+  come down — the optimizer cannot satisfy the 20 mHa rail.
+
+⇒ a monotone remap of the 7-bit word code is **infeasible**, both bare and jointly
+refit. H80 is NOT fully killed — PM-09 explicitly says the untried thing is a
+*GPU fit race / different rounding method at a shape not tried*, which is a
+non-monotone code found by fitting, not a hand-picked monotone map. But the
+cheapest discriminating test is closed with numbers; do not re-run sqrt/square.
+The remaining route is a from-scratch joint word+weight fit, which is a BUILD,
+not a probe. Evidence: `work/recon/lit_chemistry_negative_results_2026-12-05.md`.
