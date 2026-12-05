@@ -1,8 +1,0 @@
-kernel	ozertuu/google-quantum-ai-vqcc-33-62344-sota-apex	2026-12-05 06:47:26	Google Quantum AI VQCC 33.62344 SOTA Apex	Ertuğrul Özer	2026-12-05T06:47:02.433000	comp-kernels
-dataset	ozertuu/quantum-sim-linalg-cache	2026-12-05 06:47:27	Quantum Sim Linalg Cache	ozertuu	2026-12-05T06:46:12.357000	global-updated
-kernel	kozykappa/vqcc-33-6234-frontier-tight-re-draw-test	2026-12-05 06:47:26	VQCC 33.6234 | Frontier Tight + Re-draw Test	Kydyrbek Kozykorpesh	2026-12-05T06:40:53.570000	comp-kernels
-kernel	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	2026-12-05 06:37:12	VQCC EDA, errors, ablation, explainability, etc	Ghazaros Barseghyan	2026-12-05T06:36:12.257000	comp-kernels
-kernel	nicks037/eigenos-quantum-vqcc-rebuilt-and-verified	2026-12-05 06:26:56	EigenOS Quantum - VQCC - rebuilt and verified 	EigenOS	2026-12-05T06:18:29.547000	comp-kernels
-kernel	dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction	2026-12-05 06:06:32	Quantum Circuits 21.37712 | Fused DQI Reproduction	奶龙	2026-12-05T05:59:27.067000	comp-kernels
-kernel	kozykappa/vqcc-33-6234-frontier-re-draw-648b715	2026-12-05 05:44:38	VQCC 33.6234 | Frontier Re-draw 648b715	kozykappa	2026-12-05T05:44:05.240000	user:kozykappa
-kernel	lestep/vqcc-hybrid-v36	2026-12-05 05:22:01	VQCC  Hybrid V36	Leonid Stepanov	2026-12-05T05:12:31.143000	comp-kernels

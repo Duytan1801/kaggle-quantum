@@ -2933,3 +2933,20 @@ This is the fourth consecutive public release whose entire gain is a weight refi
 of a few ppm. The public frontier's ceiling is now 33.62344, still
 **+0.5386 GM BELOW #4 (34.16254)**. Recorded as knowledge, not as bytes — another
 submission slot would buy 1/2200th of the gap.
+
+### 2026-12-05 07:3x — H80 (NEW): the angle-word CODE, the one unclosed chemistry route
+
+The continuous daemon searched the new factorization need (10 leads, mostly web noise) and I pulled the one relevant Kaggle artifact manually with the global CLI identity:
+`manwithacat/vqcc-chemistry-negative-results` (8.2 MB, 2026-12-03 17:21 UTC) — an independent team's negative-results ledger with 15 premises and checkable scripts.
+
+Its verdicts are decisive about what is *actually* closed:
+
+| premise | status | meaning |
+|---|---|---|
+| **PM-12 component-price** (a hand-derived rank/counting floor is correct) | **held** | Confirms my `QUBIT_CAP=128` hard bound and the measured rank floor. Do not re-litigate. |
+| **PM-05 fixed-design-scope** (closure priced alternatives inside one design; different constructions beat it) | held | Confirms the two construction families and that a new construction can beat a "closed" family. |
+| **PM-09 angle-word-quantisation** (words are fixed at the verifier's quantisation and the methods tried are representative) | **DOUBTED** | *"A rounding method materially cheaper at high rank, or a different word code, would change the rounding cost that decided many chemistry closures."* Its note: *"7-bit integerisation is feasible with a GPU fit race and rounding with refit at a shape we did not try."* |
+
+⇒ **H80 is the one unclosed chemistry lever: search the angle-word encoding (not the rank, not the loader construction).** Our words are 7-bit (`brot=7`, values 0..127) and λ_eff is computed from the decoded angles; a different integer→angle map that reproduces the Hamiltonian within both 20 mHa residuals and the E_gap floor would change λ_eff and the loader cost together. This is a from-source fit problem, not a byte swap, and it is outside every closure we measured.
+
+Pre-registered cheapest test: take the v162 table's `angle_words` (1,219 x 75), re-quantise one batch under an alternative monotonic 7-bit code, refit `W`/`H2_I`, and require **both** `error_1`, `error_2 <= 0.02` and `E_gap >= 3.914898` under the unmodified `evaluate_words`; keep only if λ_eff < 46.861532730627 (the best public). Kill criterion: no alternative code passes both gates at 7 bits with a lower λ_eff. Evidence: `work/recon/lit_chemistry_negative_results_2026-12-05.md` (to be written with the ledger rows).

@@ -133,7 +133,7 @@ with a named build target) outranks every queue row: a +0.0003 GM verdict does n
 outrank a +0.34 GM lane. Resume the durable build; switch lanes only when the build
 is COMPLETE or KILLED by a measurement of a BUILT circuit. One failed probe closes
 that probe — never the lane, and never a second probe on new words. The autonomous
-loop (`work/recon/active_research.md`, `harness/research_daemon.py` on a 30-min timer,
+loop (`work/recon/active_research.md`, `harness/research_daemon.py` on a 2-min timer,
 and the `qcc-evo@` build workers with `work/evo/runs/supervisor.json`) has been
 working while you were away: triage its candidates FIRST if a `.done` marker exists.
 Report "new circuits built: N" before verdicts.
