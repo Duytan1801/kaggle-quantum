@@ -2995,3 +2995,42 @@ After the monotone codes failed (sqrt refit → error_1 66 mHa), I ran a bounded
 ⇒ **H80 is CLOSED as a searchable lane.** PM-09's remaining version — a GPU fit race over a *non-monotone* code at a new factorisation shape — is not a search over the existing table; it is a different factorisation problem with no priced construction on disk. Do not re-run the word-code search.
 
 All priced routes are now closed: H79 (parent absent), H72 (`QUBIT_CAP=128`), chemistry rank (C=44 infeasible), chemistry weights (KKT/kink, ≤0.0009 GM), chemistry word code (this result). v162 remains **33.62262**, rank 774, gap **+0.53992 GM** to #4 (34.16254).
+
+### 2026-12-05 09:1x — H80's untried PM-09 version is now a BUILD (10-sweep word polish), pre-registered
+
+`work/tools/dfthc_refit/polish_words.py` is exactly the "word-level coordinate descent after quantization / joint w refit" that PM-09 says was not tried. Its I/O contract needed correcting before it would run: `w` must be `inp.w` (R,B,C) not `inp.W` (R,C), and `words` must be the **1,143 two-body rows** of `encode.encode(..., brot=7)` (not the 1,219 full rows).
+
+First measured 2-sweep result: `error_2` **330.85 -> 133.98 mHa** — improving ~60% per sweep but still above the 20 mHa rail. Pre-registered in `/tmp/opencode/h80_prereg.md` and mirrored in state:
+
+* **Method:** 10 sweeps of ±1 LSB exact word moves on all 1,143 two-body words, each followed by a w refit, starting from `encode.encode(v162 factorization, brot=7)`.
+* **Metric:** unmodified official `evaluate_words`; gates error_1/error_2 ≤ 0.02 and E_gap ≥ 3.914898.
+* **SUCCESS:** all gates pass and λ_eff < **46.861532730627** (best public) → gate and submit.
+* **KILL:** after ≤10 sweeps a gate still fails or λ_eff ≥ baseline. No re-run with other seeds/sweeps.
+
+Running under `run_capped.sh 3G` as a background BUILD with a durable log (`/tmp/opencode/h80_polish10.log`); the continuous harness will triage it on later turns.
+
+### 2026-12-05 09:2x — H80 KILLED by measured built circuit; all cheap routes closed by arithmetic
+
+**Built-circuit measurement:** the 2-sweep word-polished table, reassembled and evaluated
+with the UNMODIFIED official `evaluate_words`, gives λ_eff **668.34748610**, error_1
+**88.83683** (rail 0.02), error_2 **13.89747** (rail 0.02), E_gap 445.54 — vs shipped
+λ_eff 46.86186966 / e1 0.02000 / e2 0.02000. It misses both rails by 3–4 orders of
+magnitude. The shipped-words start additionally crashes in `best_move` (empty candidate
+list under brot=7 signed-gauge range; `encode.decode` reproduces shipped words at
+14,038 mHa). Full evidence: `work/recon/h80_final_closure_2026-12-05.md`. **Do not re-run
+H80 with another start/seed/sweep — that is a new lane.**
+
+**Decisive arithmetic:** the ENTIRE λ_eff range from our 46.861869656187 to the best public
+46.861532730627 changes chem cost 244,298,424.42 → 244,296,667.97, i.e. **+0.000081 GM =
+0.015%** of the +0.53992 GM gap. This closes H80, the kink refit, and the word-code search
+together: even on full success they cannot close the gap. Measurement of a built circuit
+kills H80; arithmetic kills the whole λ_eff family.
+
+**Re-rank:** the only lane whose priced value spans the gap is H72 (loader rank floor,
++0.64758 GM), blocked by `QUBIT_CAP=128` in the C-4 emitter. A model-driven MCP need_search
+on that blocker (09:14 UTC, 16 arXiv + 20 Kaggle + web) found NO ready-made construction
+that fits the qubit-capped angle-loader problem (first-quantised / MPS state-prep / hardware
+Toffoli leads all off-lane; see the closure note). H72 now requires an original emitter
+change applying measurement-cache/HMR to the checked 185-product plan — a multi-day BUILD,
+not a search or refinement. Until that build exists, no submission can close the gap;
+this is the recorded NO-SILENT-DAY reason (c).
