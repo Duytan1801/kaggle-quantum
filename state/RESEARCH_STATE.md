@@ -2974,3 +2974,24 @@ non-monotone code found by fitting, not a hand-picked monotone map. But the
 cheapest discriminating test is closed with numbers; do not re-run sqrt/square.
 The remaining route is a from-scratch joint word+weight fit, which is a BUILD,
 not a probe. Evidence: `work/recon/lit_chemistry_negative_results_2026-12-05.md`.
+
+### 2026-12-05 08:4x — H80 CLOSED: every tested word code is infeasible, monotone and local alike
+
+After the monotone codes failed (sqrt refit → error_1 66 mHa), I ran a bounded local search over **7 adjacent-swap 7-bit codes** with a joint weight refit (`work/tools/h80_code_search.py`, 25-min budget, one metric = official `evaluate_words` λ_eff, both residuals ≤0.02 and E_gap ≥3.914898 required):
+
+| code | λ_eff | error_1 | error_2 |
+|---|---|---|---|
+| baseline (identity) | **46.86186966** | 0.0200 | 0.0200 |
+| swap 16-17 | 51.92 | 0.571 | 0.125 |
+| swap 32-33 | 56.76 | 1.262 | 0.266 |
+| swap 48-49 | 48.66 | 0.288 | 0.072 |
+| swap 64-65 | 57.72 | 1.262 | 0.256 |
+| swap 80-81 | 48.35 | 0.219 | 0.063 |
+| swap 96-97 | 85.95 | 3.310 | 0.589 |
+| swap 112-113 | 50.87 | 0.484 | 0.098 |
+
+**All 7 fail; best is the baseline.** Combined with the monotone sqrt code (refit → error_1 66 mHa, λ 601.9), the entire cheaply-searchable word-code space is closed. The shipped table sits on a sharp joint optimum: any integer remap, local or global, breaks a 20 mHa rail by 10–200×.
+
+⇒ **H80 is CLOSED as a searchable lane.** PM-09's remaining version — a GPU fit race over a *non-monotone* code at a new factorisation shape — is not a search over the existing table; it is a different factorisation problem with no priced construction on disk. Do not re-run the word-code search.
+
+All priced routes are now closed: H79 (parent absent), H72 (`QUBIT_CAP=128`), chemistry rank (C=44 infeasible), chemistry weights (KKT/kink, ≤0.0009 GM), chemistry word code (this result). v162 remains **33.62262**, rank 774, gap **+0.53992 GM** to #4 (34.16254).

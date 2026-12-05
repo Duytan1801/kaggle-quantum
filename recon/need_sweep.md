@@ -1,6 +1,6 @@
-# Need-driven search sweep — 2026-12-05 06:27 UTC
+# Need-driven search sweep — 2026-12-05 07:56 UTC
 
-`harness/need_sweep.py` · **6 needs** (0 duplicates dropped)
+`harness/need_sweep.py` · **7 needs** (0 duplicates dropped)
 
 Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and from the live `H<nn>` entries in `work/RESEARCH_STATE.md` — not from a fixed keyword list.
 
@@ -42,13 +42,26 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 ## 6. [NEEDS.tsv] the e330 parent tape and the 21-chart reference selector for the Q899 rebuild
 *why:* H79 — the two inputs the rebuild recipe requires; check both input digests as the recipe specifies.
 
-**FOUND — 2 fresh hits (`/home/bandoc/Downloads/opencode/work/recon/need_search_the-e330-parent-tape-and-the-21-chart-reference-.md`):**
+**FAILED (rc=1):** [need_search] wrote /home/bandoc/Downloads/opencode/work/recon/need_search_the-e330-parent-tape-and-the-21-chart-reference-.md (0 fresh arxiv hits, 0 kg dataset
 
-* doi:10.3390/quantum8030070** — A Phenomenological Koide Cone Selector for Charged-Lepton Masses in a Neutral-Parent Reconstruction Ansatz
-* The charged-lepton pole masses exhibit the well-known Koide relation, in which the square-root geometry reduces the three-mass pattern to a one-angle problem. This paper first gives a self-contained algebraic formulation
+*A search that fails must say so. Re-run it by hand: `python3 harness/need_search.py 'the e330 parent tape and the 21-chart reference selector for'`.
+
+## 7. [NEEDS.tsv] a FeMoCo THC factorization with rank below 9 or bases below 127 that still passes error_1 and error_2 at 20 mHa and E_gap at 3.914898
+*why:* The ONLY unclosed chemistry lever: our T_total 12,872 contains a 6,422 heuristic part (outer 337 + inner 4,213 + givens 
+
+**FOUND — 8 fresh hits (`/home/bandoc/Downloads/opencode/work/recon/need_search_a-femoco-thc-factorization-with-rank-below-9-or-.md`):**
+
+* 2408.13687** — Quantum error correction below the surface code threshold
+* Quantum error correction provides a path to reach practical quantum computing by combining multiple physical qubits into a logical qubit, where the logical error rate is suppressed exponentially as more qubits are added.
+* 2011.03494** — Even more efficient quantum computations of chemistry through tensor hypercontraction
+* We describe quantum circuits with only $\widetilde{\cal O}(N)$ Toffoli complexity that block encode the spectra of quantum chemistry Hamiltonians in a basis of $N$ arbitrary (e.g., molecular) orbitals. With ${\cal O}(λ/ 
+* quant-ph/0612051** — A Quantum Logic of Down Below
+* This chapter is offered as a contribution to the logic of down below. We attempt to demonstrate that the nature of human agency necessitates that there actually be such a logic. The ensuing sections develop the suggestio
+* `manwithacat/vqcc-chemistry-negative-results` (, 8220249 B, 2026-12-03T17:21:04.427000)
+* `matousakura/best-of-public-portfolio` (, 1569454 B, 2026-11-12T02:25:05.057000)
 
 ---
 
-**1 needs answered · 0 nothing new · 5 failed.**
+**1 needs answered · 0 nothing new · 6 failed.**
 
 A need with no fresh hits is not a dead lane — it is a lane whose answer is already on disk. A need that FAILED is a sensor outage: fix the transport, do not conclude "nothing published".

@@ -1,6 +1,6 @@
 # Model-driven search: a DQI Reed-Solomon MBUC decoder circuit with a lower per-shot failure rate than 1e-5 at equal clean cost, from the public tonylica generator or from our own synthesis
 
-run 2026-12-05 06:27:07 (UTC) — `harness/need_search.py`
+run 2026-12-05 07:56:52 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -14,6 +14,10 @@ run 2026-12-05 06:27:07 (UTC) — `harness/need_search.py`
   Reference DQI Decoder — Extended Euclidean
 * `alexchilton/uncompute-dqi-port` (, 299482 B, 2026-10-24T10:46:50.370000)
   uncompute dqi port
+* `pablodiegoo/google-quantum-compilation-verified-circuits-atlas` (, 19040 B, 2026-12-05T07:17:07.757000)
+  Google Quantum Verified Circuits Atlas
+* `ozertuu/quantum-sim-linalg-cache` (, 159243742 B, 2026-12-05T06:46:12.357000)
+  Quantum Sim Linalg Cache
 * `prvsiyan/vqcc-frontier-components` (, 159247594 B, 2026-12-05T02:49:23.500000)
   VQCC verified components, V60 and tables
 * `rdaccel/qcc-33-62343-bundle-ozertuu` (, 159246735 B, 2026-12-05T02:39:46.187000)
@@ -22,14 +26,10 @@ run 2026-12-05 06:27:07 (UTC) — `harness/need_search.py`
   QCC Circuit Atlas + Verified Refit Toolkit
 * `ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation` (, 1438645627 B, 2026-12-04T06:05:53.023000)
   VQCC 33.29009 portfolio and ablation parts
-* `ozertuu/quantum-sim-linalg-cache` (, 159243920 B, 2026-12-04T03:27:19.790000)
-  Quantum Sim Linalg Cache
 * `manwithacat/vqcc-chemistry-negative-results` (, 8220249 B, 2026-12-03T17:21:04.427000)
   VQCC Negative Results
 * `evgendvorkin/proba-2` (, 159397280 B, 2026-12-03T14:07:30.103000)
   SOL | Quantum Circuit Atlas
-* `pablodiegoo/google-quantum-compilation-verified-circuits-atlas` (, 15485 B, 2026-12-03T12:34:14.483000)
-  Google Quantum Verified Circuits Atlas
 * `manwithacat/vqcc-apache-public-circuits` (, 10587942084 B, 2026-12-03T07:37:20.877000)
   VQCC public circuits (Apache-2.0)
 * `manwithacat/vqcc-hedge-wizardry` (, 542182245 B, 2026-12-03T01:07:02.540000)

@@ -1,6 +1,6 @@
 # Model-driven search: a FeMoCo chemistry word table with lambda_eff below 46.865644 at T 12872 or fewer Toffoli per pass
 
-run 2026-12-05 06:29:33 (UTC) — `harness/need_search.py`
+run 2026-12-05 07:57:07 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -14,7 +14,7 @@ run 2026-12-05 06:29:33 (UTC) — `harness/need_search.py`
   VQCC FeMoCo Angle Words
 * `ahmedberatozer/df-thc-group-compression-factorization` (, 89735330 B, 2026-10-26T15:31:57.537000)
   DF-THC Group Compression Factorization
-* `ozertuu/quantum-sim-linalg-cache` (, 159243920 B, 2026-12-04T03:27:19.790000)
+* `ozertuu/quantum-sim-linalg-cache` (, 159243742 B, 2026-12-05T06:46:12.357000)
   Quantum Sim Linalg Cache
 * `manwithacat/vqcc-chemistry-negative-results` (, 8220249 B, 2026-12-03T17:21:04.427000)
   VQCC Negative Results
