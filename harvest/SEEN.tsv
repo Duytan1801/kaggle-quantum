@@ -1217,6 +1217,7 @@ kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-12-03T03
 kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-12-03T04:19:43.143000
 kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-12-03T05:52:03.767000
 kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-12-04T05:59:32.837000
+kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-12-05T05:59:27.067000
 kernel|dfenglei/vqcc-v6-28190-verified|2026-11-19T07:13:51.363000
 kernel|dmitriigluzdov/casmi-26-from-spectra-to-structures|2026-10-21T14:37:15.207000
 kernel|dmitriigluzdov/casmi-26-the-data-behind-spectra-to-structures|2026-10-28T06:23:11.877000
@@ -1537,6 +1538,7 @@ kernel|kozykappa/vqcc-33-6232-private-salt-survivors-audit|2026-12-02T19:21:18.7
 kernel|kozykappa/vqcc-33-6232-private-salt-survivors-audit|2026-12-03T04:34:10.720000
 kernel|kozykappa/vqcc-33-6234-frontier-48-dead-toffolis-audit|2026-12-03T07:24:43.773000
 kernel|kozykappa/vqcc-33-6234-frontier-archive-audit-try|2026-12-03T07:24:43.773000
+kernel|kozykappa/vqcc-33-6234-frontier-re-draw-648b715|2026-12-05T05:44:05.240000
 kernel|kozykappa/vqcc-33-62344-where-the-frontier-is-tight|2026-12-04T11:51:11.953000
 kernel|kozykappa/vqcc-shorter-loaders-verified-post-processing|2026-11-29T06:56:29.453000
 kernel|kozykappa/vqcc-tests|2026-11-25T04:06:44.377000
@@ -1846,6 +1848,7 @@ kernel|mzishran/google-quantum-ai-verified-portfolio-upgrade|2026-11-30T10:15:21
 kernel|mzishran/google-quantum-ai-verified-portfolio-upgrade|2026-11-30T10:47:38.963000
 kernel|nathanchandrasekar/notebook9036d82d88|2026-11-20T23:27:44.067000
 kernel|nicks037/eigenos-quantum-vqcc-rebuilt-and-verified|2026-12-05T03:57:00.943000
+kernel|nicks037/eigenos-quantum-vqcc-rebuilt-and-verified|2026-12-05T06:18:29.547000
 kernel|nursrijan/qcc-25-1508-optimal-verified-sota-portfolio|2026-11-09T06:54:01.510000
 kernel|nursrijan/qcc-25-2268-verified-sota-portfolio|2026-11-10T12:35:18.357000
 kernel|nursrijan/qcc-28-241-prelude3-dqi-6ef06081-chem-v7|2026-11-20T04:30:14.163000

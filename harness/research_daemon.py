@@ -413,9 +413,76 @@ def main() -> int:
         state['cycles'] = state.get('cycles', 0) + 1
         found_total = 0
         if not fresh:
-            lines.append('*No fresh needs.* Every live lane has already been searched by '
-                         'this daemon. New needs appear when the model opens or re-ranks '
-                         'a hypothesis, or registers one in `NEEDS.tsv`.')
+            # NEVER IDLE. When the need queue is exhausted, the daemon still does
+            # work: it re-verifies the durable pool of pulled Kaggle artifacts and
+            # CALLs any CLI modules it has not called before, recording their
+            # contracts and missing imports. That turns a "0 fresh needs" cycle
+            # into measured capability inventory rather than a no-op.
+            lines.append('*No fresh needs* — switching to continuous artifact work '
+                         '(pulled modules not yet called).')
+            called = state.setdefault('called_modules', {})
+            work_done = 0
+            for pulled in sorted((ROOT / 'work/research/pulled').glob('*')):
+                if not pulled.is_dir() or not any(pulled.iterdir()):
+                    continue
+                for m in call_module(pulled, timeout=30):
+                    key = f'{pulled.name}:{m["file"]}'
+                    if key in called:
+                        continue
+                    called[key] = {'when': ts, 'rc': m['rc'],
+                                   'missing': m.get('missing_imports', []),
+                                   'help': m['help'][:400]}
+                    work_done += 1
+                    lines.append(f'  * CALLED `{m["file"]}` from `{pulled.name}` '
+                                 f'rc={m["rc"]} '
+                                 f'missing={m.get("missing_imports", [])}')
+            if not work_done:
+                # NEVER IDLE: pull a real public artifact into the DURABLE pool and
+                # call its modules. /tmp is volatile; work/research/pulled is not.
+                # The Kaggle CLI has two identities; datasets use qaenv's.
+                refs = []
+                q = ROOT / 'work/harvest/PENDING.tsv'
+                if q.exists():
+                    refs = [l.split('\t')[1] for l in q.read_text().splitlines()
+                            if l.strip() and len(l.split('\t')) > 1][:2]
+                if not refs:
+                    refs = [l.split('\t')[1] for l in
+                            (ROOT / 'work/harvest/ADOPTED.tsv').read_text().splitlines()
+                            if l.strip() and len(l.split('\t')) > 2
+                            and l.split('\t')[2] in ('adopted-knowledge', 'research-ledger')][-2:]
+                for ref in refs:
+                    dest = ROOT / 'work/research/pulled' / ref.replace('/', '__')
+                    dest.mkdir(parents=True, exist_ok=True)
+                    if (dest / 'x').is_dir() and any((dest / 'x').iterdir()):
+                        root = dest / 'x'
+                    elif 'dataset' in str(ref) or not ref.count('/') == 1:
+                        r = subprocess.run(['qaenv/bin/kaggle', 'datasets', 'download', '-d', ref,
+                                            '-p', str(dest), '--force'], capture_output=True,
+                                           text=True, timeout=600, cwd=str(ROOT))
+                        for z in dest.glob('*.zip'):
+                            try:
+                                import zipfile
+                                with zipfile.ZipFile(z) as zf:
+                                    zf.extractall(dest / 'x')
+                            except Exception:                 # noqa: BLE001
+                                pass
+                        root = dest / 'x'
+                    else:
+                        r = subprocess.run(['kaggle', 'kernels', 'pull', ref, '-p', str(dest)],
+                                           capture_output=True, text=True, timeout=600, cwd=str(ROOT))
+                        root = dest
+                    lines.append(f'  * PULLED `{ref}` -> `{root}` '
+                                 f'({"ok" if root.exists() else "failed"})')
+                    for m in call_module(root, timeout=30):
+                        key = f'{root.name}:{m["file"]}'
+                        if key in called:
+                            continue
+                        called[key] = {'when': ts, 'rc': m['rc'],
+                                       'missing': m.get('missing_imports', []),
+                                       'help': m['help'][:400]}
+                        work_done += 1
+                        lines.append(f'    - CALLED `{m["file"]}` rc={m["rc"]} '
+                                     f'missing={m.get("missing_imports", [])}')
         for key, e in fresh[:a.max_needs]:
             lines.append(f'## [{e["id"]}] {e["need"][:170]}')
             lines.append('')

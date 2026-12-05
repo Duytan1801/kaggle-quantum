@@ -1,6 +1,6 @@
 # Model-driven search: a DQI Reed-Solomon MBUC decoder circuit with a lower per-shot failure rate than 1e-5 at equal clean cost, from the public tonylica generator or from our own synthesis
 
-run 2026-12-05 04:26:07 (UTC) — `harness/need_search.py`
+run 2026-12-05 06:27:07 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 

@@ -1,7 +1,7 @@
 # CAMPAIGN WAKE (auto-injected; user may be away)
 
 You are the Kaggle `google-verifiable-quantum-circuit-compilation` agent
-(badboyhalo1801). This is **one wake of a scheduled loop** (every 2 h). All state
+(badboyhalo1801). This is **one wake of a scheduled, near-continuous loop** (re-armed 10 min after the previous turn ends; the research daemon runs every 5 min). All state
 lives on disk — read it, don't rely on memory. This prompt is a MAP: it points at
 files, it does not restate them.
 
@@ -197,4 +197,4 @@ Strategy pass (every ~6 wakes or on a hypothesis resolution/frontier jump >0.05 
 leverage map in `work/GOALS.md`, run breadth-first recon (2–4 parallel subagents, non-overlapping
 mandates), re-rank by tournament.
 
-**Never end the turn early, never idle.** If the user is present, defer to them.
+**NEVER END THE TURN EARLY. NEVER IDLE. The loop is continuous — keep working.** If the user is present, defer to them.

@@ -1,4 +1,4 @@
-# Need-driven search sweep — 2026-12-05 04:26 UTC
+# Need-driven search sweep — 2026-12-05 06:27 UTC
 
 `harness/need_sweep.py` · **6 needs** (0 duplicates dropped)
 
@@ -42,12 +42,13 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 ## 6. [NEEDS.tsv] the e330 parent tape and the 21-chart reference selector for the Q899 rebuild
 *why:* H79 — the two inputs the rebuild recipe requires; check both input digests as the recipe specifies.
 
-**FAILED (rc=1):** [need_search] wrote /home/bandoc/Downloads/opencode/work/recon/need_search_the-e330-parent-tape-and-the-21-chart-reference-.md (0 fresh arxiv hits, 0 kg dataset
+**FOUND — 2 fresh hits (`/home/bandoc/Downloads/opencode/work/recon/need_search_the-e330-parent-tape-and-the-21-chart-reference-.md`):**
 
-*A search that fails must say so. Re-run it by hand: `python3 harness/need_search.py 'the e330 parent tape and the 21-chart reference selector for'`.
+* doi:10.3390/quantum8030070** — A Phenomenological Koide Cone Selector for Charged-Lepton Masses in a Neutral-Parent Reconstruction Ansatz
+* The charged-lepton pole masses exhibit the well-known Koide relation, in which the square-root geometry reduces the three-mass pattern to a one-angle problem. This paper first gives a self-contained algebraic formulation
 
 ---
 
-**0 needs answered · 0 nothing new · 6 failed.**
+**1 needs answered · 0 nothing new · 5 failed.**
 
 A need with no fresh hits is not a dead lane — it is a lane whose answer is already on disk. A need that FAILED is a sensor outage: fix the transport, do not conclude "nothing published".
