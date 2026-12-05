@@ -41,16 +41,16 @@
    "size": 399318
   },
   "harvest/watch.log": {
-   "sha256": "29391874b13782bc556c466009ad2de4f00a5e0deb9c2fd2e48b861f7fe18d69",
-   "size": 1011404
+   "sha256": "452abeb1361f47cfc81ea6165df88c14faefec55a4f9212311fc1e4b1730f957",
+   "size": 1011587
   },
   "harvest/PENDING.tsv": {
-   "sha256": "3c5c8c4b76b06dcf6a6cd169dbfdcf71fa1f97652a95042c1e1afc303489e578",
-   "size": 648
+   "sha256": "5c122bd74ae0aaf59b644a365ed57fb60db8c598706e0b5fce730f7ddc847baf",
+   "size": 1343
   },
   "harvest/SEEN.tsv": {
-   "sha256": "0cd5bdc709ef1e769a1e29dab993288c80be52138aeca9f0b2f6cead34c74382",
-   "size": 182115
+   "sha256": "261e1817b1bdbcf644341fa15678a7f526b091d37ad7ef7e90f83538bdeafecb",
+   "size": 182451
   },
   "harvest/AUTHORS.txt": {
    "sha256": "ecdc6c6c3ce25c2697ce069f69195b73ec4dca9fc96804990886af72499b4b5a",
@@ -109,8 +109,8 @@
    "size": 2188
   },
   "harness/CONTINUE_PROMPT.md": {
-   "sha256": "814c0e9f5da6b17b786655aedcd5ec060f5ec4d3f0ce07117860e4bf22d62366",
-   "size": 13399
+   "sha256": "e503890adbb3c2f2cb71ca4176963d10133d115b8b289f93617ced50b4145b7d",
+   "size": 13492
   },
   "harness/watch_public.sh": {
    "sha256": "3231755f4e78934c23bc7132c6a372f043c093d3b32f1dc58b883c920b275e94",
@@ -2037,8 +2037,8 @@
    "size": 2354
   },
   "recon/active_research.md": {
-   "sha256": "e07931f3cc49010d1fd5ad1a1749b93e87ed53da7092fa6f6e9a32ceeae9e29f",
-   "size": 977
+   "sha256": "f137b085b62910068aa4f35fed8c278730aab0f616baa3ab908e4ec712e8e49e",
+   "size": 921
   },
   "recon/lit_paper_sensor_fix_2026-12-02.md": {
    "sha256": "d5feab8f27dbf0dc2fe76761f162dea07eb94ce5c25b7f54ad9e4a82b5da6205",
@@ -2269,8 +2269,8 @@
    "size": 5251
   },
   "recon/mcp_topics.md": {
-   "sha256": "b9b2747acf90a9baf7fc7b2dfa35937842c4114969688616f47168c46779bd79",
-   "size": 3392
+   "sha256": "ff8702f7d7839133fdfcf718918f9504750d95c822d7e5a3b98a1f29203b8495",
+   "size": 288
   },
   "recon/need_search_dqi-decoder-generator-source-900-qubit-316113-to.md": {
    "sha256": "4c9b04d9090299c3c83ad0c90b5a384d946598e182ec5e23ecdcf0e5d649c91e",
@@ -2401,8 +2401,8 @@
    "size": 6203
   },
   "recon/mcp_search.md": {
-   "sha256": "c07b0a7d440a14317a857a375a1a57af20ec2fb0a5d19ceafe84bc406adf411d",
-   "size": 85214
+   "sha256": "0cf05612dad10e5ca6aee108a3773fbebcb1037d5559373a66297f5ac5cc60ca",
+   "size": 80432
   },
   "recon/h2_q45_cap18_second_loader.md": {
    "sha256": "3552fcbde37f3cff36dbae624161f03a6ee2643034940b0a821ff14ee05c483c",
@@ -2483,6 +2483,10 @@
   "recon/frontier_recalc_2026-11-22.md": {
    "sha256": "21e371b8ca8a928cdb8e9b0c1153821d516342be4ecb65f933ea2d7dcdba07ef",
    "size": 4526
+  },
+  "recon/mcp_search_2026-12-05T0633.md": {
+   "sha256": "0cf05612dad10e5ca6aee108a3773fbebcb1037d5559373a66297f5ac5cc60ca",
+   "size": 80432
   },
   "recon/need_search_a-published-dqi-circuit-generator-producing-at-m.md": {
    "sha256": "4fa404a908f4d1c84d3a51c297230751e2ae7d5079b9c2ceed86c8dbc0604f4a",

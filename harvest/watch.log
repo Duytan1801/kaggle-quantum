@@ -9541,3 +9541,6 @@ You have been rate limited. Wait a little while before retrying.
 2026-12-05 06:06:43 pass done: pending=4 (new 1) authors=102
 2026-12-05 06:16:55 pass done: pending=4 (new 0) authors=102
 2026-12-05 06:27:10 pass done: pending=5 (new 1) authors=102
+2026-12-05 06:37:24 pass done: pending=5 (new 1) authors=102
+2026-12-05 06:51:32 pass done: pending=8 (new 3) authors=102
+2026-12-05 07:01:47 pass done: pending=8 (new 0) authors=102

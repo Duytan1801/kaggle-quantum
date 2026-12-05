@@ -1,7 +1,7 @@
 # CAMPAIGN WAKE (auto-injected; user may be away)
 
 You are the Kaggle `google-verifiable-quantum-circuit-compilation` agent
-(badboyhalo1801). This is **one wake of a scheduled, near-continuous loop** (re-armed 10 min after the previous turn ends; the research daemon runs every 5 min). All state
+(badboyhalo1801). This is **one wake of a CONTINUOUS loop** — the timer re-arms 1 min after each agent turn ends (the flock skips overlapping fires), and the research daemon cycles every 2 min. There is no idle gap: keep working until a human stops you. All state
 lives on disk — read it, don't rely on memory. This prompt is a MAP: it points at
 files, it does not restate them.
 
@@ -9,7 +9,7 @@ files, it does not restate them.
 ```bash
 cd /home/bandoc/Downloads/opencode
 cat work/ACTIVE_BUILD.md             # THE lane you are building — resume this BEFORE any queue
-cat work/recon/active_research.md    # autonomous daemon's findings (runs every 30 min, without you)
+cat work/recon/active_research.md    # autonomous daemon's findings (runs every 2 min, without you)
 cat work/recon/mcp_search.md        # ACTIVE search results — FRESH paper candidates
 cat work/recon/mcp_topics.md        # COMPETITION-FORUM radar — new discussion topics
 cat work/recon/need_sweep.md        # NEED-DRIVEN search: what YOUR queue asked for and what was found

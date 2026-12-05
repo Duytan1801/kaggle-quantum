@@ -670,6 +670,7 @@ dataset|ozertuu/quantum-sim-linalg-cache|2026-12-03T02:20:55.297000
 dataset|ozertuu/quantum-sim-linalg-cache|2026-12-03T05:07:48.487000
 dataset|ozertuu/quantum-sim-linalg-cache|2026-12-03T05:12:36.067000
 dataset|ozertuu/quantum-sim-linalg-cache|2026-12-04T03:27:19.790000
+dataset|ozertuu/quantum-sim-linalg-cache|2026-12-05T06:46:12.357000
 dataset|pablodiegoo/gga-benchmark-telemetry-atlas|2026-11-24T21:44:39.307000
 dataset|pablodiegoo/gga-benchmark-telemetry-atlas|2026-11-28T15:15:47.080000
 dataset|pablodiegoo/google-quantum-compilation-verified-circuits-atlas|2026-11-28T15:08:06.503000
@@ -1323,6 +1324,7 @@ kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-12-
 kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-12-02T22:48:32.090000
 kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-12-03T05:44:28.493000
 kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-12-04T03:36:34.817000
+kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-12-05T06:36:12.257000
 kernel|ghazarosbarseghyan91/vqcc-end-to-end|2026-11-13T20:45:58.597000
 kernel|ghazarosbarseghyan91/vqcc-goodpjw-13106-t-clean-dqi-v30-gate|2026-11-27T13:20:44.113000
 kernel|ghazarosbarseghyan91/vqcc-goodpjw-13106-t-clean-dqi-v30-gate|2026-12-03T10:39:07.033000
@@ -1539,6 +1541,7 @@ kernel|kozykappa/vqcc-33-6232-private-salt-survivors-audit|2026-12-03T04:34:10.7
 kernel|kozykappa/vqcc-33-6234-frontier-48-dead-toffolis-audit|2026-12-03T07:24:43.773000
 kernel|kozykappa/vqcc-33-6234-frontier-archive-audit-try|2026-12-03T07:24:43.773000
 kernel|kozykappa/vqcc-33-6234-frontier-re-draw-648b715|2026-12-05T05:44:05.240000
+kernel|kozykappa/vqcc-33-6234-frontier-tight-re-draw-test|2026-12-05T06:40:53.570000
 kernel|kozykappa/vqcc-33-62344-where-the-frontier-is-tight|2026-12-04T11:51:11.953000
 kernel|kozykappa/vqcc-shorter-loaders-verified-post-processing|2026-11-29T06:56:29.453000
 kernel|kozykappa/vqcc-tests|2026-11-25T04:06:44.377000
@@ -1894,6 +1897,7 @@ kernel|ozertuu/google-quantum-ai-vqcc-33-62315-sota-apex|2026-12-03T02:21:45.037
 kernel|ozertuu/google-quantum-ai-vqcc-33-62317-sota-apex|2026-12-03T05:08:38.200000
 kernel|ozertuu/google-quantum-ai-vqcc-33-62335-sota-apex|2026-12-03T05:13:25.567000
 kernel|ozertuu/google-quantum-ai-vqcc-33-62344-sota-apex|2026-12-04T03:28:09.407000
+kernel|ozertuu/google-quantum-ai-vqcc-33-62344-sota-apex|2026-12-05T06:47:02.433000
 kernel|ozertuu/quantum-ai-fast-runner-starter-notebook|2026-11-18T17:37:18.403000
 kernel|ozertuu/santa-2026-138-867-1-sota-verified-portfolio|2026-11-19T08:45:52.510000
 kernel|ozertuu/santa-2026-138-872-1-sota-verified-portfolio|2026-11-19T08:21:46.370000
