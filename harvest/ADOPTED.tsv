@@ -2279,3 +2279,4 @@ To search for one, try 'kaggle search <query>'.
 2026-12-05 08:59:40	divyanshurathore0008/qcc-36344-fork	dominated	a reproduction of the 33.62344 frontier; our v162 33.62262 is 0.00082 below, all legs measured.
 2026-12-05 08:59:40	nicks037/eigenos-quantum-vqcc-our-own-build	research-ledger	pulled by the continuous daemon; no new mechanism above the frontier.
 2026-12-05 08:59:40	lucifer19/black-cat-quantum-heist-three-locks	out-of-scope	earlier analysis kernel, credits-heavy, no circuit bytes above the frontier.
+2026-12-05 09:32:30	dzung271828/vqcc-frontier-portfolio-verification	adopted-knowledge	Re-adjudication of an 08:57 timestamp refresh: same Dec-05 guide execution on the 33.62344 frontier examined last turn. Its own evidence confirms our closures (DQI rewrites EXP-028/029 none, flip-graph rank >=99, column-prune fails, invsqrt already 36q). V6 weights 738527f3 cost 244,296,642.57 vs our 244,298,424.42 = +0.0006 GM noise. No new mechanism.
