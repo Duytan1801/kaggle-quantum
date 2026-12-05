@@ -456,9 +456,18 @@ def main() -> int:
                     if (dest / 'x').is_dir() and any((dest / 'x').iterdir()):
                         root = dest / 'x'
                     elif 'dataset' in str(ref) or not ref.count('/') == 1:
-                        r = subprocess.run(['qaenv/bin/kaggle', 'datasets', 'download', '-d', ref,
-                                            '-p', str(dest), '--force'], capture_output=True,
-                                           text=True, timeout=600, cwd=str(ROOT))
+                        # TWO Kaggle identities: each 403s on the other's
+                        # resources. Try both, and only report success if bytes
+                        # actually landed (the old code said "ok" for an empty
+                        # directory 4 times out of 11).
+                        r = None
+                        for kg in ('qaenv/bin/kaggle', 'kaggle'):
+                            r = subprocess.run([kg, 'datasets', 'download', '-d', ref,
+                                                '-p', str(dest), '--force'],
+                                               capture_output=True, text=True,
+                                               timeout=600, cwd=str(ROOT))
+                            if r.returncode == 0 and any(dest.glob('*')):
+                                break
                         for z in dest.glob('*.zip'):
                             try:
                                 import zipfile
@@ -466,13 +475,17 @@ def main() -> int:
                                     zf.extractall(dest / 'x')
                             except Exception:                 # noqa: BLE001
                                 pass
-                        root = dest / 'x'
+                        root = dest / 'x' if (dest / 'x').exists() else dest
                     else:
                         r = subprocess.run(['kaggle', 'kernels', 'pull', ref, '-p', str(dest)],
                                            capture_output=True, text=True, timeout=600, cwd=str(ROOT))
                         root = dest
+                    nfiles = sum(1 for _ in root.rglob('*') if _.is_file()) if root.exists() else 0
+                    state.setdefault('pull_log', {})[ref] = {
+                        'when': ts, 'files': nfiles,
+                        'rc': None if r is None else r.returncode}
                     lines.append(f'  * PULLED `{ref}` -> `{root}` '
-                                 f'({"ok" if root.exists() else "failed"})')
+                                 f'({nfiles} files, rc={None if r is None else r.returncode})')
                     for m in call_module(root, timeout=30):
                         key = f'{root.name}:{m["file"]}'
                         if key in called:
