@@ -1,6 +1,6 @@
 # Model-driven search: cold-rebuild the Q899 DQI decoder from jackvd's Apache-2.0 source: dqi-dual-moment-decoder, dqi_q899_public_logic_20261202/rebuild_waves.py with the e330 parent and 21-chart reference, native sha 710960df781d936ed4700e894d0a42b0dc438e7714c1ad55d04c4547829ce070, official verify at 102400 shots / batch 256 / log2-delta -128
 
-run 2026-12-05 02:26:28 (UTC) — `harness/need_search.py`
+run 2026-12-05 04:26:29 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -10,8 +10,10 @@ run 2026-12-05 02:26:28 (UTC) — `harness/need_search.py`
 
 ### datasets (20)
 
-* `prvsiyan/vqcc-frontier-components` (, 159247689 B, 2026-12-04T23:22:54.440000)
+* `prvsiyan/vqcc-frontier-components` (, 159247594 B, 2026-12-05T02:49:23.500000)
   VQCC verified components, V60 and tables
+* `rdaccel/qcc-33-62343-bundle-ozertuu` (, 159246735 B, 2026-12-05T02:39:46.187000)
+  QCC 33.62343 bundle (ozertuu)
 * `asteriospanoras/qcc-circuit-atlas` (, 1198676136 B, 2026-12-04T22:31:18.880000)
   QCC Circuit Atlas + Verified Refit Toolkit
 * `ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation` (, 1438645627 B, 2026-12-04T06:05:53.023000)
@@ -48,8 +50,6 @@ run 2026-12-05 02:26:28 (UTC) — `harness/need_search.py`
   QCC 33.29012 bundle (goodpjw2008)
 * `rdaccel/qcc-33-25906-bundle-goodpjw2008` (, 83002663 B, 2026-11-27T07:07:05.127000)
   QCC 33.25906 bundle (goodpjw2008)
-* `rithvikredrouthu/qcc-milestone-generators` (, 16183240 B, 2026-11-26T00:25:21.797000)
-  QCC milestone generators
 ### kernels (5)
 
 * `dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction` (奶龙,  B, 2026-12-04T05:59:32.837000)
@@ -60,6 +60,6 @@ run 2026-12-05 02:26:28 (UTC) — `harness/need_search.py`
   24.94 LB: Verified Three-Task Portfolio
 * `evgendvorkin/google-quantum-ai-deep-eda-with-analogies` (Дворкин Евгений Владимирович,  B, 2026-12-03T14:13:36.503000)
   🧠 Google Quantum AI | Deep EDA with Analogies
-* `heliosli/baseline-pipeline-v1-starter` (Heliosli,  B, 2026-11-03T13:34:14.287000)
-  Baseline Pipeline — v1 Starter
+* `heliosli/public-dataset-pipeline-v2-updated` (Heliosli,  B, 2026-11-15T13:32:50.667000)
+  Public Dataset Pipeline — v2 Updated
 

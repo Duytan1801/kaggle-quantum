@@ -2920,3 +2920,16 @@ Board unchanged: v162 33.62262, rank 774, #4 34.16254, gap **+0.53992 GM**. With
 H79 killed and H72 capped out, **all priced lanes are now closed**. What remains is
 a construction that is simultaneously qubit-efficient and low-Toffoli — original
 algorithmic work with no measured price yet.
+
+### 2026-12-05 11:4x — the 33.62343 cohort is a further +0.00024 GM chemistry refit, not a lane
+
+`rdaccel/qcc-33-62343-bundle-ozertuu` (19 files) has the **same** invsqrt `19ac00a3`
+and **the same** angle words as our v162, but a different weight refit:
+`max|dW| = 0.4703`, `lambda_eff` **46.861532730627** against our
+**46.861869656187**, both at error_1/error_2 ~0.02 and E_gap 3.914898.
+Priced: **+0.00024 GM**. Its DQI is `3fb3bafb`, which the 48-salt audit rates below
+our `4b572141` in expectation, so the whole tree is not adoptable.
+This is the fourth consecutive public release whose entire gain is a weight refit
+of a few ppm. The public frontier's ceiling is now 33.62344, still
+**+0.5386 GM BELOW #4 (34.16254)**. Recorded as knowledge, not as bytes — another
+submission slot would buy 1/2200th of the gap.

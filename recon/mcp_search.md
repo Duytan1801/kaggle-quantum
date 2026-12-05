@@ -1,8 +1,8 @@
 # MCP ACTIVE SEARCH — paper candidate pool
 
-Generated 2026-12-05 02:43 UTC by `harness/mcp_search.py` (run 18).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
+Generated 2026-12-05 04:28 UTC by `harness/mcp_search.py` (run 19).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
 
-**0 NEW candidate(s)** (never surfaced before) and **102 still-un-adjudicated** candidate(s) from earlier wakes.
+**0 NEW candidate(s)** (never surfaced before) and **107 still-un-adjudicated** candidate(s) from earlier wakes.
 A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.md`.
 
 ## NEW this wake
@@ -44,6 +44,7 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | 2611.37787 | 2026-11-27 | chemistry | Analog preparation of absolutely maximally entangled states | 2026-12-01 | `chemistry-hamiltonian` |
 | doi:10.1088/2631-8695/aec0fe | 2026-11-27 | dqi | Experimental realisation of reversible quantum half adder and half-subtractor on IBM quantum device with coherence–decoherence noise analysis | 2026-12-02 | `dqi-berlekamp-massey` |
 | 2611.36406 | 2026-11-26 | chemistry | Efficient local counterdiabatic driving | 2026-12-01 | `chemistry-hamiltonian` |
+| doi:10.5281/zenodo.24568983 | 2026-11-26 | dqi | Quantum Dynamics on the Fixed 4D {3,4,3,4} Hyperbolic Honeycomb | 2026-12-03 | `dqi-conditional-routing` |
 | 2611.35335 | 2026-11-25 | chemistry | A common-gate-set, accuracy-matched comparison of quantum thermal-state preparation algorithms | 2026-12-01 | `chemistry-hamiltonian` |
 | 2611.34266 | 2026-11-25 | chemistry | Quantum Algorithm for Direct Estimation of Energy-Level Differences via Quantum Dynamics Simulation | 2026-12-01 | `chemistry-hamiltonian` |
 | 2611.35237 | 2026-11-25 | chemistry | Sidestepping the Sign Problem with Tensor Networks for Lattice Gauge Theory | 2026-12-01 | `tensor-contraction` |
@@ -57,6 +58,7 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | doi:10.70593/978-81-6632-218-1 | 2026-11-09 | dqi | Golden Age of Digital Trust: From Classical Cryptography to Post-Quantum Security and Zero-Knowledge Proofs | 2026-12-02 | `dqi-modular-arith` |
 | 2611.12985 | 2026-11-08 | dqi | Parametric Proof-Carrying Compilation for Quantum Error-Correction | 2026-12-01 | `qldpc-syndrome` |
 | 2611.11044 | 2026-11-08 | chemistry | Exact sampling beyond Fock inputs and linear optics: photon-number superpositions, photonic matrix-product states, adaptive and non-linear circuits | 2026-12-01 | `tensor-contraction` |
+| doi:10.1201/9781003536390 | 2026-11-06 | dqi | Quantum Searching and Optimization Algorithms: A Comprehensive Guide | 2026-12-02 | `dqi-conditional-routing` |
 | 2611.04179 | 2026-11-03 | dqi | Hardware-Efficient Reinforcement-Learned Scheduling for Quantum LDPC Decoders | 2026-12-01 | `qldpc-syndrome` |
 | 2611.04431 | 2026-11-03 | invsqrt | Reducing the arithmetic cost of quantum derivative pricing with language-model circuit design | 2026-12-02 | `ancilla-space-tradeoff` |
 | 2611.02345 | 2026-11-02 | invsqrt | MBUndo: Sound, Automatic, and Efficient Measurement-Based Uncomputation for Quantum Circuits | 2026-12-01 | `measurement-based` |
@@ -71,6 +73,7 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | 2610.13283 | 2026-10-09 | all | Circuit Design Problems in Binary Polynomial Quantum Optimization | 2026-12-03 | `reversible-synthesis-bound` |
 | 2610.06753 | 2026-10-05 | dqi | Discovering New Problems for Decoded Quantum Interferometry | 2026-12-01 | `decoded-interferometry` |
 | 2610.06667 | 2026-10-05 | dqi | Quantum Gibbs State Preparation via Relative Decoding: From Fast-Mixing Sources to Broader Target Classes | 2026-12-01 | `decoded-interferometry` |
+| 2610.05362 | 2026-10-04 | dqi | Shallow Quantum Circuits for Geometrically Local Lindblad Dynamics | 2026-12-02 | `dqi-conditional-routing` |
 | 2610.04987 | 2026-10-04 | dqi | Improved Upper and Lower Bounds for Quantum Convex-Body Volume Estimation | 2026-12-02 | `dqi-rev-lower-bound` |
 | 2610.05362 | 2026-10-04 | chemistry-loader | Shallow Quantum Circuits for Geometrically Local Lindblad Dynamics | 2026-12-02 | `factorized-boolean` |
 | 2610.03697 | 2026-10-02 | dqi | On The Complexity of Redundancy-Free Quantum Hamiltonians | 2026-12-01 | `decoded-interferometry` |
@@ -82,10 +85,12 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | 2610.01125 | 2026-10-01 | dqi | Multivariate Quantum Signal Processing | 2026-12-02 | `dqi-rev-lower-bound` |
 | doi:10.36227/techrxiv.176948226.67196109/v1 | 2026-1-27 | dqi | A Quantum Cost 9 Reversible Full Adder with Single-Toffoli Complexity | 2026-12-02 | `dqi-berlekamp-massey` |
 | 2609.31605 | 2026-09-25 | invsqrt | Measurement-Based Uncomputation from an Error Correction Perspective | 2026-12-01 | `measurement-based` |
+| 2610.00255 | 2026-09-24 | dqi | Testing and Verification of Quantum Compilers through Assurance Contracts and Evidence | 2026-12-02 | `dqi-conditional-routing` |
 | 2609.28882 | 2026-09-24 | dqi | Efficient Record-and-Replay Arithmetic for Quantum Elliptic-Curve Point Addition | 2026-12-02 | `dqi-rev-lower-bound` |
 | 2609.28882 | 2026-09-24 | chemistry-loader | Efficient Record-and-Replay Arithmetic for Quantum Elliptic-Curve Point Addition | 2026-12-02 | `classical-control-loading` |
 | 2609.16208 | 2026-09-14 | all | Link-middle-cut lower bounds for Clifford circuit synthesis | 2026-12-01 | `exact-cover-search` |
 | 2609.13388 | 2026-09-11 | chemistry-loader | CUDA-Q Logical: Retargetable Compilation for Fault-Tolerant Quantum Computing | 2026-12-02 | `classical-control-loading` |
+| doi:10.5281/zenodo.22678425 | 2026-09-09 | dqi | Paper 122AL: Sustained Exchange and Coupled Field–Strain Routing Live Contact Memory, Resolved Routing, and Chronological Exchange Cycles | 2026-12-03 | `dqi-conditional-routing` |
 | 2609.08058 | 2026-09-07 | chemistry-loader | From Bits to Qubits: The Theory and Practice of Quantum Data Encoding | 2026-12-02 | `factorized-boolean` |
 | 2609.05737 | 2026-09-04 | all | SAQC: A SAT-Aware Compilation Framework for QAOA-Based Quantum Optimization | 2026-12-01 | `exact-cover-search` |
 | 2609.05316 | 2026-09-04 | chemistry-loader | Compiling the 2D Fermi-Hubbard ground-state energy estimation algorithm for active volume quantum architectures | 2026-12-02 | `classical-control-loading` |
@@ -93,6 +98,7 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | 2608.17115 | 2026-08-17 | chemistry-loader | Block Encoding Non-Abelian Lattice Gauge Theory | 2026-12-02 | `classical-control-loading` |
 | 2607.27971 | 2026-07-30 | all | Optimizing Memory Efficiency and Index Ordering to Simulate Quantum Circuits Using Tensor Decision Diagrams | 2026-12-03 | `reversible-synthesis-bound` |
 | 2407.00736 | 2026-07-20 | chemistry-loader | AI-Empowered Quantum Circuit Synthesis and Compilation Optimization: Overview and Prospects | 2026-12-02 | `factorized-boolean` |
+| doi:10.5281/zenodo.21384284 | 2026-07-15 | dqi | SoK: The Atomic Cryptographic Substrate of Blockchains: A Post-Quantum Vulnerability and Migration Analysis | 2026-12-05 | `dqi-conditional-routing` |
 | 2607.13816 | 2026-07-15 | dqi | Quantum Algorithm for Elliptic Curve Discrete Logarithms with Space-Efficient Point Addition | 2026-12-02 | `dqi-hmr-uncompute` |
 | 2607.13816 | 2026-07-15 | dqi | Quantum Algorithm for Elliptic Curve Discrete Logarithms with Space-Efficient Point Addition | 2026-12-02 | `dqi-rev-lower-bound` |
 | 2607.14082 | 2026-07-15 | dqi | Building Shor's Algorithm in Lean: An Agentic Formalization of Quantum Attacks on RSA-2048 and P-256 | 2026-12-02 | `dqi-rev-lower-bound` |
@@ -107,7 +113,6 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | 2604.13812 | 2026-04-15 | all | AlphaCNOT: Learning CNOT Minimization with Model-Based Planning | 2026-12-03 | `reversible-synthesis-bound` |
 | doi:10.2478/qic-2026-0008 | 2026-03-01 | all | Quantum Circuit Optimization Techniques: A Literature Survey | 2026-12-03 | `reversible-synthesis-bound` |
 | 2602.13472 | 2026-02-13 | dqi | Non-Uniform Quantum Fourier Transform | 2026-12-02 | `dqi-additive-fft` |
-| 2602.11603 | 2026-02-12 | dqi | Dissipative continuation for ground-state preparation at chemical transition states | 2026-12-02 | `dqi-conditional-routing` |
 | 2504.17090 | 2026-01-01 | chemistry-loader | Resource‐Efficient Quantum Circuit Design for Reversible Logic Implementation | 2026-12-02 | `factorized-boolean` |
 | openalex:W7236952839 | 2026-01-01 | chemistry-loader | Quantum Algorithms for Constraint Optimization and Circuit Synthesis. A NISQ journey | 2026-12-02 | `factorized-boolean` |
 | openalex:W7236952839 | 2026-01-01 | all | Quantum Algorithms for Constraint Optimization and Circuit Synthesis. A NISQ journey | 2026-12-02 | `reversible-synthesis-bound` |
@@ -178,6 +183,8 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
   * Abstract This paper presents reversible implementations of a half adder and a half subtractor suited for noisy intermediate-scale quantum hardware, described using a minimal gate set such as NOT ( X ) , CNOT ( C X ) , and Toffoli ( C C X ) , and processed in a Qiskit-IBMQ codesign environment. The proposed circuits are compiled and evaluated on the IBM Quantum Brisbane backend. For each computational-basis input, the
 * **2611.36406** — Efficient local counterdiabatic driving
   * Counterdiabatic (CD) driving removes the need for slow driving in adiabatic state preparation by suppressing unwanted transitions, but computing and implementing CD drives remain challenging in many-body quantum systems. Several recent schemes construct universal approximations t… [truncated]
+* **doi:10.5281/zenodo.24568983** — Quantum Dynamics on the Fixed 4D {3,4,3,4} Hyperbolic Honeycomb
+  * This paper tests how much continuum-like physics can arise from one fixed, reversible quantum cellular automaton in four curved (hyperbolic) dimensions, and maps out exactly where extra structure becomes mathematically unavoidable. Instead of placing quantum updates on a flat grid where excitations linger or recycle in finite boxes, the model evolves on a rigid four-dimensional hyperbolic honeycomb made of 24-cells w
 * **2611.35335** — A common-gate-set, accuracy-matched comparison of quantum thermal-state preparation algorithms
   * Quantum thermal-state preparation algorithms report costs in incommensurable currencies: oracle queries, Hamiltonian evolution time, or device gate depth. We show that the gap between an algorithm's own currency and a realizable circuit is method-dependent: under second-order pro… [truncated]
 * **2611.34266** — Quantum Algorithm for Direct Estimation of Energy-Level Differences via Quantum Dynamics Simulation
@@ -204,6 +211,8 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
   * We present PC-QEC, a proof-carrying compilation framework for quantum error correction parameterized by both code distance and syndrome-extraction scheme. It covers all four schemes---Standard, Flag, Shor and Knill---with circuit-level distance guarantees for every legal code dis… [truncated]
 * **2611.11044** — Exact sampling beyond Fock inputs and linear optics: photon-number superpositions, photonic matrix-product states, adaptive and non-linear circuits
   * Clifford and Clifford's algorithm samples single-photon boson sampling exactly, one output mode at a time, by adding the input photons in a uniformly random order. We extend this construction to other input states and to adaptive and non-linear circuits. It applies whenever non-n… [truncated]
+* **doi:10.1201/9781003536390** — Quantum Searching and Optimization Algorithms: A Comprehensive Guide
+  * This book offers a rigorous and forward-looking exploration of one of the most consequential frontiers in modern computation: the use of quantum mechanics to accelerate search, optimization, learning, simulation, and secure information processing. It begins by establishing the conceptual and mathematical foundations of quantum computation, including quantum gates, circuit design, quantum parallelism, and the distinct
 * **2611.04179** — Hardware-Efficient Reinforcement-Learned Scheduling for Quantum LDPC Decoders
   * Quantum low-density parity-check (QLDPC) codes are promising for fault-tolerant quantum computing, but their decoding algorithms present significant hardware implementation challenges. Reinforcement-learned sequential belief propagation (RL-S) improves the error-correction perfor… [truncated]
 * **2611.04431** — Reducing the arithmetic cost of quantum derivative pricing with language-model circuit design
@@ -232,14 +241,10 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
   * Decoded quantum interferometry (DQI) uses classical error correction to solve optimization problems, but it is hard to tell which problems could give it a quantum advantage. We develop soundness rules that screen candidate problems by their code parameters, decoding guarantees an… [truncated]
 * **2610.06667** — Quantum Gibbs State Preparation via Relative Decoding: From Fast-Mixing Sources to Broader Target Classes
   * Provable guarantees for preparing quantum Gibbs states, such as rapid mixing or gapped coherent preparation paths, are known only for restricted Hamiltonian families and usually must be re-derived for each new family. Building on homomorphic polynomial transduction, a generalizat… [truncated]
-* **2610.04987** — Improved Upper and Lower Bounds for Quantum Convex-Body Volume Estimation
-  * Estimating the volume of a high-dimensional convex body is a fundamental problem in theoretical computer science. Given a quantum membership oracle for a convex body $K\subset\mathbb{R}^d$, we show that estimating $\mathrm{vol}(K)$ to relative error $\varepsilon$ takes $\widetilde O(d^{5/2}+d^{3/2}/\varepsilon)$ queries. This improves the previous quantum upper bound $\widetilde O(d^3+d^{9/4}/\varepsilon)$ of Chakrab
 * **2610.05362** — Shallow Quantum Circuits for Geometrically Local Lindblad Dynamics
   * Open-system dynamics govern decoherence, transport, and engineered dissipation in quantum many-body systems. We propose a quantum algorithm for simulating time-independent, finite-range Lindblad dynamics with bounded local strength on a constant-dimensional lattice of $n$ sites, allowing noncommuting jump operators. For time $T\ge1$ and diamond-norm error at most $ε$, it has depth $O(T\operatorname{polylog}(nT/ε))$ a
-* **2610.03697** — On The Complexity of Redundancy-Free Quantum Hamiltonians
-  * We consider a class of redudancy-free Hamiltonians, which are those where the trace vanishes for any product of Hamiltonian terms in which at least one term appears an odd number of times. This includes Hamiltonians which are sums of products of Paulis with no relations between t… [truncated]
-* **2610.03645** — Exponential quantum space advantage in random data streams
-  * We show two unconditional quantum space advantages in the random-order streaming model. First, we show the Yamakawa-Zhandry Code Intersection problem admits exponential quantum advantage in the streaming model when its inputs are streamed in random order. This means quantum compu… [truncated]
+* **2610.04987** — Improved Upper and Lower Bounds for Quantum Convex-Body Volume Estimation
+  * Estimating the volume of a high-dimensional convex body is a fundamental problem in theoretical computer science. Given a quantum membership oracle for a convex body $K\subset\mathbb{R}^d$, we show that estimating $\mathrm{vol}(K)$ to relative error $\varepsilon$ takes $\widetilde O(d^{5/2}+d^{3/2}/\varepsilon)$ queries. This improves the previous quantum upper bound $\widetilde O(d^3+d^{9/4}/\varepsilon)$ of Chakrab
 
 ## Why each query exists
 
@@ -285,7 +290,7 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | `tensor-contraction` | chemistry | 10 | 0 | 120 | arxiv |
 | `dyadic-rotation` | all | 4 | 0 | 180 | arxiv |
 | `exact-cover-search` | all | 7 | 0 | 120 | arxiv |
-| `dqi-conditional-routing` | dqi | 1 | 0 | 365 | arxiv |
+| `dqi-conditional-routing` | dqi | 7 | 0 | 365 | openalex |
 | `dqi-hmr-uncompute` | dqi | 4 | 0 | 365 | openalex |
 | `dqi-additive-fft` | dqi | 1 | 0 | 365 | openalex |
 | `dqi-chien-forney` | dqi | 1 | 0 | 365 | openalex |

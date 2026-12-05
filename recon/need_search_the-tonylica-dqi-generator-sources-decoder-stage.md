@@ -1,6 +1,6 @@
 # Model-driven search: the tonylica dqi generator sources: decoder stages, selector, stages.json for the 900-qubit MBUC decoder
 
-run 2026-12-05 02:26:14 (UTC) — `harness/need_search.py`
+run 2026-12-05 04:26:13 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 

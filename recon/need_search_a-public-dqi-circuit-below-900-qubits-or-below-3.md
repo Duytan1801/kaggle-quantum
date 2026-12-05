@@ -1,6 +1,6 @@
 # Model-driven search: a public DQI circuit below 900 qubits or below 316000 Toffoli per shot for the Reed-Solomon MBUC decoder
 
-run 2026-12-05 02:26:20 (UTC) — `harness/need_search.py`
+run 2026-12-05 04:26:19 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
