@@ -2896,3 +2896,27 @@ Remaining levers, priced at the exact cube-root rate on the v162 bytes:
 (`work/ACTIVE_BUILD.md`): a new *relation generator* for the five hard loader groups,
 not a re-parameterisation of ThemBones C-4 (whose closure failure is structural —
 48/48 plan-space trials, `work/recon/h72_plan_space_search_2026-12-03.md`).
+
+### 2026-12-05 09:5x — H72 rank-floor lane CLOSED with a hard bound: the checked plan exists but exceeds the 128-qubit cap
+
+The pre-registered probe answered the structural question. C-4's 48/48 closure
+failure was **not** "no plan exists": `r62_chem_bilin_mask.py` (the parity-swap /
+relation-space engine that C-4 never invokes) found a **checked** k=0 plan in 18 s —
+`TOTAL 185 = 151 + 7 + 27` products, `PLAN CHECKED on all 77 x 16 addresses`.
+
+But emitting that plan through `r58_chem_kept_emit.py` fails with
+**`ValueError: out of qubits`**: the 82 available free wires (46..127) cannot hold the
+helpers under **`QUBIT_CAP=128`**. The shipped k=0 respects the cap only because its
+**measurement-cache construction reclaims helper wires with HMR**. The cheapest
+embeddable static variant (`spill only`, 205 products -> ~279 CCX with infra) is
+still worse than the shipped 245 CCX.
+
+⇒ **the rank-floor target 3,225 -> 2,867 CCX/pass (+0.64758 GM) is capped out on
+this word table.** The 155-193 CCX excess of the five hard loaders is the price of
+`QUBIT_CAP=128`, not a search defect. H72 is **CLOSED with a hard bound**. Evidence:
+`work/recon/loader_construction_families_2026-12-05.md` (full opcode census + probe).
+
+Board unchanged: v162 33.62262, rank 774, #4 34.16254, gap **+0.53992 GM**. With
+H79 killed and H72 capped out, **all priced lanes are now closed**. What remains is
+a construction that is simultaneously qubit-efficient and low-Toffoli — original
+algorithmic work with no measured price yet.

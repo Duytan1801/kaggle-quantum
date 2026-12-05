@@ -1,6 +1,6 @@
 # Model-driven search: cold-rebuild the Q899 DQI decoder from jackvd's Apache-2.0 source: dqi-dual-moment-decoder, dqi_q899_public_logic_20261202/rebuild_waves.py with the e330 parent and 21-chart reference, native sha 710960df781d936ed4700e894d0a42b0dc438e7714c1ad55d04c4547829ce070, official verify at 102400 shots / batch 256 / log2-delta -128
 
-run 2026-12-05 00:25:30 (UTC) — `harness/need_search.py`
+run 2026-12-05 02:26:28 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 

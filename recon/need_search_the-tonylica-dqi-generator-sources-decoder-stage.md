@@ -1,6 +1,6 @@
 # Model-driven search: the tonylica dqi generator sources: decoder stages, selector, stages.json for the 900-qubit MBUC decoder
 
-run 2026-12-05 00:25:14 (UTC) — `harness/need_search.py`
+run 2026-12-05 02:26:14 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -32,9 +32,9 @@ run 2026-12-05 00:25:14 (UTC) — `harness/need_search.py`
 
 * `evgendvorkin/google-quantum-ai-deep-eda-with-analogies` (Дворкин Евгений Владимирович,  B, 2026-12-03T14:13:36.503000)
   🧠 Google Quantum AI | Deep EDA with Analogies
-* `asteriospanoras/qcc-lb-33-62285-and-how-we-reached-here` (Asterios Panoras,  B, 2026-12-03T01:00:20.653000)
-  QCC | LB:33.62285 and how we reached here
-* `prvsiyan/verifier-guided-quantum-circuit-optimization` (prvsiyan,  B, 2026-12-03T22:30:59.667000)
+* `asteriospanoras/the-qubit-trap-why-fewer-toffolis-can-lose` (Asterios Panoras,  B, 2026-12-05T01:09:29.597000)
+  The Qubit Trap | Why Fewer Toffolis Can Lose
+* `prvsiyan/verifier-guided-quantum-circuit-optimization` (prvsiyan,  B, 2026-12-05T00:43:43.533000)
   Verifier-Guided Quantum Circuit Optimization
 * `mizeroluckygall/quantum-circuits-33-135-verifier-guided-refit` (Mizero Lucky Gall,  B, 2026-11-21T19:19:40.657000)
   Quantum Circuits | 33.135 Verifier-Guided Refit
