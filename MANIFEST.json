@@ -21,8 +21,8 @@
    "size": 41717
   },
   "state/KERNEL_WATCH.md": {
-   "sha256": "a2d5eeebd4648b369c83cae414577c21f41b9946e9c47f3efd7466e03d806c16",
-   "size": 202862
+   "sha256": "1fc9425c187a423d28fbd4e29ca4f3fd1eb2e07112c8241f7e359a6eb0de9714",
+   "size": 205035
   },
   "state/RESEARCH_STATE.md": {
    "sha256": "a0c36832dffa17ea91e2947fa7444478bc2c00ed37f031e5cec740447af8f109",
@@ -41,16 +41,16 @@
    "size": 408726
   },
   "harvest/watch.log": {
-   "sha256": "1519dead18b80f726f362f7cc8b5d6b0dd1d9a7c23aac1d9489e3d87e397f542",
-   "size": 1067963
+   "sha256": "b6d153f2304d6e5a871e6724bb776ffb3b46e50704d751628ceb813d527546e8",
+   "size": 1068024
   },
   "harvest/PENDING.tsv": {
-   "sha256": "4287a786340aaa38891a09a12edbbbd5dc09cb7bf4323310d7de4afba749ff82",
-   "size": 580
+   "sha256": "67b4f6df30ee4ff29d1b863d25076fbb8208f74edd3d72713be6a61045e9cc3c",
+   "size": 772
   },
   "harvest/SEEN.tsv": {
-   "sha256": "1f4acbcc900c808e65960278247b308b2bd412697f73d2722f3c7708e32754d4",
-   "size": 185872
+   "sha256": "1f8d4bc68150d83ddf09a169133b79128bfe1ddb3b66e8590770938cba3004fd",
+   "size": 186064
   },
   "harvest/AUTHORS.txt": {
    "sha256": "484e1af92fe3f493582deba966e756ec53fa3a25820cb33eefbf88c3af1f7b24",
@@ -317,8 +317,8 @@
    "size": 3157
   },
   "tools/evo_seed.py": {
-   "sha256": "af404b8fb40bfc603fcb2e8d9113ac1ea521019ee27cb81c19d796f22fd4263f",
-   "size": 5991
+   "sha256": "2d6dd646ee09f74940226ba2c0ba3fd6013a5b133aa9a65a7a1bf454b15f3784",
+   "size": 7935
   },
   "tools/chem_shape_rank_opt.py": {
    "sha256": "7621e176e9f4758b8ed2e1b968606dcf2e0c7db6ce22c30520995dec248b1ff4",
@@ -2061,8 +2061,8 @@
    "size": 2354
   },
   "recon/active_research.md": {
-   "sha256": "5530d1718b968ccdc1c0fc2a71251b055c04f0a085f508ea276141d4e52e5bd3",
-   "size": 1021
+   "sha256": "89f04fba07ff1bf7667620c41ac7a55e83c34a77570d02b84a8115f0618c2757",
+   "size": 1023
   },
   "recon/lit_paper_sensor_fix_2026-12-02.md": {
    "sha256": "d5feab8f27dbf0dc2fe76761f162dea07eb94ce5c25b7f54ad9e4a82b5da6205",

@@ -66,6 +66,50 @@ CAPS_VARIANTS = {
     "caps_h137_div37": "H1=37,DIV1=37",
 }
 
+# ---------------------------------------------------------------------------
+# Continuous search: a bounded sample of the knob CROSS-PRODUCT.
+#
+# WHY random sampling rather than the fixed list: the fixed 16 combos are
+# consumed in one pass, the queue drains, and the lab starves again (that was
+# the original defect). Sampling the cross-product with a fixed seed keeps the
+# numbering reproducible while giving the lab fresh work every wake: each cap
+# value crossed with each boolean knob and each env value.
+# ---------------------------------------------------------------------------
+CAP_VALUES = ["", "H1=36", "H1=37", "H1=38", "H1=37,DIV1=37", "H1=37,DIV1=37,DIV2=37",
+              "H1=38,DIV1=38,DIV2=38,END=38", "H1=36,DIV1=36,DIV2=36,END=36"]
+BOOL_KNOBS = ["FC_XFREE", "FC_RELAX_ALL", "CHIACC", "C1WIDE", "C1INIT", "C1MIX",
+              "C1MIXBEST", "CHIPROG8", "FC2_S"]
+BOOL_VALUES = ["1", "0"]
+SAMPLE_LEN = 24
+MUTATION_SEED = 20261206
+
+
+def mutate_configs(n: int = SAMPLE_LEN) -> list[tuple[str, dict]]:
+    import random
+    rng = random.Random(MUTATION_SEED)
+    out = []
+    seen = set()
+    for _ in range(200):
+        if len(out) >= n:
+            break
+        caps = rng.choice(CAP_VALUES)
+        knobs = {}
+        for _ in range(rng.randint(1, 3)):
+            knobs[rng.choice(BOOL_KNOBS)] = rng.choice(BOOL_VALUES)
+        env = {"S5LEND": rng.choice(["1", "0"])}
+        key = json.dumps([caps, knobs, env], sort_keys=True)
+        if key in seen:
+            continue
+        seen.add(key)
+        name = ("seed_mx_" + json.dumps([caps, knobs, env], sort_keys=True,
+                                        separators=(",", ":"))).replace('"', "")[:80]
+        out.append((name, {
+            "leg": "invsqrt", "builder": "isr",
+            "source": "work/gens/q2026_v154/isr",
+            "env": env, "stack_env": knobs, "caps": caps, "timeout": 2400,
+        }))
+    return out
+
 
 def isr_configs() -> list[tuple[str, dict]]:
     out = []
@@ -129,6 +173,7 @@ def main() -> int:
     gen = []
     if a.leg in ("invsqrt", "all"):
         gen += isr_configs()
+        gen += mutate_configs()
     if a.leg in ("dqi", "chemistry", "all"):
         gen += artifact_configs()
 
