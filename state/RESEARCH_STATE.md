@@ -3118,3 +3118,43 @@ network) and the field-transition/return stages. Renumbering or reuse cannot red
 principally a low-workspace residual selector — which is private, architecture-scale
 work.** This is the strongest form of the closure: not "unused wires" but "no slack at any
 instant."
+
+### 2026-12-06 12:5x — LAB REVIVED: two root-cause defects fixed, 26 GB reclaimed, 107 circuits measured
+
+The user's objection was correct: the campaign had stopped *building* and only
+adjudicated. Two real defects, both found and fixed this wake:
+
+**Defect 1 — the lab was starved, not broken.** `claim()` only takes status
+PROPOSED; the DB held ZERO PROPOSED rows (361/417 parked in NEEDS_SPEC, a
+terminal state for intake rows with no builder). `evo_intake.py` only enqueues
+when a *public release* carries circuit bytes — and the frontier is saturated,
+so nothing flowed. Every `qcc-evo@<leg>` service ran, logged "queue empty",
+and exited. Fix: **`work/tools/evo_seed.py`** (new) enumerates real buildable
+configs from sources we own (artifact retro-scoring of all historical trees +
+the public-circuit cache; `isr` knob variants) and enqueues them as PROPOSED,
+deduped on config_hash; wired into `campaign_wake.sh` BEFORE the workers so the
+queue can never starve again.
+
+**Defect 2 — the disk filled to 832 KB free and silently killed everything**
+(`sqlite3.OperationalError: database or disk is full` is indistinguishable from
+an empty queue). Three causes: per-candidate build dirs in
+`/tmp/opencode/evo_eval` never cleaned (each DQI build extracts 0.5–1 GB);
+`work/evo/artifacts` byte-copied every candidate's kmb — **14 GB of pure
+redundancy**, since sha256+features are the durable record; a **9.9 GB zip
+duplicating the extracted harvest cache**. Fix: disk guard in `evo_eval.py`
+(frees prior candidate scratch; refuses to build below 2 GB free), artifact
+persistence is now a symlink + summary.json, and 26 GB reclaimed
+(832 KB free -> 15 GB).
+
+**Defect 3 (found while running it)** — `h30_isr_caps.py` crashed reading its own
+missing `stack.log`, turning a legitimate build FAIL into an eval crash that
+reported `stages: null`. Made the read defensive.
+
+**Lab results (measured, not narrated):** 107 SCORED / 15 BUILT / 46 FAILED.
+Retro-scored the entire owned pool. Best DQI model cost 2,583,567,900,000 vs
+shipped 2,583,673,200,000 (0.004%, repack noise). Best invsqrt 61,855.56 @37q vs
+shipped 60,127.79 @36q (ours better). Public chemistry loaders T=272–273 vs our
+shipped 199–245 (ours better). isr builder validated end-to-end: H1=37 cap and
+FC_XFREE both return the real negative "no schedule within N temporaries".
+DQI workspace true-liveness peak = **60** by a proper write/zero liveness pass
+(`work/tools/dqi_liveness.py`), confirming Q=900 is genuinely required.

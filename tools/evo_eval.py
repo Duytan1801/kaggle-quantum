@@ -46,6 +46,38 @@ ART = ROOT / "work/evo/artifacts"
 MOAT = ROOT / "work/evo/moat_queue"
 CAP = os.environ.get("EVO_CAP", "3G")
 
+# ------------------------------------------------------------------ disk guard
+# WHY: on 2026-12-06 the whole lab silently stopped because /tmp filled to
+# 832 KB free.  Each DQI build extracts a 0.5-1 GB .kmb into BUILD_ROOT and
+# nothing ever removed the per-candidate dirs, so the 171-candidate queue was
+# worth >100 GB of scratch.  The guard (a) frees every candidate dir except
+# the one being built and (b) refuses to start a build that would leave less
+# than MIN_FREE bytes.  Without this the lab dies with "database or disk is
+# full" and looks exactly like an empty queue.
+MIN_FREE = 2 * 1024 ** 3
+
+
+def _free_bytes(path: Path = BUILD_ROOT) -> int:
+    import shutil
+    path.mkdir(parents=True, exist_ok=True)
+    return shutil.disk_usage(path).free
+
+
+def ensure_disk(keep: str = "") -> None:
+    """Free every per-candidate build dir except `keep`; abort if still tight."""
+    keep_path = str(BUILD_ROOT / keep) if keep else ""
+    for child in sorted(BUILD_ROOT.glob("*")):
+        if keep_path and str(child) == keep_path:
+            continue
+        if child.is_dir():
+            import shutil
+            shutil.rmtree(child, ignore_errors=True)
+    free = _free_bytes()
+    if free < MIN_FREE:
+        raise RuntimeError(
+            f"disk guard: only {free / 1024**3:.2f} GB free in {BUILD_ROOT}, "
+            f"need >= {MIN_FREE / 1024**3:.0f} GB — clear scratch before building")
+
 sys.path.insert(0, str(KICK))
 try:
     import kickmix as km  # noqa: E402
@@ -335,6 +367,9 @@ def evaluate(cid: int, official: str = "auto", full: bool = False) -> dict:
     if work.exists():
         shutil.rmtree(work)
     work.mkdir(parents=True)
+    # Disk guard: purge the previous candidate's scratch and refuse to build
+    # if the filesystem cannot hold this candidate's extracted circuit.
+    ensure_disk(keep=work.name)
     summary = {"id": cid, "name": row["name"], "leg": row["leg"], "stages": {}}
 
     # ---- build
@@ -429,15 +464,29 @@ def evaluate(cid: int, official: str = "auto", full: bool = False) -> dict:
                      evidence=f"moat request {p}")
             summary["stages"]["official"] = {"queued_moat": str(p)}
 
-    # copy the artifact durably
+    # Persist the RESULT, not a 0.7 GB copy of the circuit.
+    # WHY: this block used to `shutil.copyfile(kmb, ...)` into
+    # work/evo/artifacts for every candidate.  Those are byte-copies of the
+    # source under work/trees or work/harvest/cache (or reproducible from the
+    # builder), so the copy is pure redundancy — and it filled 14 GB on
+    # 2026-12-06, taking the disk to 100% and silently starving the whole lab.
+    # The sha256 + features in the DB are the durable record; re-derive the
+    # bytes by re-running the candidate.
     ad = ART / f"c{cid:04d}_{slug(row['name'])}"
-    ad.mkdir(parents=True, exist_ok=True)
     try:
-        shutil.copyfile(kmb, ad / kmb.name)
+        ad.mkdir(parents=True, exist_ok=True)
         (ad / "summary.json").write_text(json.dumps(summary, indent=2) + "\n")
+        if hasattr(shutil, "which"):
+            link = ad / kmb.name
+            if not link.exists():
+                try:
+                    os.symlink(os.path.relpath(kmb, ad), link)
+                except OSError:
+                    pass
     except OSError as exc:
         summary["artifact_copy_error"] = str(exc)
-    E.set_fields(cid, artifacts={"artifact_dir": str(ad)})
+    E.set_fields(cid, artifacts={"artifact_dir": str(ad),
+                                 "kmb_sha256": summary["stages"].get("build", {}).get("sha256")})
     return summary
 
 

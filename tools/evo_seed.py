@@ -1,0 +1,165 @@
+#!/usr/bin/env python3
+"""evo_seed.py — keep the build lab FED.
+
+WHY
+---
+On 2026-12-06 the lab was found dead: `qcc-evo@<leg>` services ran every 4 min
+and every one logged "queue empty", because `claim()` only takes candidates in
+status PROPOSED and the DB held **zero** PROPOSED rows (361 of 417 stuck in
+NEEDS_SPEC — that status is a terminal parking lot for intake rows with no
+builder, never a work source).  `evo_intake.py` only enqueues when a *public
+release* carries circuit bytes, and the frontier is saturated, so nothing flowed.
+
+This is the missing producer. It generates REAL buildable candidates from the
+sources we already own and enqueues them as PROPOSED:
+
+  artifact  — retro-score every circuit on disk (our historical trees + the
+              public-circuit cache), so the lab measures the whole pool.
+  isr       — knob variants for the invsqrt generator (caps / env / stack-env).
+  dqi_edit  — placeholder reserved for exact KMX rewrites once a liveness
+              analysis identifies reclaimable workspace.
+
+Everything it enqueues is deduped by `E.add` on config_hash, so re-running is
+free and idempotent. It never touches submitted bytes.
+
+Usage:
+  python3 work/tools/evo_seed.py [--leg invsqrt|chemistry|dqi|all] [--dry-run]
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import pathlib
+import sys
+
+ROOT = pathlib.Path("/home/bandoc/Downloads/opencode")
+sys.path.insert(0, str(ROOT / "work/tools"))
+import evo_engine as E  # noqa: E402
+
+# ---------------------------------------------------------------------------
+# invsqrt knob surface (work/tools/h30_isr_caps.py --caps / --env / --stack-env)
+# These are the knobs the historical SCORED rows used, plus live knobs.
+# ---------------------------------------------------------------------------
+ISR_BASE = {"S5LEND": "1"}
+ISR_VARIANTS = [
+    ("baseline_s5lend1", {}, {}, "regression keep"),
+    ("s5lend0", {"S5LEND": "0"}, {}, "endpoint"),
+    ("fc_xfree", {}, {"FC_XFREE": "1"}, "wire_free"),
+    ("fc_relax0", {}, {"FC_RELAX_ALL": "0"}, "wire_free"),
+    ("chiacc0", {}, {"CHIACC": "0"}, "h1_acc"),
+    ("chiacc29", {}, {"CHIACC": "29"}, "h1_acc"),
+    ("c1wide", {}, {"C1WIDE": "1"}, "h1_add"),
+    ("c1init", {}, {"C1INIT": " " "1"}, "h1_add"),
+    ("c1mix0", {}, {"C1MIX": "0"}, "h1_add"),
+    ("c1mixbest0", {}, {"C1MIXBEST": "0"}, "h1_add"),
+    ("chiprog8", {}, {"CHIPROG8": "1"}, "h1_acc"),
+    ("chimode_plain", {}, {"CHIMODE": "plain"}, "h1_acc"),
+    ("fc2_s57", {}, {"FC2_S": "5,7"}, "h1_split"),
+    ("caps_h137", {}, {}, "caps"),
+    ("caps_h137_div37", {}, {}, "caps"),
+    ("keep_r56_j", {}, {}, "divider"),
+]
+
+# caps strings for the I39_CAPS variants (documented in h30_isr_caps.py)
+CAPS_VARIANTS = {
+    "caps_h137": "H1=37",
+    "caps_h137_div37": "H1=37,DIV1=37",
+}
+
+
+def isr_configs() -> list[tuple[str, dict]]:
+    out = []
+    for name, env, stack, mech in ISR_VARIANTS:
+        cfg = {
+            "leg": "invsqrt",
+            "builder": "isr",
+            "source": "work/gens/q2026_v154/isr",
+            "env": {**ISR_BASE, **env},
+            "stack_env": dict(stack),
+            "caps": CAPS_VARIANTS.get(name, ""),
+            "timeout": 2400,
+        }
+        if name == "keep_r56_j":
+            cfg["keep_r56"] = True
+            cfg["stack_env"] = {"R56_LEV": "J"}
+        out.append((f"seed_{name}", cfg))
+    return out
+
+
+def artifact_configs() -> list[tuple[str, dict]]:
+    """Every circuit we own, for retro-scoring by the lab."""
+    out = []
+    seen: set[tuple[str, str]] = set()
+    for kmb in sorted(ROOT.glob("work/trees/*/[a-z]*.kmb")):
+        if kmb.name in ("dqi.kmb", "submission.npz"):
+            pass
+        leg = "dqi" if kmb.name == "dqi.kmb" else (
+            "chemistry" if "angle" in kmb.name else "invsqrt")
+        key = (leg, kmb.name)
+        rel = str(kmb.relative_to(ROOT))
+        if (leg, rel) in seen:
+            continue
+        seen.add((leg, rel))
+        out.append((f"artifact_{leg}_{kmb.parent.name}_{leg}_{kmb.stem}",
+                    {"builder": "artifact", "leg": leg, "kmb": rel}))
+    # the public circuit cache (manwithacat dataset)
+    for kmb in sorted((ROOT / "work/harvest/cache").glob("**/*.kmb")):
+        rel = str(kmb.relative_to(ROOT))
+        leg = "dqi" if "/dqi/" in rel else (
+            "chemistry" if "angle" in kmb.name else "invsqrt")
+        name = f"artifact_pub_{kmb.stem}"
+        if any(n == name for n, _ in out):
+            continue
+        out.append((name, {"builder": "artifact", "leg": leg, "kmb": rel}))
+    return out
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--leg", default="all",
+                    choices=["invsqrt", "chemistry", "dqi", "all"])
+    ap.add_argument("--dry-run", action="store_true")
+    a = ap.parse_args()
+
+    con = E.connect()
+    E.init_db(con)
+    created = skipped = 0
+    new = []
+
+    gen = []
+    if a.leg in ("invsqrt", "all"):
+        gen += isr_configs()
+    if a.leg in ("dqi", "chemistry", "all"):
+        gen += artifact_configs()
+
+    for name, cfg in gen:
+        leg = cfg.get("leg") or a.leg
+        if a.dry_run:
+            print(f"  would enqueue {leg:10s} {name}")
+            continue
+        cid, made = E.add(leg, name, cfg, mechanism=cfg.get("mechanism", "seed"))
+        if made:
+            created += 1
+            new.append((cid, leg, name))
+        else:
+            skipped += 1
+
+    con.commit()
+    print(f"evo_seed: {created} PROPOSED, {skipped} already known (dedup on config_hash)")
+    for cid, leg, name in new[:40]:
+        print(f"  c{cid:04d} {leg:10s} {name}")
+    if len(new) > 40:
+        print(f"  ... {len(new) - 40} more")
+
+    by = {}
+    for leg in ("invsqrt", "chemistry", "dqi"):
+        n = con.execute(
+            "SELECT count(*) FROM candidates WHERE leg=? AND status='PROPOSED'",
+            (leg,)).fetchone()[0]
+        by[leg] = n
+    print("queue depth now:", by)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

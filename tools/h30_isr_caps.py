@@ -210,7 +210,13 @@ def main() -> int:
                              str(home / 'prog/dq18c.staged.json'), a.cores],
                             cwd=home, env=env, stdout=fh,
                             stderr=subprocess.STDOUT).returncode
-    tail = log.read_text(errors='replace').splitlines()
+    # Defensive: the stack can fail before/without creating the log (or a disk
+    # guard can have purged a sibling), and crashing here turns a legitimate
+    # build FAIL into an eval crash that reports stages=null.  Read what exists.
+    try:
+        tail = log.read_text(errors='replace').splitlines()
+    except OSError as exc:
+        tail = [f'<stack log unreadable: {exc}>']
     print(f'== rc={rc}; log {log}')
     for line in tail:
         if any(k in line for k in ('per-tag caps', 'peak live', 'relabel', 'post-chain final',

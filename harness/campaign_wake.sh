@@ -144,6 +144,19 @@ if [ -f "$PROJ/work/tools/evo_intake.py" ]; then
     || log "evo intake FAILED (rc=$?) — findings stay in the verdict queues"
   log "evo intake done -> work/evo/evo.sqlite3"
 fi
+# THE PRODUCER THE LAB WAS MISSING (fixed 2026-12-06).  evo_intake.py only
+# enqueues when a *public release* carries circuit bytes, and the frontier is
+# saturated, so the queue drained to zero PROPOSED rows and every worker
+# logged "queue empty" -- the lab looked dead while the wake pipeline was
+# healthy.  evo_seed.py generates REAL buildable configs from the sources we
+# already own and enqueues them as PROPOSED (deduped on config_hash).  Run it
+# BEFORE the workers so the queue can never starve again.
+if [ -f "$PROJ/work/tools/evo_seed.py" ]; then
+  timeout 300 "$PROJ/work/toolchain/venv/bin/python" \
+    "$PROJ/work/tools/evo_seed.py" --leg all >>"$LOG" 2>&1 \
+    || log "evo seed FAILED (rc=$?) — queue may starve"
+  log "evo seed done -> work/evo/evo.sqlite3"
+fi
 if [ -f /home/bandoc/.config/systemd/user/qcc-evo@.service ]; then
   for leg in invsqrt chemistry dqi; do
     if ! systemctl --user is-active "qcc-evo@$leg" >/dev/null 2>&1; then
