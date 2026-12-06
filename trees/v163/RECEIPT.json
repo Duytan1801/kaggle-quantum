@@ -1,0 +1,53 @@
+{
+ "gm_gain": 8.174443549791022e-05,
+ "measured_utc": "2026-12-05T09:36:01+00:00",
+ "portfolio": "v163_eigenos_chem",
+ "predicted_gm": 33.622738216272865,
+ "provenance": {
+  "chemistry": "EigenOS Quantum orthant-wise L-BFGS one-norm refit (8f8703e9) of the published Apache-2.0 factorisation, from public dataset nicks037/eigenos-quantum-vqcc-our-own-build-variant",
+  "dqi": "4b572141 (tonylica-derived, ours since v135), byte-identical to v162",
+  "invsqrt": "Aaron Flouro 19ac00a3 (Apache-2.0), byte-identical to v162"
+ },
+ "ratios": {
+  "dfthcsos": 13.735758104439599,
+  "dqi": 80.11844881876,
+  "invsqrt": 34.539342932441315
+ },
+ "shas_ok": true,
+ "v162_gm": 33.62265647183737,
+ "verdict": "V163-RECEIPT-PASS (chemistry measured this wake with the unmodified official verifier from the EigenOS Quantum public dataset; invsqrt and dqi are BYTE-IDENTICAL to v162, whose receipts carry over unchanged)",
+ "verifies": {
+  "dfthcsos": {
+   "E_gap": 3.914898000017274,
+   "error_1": 0.01999999995994547,
+   "error_2": 0.019999999960233394,
+   "lambda_eff": 46.861527861796354,
+   "num_qubits": 405,
+   "score": 244296642.5880023,
+   "status": "PASS",
+   "submission_sha256": "8f8703e915ed49e55765a694f8c8c6a26ec86456059bab8afba7dee178bb16a5",
+   "toffoli_count": 12872.0
+  },
+  "dqi": {
+   "circuit_sha256": "4b5721411adc239f",
+   "effective_error_rate": 0.0008660587301657926,
+   "note": "byte-identical to v162 (V162_RECEIPT) - 0 value / 0 phase errors in 102,400 shots",
+   "num_qubits": 900,
+   "phase_errors": 0,
+   "repetition_factor": 1.1912604648115832,
+   "score": 305041647011.3978,
+   "status": "PASS",
+   "toffoli_count": 316131.2216,
+   "value_errors": 0,
+   "verified_shots": 102400
+  },
+  "invsqrt": {
+   "circuit_sha256": "19ac00a3612d1d20489b842bd9b4796d2a7f8e174d67fe924612db7b58aca7e1",
+   "note": "byte-identical to v162 (V162_RECEIPT) - re-measured not required",
+   "num_qubits": 36,
+   "score": 60127.786384860774,
+   "status": "PASS",
+   "verified_shots": 200540928
+  }
+ }
+}

@@ -1,6 +1,6 @@
 # Model-driven search: a public DQI circuit below 900 qubits or below 316000 Toffoli per shot for the Reed-Solomon MBUC decoder
 
-run 2026-12-05 07:57:04 (UTC) — `harness/need_search.py`
+run 2026-12-06 02:16:21 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -8,7 +8,7 @@ run 2026-12-05 07:57:04 (UTC) — `harness/need_search.py`
 
 ## Kaggle
 
-### datasets (15)
+### datasets (14)
 
 * `asteriospanoras/qcc-circuit-atlas` (, 1198676136 B, 2026-12-04T22:31:18.880000)
   QCC Circuit Atlas + Verified Refit Toolkit
@@ -22,8 +22,6 @@ run 2026-12-05 07:57:04 (UTC) — `harness/need_search.py`
   VQCC Quantum Voodoo
 * `arizalfirdaus123/vqcc-tuned-circuit-portfolio` (, 55140255 B, 2026-11-18T09:15:39.150000)
   VQCC Tuned Circuit Portfolio
-* `lucifer19/black-cat-credited-portfolio` (, 625399235 B, 2026-11-16T18:15:23.937000)
-  Black Cat Credited Portfolio
 * `busyaprime/33-qcc-v8-members` (, 42295487 B, 2026-11-11T10:42:58.523000)
   33 QCC V8 members
 * `victorzhong0110/vqcc-dfthc-baseline-metrics` (, 17426 B, 2026-11-10T12:16:16.890000)

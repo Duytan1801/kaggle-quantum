@@ -162,7 +162,6 @@ def main():
     if not parents:
         parents = [gh.req("GET", f"git/ref/heads/{branch}")["object"]["sha"]]
 
-    tree = gh.req("POST", "git/trees", {"tree": tree_entries, "base_tree": parents[0]} if parents else {"tree": tree_entries})
     if parents:
         base = gh.req("GET", f"git/trees/{parents[0]}?recursive=1")
         have = {e["path"]: e for e in base["tree"] if e["type"] == "blob"}
@@ -170,7 +169,21 @@ def main():
         for path, e in have.items():
             if path not in merged:
                 merged[path] = {"path": path, "mode": e.get("mode", "100644"), "type": "blob", "sha": e["sha"]}
-        tree = gh.req("POST", "git/trees", {"tree": list(merged.values())})
+    else:
+        merged = {e["path"]: e for e in tree_entries}
+
+    # WHY incremental: GitHub's git/trees endpoint rejects a single ~660-entry
+    # POST with HTTP 422 ("request timed out ... build the tree incrementally").
+    # Observed 2026-12-06 after the v163 tree pushed the blob count over the
+    # limit.  Layer chunks onto the previous tree SHA; the final tree is the
+    # commit's tree.  This also preserves deletions (merged omits removed paths).
+    TREE_CHUNK = 150
+    entries = list(merged.values())
+    for i in range(0, len(entries), TREE_CHUNK):
+        body = {"tree": entries[i:i + TREE_CHUNK]}
+        if i:
+            body["base_tree"] = tree["sha"]
+        tree = gh.req("POST", "git/trees", body)
     commit = gh.req("POST", "git/commits", {"message": msg, "tree": tree["sha"], "parents": parents})
     if parents:
         gh.req("PATCH", f"git/refs/heads/{branch}", {"sha": commit["sha"], "force": False})

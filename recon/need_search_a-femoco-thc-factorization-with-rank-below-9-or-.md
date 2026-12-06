@@ -1,17 +1,10 @@
 # Model-driven search: a FeMoCo THC factorization with rank below 9 or bases below 127 that still passes error_1 and error_2 at 20 mHa and E_gap at 3.914898
 
-run 2026-12-05 07:57:44 (UTC) — `harness/need_search.py`
+run 2026-12-06 02:16:52 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
-* **2408.13687** — Quantum error correction below the surface code threshold
-  *Quantum error correction provides a path to reach practical quantum computing by combining multiple physical qubits into a logical qubit, where the logical error rate is suppressed exponentially as more qubits are added. However, this exponential suppression only occurs if the ph… [truncated]*
-
-* **2011.03494** — Even more efficient quantum computations of chemistry through tensor hypercontraction
-  *We describe quantum circuits with only $\widetilde{\cal O}(N)$ Toffoli complexity that block encode the spectra of quantum chemistry Hamiltonians in a basis of $N$ arbitrary (e.g., molecular) orbitals. With ${\cal O}(λ/ ε)$ repetitions of these circuits one can use phase estimati… [truncated]*
-
-* **quant-ph/0612051** — A Quantum Logic of Down Below
-  *This chapter is offered as a contribution to the logic of down below. We attempt to demonstrate that the nature of human agency necessitates that there actually be such a logic. The ensuing sections develop the suggestion that cognition down below has a structure strikingly simil… [truncated]*
+*nothing new — every hit is already in `work/LIT_CACHE.md` or the seen-state.*
 
 ## Kaggle
 

@@ -15,6 +15,18 @@ LABEL="${1:-sync}"
 S=/tmp/opencode/ghstage
 LOG=$PROJ/work/gh_sync.log
 
+# WHY a lock: the wake re-arms every minute and each wake ends with gh_sync.
+# Two overlapping syncs raced here: run B's `rm -rf "$S"` deleted run A's staged
+# files while A was still pushing (observed 2026-12-06: FileNotFoundError on
+# tools/build_receipt_v135.py mid-push).  A non-blocking lock makes B a no-op
+# and guarantees the staging dir is never truncated under a live push.  The
+# fd stays open for the script's lifetime, so the lock is released on exit.
+exec 9>"$PROJ/work/.gh_sync.lock"
+if ! flock -n 9; then
+  echo "gh_sync: another sync holds the lock; skipping this wake" >> "$LOG"
+  exit 0
+fi
+
 export GH_TOKEN="${GH_TOKEN:-$(cat "$HOME/.config/qcc/gh_token" 2>/dev/null)}"
 if [ -z "${GH_TOKEN:-}" ]; then
   echo "gh_sync: no token (set GH_TOKEN or create ~/.config/qcc/gh_token)" | tee -a "$LOG"

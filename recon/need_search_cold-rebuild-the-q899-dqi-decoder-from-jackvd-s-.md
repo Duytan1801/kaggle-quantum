@@ -1,6 +1,6 @@
 # Model-driven search: cold-rebuild the Q899 DQI decoder from jackvd's Apache-2.0 source: dqi-dual-moment-decoder, dqi_q899_public_logic_20261202/rebuild_waves.py with the e330 parent and 21-chart reference, native sha 710960df781d936ed4700e894d0a42b0dc438e7714c1ad55d04c4547829ce070, official verify at 102400 shots / batch 256 / log2-delta -128
 
-run 2026-12-05 07:57:12 (UTC) — `harness/need_search.py`
+run 2026-12-06 02:16:27 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -10,10 +10,10 @@ run 2026-12-05 07:57:12 (UTC) — `harness/need_search.py`
 
 ### datasets (20)
 
+* `ozertuu/quantum-sim-linalg-cache` (, 159243732 B, 2026-12-06T00:29:23.973000)
+  Quantum Sim Linalg Cache
 * `pablodiegoo/google-quantum-compilation-verified-circuits-atlas` (, 19040 B, 2026-12-05T07:17:07.757000)
   Google Quantum Verified Circuits Atlas
-* `ozertuu/quantum-sim-linalg-cache` (, 159243742 B, 2026-12-05T06:46:12.357000)
-  Quantum Sim Linalg Cache
 * `prvsiyan/vqcc-frontier-components` (, 159247594 B, 2026-12-05T02:49:23.500000)
   VQCC verified components, V60 and tables
 * `rdaccel/qcc-33-62343-bundle-ozertuu` (, 159246735 B, 2026-12-05T02:39:46.187000)
@@ -52,7 +52,7 @@ run 2026-12-05 07:57:12 (UTC) — `harness/need_search.py`
   QCC 33.25906 bundle (goodpjw2008)
 ### kernels (5)
 
-* `dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction` (奶龙,  B, 2026-12-05T05:59:27.067000)
+* `dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction` (奶龙,  B, 2026-12-05T14:40:42.417000)
   Quantum Circuits 21.37712 | Fused DQI Reproduction
 * `atakanaldemir/quantum-circuits-iso-gap-dqi-h5` (Atakan Aldemir,  B, 2026-11-13T21:07:12.947000)
   Quantum Circuits: Iso-Gap + DQI h5
@@ -60,6 +60,6 @@ run 2026-12-05 07:57:12 (UTC) — `harness/need_search.py`
   24.94 LB: Verified Three-Task Portfolio
 * `evgendvorkin/google-quantum-ai-deep-eda-with-analogies` (Дворкин Евгений Владимирович,  B, 2026-12-03T14:13:36.503000)
   🧠 Google Quantum AI | Deep EDA with Analogies
-* `heliosli/baseline-pipeline-v1-starter` (Heliosli,  B, 2026-11-03T13:34:14.287000)
-  Baseline Pipeline — v1 Starter
+* `heliosli/public-dataset-pipeline-v2-updated` (Heliosli,  B, 2026-11-15T13:32:50.667000)
+  Public Dataset Pipeline — v2 Updated
 

@@ -113,3 +113,31 @@ This is a hard structural bound, not another hypothesis. H72's rank-floor lane i
 **CLOSED with a number**: a checked 185-product static plan exists and is
 un-embeddable at 128 qubits; the embeddable static variant is worse than shipping.
 Do not re-run the plan search or R62 on other word tables.
+
+## Addendum 2026-12-05 10:0x — the "raise the cap" escape is closed by the verifier
+
+A tempting reading of the 88-vs-82 wire shortfall is that it is only a *generator*
+constant: `QUBIT_CAP = 128` in `chem_loaders_core.py` (line 32). It is **not** —
+`work/toolchain/verifiers/dfthcsos/verify.py` hard-enforces the same cap:
+line 539 rejects `angles_qubits > 128` and line 553 folds that into
+`passes_accuracy`, so a 134-qubit loader would be rejected outright.
+
+I also checked whether the cap could be raised *for free* in the score.
+`Q_total = heuristic_persistent + angles_persistent + max(heuristic_temp, angles_temp)`.
+Measured on our v162 inputs: heuristic persistent **83**, heuristic temporary **287**,
+angles persistent 35 (J·brot), angles temporary 128−11−35 = 82. Because
+`max(287, 82) = max(287, 88) = 287`, a 6-qubit cap rise would leave `Q_total = 405`
+unchanged — **the score would not punish it**. The verifier, not the score, is the wall.
+
+Wire census for the checked 185-product k=0 plan (`/tmp/opencode/r62_k0.plan`):
+base registers 46 (selection 11 + J·brot 35) → 82 free wires; demand = 69 high
+monomial wires + 11 core wires + 8 helpers = **88**, i.e. 6 short. Lazy reclamation
+cannot close it: all 76 high monomials are used across essentially every product
+(interval-overlap peak 76 at stage 9), and all 11 core wires' last use is stages
+120–150 of 151. There is no slack window to reclaim.
+
+**And even if it fit, it would not help:** `infra 74 + 185 products = 259 CCX`, worse
+than the shipped measurement-cache loader's **245 CCX**. The rank-floor target needs
+hard loaders at ~171 CCX (3,225 → 2,867 CCX/pass total, −358 across five loaders),
+a 30% cut that no static plan we own reaches. H72 is capped out by construction, not
+by a search budget or a missing paper. Do not re-open it on this word table.

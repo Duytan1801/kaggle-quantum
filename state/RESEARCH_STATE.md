@@ -3034,3 +3034,57 @@ Toffoli leads all off-lane; see the closure note). H72 now requires an original 
 change applying measurement-cache/HMR to the checked 185-product plan — a multi-day BUILD,
 not a search or refinement. Until that build exists, no submission can close the gap;
 this is the recorded NO-SILENT-DAY reason (c).
+
+### 2026-12-05 10:0x — H72 "raise the cap" escape closed; rank floor capped by construction
+
+The 88-vs-82 wire shortfall is not a generator tunable: the verifier hard-enforces
+`QUBIT_CAP=128` (`verify.py:539,553`), so a 134-qubit loader is rejected. The score
+itself would *not* punish a cap rise (heuristic temporary 287 ≫ angles temporary 82,
+so `Q_total=405` unchanged) — the verifier is the wall. Wire census: 69 high + 11 core
++ 8 helpers = 88 vs 82 free; all 76 high monomials and all 11 core wires are live
+across nearly every product, so no lazy-reclamation window exists. Decisively, even a
+fitting 185-product static plan is `74 + 185 = 259 CCX` > shipped **245 CCX**; the
++0.64758 GM rank floor needs hard loaders at ~171 CCX (a 30% cut) that no owned static
+plan reaches. Evidence: `work/recon/loader_construction_families_2026-12-05.md`.
+**H72 CLOSED on this word table; do not re-run R62/C-4/plan search.**
+
+### 2026-12-06 02:0x — board refresh: v163 COMPLETE 33.62270 rank 870; public frontier gap is a DQI salt artifact, not a mechanism
+
+Board 2026-12-06 01:51 UTC (4,274 teams): ours **33.62270 rank 870** (v163 ref 59384971, +0.00008 GM confirmed); #4 34.16254 → gap **+0.53984 GM**; new #1 Z³C¹oherence 35.36103. RezOps briefing (topic 765274, adopted-knowledge) gives the decisive number: leader = **+5.2% above the public best-per-task blend 33.62329**, "nothing public explains the gap yet"; one hosted DQI failure = 0.153% (0.051 GM); 406 teams on the 33.62344 plateau are sorted by the private draw, not circuits.
+
+The apparent +0.00077 GM gap to the 33.62347 frontier is **our DQI choice, and it is a lottery artifact**: the frontier's `6f292c66` has 1 value error at default salt (ratio 79.7566, cost 306.43B) vs our `4b572141` clean (80.1193, 305.04B); the 48-salt audit gives E[ratio] 79.890 for ours and best-case byte difference +0.00004 GM vs 0.051 GM lottery noise. `work/recon/dqi_lane_closed_48salts_2026-12-02.md` closes this — **do not swap DQI files**.
+
+New mechanism probed and closed: `ranjeet258/qcc-dec5-exact-loader-synthesis`'s exact truth-table XOR synthesis (`simplify_products` + `compact_loader`) applied to all 15 of our v163 loaders saves **0 CCX** (k=0: 98→98; k=1–14 rejected "word controls scratch"). `avazaku` gauge-prox chemistry 244,318,063.83 > our 244,296,642.59. All 24 public-release rows and the forum topic adjudicated to 0. **Every public mechanism is at its floor; the +0.54 GM gap requires private work.** No silent day: v163 submitted (option a).
+
+**DQI `0af13d33` adoption route also closed by the receipt invariant.** The SOTA Apex kernel stages it from the public `ozertuu/quantum-sim-linalg-cache` dataset but runs **only the chemistry verifier** (cell 3) — there is no in-kernel moat-lab DQI receipt for those bytes, and the hard invariant requires one ("only the in-kernel moat-lab run counts"). Combined with the 48-salt audit (family fails ~50% of salts; byte choice 0.00004 GM vs 0.051 GM lottery loss), adopting it would be both non-compliant and a bad bet. Do not chase the 33.62347 frontier score via a DQI byte-swap.
+
+### 2026-12-06 02:1x — H81 (rank/ensemble reduction, +0.354 GM) KILLED by measured built circuit
+
+Priced: `heuristic_costs()` on the exact v163 inputs gives R 9->8 or C 45->40: heuristic 6422->6024 (−398 Toffoli), T 12872->12474, GM **33.97659 (+0.35389)** — a real gap-spanning lever on paper. Pre-registered in `/tmp/opencode/h81_prereg.md`: truncate one factor axis, measure error_1/error_2/E_gap with the UNMODIFIED official `evaluate_words`, NO refit; KILL if error_2 > 0.04 (2x rail).
+
+Measured (no refit):
+
+| truncation | error_1 | error_2 | E_gap | verdict |
+|---|---|---|---|---|
+| base R9 C45 | 0.02000 | 0.02000 | 3.9149 | shipped |
+| **R8** | 115.14 | **15.546** | 619.6 | 775x over rail — KILLED |
+| R7 | 102.28 | 14.318 | 626.6 | KILLED |
+| C44 | 2.089 | 0.378 | 28.4 | 19x over; jinusun's best refit 0.02055 still fails |
+| C40 | 6.847 | 1.726 | 108.1 | KILLED |
+| R8 C40 | 102.75 | 14.383 | 623.1 | KILLED |
+
+The factorization sits on a sharp joint optimum: removing any factor blows the residual by 19–775x. Refit recovers ~18x at best (C44: 0.378 -> 0.02055), which cannot touch a 775x gap. **H81 closed by measurement; do not retry rank/ensemble reduction on this word table.** This closes the last registered need that was genuinely open (the factorization-fit need).
+
+All priced or measurable original-mechanism lanes are now closed: H80 (word codes), H72 (loader rank floor/qubit cap), H81 (rank/ensemble), DQI byte-swaps (salt lottery), public release adoption (frontier saturated 33.62344). The +0.53984 GM gap to #4 requires private algorithmic work that is not on disk or in the public pool. NO-SILENT-DAY reason (c) recorded; v163 remains our best submitted tree.
+
+### 2026-12-06 02:2x — DQI sub-900-qubit lever CLOSED by wire census (no idle wires)
+
+The registered need "a public DQI circuit below 900 qubits" (priced +0.98 GM for 900->865) is impossible by construction, not by search: the verifier's register contract is exactly 70 syndrome registers S0..S69 × degree 12 = **840 syndrome qubits**, fixed by `ProblemSpecDQI(n=70, degree=12)`; the remaining 60 qubits are decoder ancillas. Wire census of the generator stages (`work/gens/tonylica_task_generators_2026-11-30/extracted/dqi`): all **60 ancillas q840..q899 are used** (0 idle) and all 840 syndrome qubits are declared as registers. There is nothing to reclaim — Q=900 is fully utilized. The +0.98 GM lever requires a *different decoder* with fewer ancillas, which is private work (consistent with RezOps: "nothing public explains the gap"). Do not re-run this census.
+
+All 7 registered needs are now closed with numbers (DQI failure lottery, generator sources obtained, sub-900 Q, chemistry word table, Q899 rebuild, e330 tape, rank<9). Removed from `work/harvest/NEEDS.tsv` so the daemon stops re-searching dead needs; replaced with the one genuinely open question — the private mechanism behind scores >34.16.
+
+### 2026-12-06 02:5x — H64b (the last unpriced literature mechanism) CLOSED with a netlist census; strategy pass retires every GOALS item
+
+The strategy pass (two parallel recon subagents, notes at `work/recon/h64b_conditional_routing_2026-12-06.md` and `work/recon/strategy_pass_2026-12-06.md`) adjudicated the only surviving GOALS item. Conditional routing requires a branch-dependent conjugate `U_b = R_b^{-1} K R_b`. Census of the editable Tony Li generator netlist: **616 generated 84/70-term products + 234 native D16 CCX + ~287k decoder CCX = 288,611 CCX, all unconditional `S^{-1}·CCX·S` with one static `S`; 0 routable conjugates**. The only 396 conditional CCX (0.14%) are classical HMR feedforward (`if b…`), not coherent branch conjugations. Generous upper bound even if those were halved: **198 Toffoli ≈ +0.0070 GM**, not 6,300 T / +0.226 GM. Calibration: a hypothetical −6,300 T DQI cut would give +0.22636 GM → 33.84910, still 0.313 below #4. **H64b yields +0.00000 GM on our tree; the "300 branch-dependent products" premise is falsified. Do not retry.**
+
+Strategy pass adjudicated every ranked goal in GOALS.md: H63 (153 vs 12,590 pairs), H48/H72 (185-product plan 259 CCX > 245 at QUBIT_CAP=128), H49 (no build target; 36q circuit already at public floor), H59 (no artifact across 5+ wakes), H62, H31–H33, G1–G5, H51–H58, H65–H78, H80/H81 — all CLOSED or STALE with exact pointers. GOALS.md rewritten to one OPEN row (H64b — now closed above) plus an "unpriced private work" appendix. **Every measurable or published mechanism is now closed by measurement.** The +0.53984 GM gap is private/architecture-scale, consistent with RezOps' unexplained +5.2% leader gap.

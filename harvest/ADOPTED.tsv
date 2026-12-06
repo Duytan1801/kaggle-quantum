@@ -2280,3 +2280,40 @@ To search for one, try 'kaggle search <query>'.
 2026-12-05 08:59:40	nicks037/eigenos-quantum-vqcc-our-own-build	research-ledger	pulled by the continuous daemon; no new mechanism above the frontier.
 2026-12-05 08:59:40	lucifer19/black-cat-quantum-heist-three-locks	out-of-scope	earlier analysis kernel, credits-heavy, no circuit bytes above the frontier.
 2026-12-05 09:32:30	dzung271828/vqcc-frontier-portfolio-verification	adopted-knowledge	Re-adjudication of an 08:57 timestamp refresh: same Dec-05 guide execution on the 33.62344 frontier examined last turn. Its own evidence confirms our closures (DQI rewrites EXP-028/029 none, flip-graph rank >=99, column-prune fails, invsqrt already 36q). V6 weights 738527f3 cost 244,296,642.57 vs our 244,298,424.42 = +0.0006 GM noise. No new mechanism.
+2026-12-06 01:55:26	alexchilton/33-62-lb-which-circuits-survive-private-salt	adopted-knowledge	8-salt private-survival study; already used in work/recon/dqi_salt_lottery_swap_2026-12-02.md to close the DQI byte-swap lane
+2026-12-06 01:55:26	ozertuu/google-quantum-ai-vqcc-33-62347-sota-apex	dominated	SOTA Apex 33.62347 = our v163 chemistry 244296642.57 plus lucky DQI draw (0af13d33); 48-salt audit shows byte choice is 0.00004 GM vs 0.051 GM lottery noise
+2026-12-06 01:55:26	2026-12-06 01:44:59	research-ledger	no gain above public plateau
+2026-12-06 01:55:26	jazivxt/quantum-ready-payments	out-of-scope	unrelated or far-below-frontier score
+2026-12-06 01:55:26	Kydyrbek Kozykorpesh	research-ledger	no gain above public plateau
+2026-12-06 01:55:26	lucifer19/black-cat-quantum-heist-three-locks	research-ledger	no gain above public plateau
+2026-12-06 01:55:26	taylorclark637/vqcc-submission-notebook-v1-v16-assemblies	research-ledger	portfolio/assembly notebook, no new mechanism above the public plateau
+2026-12-06 01:55:26	niloydebbarma/quantum-circuit-compilation-pipeline	research-ledger	portfolio/assembly notebook, no new mechanism above the public plateau
+2026-12-06 01:55:26	ecdsa.fail	research-ledger	no gain above public plateau
+2026-12-06 01:55:26	ranjeet258/dec05-chemistry-refit-anchor	research-ledger	anchor-decoder chemistry refit; no cost below our 244296642.59
+2026-12-06 01:55:26	nicks037/eigenos-quantum-vqcc-verified-variant	research-ledger	byte-exact rebuild of their own second submission; chemistry already adopted as our v163
+2026-12-06 01:55:26	comp-kernels	research-ledger	no gain above public plateau
+2026-12-06 01:55:26	atakanaldemir/qcc-cost-surface-and-phase-checks	research-ledger	cost-surface and phase checks; no construction above the plateau
+2026-12-06 01:55:26	2026-12-06 01:44:59	research-ledger	no gain above public plateau
+2026-12-06 01:55:26	dzung271828/vqcc-frontier-portfolio-verification	research-ledger	no gain above public plateau
+2026-12-06 01:55:26	global-updated	research-ledger	no gain above public plateau
+2026-12-06 01:55:26	ranjeet258/qcc-dec5-exact-loader-synthesis	research-ledger	exact truth-table XOR synthesis: applied both algorithms to all 15 of our v163 loaders -> 0 CCX saved (k=0 98->98; k=1..14 'word controls scratch'); closed on our bytes
+2026-12-06 01:55:40	areebbb/qai-trim-the-loader-tune-the-circuit-33-62347	research-ledger	33.62347 is a DQI CNOT-swap sampling artifact; chemistry 244296642.57 matches our v163; no mechanism gain
+2026-12-06 01:55:40	2026-12-06 01:44:59	research-ledger	no gain above public plateau
+2026-12-06 01:55:40	kozykappa/vqcc-33-62344-verifier-guided-lean-tight-audit	research-ledger	33.62344 lean audit; no construction above the public plateau
+2026-12-06 01:55:40	2026-12-06 01:44:59	research-ledger	no gain above public plateau
+2026-12-06 01:55:40	niloydebbarma/qcc-sota-checkpoint	research-ledger	portfolio/assembly notebook, no new mechanism above the plateau
+2026-12-06 01:55:40	2026-12-06 01:44:59	research-ledger	no gain above public plateau
+2026-12-06 01:55:40	dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction	out-of-scope	unrelated or far-below-frontier score
+2026-12-06 01:55:40	Gauge-Prox + Sign-Copy QROM	research-ledger	no gain above public plateau
+2026-12-06 01:55:40	nicks037/eigenos-quantum-vqcc-our-own-build-variant	adopted	source of v163 chemistry table 8f8703e9 submitted ref 59384971 +0.00008 GM
+2026-12-06 01:55:58	ozertuu/quantum-sim-linalg-cache	research-ledger	public linalg cache source of frontier chemistry table; already harvested
+2026-12-06 01:55:58	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-62347	adopted-knowledge	one-norm-kink lineage; our v163 refit 8f8703e9 strictly lower cost 244296642.59 vs 244298424
+2026-12-06 01:55:58	mzishran/google-quantum-ai-circuit-and-chemistry-frontier	research-ledger	portfolio notebook, no new mechanism above the plateau
+2026-12-06 01:55:58	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	research-ledger	EDA/ablation notebook, no circuit construction above the plateau
+2026-12-06 01:55:58	michelemil/ecdsa-fail	out-of-scope	unrelated ecdsa topic
+2026-12-06 01:55:58	mos3santos/quantum-ai-vqcc-33-62344	dominated	33.62344 plateau tie, no new mechanism
+2026-12-06 01:55:58	ranjeet258/qcc-final-verified-v31	research-ledger	33.62344 plateau tie
+2026-12-06 01:55:58	avazaku/gauge-prox-sign-copy-qrom	research-ledger	gauge-prox chemistry 244318063.83 > our 244296642.59; no gain
+2026-12-06 02:03:14	shoryakumarmishra/vqcc-rebuild-areebbb-33-62347-credited	research-ledger	dec6 radar refresh; no mechanism above the saturated public plateau (33.62344)
+2026-12-06 02:09:56	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	research-ledger	dec6 radar refresh; public frontier saturated at 33.62344, no mechanism above our v163
+2026-12-06 02:43:05	santiagozazo/qcc-cost-model-qubit-vs-gate-pareto-eda	research-ledger	dec6 cost-model Pareto EDA; no circuit construction above the saturated public plateau
