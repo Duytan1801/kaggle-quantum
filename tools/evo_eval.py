@@ -197,6 +197,10 @@ def build_isr(cfg: dict, work: Path) -> dict:
         cmd += ["--env", f"{k}={v}"]
     for k, v in (cfg.get("stack_env") or {}).items():
         cmd += ["--stack-env", f"{k}={v}"]
+    if cfg.get("cfg_overlay"):
+        # The 116-leaf generator config — the axis that controls the program
+        # shape (carry-in widths, pebbling choices), not just the cap.
+        cmd += ["--cfg-overlay", str(cfg["cfg_overlay"])]
     if cfg.get("keep_r56"):
         cmd += ["--keep-r56"]
     began = time.monotonic()

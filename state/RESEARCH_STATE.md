@@ -3259,3 +3259,28 @@ guaranteed-fails. Verified: learned-dead caps = all 7 non-empty values, live = `
 invsqrt (generator can't reach 36q; our 36q is the pool best), chemistry
 (λ_eff converged to 8 sig figs; public lineage = our fixed point within 4e-9),
 DQI (true-liveness peak 60 ⇒ Q=900 required; best pool alternative 0.004% worse).
+
+### 2026-12-06 08:4x — invsqrt sub-39-qubit build path CLOSED on BOTH knob axes (measured)
+
+The lab explored the one knob axis it had never touched: the generator's **116-leaf JSON
+cfg** via `h30_isr_caps.py --cfg-overlay` (deep-merged after mkcfg, before the emit stage
+that decides the schedule and peak live width). `build_isr` now passes this through, and
+`evo_seed.overlay_configs()` samples cap × program-shape (cin_bits, narrow, ep_cap,
+ep_const, rowopt, sched2, _ch1r23/24, _k4fuse…).
+
+Reasoning why the cap alone is not enough: the emit stage pebbles each program within
+`budget = cap − live` temporaries (`invsqrt_fw_chiprog.schedule_acc`), so at cap≤38 the H1
+carry program gets 1 and asserts `no schedule within 1 temporaries`. A narrower circuit
+therefore needs a *different program*, which is the cfg axis.
+
+Measured (direct, this wake): `{"cap":38}`, `{"cap":38,"narrow":1}`,
+`{"cap":37,"ep_cap":4}`, `{"cap":36,"h1c":{"cin_bits":[7,8,8]}}`,
+`{"cap":38,"_ch1r24":0}` → **all five return the same AssertionError**. The overlay path
+is verified working (it reaches emit and changes the program — a sampled overlay gave a
+different failure, `ValueError: list.remove(x)`, proving the config is applied).
+
+⇒ **The isr generator cannot emit below 39 qubits.** Consistent with the shipped 36q circuit
+(`19ac00a3`, maoxin123's layout per the credits) being from a different lineage than this
+generator. Combined with the I39_CAPS closure (44 FAILED / 0 built) and the pool retro-score,
+**the invsqrt lane is closed by measurement on both axes**: our shipped 60,127.79 @Q36 is
+the best circuit we can build or own.

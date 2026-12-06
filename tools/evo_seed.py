@@ -139,6 +139,75 @@ def infeasible_caps() -> set[str]:
     return {c for c, k in dead.items() if k >= MIN_DEAD and c not in good}
 
 
+# ---------------------------------------------------------------------------
+# The cfg-overlay axis: the generator's 116-leaf JSON config, which the env /
+# stack-env / I39_CAPS axes never touch.
+#
+# WHY this matters: `cap` alone is NOT enough to go below 39 qubits.  The emit
+# stage schedules each program within `budget = cap - live` temporaries; at
+# cap=37 that leaves 1 and the H1 carry program asserts
+# "no schedule within 1 temporaries".  So a narrower circuit needs a
+# DIFFERENT PROGRAM (fewer temporaries), which is the cfg axis: the carry-in
+# widths, the rowopt/sched2 pebbling choices, ep_const/ep_cap.
+# This is unexplored space: the lab has only ever run env/stack-env/caps.
+# ---------------------------------------------------------------------------
+CFG_BUILDER = "isr"
+
+
+def overlay_configs(n: int = SAMPLE_LEN) -> list[tuple[str, dict]]:
+    """Sample the cfg-overlay subspace: cap crossed with program-shape knobs."""
+    import random
+    rng = random.Random(_next_seed())
+    CAPS = [39, 38, 37, 36]
+    CIN_BITS = [[9, 8, 7], [7, 8, 9], [8, 7, 9], [8, 9, 7], [7, 9, 8], [9, 7, 8],
+                [7, 7, 8], [8, 7, 7], [7, 8, 8], [6, 8, 8], [8, 8, 6]]
+    INTS = {
+        "narrow": [0, 1],
+        "ep_cap": [3, 4, 5, 6],
+        "ep_const": [26, 24, 28, 22, 30],
+        "fe": [0, 1],
+        "nocorr": [0, 1],
+        "sched2": [0, 1],
+        "_k4fuse": [2, 1, 3],
+        "_k4r24u": [1, 0],
+        "rowopt": [0, 1],
+        "_ch1r23": [0, 1],
+        "_ch1r24": [1, 0],
+        "_i39n25": [1, 0],
+        "_uret": [1, 0],
+    }
+    out = []
+    seen = set()
+    for _ in range(600):
+        if len(out) >= n:
+            break
+        ov = {"cap": rng.choice(CAPS)}
+        if rng.random() < 0.85:
+            ov.setdefault("h1c", {})["cin_bits"] = rng.choice(CIN_BITS)
+        for _ in range(rng.randint(1, 4)):
+            k = rng.choice(list(INTS))
+            v = rng.choice(INTS[k])
+            if k in ("_k4fuse",):
+                ov[k] = v
+            else:
+                ov[k] = v
+        key = json.dumps(ov, sort_keys=True)
+        if key in seen:
+            continue
+        seen.add(key)
+        name = ("seed_ov_cap%d_" % ov["cap"]
+                + json.dumps({k: v for k, v in ov.items() if k != "cap"},
+                             sort_keys=True, separators=(",", ":"))).replace('"', "")[:88]
+        out.append((name, {
+            "leg": "invsqrt", "builder": "isr",
+            "source": "work/gens/q2026_v154/isr",
+            "env": {"S5LEND": "1"},
+            "cfg_overlay": key,
+            "timeout": 2400,
+        }))
+    return out
+
+
 def mutate_configs(n: int = SAMPLE_LEN) -> list[tuple[str, dict]]:
     import random
     rng = random.Random(_next_seed())
@@ -231,6 +300,7 @@ def main() -> int:
     if a.leg in ("invsqrt", "all"):
         gen += isr_configs()
         gen += mutate_configs()
+        gen += overlay_configs()
     if a.leg in ("dqi", "chemistry", "all"):
         gen += artifact_configs()
 

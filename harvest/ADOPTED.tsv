@@ -2331,3 +2331,4 @@ To search for one, try 'kaggle search <query>'.
 2026-12-06 08:05:51	dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction	research-ledger	dec6 radar refresh; lab retro-scored the owned pool (110 circuits) and nothing beats shipped v163
 2026-12-06 08:05:51	lestep/vqcc-hybrid-v36	research-ledger	dec6 radar refresh; lab retro-scored the owned pool (110 circuits) and nothing beats shipped v163
 2026-12-06 08:05:51	manwithacat/vqcc-negative-results	research-ledger	dec6 radar refresh; lab retro-scored the owned pool (110 circuits) and nothing beats shipped v163
+2026-12-06 08:30:42	kozykappa/vqcc-33-62347-frontier-archive-tightness-audit	research-ledger	radar refresh; no circuit above v163 in the owned pool (lab retro-scored 110 circuits and generated the rest)
