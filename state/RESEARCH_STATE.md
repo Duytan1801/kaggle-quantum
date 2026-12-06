@@ -3158,3 +3158,21 @@ shipped 199–245 (ours better). isr builder validated end-to-end: H1=37 cap and
 FC_XFREE both return the real negative "no schedule within N temporaries".
 DQI workspace true-liveness peak = **60** by a proper write/zero liveness pass
 (`work/tools/dqi_liveness.py`), confirming Q=900 is genuinely required.
+
+### 2026-12-06 13:4x — chemistry λ_eff measured CONVERGED to 8 significant figures (public lineage = our table)
+
+The new public release `mizeroluckygall/quantum-circuits-33-62347-one-norm-kink-refit`
+ships the full one-norm continuation code (exact λ_eff differentiable in `(W, H2_I)`,
+eps-smoothing through the |w| kink, OWL-QN). Its 34 embedded continuation chains
+descend 46.865621582 → 46.862062663 → … → **46.861527858**. Our v163 table
+(`8f8703e9`, the EigenOS refit adopted as v163) is 46.861527861796354 — **4e-9 apart**.
+The score effect of that gap is **+2.8e-11 GM**, three orders of magnitude below the
+smallest leaderboard increment. The public lineage and our adopted table terminate at
+the same joint optimum.
+
+⇒ Combined with jinusun's KKT audit (no descent below 0.1 ppm at fixed words), our H80/H81
+truncation kills, and the 0.000081-GM ceiling arithmetic, **the chemistry λ_eff lane is
+CLOSED to 8 significant figures**. Verdict: `work/LIT_CACHE.md` row 67 +
+`work/recon/chem_lambda_converged_2026-12-06.md`. The code is a runnable recipe but its
+marginal gain is noise; the lab may run one more continuation chain on our table as a
+bounded probe if it needs a measured number rather than this one.

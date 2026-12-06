@@ -2321,3 +2321,8 @@ To search for one, try 'kaggle search <query>'.
 2026-12-06 03:15:40	santiagozazo/qcc-submission-auditor-and-elasticity-toolkit	research-ledger	auditor/cost-sensitivity toolkit: dataset contains no submission tree (ds_scan 0 trees/0 artifacts), only an analysis script + milestone CSV; no circuit above the saturated public plateau
 2026-12-06 03:15:40	santiagozazo/qcc-circuit-auditor-and-cost-sensitivity-toolkit	research-ledger	auditor/cost-sensitivity toolkit: dataset contains no submission tree (ds_scan 0 trees/0 artifacts), only an analysis script + milestone CSV; no circuit above the saturated public plateau
 2026-12-06 03:27:01	santiagozazo/qcc-circuit-auditor-and-cost-sensitivity-toolkit	research-ledger	audit toolkit refresh; ds_scan 0 trees/0 artifacts, no circuit above saturated 33.62344 plateau
+2026-12-06 06:42:12	manwithacat/vqcc-chemistry-negative-results	research-ledger	negative-results dataset; chemistry lambda_eff lane now measured converged to 8 sig figs (46.861527858 public vs our 46.861527861796)
+2026-12-06 06:42:12	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	out-of-scope	EDA/ablation notebook, no circuit bytes
+2026-12-06 06:42:12	ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation	research-ledger	portfolio/ablation parts; 33.29009 is far below our 33.62270
+2026-12-06 06:42:12	dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction	out-of-scope	21.37712 fused DQI reproduction, far below frontier
+2026-12-06 06:42:12	mizeroluckygall/quantum-circuits-33-62347-one-norm-kink-refit	adopted-knowledge	one-norm-kink refit lineage: converges to lambda_eff 46.861527858 = our fixed point within 4e-9; lane closed to 8 sig figs

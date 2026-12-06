@@ -181,6 +181,8 @@ ever re-derives what we already know. Read this BEFORE any literature search.
 
 | 66 | 2609.18948 | Optimal Temporal Hiding in Correlated Quantum Reference-Frame Processes | ABS | **OUT-OF-SCOPE.** Group-valued temporal reference frames / half-distance coding; no ancilla count, gate count or decoder construction for the Reed-Solomon MBUC task. Matched the new `rs-decoder-ancilla-bound` query as a false positive; verdict recorded so it leaves the candidate pool. | `work/recon/need_search_*rs-decoder-ancilla-bound*` |
 
+| 67 | mizeroluckygall/quantum-circuits-33-62347-one-norm-kink-refit | CACHED+RUN (one-norm continuation source extracted) | **CONFIRMED AT 1e-9: our v163 table and this lineage are the SAME FIXED POINT.** Its 34 eps-smoothing continuation chains descend 46.865621582 -> 46.862062663 -> ... -> **46.861527858**, i.e. 4e-9 BELOW our v163 46.861527861796354. The delta costs 4e-9/46.86 = 8.5e-11 relative, = **+2.8e-11 GM** -- unmeasurable. The chemistry lambda_eff lane is converged to 8 significant figures; the shipped table sits at the joint optimum of the (W, H2_I) one-norm continuation. Its code (cell 13: exact-lambda_eff OWL-QN differentiable in W and H2_I with eps-smoothing through the |w| kink) is a runnable recipe but its marginal gain is noise. | `work/recon/chem_lambda_converged_2026-12-06.md` |
+
 ## 2. Read queue — already downloaded by the MCP, never read
 
 Ordered by expected GM value of the idea, not by date.
