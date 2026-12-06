@@ -2317,3 +2317,4 @@ To search for one, try 'kaggle search <query>'.
 2026-12-06 02:03:14	shoryakumarmishra/vqcc-rebuild-areebbb-33-62347-credited	research-ledger	dec6 radar refresh; no mechanism above the saturated public plateau (33.62344)
 2026-12-06 02:09:56	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	research-ledger	dec6 radar refresh; public frontier saturated at 33.62344, no mechanism above our v163
 2026-12-06 02:43:05	santiagozazo/qcc-cost-model-qubit-vs-gate-pareto-eda	research-ledger	dec6 cost-model Pareto EDA; no circuit construction above the saturated public plateau
+2026-12-06 03:02:35	lestep/vqcc-hybrid-v36	research-ledger	dec6 radar refresh; public frontier saturated 33.62344, no mechanism above it

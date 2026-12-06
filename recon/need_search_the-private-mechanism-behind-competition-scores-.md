@@ -1,20 +1,10 @@
 # Model-driven search: the private mechanism behind competition scores above 34.16 on google-verifiable-quantum-circuit-compilation
 
-run 2026-12-06 02:33:38 (UTC) — `harness/need_search.py`
+run 2026-12-06 03:02:45 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
-* **2605.27278** — Optimal quantum locally differentially private mechanisms in the high-privacy regime
-  *We optimize the trade-off between privacy and utility in the high-privacy regime. We adopt local differential privacy (LDP) and its quantum extension, quantum local differential privacy (QLDP), for privacy protection, and investigate utility functions including the Holevo informa… [truncated]*
-
-* **2506.05600** — Mechanism behind creating qubit gates expressed as interfering quantum pathway amplitudes
-  *Hamiltonian encoding was introduced as a technique for revealing the mechanism of controlled quantum systems. It does so by decomposing the evolution into pathways between the computational basis states, where each pathway has an associated complex amplitude. The magnitude of a p… [truncated]*
-
-* **2312.16114** — Quantum Fourier Transformation Circuits Compilation
-  *In this research paper, our primary focus revolves around the domain-specific hardware mapping strategy tailored for Quantum Fourier Transformation (QFT) circuits. While previous approaches have heavily relied on SAT solvers or heuristic methods to generate hardware-compatible QF… [truncated]*
-
-* **quant-ph/9906130** — Structure behind Mechanics
-  *This paper proposes a basic theory on physical reality, and a new foundation for quantum mechanics and classical mechanics. It does not only solve the problem of the arbitrariness on the operator ordering for the quantization procedure, but also clarifies how the classical-limit… [truncated]*
+*nothing new — every hit is already in `work/LIT_CACHE.md` or the seen-state.*
 
 ## Kaggle
 
