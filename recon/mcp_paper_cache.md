@@ -1,6 +1,6 @@
 # MCP paper cache — papers already downloaded (do NOT re-read)
 
-Generated 2026-12-06 04:04 UTC from `/home/bandoc/.arxiv-mcp-server/papers` (36 papers).
+Generated 2026-12-06 08:02 UTC from `/home/bandoc/.arxiv-mcp-server/papers` (39 papers).
 
 | arXiv id | published | title |
 |---|---|---|
@@ -13,6 +13,7 @@ Generated 2026-12-06 04:04 UTC from `/home/bandoc/.arxiv-mcp-server/papers` (36 
 | 2610.22367 | 2026-10-15 | Discovering state-of-the-art quantum circuits with large language models |
 | 2610.01024 | 2026-10-01 | Exact $T$-counts of CCZ layers from an isotropy bound |
 | 2609.40319 | 2026-09-30 | Local Automorphism-Aware Syndrome Compilation for General Quantum LDPC Codes |
+| 2606.17542 | 2026-06-16 | Evaluating Large Language Models Abilities for Addressee, Turn-change, and Next Speaker Prediction in Meetings |
 | 2606.05397 | 2026-06-03 | Multi-Qubit Dyadic Phase Fixing for Fault-Tolerant Quantum Compilation |
 | 2604.21333 | 2026-04-23 | pygridsynth: A fast numerical tool for ancilla-free Clifford+T synthesis |
 | 2603.21499 | 2026-03-23 | Optimal Compilation of Syndrome Extraction Circuits for General Quantum LDPC Codes |
@@ -23,8 +24,10 @@ Generated 2026-12-06 04:04 UTC from `/home/bandoc/.arxiv-mcp-server/papers` (36 
 | 2504.18334 | 2025-04-25 | Quantum Circuit Design for Decoded Quantum Interferometry |
 | 2504.08066 | 2025-04-10 | The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search |
 | 2502.06264 | 2025-02-10 | Flip Graphs for Polynomial Multiplication |
+| 2501.00383 | 2024-12-31 | Proactive Conversational Agents with Inner Thoughts |
 | 2401.08950 | 2024-01-17 | Synthesizing Toffoli-optimal quantum circuits for arbitrary multi-qubit unitaries |
 | 2310.06140 | 2023-10-09 | NP-Hardness of Tensor Network Contraction Ordering |
+| 2305.02750 | 2023-05-04 | A Survey on Proactive Dialogue Systems: Problems, Methods, and Prospects |
 | 2206.07044 | 2022-06-14 | Hyper-optimized approximate contraction of tensor networks with arbitrary geometry |
 | 2203.10064 | 2022-03-18 | Shorter quantum circuits via single-qubit gate approximation |
 | 2109.06922 | 2021-09-14 | Application of integral invariants to apictorial jigsaw puzzle assembly |

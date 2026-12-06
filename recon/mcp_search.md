@@ -1,15 +1,15 @@
 # MCP ACTIVE SEARCH — paper candidate pool
 
-Generated 2026-12-06 04:05 UTC by `harness/mcp_search.py` (run 31).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
+Generated 2026-12-06 08:02 UTC by `harness/mcp_search.py` (run 32).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
 
-**1 NEW candidate(s)** (never surfaced before) and **104 still-un-adjudicated** candidate(s) from earlier wakes.
+**0 NEW candidate(s)** (never surfaced before) and **104 still-un-adjudicated** candidate(s) from earlier wakes.
 A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.md`.
 
 ## NEW this wake
 
 | arXiv id | published | leg | title | query |
 |---|---|---|---|---|
-| 2609.18948 | 2026-08-06 | dqi | Optimal Temporal Hiding in Correlated Quantum Reference-Frame Processes | `rs-decoder-ancilla-bound` |
+| — | — | — | *no new candidates in the look-back window* | — |
 
 ## Still un-adjudicated (surfaced earlier — read or close them)
 
@@ -122,8 +122,6 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 
 ## Abstract snippets — the triage evidence
 
-* **2609.18948** — Optimal Temporal Hiding in Correlated Quantum Reference-Frame Processes  *(NEW)*
-  * A finite group-valued temporal reference frame defines a correlated random-unitary process rather than a list of independent channels. We identify a regime in which its complete trajectory law is an exact operational coordinate. If the carrier contains every irreducible represent… [truncated]
 * **doi:10.3390/quantum8030079** — Systematic Synthesis and Optimization of Reversible Quantum Circuits via MINLP, Toffoli Permutation, and Local Search
   * The synthesis of efficient reversible logic circuits is critical for fault-tolerant quantum computing (FTQC). The primary motivation of this work is to overcome the inherent disadvantages of existing synthesis techniques: approximate heuristic methods often miss optimal solutions, while pure exact computational methods suffer from combinatorial explosion on deep circuits. While the strict NCT library (NOT, CNOT, Toff
 * **2612.06071** — Disentanglers.jl --- Algorithms, Applications, and Profiling at Scale
@@ -242,6 +240,8 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
   * Compiling classically optimized matrix product states (MPSs) into quantum circuits is a promising route to initial-state preparation for strongly correlated molecules, but the accuracy, gate cost, and classical scalability of existing MPS compilation methods have not been systema… [truncated]
 * **2610.33139** — The Cost of a Real Grover Oracle: Minecraft Seed Search from Software to Quantum Hardware
   * We present the resource estimation of how known-constant arithmetic changes the cost of a Grover oracle for Minecraft 1.13.1 seed recovery, an application of quantum search to procedural content generation. The oracle developed here combines a structure-placement predicate with a… [truncated]
+* **2610.33139** — The Cost of a Real Grover Oracle: Minecraft Seed Search from Software to Quantum Hardware
+  * We present the resource estimation of how known-constant arithmetic changes the cost of a Grover oracle for Minecraft 1.13.1 seed recovery, an application of quantum search to procedural content generation. The oracle developed here combines a structure-placement predicate with a… [truncated]
 
 ## Why each query exists
 
@@ -301,7 +301,7 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | `competition-task-vocab` | all | 12 | 0 | 365 | arxiv |
 | `decision-diagram-oracle` | chemistry-loader | 1 | 0 | 365 | arxiv |
 | `reversible-synthesis-bound` | all | 2 | 0 | 365 | arxiv |
-| `rs-decoder-ancilla-bound` | dqi | 1 | 1 | 365 | arxiv |
+| `rs-decoder-ancilla-bound` | dqi | 1 | 0 | 365 | arxiv |
 
 ## Web sweep (langsearch) — leads only, never evidence
 
@@ -653,8 +653,10 @@ US4888778A (en) * 1986-10-27 1989-12-19 Thomson-Csf Algebraic coder-decoder for 
 US5130990A (en) * 1990-0
 * [Verifiable Quantum Advantage via Optimized DQI Circuits](https://scirate.com/arxiv/2510.10967) — `rs-decoder-ancilla-bound`
   * Decoded Quantum Interferometry (DQI) provides a framework for superpolynomial quantum speedups by reducing certain optimization problems to reversible decoding tasks. We apply DQI to the Optimal Polynomial Intersection (OPI) problem, whose dual code is Reed-So
-* [Reed–Solomon error correction - HandWiki](https://handwiki.org/wiki/Reed%E2%80%93Solomon_error_correction) — `rs-decoder-ancilla-bound`
-  * Reed and Solomon described a theoretical decoder that corrected errors by finding the most popular message polynomial.[1] The decoder only knows the set of values to and which encoding method was used to generate the codeword's sequence of values. The original
+* [Reed-Solomon-Code](https://kiwi.archworks.co/content/wikipedia_de_all_maxi_2024-05/A/Reed-Solomon-Code) — `rs-decoder-ancilla-bound`
+  * Reed-Solomon-Code
+
+Reed-Solomon-Codes (kurz RS-Codes) sind eine Klasse zyklischer Blockcodes. Sie werden im Rahmen der Kanalkodierung zum Erkennen und Korrigieren von Übertragungs- oder Speicherfehlern als Teil einer Vorwärtsfehlerkorrektur eingesetzt. Sie bil
 * [Reed-Solomon Error Correction Codes](http://www.chenshuo.com/notes/reed-solomon/) — `rs-decoder-ancilla-bound`
   * There are two views of Reed-Solomon codes, Original view and BCH view , make sure which view you are reading about.
 

@@ -3229,3 +3229,33 @@ qubit-capped floor), so its lane is finite (artifact retro-scoring only). The **
 has the `dqi_edit` builder but no edit target: the true-liveness census found peak
 concurrency 60 with zero slack, so there is no reclaimable workspace to renumber, and the
 Tony Li generator is a rebuild path (not yet wired as an evo builder).
+
+### 2026-12-06 08:1x — LAB CLOSES THE BUILT-CIRCUIT LANES: the isr generator cannot reach our shipped 36q circuit
+
+The restarted lab measured the knob space directly rather than by argument:
+
+* `h30_isr_caps.py --caps H1=36` → `AssertionError: no schedule within 1 temporaries`
+* `--caps H1=38,DIV1=38,DIV2=38,END=38` → same, rc=1
+* `--caps H1=37,DIV1=37,DIV2=37` → same (rc=1 after ~200 s)
+* Every cap variant in the lab: 44 FAILED, **0 produced a circuit** ⇒ the
+  `I39_CAPS` path is structurally infeasible in this generator setup. The only
+  live path is the default 39-qubit plan.
+* The default 39q plan with every boolean knob (FC_XFREE, FC_RELAX_ALL, CHIACC,
+  C1WIDE, C1INIT, C1MIX, C1MIXBEST, CHIPROG8, FC2_S, S5LEND) produces
+  **62,962.50–63,142.99** at Q=39 — vs our shipped **60,127.79 at Q=36**
+  (T_eq 1670.22 vs 1671.8). The best 37q circuits in the pool (v143/v144/v145,
+  61,855.56) have the same T_eq but one more qubit.
+* Pool retro-score (110 circuits): Q=36 best **66,020.26**; Q=37 best **61,855.56**;
+  Q=39 best **62,962.50**. **Our shipped circuit is the best 36q circuit we own
+  and no owned or generated circuit beats it.**
+
+⇒ `work/tools/evo_seed.py` now reads the lab's own history and excludes caps with
+≥3 FAILED and zero scored candidates (`infeasible_caps()`), so the producer stops
+enqueueing guaranteed failures — before this fix 44 of ~60 evals were H1=36
+guaranteed-fails. Verified: learned-dead caps = all 7 non-empty values, live = `''`
+(default only).
+
+**All three legs are now closed by BUILT-CIRCUIT measurement, not argument:**
+invsqrt (generator can't reach 36q; our 36q is the pool best), chemistry
+(λ_eff converged to 8 sig figs; public lineage = our fixed point within 4e-9),
+DQI (true-liveness peak 60 ⇒ Q=900 required; best pool alternative 0.004% worse).

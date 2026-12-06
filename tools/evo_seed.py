@@ -101,15 +101,55 @@ def _next_seed() -> int:
     return n
 
 
+def infeasible_caps() -> set[str]:
+    """Cap strings the lab has already disproved.
+
+    WHY: H1=36 and its variants return
+    `AssertionError: no schedule within N temporaries` from the generator's own
+    scheduler — structurally infeasible, not a knob miss (verified directly this
+    wake with `h30_isr_caps.py --caps H1=36`).  The seeder kept proposing them on
+    every run, so most evals were guaranteed failures.
+
+    Detection is structural rather than message-matching: the eval truncates the
+    recorded evidence to 400 chars, which cuts off the scheduler message before
+    it appears.  So a cap is declared dead when it has >= MIN_DEAD FAILED
+    candidates AND zero candidates that produced a scored circuit.
+    """
+    import sqlite3
+    MIN_DEAD = 3
+    try:
+        con = sqlite3.connect(str(ROOT / "work/evo/evo.sqlite3"))
+        con.row_factory = sqlite3.Row
+        dead: dict[str, int] = {}
+        good: set[str] = set()
+        for r in con.execute(
+                "SELECT config,status,score_model FROM candidates "
+                "WHERE leg='invsqrt' AND status IN ('FAILED','SCORED','BUILT','SEMANTICS_OK')"):
+            try:
+                caps = json.loads(r["config"]).get("caps") or ""
+            except Exception:                                  # noqa: BLE001
+                continue
+            if r["score_model"] is not None or r["status"] != "FAILED":
+                good.add(caps)
+            else:
+                dead[caps] = dead.get(caps, 0) + 1
+        con.close()
+    except Exception:                                          # noqa: BLE001
+        return set()
+    return {c for c, k in dead.items() if k >= MIN_DEAD and c not in good}
+
+
 def mutate_configs(n: int = SAMPLE_LEN) -> list[tuple[str, dict]]:
     import random
     rng = random.Random(_next_seed())
+    dead = infeasible_caps()
+    live_caps = [c for c in CAP_VALUES if c not in dead] or CAP_VALUES
     out = []
     seen = set()
     for _ in range(400):
         if len(out) >= n:
             break
-        caps = rng.choice(CAP_VALUES)
+        caps = rng.choice(live_caps)
         knobs = {}
         for _ in range(rng.randint(1, 3)):
             knobs[rng.choice(BOOL_KNOBS)] = rng.choice(BOOL_VALUES)
