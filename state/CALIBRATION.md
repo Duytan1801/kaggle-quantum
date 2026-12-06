@@ -1028,3 +1028,37 @@ charge, the lane is not worth a build.
 +0.2635 GM; 270 CCX = +0.4590 GM; 1 invsqrt qubit = +0.31514 GM (independently confirmed by
 kadirov0's calculator, topic 763814: +0.315); 1 DQI qubit = +0.02477 GM (confirmed +0.025);
 1,000 DQI T = +0.03530 GM (confirmed +0.035).
+
+---
+
+## 2026-12-05/06 wakes — pre-registered predictions vs measured results
+
+All predictions below were registered BEFORE the measurement (in `RESEARCH_STATE.md`,
+`/tmp/opencode/h80_prereg.md`, `/tmp/opencode/h81_prereg.md`, or the evo keep/discard
+contract). Every "measured" value comes from the **unmodified official verifier** or
+the verifier's own cost model.
+
+| # | prediction (pre-registered) | measured | verdict |
+|---|---|---|---|
+| P-2026-12-05-01 (v163) | Adopting the EigenOS one-norm refit chem table (8f8703e9, λ_eff 46.86152786) onto our invsqrt/DQI would gain **+0.000082 GM** | Submission ref 59384971 scored **33.62270** vs v162's 33.62262 = **+0.00008 GM**; λ_eff 46.86152786, e1/e2 0.02, E_gap 3.914898 all PASS | **CONFIRMED to 3 significant figures**; strict improvement gated and submitted |
+| P-2026-12-05-02 (H80) | 10-sweep joint word-and-weight polish could reach λ_eff < 46.86153273 and pass the gates; kill if a gate still fails after ≤10 sweeps | 2 sweeps: error_2 330.85→133.98 mHa; reassembled table through official `evaluate_words`: **e1 88.83683, e2 13.89747, λ_eff 668.35** (rails 0.02, baseline 46.86) | **KILLED by a built circuit**; later sweeps cannot close a 3–4 order-of-magnitude miss |
+| P-2026-12-05-03 (H80 arithmetic) | The whole λ_eff range our 46.86187 → best public 46.86153 is worth ≤0.0001 GM | Exact: chem cost 244,298,424.42 → 244,296,667.97 = **+0.000081 GM = 0.015%** of the +0.53992 GM gap | **CONFIRMED**; closes the entire weight/kink/word family even on full success |
+| P-2026-12-05-04 (H72 "raise the cap") | Raising the generator's `QUBIT_CAP` might let the checked 185-product plan emit | Verifier hard-enforces `angles_qubits ≤ 128` (`verify.py:539,553`); score would NOT punish it (heuristic temp 287 ≫ loader temp 82, Q_total stays 405). Wire census: 69 high + 11 core + 8 helpers = 88 vs 82 free; all live across every product. Even if emitted: 74+185 = **259 CCX > shipped 245** | **KILLED** — verifier is the wall, and the plan is worse even if it fit |
+| P-2026-12-06-05 (H81) | R 9→8 or C 45→40 cuts 398 heuristic Toffoli, T 12872→12474 ⇒ **+0.35389 GM**, making this a gap-spanning lever; kill if error_2 > 0.04 without refit | Unmodified `evaluate_words` on truncated factorization: **R8 error_2 15.546** (775× rail), R7 14.318, C44 0.378, C40 1.726. junusun's best refit of C44 = 0.02055 (still > 0.02) | **KILLED by measurement** — factorization is a sharp joint optimum; refit recovers ≤18×, cannot touch 775× |
+| P-2026-12-06-06 (DQI Q) | A sub-900-qubit DQI would be worth +0.98 GM | Register contract = 70 syndrome registers × degree 12 = **840** fixed qubits + 60 ancillas; stage census shows **all 60 ancillas used, 0 idle**, all 840 declared | **KILLED by construction** — Q=900 fully utilized |
+| P-2026-12-06-07 (H64b) | Conditional routing could halve ~300 branch-dependent multiply-accumulates ⇒ ~6,300 T ⇒ **+0.226 GM** (literature ceiling +0.69 GM) | Netlist census: **288,611 CCX**, only **396 conditionally fired (0.14%)** and all are classical HMR feedforward; **0 conjugates** `U_b = R_b⁻¹ K R_b`. Generous upper bound even if halved: 198 T = +0.007 GM | **KILLED — +0.00000 GM**; the "300 branch-dependent products" premise is falsified |
+| P-2026-12-06-08 (frontier DQI) | Adopting `0af13d33` would gain +0.00077 GM (rank 877→~150) | Frontier's own kernel says byte changes alter the verifier sample (salt artifact); 48-salt audit: family fails ~46% of salts, one failure = −0.051 GM; dataset has no DQI receipt | **DECLINED** — a noise draw, not a measurement; risk/reward 1,275× adverse and doesn't reach #4 |
+
+### Exchange-rate checks reproduced this campaign (for future predictions)
+
+- 1 DQI Toffoli = **+2.94e-5 GM**; closing +0.53980 GM needs **≥18,361 DQI Toffolis**.
+- 1 chem heuristic Toffoli = **+8.9e-4 GM**; R 9→8 (−398 T) = +0.35389 GM.
+- 1 chem λ_eff unit of 0.00034 = **+0.000081 GM** — the whole public λ_eff range.
+- Score arithmetic: need **4.67%** off one leg or **1.58%** off all three; each leg is within ~0.1% of its public floor.
+
+### Calibration summary
+
+Every pre-registered gain ≥+0.05 GM was killed by a measurement of built bytes; the only
+CONFIRMED prediction was the +0.00008 GM adoption. The campaign's predictor was well
+calibrated on small adoption gains and consistently over-optimistic on mechanism gains —
+the gap is private/architecture-scale, not an adjudication error.

@@ -2318,3 +2318,6 @@ To search for one, try 'kaggle search <query>'.
 2026-12-06 02:09:56	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	research-ledger	dec6 radar refresh; public frontier saturated at 33.62344, no mechanism above our v163
 2026-12-06 02:43:05	santiagozazo/qcc-cost-model-qubit-vs-gate-pareto-eda	research-ledger	dec6 cost-model Pareto EDA; no circuit construction above the saturated public plateau
 2026-12-06 03:02:35	lestep/vqcc-hybrid-v36	research-ledger	dec6 radar refresh; public frontier saturated 33.62344, no mechanism above it
+2026-12-06 03:15:40	santiagozazo/qcc-submission-auditor-and-elasticity-toolkit	research-ledger	auditor/cost-sensitivity toolkit: dataset contains no submission tree (ds_scan 0 trees/0 artifacts), only an analysis script + milestone CSV; no circuit above the saturated public plateau
+2026-12-06 03:15:40	santiagozazo/qcc-circuit-auditor-and-cost-sensitivity-toolkit	research-ledger	auditor/cost-sensitivity toolkit: dataset contains no submission tree (ds_scan 0 trees/0 artifacts), only an analysis script + milestone CSV; no circuit above the saturated public plateau
+2026-12-06 03:27:01	santiagozazo/qcc-circuit-auditor-and-cost-sensitivity-toolkit	research-ledger	audit toolkit refresh; ds_scan 0 trees/0 artifacts, no circuit above saturated 33.62344 plateau

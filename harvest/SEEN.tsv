@@ -768,6 +768,8 @@ dataset|santiagocorrea802/clasificador-aves-espectrogramas-v1|2026-11-20T02:53:5
 dataset|santiagocorrea802/dataset-yolo11n-aves|2026-11-06T06:55:01.643000
 dataset|santiagocorrea802/yolo11n-espectrogramas-completos|2026-11-09T06:34:57.447000
 dataset|santiagocorrea802/yolo11n-hpo-espectrogramas-de-aves|2026-11-08T03:45:50.880000
+dataset|santiagozazo/qcc-circuit-auditor-and-cost-sensitivity-toolkit|2026-12-06T03:04:57.450000
+dataset|santiagozazo/qcc-circuit-auditor-and-cost-sensitivity-toolkit|2026-12-06T03:18:47.627000
 dataset|saoifjoihf/nist-radio-spectrum-occupancy|2026-11-28T08:54:25.373000
 dataset|saoifjoihf/nist-radio-spectrum-occupancy|2026-11-28T08:57:22.313000
 dataset|saoifjoihf/nist-radio-spectrum-occupancy|2026-12-01T02:39:43.237000
@@ -2134,6 +2136,7 @@ kernel|sachchidanandadaki/vqcc-spliced-loader|2026-11-29T08:24:41.297000
 kernel|sajid0559/invsqrt-rotation-angles-exact-optimality-proof|2026-11-21T16:54:29.130000
 kernel|salmanfarsi786/google-quantum-ai-verifiable-circuit-optimization|2026-11-23T12:14:04.177000
 kernel|santiagozazo/qcc-cost-model-qubit-vs-gate-pareto-eda|2026-12-06T02:35:53.323000
+kernel|santiagozazo/qcc-submission-auditor-and-elasticity-toolkit|2026-12-06T03:05:28.017000
 kernel|shade012/vqcc-31-29126-certified-chemistry-loaders|2026-11-20T18:09:07.113000
 kernel|shade012/vqcc-source-generated-quantum-portfolio|2026-11-20T21:29:34.450000
 kernel|shoryakumarmishra/vqcc-rebuild-areebbb-33-62347-credited|2026-12-06T01:44:04.993000
