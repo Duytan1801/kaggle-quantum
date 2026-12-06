@@ -1,4 +1,4 @@
-# Autonomous research cycle — 2026-12-06T07:18:48+00:00
+# Autonomous research cycle — 2026-12-06T07:36:51+00:00
 
 Derived from **the live hypothesis queue** and the model-registered needs, NOT from a fixed keyword list. Written by `harness/research_daemon.py` (systemd timer), read FIRST by the wake.
 
@@ -9,6 +9,6 @@ queue had 7 needs; 0 were fresh; searched 0 this cycle.
   * PULLED `lestep/vqcc-hybrid-v36` -> `/home/bandoc/Downloads/opencode/work/research/pulled/lestep__vqcc-hybrid-v36` (1 files, rc=0)
 ---
 
-**0 leads examined · 0 tree/source candidates on disk · cycle #294.**
+**0 leads examined · 0 tree/source candidates on disk · cycle #303.**
 
 A lead is not a result. Nothing is claimed until its bytes pass the official verifiers. Candidates go to the two-receipt gate.

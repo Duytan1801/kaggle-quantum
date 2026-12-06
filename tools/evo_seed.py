@@ -69,27 +69,44 @@ CAPS_VARIANTS = {
 # ---------------------------------------------------------------------------
 # Continuous search: a bounded sample of the knob CROSS-PRODUCT.
 #
-# WHY random sampling rather than the fixed list: the fixed 16 combos are
-# consumed in one pass, the queue drains, and the lab starves again (that was
-# the original defect). Sampling the cross-product with a fixed seed keeps the
-# numbering reproducible while giving the lab fresh work every wake: each cap
-# value crossed with each boolean knob and each env value.
+# WHY sampling rather than the fixed list: the fixed 16 combos are consumed in
+# one pass, the queue drains, and the lab starves again (that was the original
+# defect — it re-happened at 14:1x when the fixed 24 mutations ran out).
+# The seed advances by one every SAMPLE_LEN candidates from an on-disk counter,
+# so each producer run emits genuinely new configs, and the numbering stays
+# deterministic and replayable.
 # ---------------------------------------------------------------------------
-CAP_VALUES = ["", "H1=36", "H1=37", "H1=38", "H1=37,DIV1=37", "H1=37,DIV1=37,DIV2=37",
-              "H1=38,DIV1=38,DIV2=38,END=38", "H1=36,DIV1=36,DIV2=36,END=36"]
+CAP_VALUES = ["", "H1=36", "H1=37", "H1=38", "H1=38,DIV1=38,DIV2=38,END=38",
+              "H1=37,DIV1=37", "H1=37,DIV1=37,DIV2=37", "H1=36,DIV1=36,DIV2=36,END=36"]
 BOOL_KNOBS = ["FC_XFREE", "FC_RELAX_ALL", "CHIACC", "C1WIDE", "C1INIT", "C1MIX",
               "C1MIXBEST", "CHIPROG8", "FC2_S"]
 BOOL_VALUES = ["1", "0"]
-SAMPLE_LEN = 24
-MUTATION_SEED = 20261206
+SAMPLE_LEN = 20
+COUNTER = pathlib.Path("/home/bandoc/Downloads/opencode/work/evo/seed_counter")
+
+
+def _next_seed() -> int:
+    """Advancing, on-disk counter: a new slice of the cross-product each run."""
+    n = 20261206
+    try:
+        if COUNTER.exists():
+            n = int(COUNTER.read_text().strip() or n)
+    except OSError:
+        pass
+    try:
+        COUNTER.parent.mkdir(parents=True, exist_ok=True)
+        COUNTER.write_text(str(n + 1))
+    except OSError:
+        pass
+    return n
 
 
 def mutate_configs(n: int = SAMPLE_LEN) -> list[tuple[str, dict]]:
     import random
-    rng = random.Random(MUTATION_SEED)
+    rng = random.Random(_next_seed())
     out = []
     seen = set()
-    for _ in range(200):
+    for _ in range(400):
         if len(out) >= n:
             break
         caps = rng.choice(CAP_VALUES)

@@ -3213,3 +3213,19 @@ wake: "Model unavailable" — the provider is down, not the config.
 T=272–273 vs our 199–245; chemistry λ_eff converged to 8 sig figs (46.861527858 public vs
 46.861527861796 ours — same fixed point within 4e-9). isr builder validated end-to-end
 (mutations build in 1–500 s and return real negatives).
+
+**Producer made continuous (14:2x).** The first `evo_seed.py` used a fixed random seed, so
+its 24 mutations were enqueued once and the queue drained again by 14:1x — the original
+defect recurring one layer up. The seed now advances from an on-disk counter
+(`work/evo/seed_counter`), so every producer run emits a genuinely new slice of the knob
+cross-product; verified two consecutive runs produced c0612/c0613 then c0631/c0632/c0633.
+`qcc-lab.timer` therefore keeps work flowing without any LLM involvement.
+
+**Honest limitation (recorded, not hidden):** only the **invsqrt** leg currently has a
+continuous build path, because it is the only one with (a) a runnable knob-driven generator
+(`h30_isr_caps.py --caps/--env/--stack-env`) and (b) fast builds. The **chemistry** leg has
+no evo builder at all (its λ_eff is converged to 8 sig figs and its loaders are at the
+qubit-capped floor), so its lane is finite (artifact retro-scoring only). The **DQI** leg
+has the `dqi_edit` builder but no edit target: the true-liveness census found peak
+concurrency 60 with zero slack, so there is no reclaimable workspace to renumber, and the
+Tony Li generator is a rebuild path (not yet wired as an evo builder).
