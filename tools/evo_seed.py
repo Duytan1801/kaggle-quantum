@@ -76,12 +76,17 @@ CAPS_VARIANTS = {
 # so each producer run emits genuinely new configs, and the numbering stays
 # deterministic and replayable.
 # ---------------------------------------------------------------------------
+# Producer rate. WHY small: the qcc-evo@<leg> worker is a oneshot that the
+# qcc-lab timer relaunches every 2 minutes, so with SAMPLE_LEN=20 per axis the
+# producer emitted ~40 configs/cycle while a worker drained only 4 (its old
+# `--max 4`), and the PROPOSED backlog grew to 475+ where nothing ever ran.
+# Keep the per-cycle emit well under what one worker can drain.
+SAMPLE_LEN = 6
 CAP_VALUES = ["", "H1=36", "H1=37", "H1=38", "H1=38,DIV1=38,DIV2=38,END=38",
               "H1=37,DIV1=37", "H1=37,DIV1=37,DIV2=37", "H1=36,DIV1=36,DIV2=36,END=36"]
 BOOL_KNOBS = ["FC_XFREE", "FC_RELAX_ALL", "CHIACC", "C1WIDE", "C1INIT", "C1MIX",
               "C1MIXBEST", "CHIPROG8", "FC2_S"]
 BOOL_VALUES = ["1", "0"]
-SAMPLE_LEN = 20
 COUNTER = pathlib.Path("/home/bandoc/Downloads/opencode/work/evo/seed_counter")
 
 

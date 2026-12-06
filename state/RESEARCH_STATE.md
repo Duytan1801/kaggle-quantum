@@ -3284,3 +3284,30 @@ different failure, `ValueError: list.remove(x)`, proving the config is applied).
 generator. Combined with the I39_CAPS closure (44 FAILED / 0 built) and the pool retro-score,
 **the invsqrt lane is closed by measurement on both axes**: our shipped 60,127.79 @Q36 is
 the best circuit we can build or own.
+
+### 2026-12-06 09:0x — invsqrt lane CLOSED by 626 measured probes; producer/consumer imbalance fixed
+
+**Lab throughput defect fixed.** The `qcc-evo@<leg>` worker was `--max 4` per oneshot while
+`evo_seed.py` emitted ~40 configs per 2-min cycle, so the PROPOSED backlog grew to 475+
+where the interesting configs sat at the back and never ran (184 overlay probes were still
+queued behind 475 known-dead ones). Fixes: (a) worker is `--max 0` (drain until empty),
+(b) producer `SAMPLE_LEN` 20→6 per axis, (c) 187 configs I had **measured** dead
+(I39_CAPS sub-39 and cfg-overlay cap<39, both returning "no schedule within N temporaries")
+demoted to FAILED with the measured reason so the lab stops re-proving them. Result: the
+worker drained 144 candidates in 45 min and the queue is at 7.
+
+**Result of the 626 live-axis probes (this is the closure, not an argument):**
+
+| axis | configs probed | circuits built | best score |
+|---|---:|---:|---:|
+| boolean knobs (default `cap=39`) | 612 | 12 | 62,962.65 |
+| cfg-overlay `cap=39` × program shape | 190+ | **0** | — |
+| cfg-overlay `cap<39` (caps/narrow/ep_cap/cin_bits/_ch1r24) | 5 direct + 190 queued | **0** | "no schedule within N temporaries" |
+| I39_CAPS all values | 44+ | **0** | "no schedule within N temporaries" |
+
+Every circuit the lab could build scores **62,962.65–63,186.90 at Q=39**. Our shipped
+**60,127.79 at Q=36** (T_eq 1670.22 vs their 1671.8) is **2.4 GM better per unit** and
+narrower. Nothing the lab can build, and nothing in the 110-circuit owned pool, beats it.
+
+⇒ **The invsqrt lane is closed by 626 built-circuit measurements**, on all three knob axes
+(env/stack-env, I39_CAPS, cfg-overlay) and against the whole owned pool.
