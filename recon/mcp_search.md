@@ -1,15 +1,15 @@
 # MCP ACTIVE SEARCH — paper candidate pool
 
-Generated 2026-12-06 03:40 UTC by `harness/mcp_search.py` (run 30).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
+Generated 2026-12-06 04:05 UTC by `harness/mcp_search.py` (run 31).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
 
-**0 NEW candidate(s)** (never surfaced before) and **109 still-un-adjudicated** candidate(s) from earlier wakes.
+**1 NEW candidate(s)** (never surfaced before) and **104 still-un-adjudicated** candidate(s) from earlier wakes.
 A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.md`.
 
 ## NEW this wake
 
 | arXiv id | published | leg | title | query |
 |---|---|---|---|---|
-| — | — | — | *no new candidates in the look-back window* | — |
+| 2609.18948 | 2026-08-06 | dqi | Optimal Temporal Hiding in Correlated Quantum Reference-Frame Processes | `rs-decoder-ancilla-bound` |
 
 ## Still un-adjudicated (surfaced earlier — read or close them)
 
@@ -27,7 +27,6 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | 2612.05603 | 2026-12-03 | dqi | Stabilizer tensor networks: advantages and limitations | 2026-12-05 | `dqi-rev-lower-bound` |
 | 2612.06046 | 2026-12-03 | invsqrt | Improved quantum algorithm for factoring integers with Jacobi symbol | 2026-12-05 | `ancilla-space-tradeoff` |
 | 2612.04667 | 2026-12-02 | dqi | The Computational Reach of Classical Analogues of Hamiltonian Decoded Quantum Interferometry | 2026-12-05 | `decoded-interferometry` |
-| 2612.03014 | 2026-12-02 | dqi | A linear-size, logarithmic-depth quantum constant adder with one dirty ancilla | 2026-12-03 | `dqi-hmr-uncompute` |
 | 2612.02257 | 2026-12-01 | dqi | Real-time decoding of quantum kirigami for fast computation with a high-rate code | 2026-12-02 | `qldpc-syndrome` |
 | 2612.01736 | 2026-12-01 | dqi | On Benchmarking Quantum Algorithms Without Quantum Computers | 2026-12-02 | `decoded-interferometry` |
 | 2612.02030 | 2026-12-01 | invsqrt | A Variational Lattice Boltzmann Approach to Quantum Computational Fluid Dynamics: Platform, Error Budget, and Verification | 2026-12-02 | `amplitude-amplification` |
@@ -70,10 +69,6 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | 2610.40988 | 2026-10-29 | all | Variational Programs with Open Clocks | 2026-12-01 | `dyadic-rotation` |
 | 2610.40573 | 2026-10-29 | dqi | What Can Be Computed with Indefinite Causal Structure? | 2026-12-03 | `dqi-rev-lower-bound` |
 | 2610.38193 | 2026-10-28 | dqi | Barren Plateaus in Quantum Linear Combinations: Interference and Lie-Algebraic Control | 2026-12-03 | `dqi-rev-lower-bound` |
-| 2610.37847 | 2026-10-27 | invsqrt | Exact verification of Givens rotation circuits for efficient quantum phase estimation of iron-sulfur clusters | 2026-12-01 | `measurement-based` |
-| 2610.37847 | 2026-10-27 | dqi | Exact verification of Givens rotation circuits for efficient quantum phase estimation of iron-sulfur clusters | 2026-12-01 | `dqi-hmr-uncompute` |
-| 2610.37847 | 2026-10-27 | invsqrt | Exact verification of Givens rotation circuits for efficient quantum phase estimation of iron-sulfur clusters | 2026-12-01 | `ancilla-space-tradeoff` |
-| 2610.37847 | 2026-10-27 | all | Exact verification of Givens rotation circuits for efficient quantum phase estimation of iron-sulfur clusters | 2026-12-01 | `competition-task-vocab` |
 | 2610.37839 | 2026-10-27 | all | Shor's algorithm compiled on cat qubits: 22 593 qubits for RSA-2048 in 3.14 days | 2026-12-02 | `competition-task-vocab` |
 | 2610.35735 | 2026-10-26 | dqi | Decoding with alternating weighted graph sparsification for quantum low-density parity-check codes | 2026-12-01 | `qldpc-syndrome` |
 | 2610.36070 | 2026-10-26 | dqi | Equilibrium Learning of Quantum Circuits | 2026-12-03 | `dqi-rev-lower-bound` |
@@ -127,6 +122,8 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 
 ## Abstract snippets — the triage evidence
 
+* **2609.18948** — Optimal Temporal Hiding in Correlated Quantum Reference-Frame Processes  *(NEW)*
+  * A finite group-valued temporal reference frame defines a correlated random-unitary process rather than a list of independent channels. We identify a regime in which its complete trajectory law is an exact operational coordinate. If the carrier contains every irreducible represent… [truncated]
 * **doi:10.3390/quantum8030079** — Systematic Synthesis and Optimization of Reversible Quantum Circuits via MINLP, Toffoli Permutation, and Local Search
   * The synthesis of efficient reversible logic circuits is critical for fault-tolerant quantum computing (FTQC). The primary motivation of this work is to overcome the inherent disadvantages of existing synthesis techniques: approximate heuristic methods often miss optimal solutions, while pure exact computational methods suffer from combinatorial explosion on deep circuits. While the strict NCT library (NOT, CNOT, Toff
 * **2612.06071** — Disentanglers.jl --- Algorithms, Applications, and Profiling at Scale
@@ -151,8 +148,6 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
   * Integer factorization is a central example of the computational advantage offered by quantum algorithms. This motivates the study of opportunities for resource reduction in structured factoring problems that retain a demanding classical computational task. One such problem is the… [truncated]
 * **2612.04667** — The Computational Reach of Classical Analogues of Hamiltonian Decoded Quantum Interferometry
   * Hamiltonian decoded quantum interferometry (HDQI) prepares a purification of the state $ρ_{\mathcal{P}_{\ell}}(H)=\mathcal{P}_{\ell}(H)^{\dagger}\mathcal{P}_{\ell}(H)/\mathrm{Tr}\left(\mathcal{P}_{\ell}(H)^{\dagger}\mathcal{P}_{\ell}(H)\right)$ for a Hamiltonian $H$ and a polynom… [truncated]
-* **2612.03014** — A linear-size, logarithmic-depth quantum constant adder with one dirty ancilla
-  * Quantum arithmetic circuits often add known classical constants, for instance when implementing modular arithmetic for Shor's factoring algorithm. We give an exact circuit that performs this addition modulo $2^n$ on an $n$-qubit register. It uses one dirty ancilla and $O(n)$ NOT,… [truncated]
 * **2612.02257** — Real-time decoding of quantum kirigami for fast computation with a high-rate code
   * We perform an end-to-end demonstration of universal fault-tolerant quantum computation (FTQC) utilizing a high-rate quantum low-density parity check (qLDPC) code. A low-latency link connects Quantinuum Helios, a 98-qubit trapped-ion quantum processor, to an NVIDIA GPU that runs b… [truncated]
 * **2612.01736** — On Benchmarking Quantum Algorithms Without Quantum Computers
@@ -237,16 +232,16 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
   * Can quantum computation become more powerful when operations do not need to follow a definite causal order? We study this question in the process matrix formalism of Oreshkov et al. (Nature Communications, 2012), which allows quantum operations to be connected without a fixed glo… [truncated]
 * **2610.38193** — Barren Plateaus in Quantum Linear Combinations: Interference and Lie-Algebraic Control
   * A coherent sum of quantum circuits introduces interference that can alter the training signal. We distinguish a single linear combination of unitaries (LCU) from a circuit that repeatedly alternates branch operations and ancilla mixing. For a single-pass LCU, independent branches… [truncated]
-* **2610.37847** — Exact verification of Givens rotation circuits for efficient quantum phase estimation of iron-sulfur clusters
-  * Givens rotations with angles stored in quantum registers account for much of the cost of published quantum phase estimation algorithms based on double-factorized tensor hypercontraction and spectral amplification. These rotations create superpositions and cannot be verified direc… [truncated]
-* **2610.37847** — Exact verification of Givens rotation circuits for efficient quantum phase estimation of iron-sulfur clusters
-  * Givens rotations with angles stored in quantum registers account for much of the cost of published quantum phase estimation algorithms based on double-factorized tensor hypercontraction and spectral amplification. These rotations create superpositions and cannot be verified direc… [truncated]
-* **2610.37847** — Exact verification of Givens rotation circuits for efficient quantum phase estimation of iron-sulfur clusters
-  * Givens rotations with angles stored in quantum registers account for much of the cost of published quantum phase estimation algorithms based on double-factorized tensor hypercontraction and spectral amplification. These rotations create superpositions and cannot be verified direc… [truncated]
-* **2610.37847** — Exact verification of Givens rotation circuits for efficient quantum phase estimation of iron-sulfur clusters
-  * Givens rotations with angles stored in quantum registers account for much of the cost of published quantum phase estimation algorithms based on double-factorized tensor hypercontraction and spectral amplification. These rotations create superpositions and cannot be verified direc… [truncated]
 * **2610.37839** — Shor's algorithm compiled on cat qubits: 22 593 qubits for RSA-2048 in 3.14 days
   * We present an end-to-end resource estimation of Shor's algorithm on superconducting cat qubits, from its mathematical description to the allocation and scheduling of physical qubits on a chip layout. We review modern versions of Shor's algorithm for RSA, ECDLP and FFDLP, and make… [truncated]
+* **2610.35735** — Decoding with alternating weighted graph sparsification for quantum low-density parity-check codes
+  * Real-time decoding is a fundamental necessity for building fault-tolerant quantum computers. In this work, we introduce decoding with alternating weighted graph sparsification (DAWG), an ensemble based approach that combines Tanner graph sparsification with ensembling belief-prop… [truncated]
+* **2610.36070** — Equilibrium Learning of Quantum Circuits
+  * Equilibrium learning trains a physical system using observables of its relaxed states. We extend this principle to gate-based quantum circuits by embedding a parametrized circuit in a Feynman-Kitaev (FK) Hamiltonian and imposing the compilation target either through an output cla… [truncated]
+* **2610.33834** — Initial-State Preparation for Strongly Correlated Molecules from Matrix Product States: Benchmarking and Environment-Aware Divide-and-Conquer Compilation
+  * Compiling classically optimized matrix product states (MPSs) into quantum circuits is a promising route to initial-state preparation for strongly correlated molecules, but the accuracy, gate cost, and classical scalability of existing MPS compilation methods have not been systema… [truncated]
+* **2610.33139** — The Cost of a Real Grover Oracle: Minecraft Seed Search from Software to Quantum Hardware
+  * We present the resource estimation of how known-constant arithmetic changes the cost of a Grover oracle for Minecraft 1.13.1 seed recovery, an application of quantum search to procedural content generation. The oracle developed here combines a structure-placement predicate with a… [truncated]
 
 ## Why each query exists
 
@@ -275,6 +270,7 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 * `competition-task-vocab` (all): 2026-12-02: the bank had NO query for the competition's own task vocabulary, so competitor write-ups about OUR exact task (e.g. topic 761496 'FeMoCo ANGLE loaders', the 'projective chain' DQI decoder) were invisible to the paper sensor. A lane with no query is a lane that is not researched.
 * `decision-diagram-oracle` (chemistry-loader): H73: the decision-diagram phase-oracle family (arXiv 2407.01671) is now CLOSED for our loader by a 1,219-leaf / 2,442-ancilla bound, but a WEIGHTED or multi-output variant with a different ancilla profile must be swept, not assumed.
 * `reversible-synthesis-bound` (all): 2609.04160 (2026-12-02): exact Toffoli/CNOT-count minimization is NP-hard, so H48 must exploit structure rather than solve exactly. This query keeps the bound literature swept so we learn which construction CLASSES are impossible instead of re-deriving it.
+* `rs-decoder-ancilla-bound` (dqi): GOALS appendix #1: the only remaining gap-spanning mechanism is an RS decoder with fewer than 60 ancillas. Need a published in-place construction with a concrete ancilla count below the syndrome width (840 fixed qubits). Current family has all 60 used.
 
 ## Per-query census
 
@@ -305,6 +301,7 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | `competition-task-vocab` | all | 12 | 0 | 365 | arxiv |
 | `decision-diagram-oracle` | chemistry-loader | 1 | 0 | 365 | arxiv |
 | `reversible-synthesis-bound` | all | 2 | 0 | 365 | arxiv |
+| `rs-decoder-ancilla-bound` | dqi | 1 | 1 | 365 | arxiv |
 
 ## Web sweep (langsearch) — leads only, never evidence
 
@@ -582,6 +579,28 @@ La así llamada compuerta cuántica de Toffoli (denotada por CCNOT) (Nielsen & C
 Lighting and reflection calculations, as in the video game OpenArena, use the fast inverse square root code to compute angles of incidence and reflection.
 
 Lighting and reflection calculations, as in the video game OpenAre
+* [Binary decision diagram - HandWiki](https://handwiki.org/wiki/Binary_decision_diagram) — `decision-diagram-oracle`
+  * Binary decision diagram
+
+In computer science, a binary decision diagram (BDD) or branching program is a data structure that is used to represent a Boolean function. On a more abstract level, BDDs can be considered as a compressed representation of sets or rela
+* [Binäres Entscheidungsdiagramm](https://www.biancahoegel.de/computer/daten/struktur/entscheidungsdiagramm_bin.html) — `decision-diagram-oracle`
+  * Binäres Entscheidungsdiagramm
+
+Ein binäres Entscheidungsdiagramm (BED; engl. binary decision diagram, BDD) ist eine Datenstruktur zur Repräsentation Boolescher Funktionen. Binäre Entscheidungsdiagramme werden vor allem im Bereich der Hardwaresynthese und -veri
+* [Binary decision diagram](https://wikipedia.daechler.net/content/wikipedia_en_all_nopic_2026-03/Binary_decision_diagrams) — `decision-diagram-oracle`
+  * Binary decision diagram
+
+In computer science, a binary decision diagram (BDD) or branching program is a data structure that is used to represent a Boolean function. On a more abstract level, BDDs can be considered as a compressed representation of sets or rela
+* [Decision Diagrams](https://deepwiki.com/microsoft/Zen/4.2-decision-diagrams) — `decision-diagram-oracle`
+  * Decision Diagrams
+
+The Decision Diagram backend provides an efficient solver implementation for bounded analysis and state set operations on finite domain types. This backend uses Binary Decision Diagrams (BDDs) to represent and manipulate sets of program stat
+* [Binary decision diagram](http://www.taggedwiki.zubiaga.org/new_content/ac6d63bc1aad40d43c1f2f262002027f) — `decision-diagram-oracle`
+  * Binary decision diagram
+
+From Wikipedia, the free encyclopedia
+
+A binary decision diagram (BDD) or branching program, like a negation normal form (NNF) or a propositional directed acyclic graph (PDAG), is a data structure that is used to represent a Boolean fu
 * [Exact Synthesis of Reversible Logic Circuits using Model Checking](https://archive.org/details/arxiv-1702.07470) — `reversible-synthesis-bound`
   * Exact Synthesis of Reversible Logic Circuits using Model Checking
 
@@ -620,6 +639,28 @@ We report optimal and asymptotically optimal reversible circuits composed of NOT
 Authors: Dmitri Maslov
 
 Abstract: We report optimal and asymptotically optimal reversible circuits composed of NOT, CNOT, and Toffoli (NCT) gates, keeping the count by the sub
+* [Optimized circuits lower qubit count for a quantum decoding algorithm](https://quantumzeitgeist.com/google-quantum-optimized-circuits-lower-qubit) — `rs-decoder-ancilla-bound`
+  * Optimized circuits lower qubit count for a quantum decoding algorithm
+
+Google Quantum AI researchers have demonstrated a quantum approach to the Optimal Polynomial Intersection (OPI) problem requiring approximately 5.72 million Toffoli gates to solve instances
+* [US8930787B1 - Decoder in a device receiving data having an error correction code and a method of decoding data](https://patents.google.com/patent/US8930787B1/en) — `rs-decoder-ancilla-bound`
+  * Patent Citations (8)
+
+Publication number Priority date Publication date Assignee Title
+
+US4888778A (en) * 1986-10-27 1989-12-19 Thomson-Csf Algebraic coder-decoder for Reed Solomon and BCH block codes, applicable to telecommunications
+
+US5130990A (en) * 1990-0
+* [Verifiable Quantum Advantage via Optimized DQI Circuits](https://scirate.com/arxiv/2510.10967) — `rs-decoder-ancilla-bound`
+  * Decoded Quantum Interferometry (DQI) provides a framework for superpolynomial quantum speedups by reducing certain optimization problems to reversible decoding tasks. We apply DQI to the Optimal Polynomial Intersection (OPI) problem, whose dual code is Reed-So
+* [Reed–Solomon error correction - HandWiki](https://handwiki.org/wiki/Reed%E2%80%93Solomon_error_correction) — `rs-decoder-ancilla-bound`
+  * Reed and Solomon described a theoretical decoder that corrected errors by finding the most popular message polynomial.[1] The decoder only knows the set of values to and which encoding method was used to generate the codeword's sequence of values. The original
+* [Reed-Solomon Error Correction Codes](http://www.chenshuo.com/notes/reed-solomon/) — `rs-decoder-ancilla-bound`
+  * There are two views of Reed-Solomon codes, Original view and BCH view , make sure which view you are reading about.
+
+Reed-Solomon Error Correction Codes
+
+There are two views of Reed-Solomon codes, Original view and BCH view, make sure which view you are readin
 * [2023 Google Smartphone Decimeter Challenge](https://rtklibexplorer.wordpress.com/2023/09/21/2023-google-smartphone-decimeter-challenge/?_wpnonce=5a79a17d82&like_comment=26958) — `web-kaggle-frontier`
   * Last year, after the competition had concluded, I shared a version of my final solution in a notebook on the competition’s Kaggle page. When copied to a local computer and run, it will generate a result that can be submitted to Kaggle and will place 5th in las
 * [Complete Solution: How I got in Top 11% of Kaggle Telstra Competition ?](https://www.analyticsvidhya.com/blog/2016/03/complete-solution-top-11-telstra-network-disruptions-kaggle-competition) — `web-kaggle-frontier`

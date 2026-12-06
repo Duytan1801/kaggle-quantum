@@ -3092,3 +3092,29 @@ Strategy pass adjudicated every ranked goal in GOALS.md: H63 (153 vs 12,590 pair
 ### 2026-12-06 03:3x — frontier DQI `0af13d33` salt-draw adoption DECLINED (decision, not a new probe)
 
 The frontier's 33.62347 tree is obtainable (`ozertuu/quantum-sim-linalg-cache` has `dqi.kmb` sha `0af13d33`, 1.01 GB) and would buy +0.00077 GM on the public board. Declined for three measured reasons: (1) the frontier's own kernel states the score difference comes from **byte changes altering the verifier sample** — it is a salt artifact, not a circuit improvement; (2) the 48-salt audit shows this decoder family fails on ~46% of salts (one failure = −0.051 GM), so the draw is not a property and a new submission risks a 1,275x-worse outcome if the hosted salt differs from the one that produced 33.62347; (3) the dataset contains **no DQI receipt** (files are only circuits), and the campaign's hard invariant requires an in-kernel moat-lab DQI receipt that we do not have. Even on success it moves us to ~rank 150, not top 4. Do not reopen. The only remaining path to #4 is private architecture work (fewer-ancilla RS decoder, qubit-efficient loader, or rank<9 factorization), none of which has bytes or a priced construction on disk.
+
+### 2026-12-06 04:1x — DQI ancilla concurrency measured at 60 (two methods); Q=900 genuinely required
+
+The prior closure showed all 60 ancillas are *used*; this probe measures whether they are
+*simultaneously* needed, which is what renumbering/Q reduction requires. Two independent
+methods over the generator's stage files (`work/gens/tonylica_task_generators_2026-11-20`):
+(1) first-use/last-use interval overlap, (2) sliding 20,000-op window distinct-ancilla count.
+
+| stage | ops | peak (interval) | peak (20k window) |
+|---|---:|---:|---:|
+| decoder/decoder_return | 19,804,589 | 60 | **60** |
+| decoder/quantum_decoder_to_field_1 | 12,419,616 | 60 | **60** |
+| decoder/field_2_to_root_1330_phase | 9,093,322 | 60 | **60** |
+| decoder/field_3_to_field_4 | 3,053,935 | 53 | **54** |
+| decoder/root_1330_phase_to_field_3 | 4,431,050 | 60 | **60** |
+| d16/field_1_between_products | 8,319 | 24 | 40 distinct |
+| d16/field_2_between_products | 13,344 | 26 | 39 distinct |
+| d16/field_4_between_products | 2,972 | 14 | 18 distinct |
+
+The five dominant stages (49.3M of ~68M instructions) hold **all 60 ancillas live
+simultaneously** — these are the selector (4,024 twelve-bit residuals, odd-even sorting
+network) and the field-transition/return stages. Renumbering or reuse cannot reduce
+`num_qubits` below 840 + 60 = 900. **A lower Q requires a different decoder —
+principally a low-workspace residual selector — which is private, architecture-scale
+work.** This is the strongest form of the closure: not "unused wires" but "no slack at any
+instant."
