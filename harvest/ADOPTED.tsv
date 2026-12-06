@@ -2326,3 +2326,5 @@ To search for one, try 'kaggle search <query>'.
 2026-12-06 06:42:12	ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation	research-ledger	portfolio/ablation parts; 33.29009 is far below our 33.62270
 2026-12-06 06:42:12	dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction	out-of-scope	21.37712 fused DQI reproduction, far below frontier
 2026-12-06 06:42:12	mizeroluckygall/quantum-circuits-33-62347-one-norm-kink-refit	adopted-knowledge	one-norm-kink refit lineage: converges to lambda_eff 46.861527858 = our fixed point within 4e-9; lane closed to 8 sig figs
+2026-12-06 06:57:44	lestep/vqcc-hybrid-v36	research-ledger	public-frontier saturated at 33.62344; no circuit above our v163 33.62270 in the owned pool (lab retro-scored 107 candidates)
+2026-12-06 06:57:44	kozykappa/vqcc-33-6235-frontier-archive-tightness-audit	research-ledger	public-frontier saturated at 33.62344; no circuit above our v163 33.62270 in the owned pool (lab retro-scored 107 candidates)

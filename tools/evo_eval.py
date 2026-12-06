@@ -307,7 +307,7 @@ def best_for_leg(leg: str, exclude: int) -> tuple[float | None, int | None]:
     c = E.connect()
     E.init_db(c)
     rows = [r for r in c.execute(
-        "SELECT id,score,score_model,features FROM candidates WHERE leg=? AND id<>?",
+        "SELECT id,score,score_model,score_official,features FROM candidates WHERE leg=? AND id<>?",
         (leg, exclude))]
     best = None
     bestq = None

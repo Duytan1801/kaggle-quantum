@@ -1234,6 +1234,7 @@ kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-12-04T05
 kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-12-05T05:59:27.067000
 kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-12-05T14:40:42.417000
 kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-12-06T05:42:56.980000
+kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-12-06T07:13:33.793000
 kernel|dfenglei/vqcc-v6-28190-verified|2026-11-19T07:13:51.363000
 kernel|divyanshurathore0008/qcc-36344-fork|2026-12-05T08:28:29.457000
 kernel|dmitriigluzdov/casmi-26-from-spectra-to-structures|2026-10-21T14:37:15.207000
@@ -1569,6 +1570,7 @@ kernel|kozykappa/vqcc-33-6234-frontier-re-draw-648b715|2026-12-05T05:44:05.24000
 kernel|kozykappa/vqcc-33-6234-frontier-tight-re-draw-test|2026-12-05T06:40:53.570000
 kernel|kozykappa/vqcc-33-62344-verifier-guided-lean-tight-audit|2026-12-05T20:15:27.640000
 kernel|kozykappa/vqcc-33-62344-where-the-frontier-is-tight|2026-12-04T11:51:11.953000
+kernel|kozykappa/vqcc-33-6235-frontier-archive-tightness-audit|2026-12-06T06:43:55.723000
 kernel|kozykappa/vqcc-shorter-loaders-verified-post-processing|2026-11-29T06:56:29.453000
 kernel|kozykappa/vqcc-tests|2026-11-25T04:06:44.377000
 kernel|kozykappa/vqcc-tests|2026-11-27T14:57:48.307000
@@ -1611,6 +1613,9 @@ kernel|lestep/vqcc-hybrid-v36|2026-12-05T00:00:59.930000
 kernel|lestep/vqcc-hybrid-v36|2026-12-05T04:49:46.217000
 kernel|lestep/vqcc-hybrid-v36|2026-12-05T05:12:31.143000
 kernel|lestep/vqcc-hybrid-v36|2026-12-06T02:47:40.630000
+kernel|lestep/vqcc-hybrid-v36|2026-12-06T06:51:23.547000
+kernel|lestep/vqcc-hybrid-v36|2026-12-06T07:00:12.667000
+kernel|lestep/vqcc-hybrid-v36|2026-12-06T07:05:06.233000
 kernel|letusassume/verifiable-quantum-circuit-compilation-three-smal|2026-11-27T06:40:00.760000
 kernel|linxinshihuang/atlascat-identities-and-exposure-grains|2026-11-26T03:52:51.333000
 kernel|linxinshihuang/atlascat-identities-and-exposure-grains|2026-11-26T03:57:06.227000
@@ -1748,6 +1753,7 @@ kernel|manwithacat/vqcc-negative-results|2026-11-30T17:19:21.107000
 kernel|manwithacat/vqcc-negative-results|2026-12-01T17:20:43.323000
 kernel|manwithacat/vqcc-negative-results|2026-12-02T17:04:46.730000
 kernel|manwithacat/vqcc-negative-results|2026-12-03T17:22:09.107000
+kernel|manwithacat/vqcc-negative-results|2026-12-06T06:13:55.330000
 kernel|manwithacat/vqcc-quantum-voodoo|2026-11-20T23:06:23.397000
 kernel|manwithacat/working-with-a-chemistry-loader-end-to-end|2026-11-21T21:08:37.093000
 kernel|maoxin123/lb-25-09-syed-circuits-refit-chem-weights|2026-11-07T14:11:23.483000

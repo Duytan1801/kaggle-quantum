@@ -3176,3 +3176,40 @@ CLOSED to 8 significant figures**. Verdict: `work/LIT_CACHE.md` row 67 +
 `work/recon/chem_lambda_converged_2026-12-06.md`. The code is a runnable recipe but its
 marginal gain is noise; the lab may run one more continuation chain on our table as a
 bounded probe if it needs a measured number rather than this one.
+
+### 2026-12-06 14:1x — WHY THE CAMPAIGN STOPPED (root cause), and the lab is now model-independent
+
+The user's objection — "you stopped working" — had a precise cause, found here:
+
+**The model provider went down at 04:07 UTC.** `campaign_wake.log`: A
+(`opencode/hy4-flash-free#high`) is out of quota → B (`nvidia/stepfun-ai/step-5-preview#max`)
+returns rc=3, retried forever with backoff (60s→900s, last try 06:23 UTC, current time 14:0x).
+`campaign-wake.service` parked inside its own model-selection loop, and because
+`qcc-evo@<leg>` was started **from inside that same script**, the whole build lab died with
+it. An LLM outage silently killed non-LLM work. All five candidate models canary-tested this
+wake: "Model unavailable" — the provider is down, not the config.
+
+**Fixes shipped (all verified running):**
+1. `work/tools/evo_seed.py` — the missing producer. Enumerates real buildable configs from
+   sources we own (artifact retro-scoring of every historical tree + the public-circuit
+   cache; `isr` knob variants; a **seeded sample of the knob cross-product** so the queue
+   refills every wake instead of draining once). Wired into `campaign_wake.sh`.
+2. `qcc-lab.service` + `qcc-lab.timer` + `work/tools/lab_heartbeat.py` — the lab is now its
+   own 2-minute systemd timer: seed → reclaim → start workers → write `supervisor.json`.
+   **No dependency on the model chain.** Verified live (LAST 2 min ago).
+3. Disk: `evo_eval.ensure_disk()` guard (purges prior candidate scratch; refuses below 2 GB
+   free) + artifacts persisted as symlink+summary.json instead of a 0.7 GB byte-copy.
+   **26 GB reclaimed** (9.9 GB zip duplicating the extracted harvest cache; 14 GB of
+   byte-copied candidate kmb; 1.8 GB of uncleaned `/tmp/opencode/evo_eval`). 832 KB free →
+   **15 GB free**.
+4. `best_for_leg()` selected only 4 of 5 columns it read → `IndexError: No item with that
+   key`, crashing **every** artifact evaluation with `stages: null`. Fixed.
+5. `h30_isr_caps.py` crashed reading its own missing `stack.log` on build failure → defensive.
+6. `work/tools/dqi_liveness.py` — true write/zero liveness pass: DQI workspace peak **60**,
+   confirming Q=900 required.
+
+**Lab measured output:** 107 SCORED and rising with the eval fixed. Best DQI model cost
+2,583,567,900,000 vs shipped 2,583,673,200,000 (0.004%, repack noise); public chem loaders
+T=272–273 vs our 199–245; chemistry λ_eff converged to 8 sig figs (46.861527858 public vs
+46.861527861796 ours — same fixed point within 4e-9). isr builder validated end-to-end
+(mutations build in 1–500 s and return real negatives).
