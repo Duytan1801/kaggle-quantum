@@ -1,6 +1,6 @@
 # MCP ACTIVE SEARCH — paper candidate pool
 
-Generated 2026-12-06 03:27 UTC by `harness/mcp_search.py` (run 29).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
+Generated 2026-12-06 03:40 UTC by `harness/mcp_search.py` (run 30).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
 
 **0 NEW candidate(s)** (never surfaced before) and **109 still-un-adjudicated** candidate(s) from earlier wakes.
 A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.md`.
@@ -582,28 +582,6 @@ La así llamada compuerta cuántica de Toffoli (denotada por CCNOT) (Nielsen & C
 Lighting and reflection calculations, as in the video game OpenArena, use the fast inverse square root code to compute angles of incidence and reflection.
 
 Lighting and reflection calculations, as in the video game OpenAre
-* [Binary decision diagram - HandWiki](https://handwiki.org/wiki/Binary_decision_diagram) — `decision-diagram-oracle`
-  * Binary decision diagram
-
-In computer science, a binary decision diagram (BDD) or branching program is a data structure that is used to represent a Boolean function. On a more abstract level, BDDs can be considered as a compressed representation of sets or rela
-* [Binäres Entscheidungsdiagramm](https://www.biancahoegel.de/computer/daten/struktur/entscheidungsdiagramm_bin.html) — `decision-diagram-oracle`
-  * Binäres Entscheidungsdiagramm
-
-Ein binäres Entscheidungsdiagramm (BED; engl. binary decision diagram, BDD) ist eine Datenstruktur zur Repräsentation Boolescher Funktionen. Binäre Entscheidungsdiagramme werden vor allem im Bereich der Hardwaresynthese und -veri
-* [Binary decision diagram](https://wikipedia.daechler.net/content/wikipedia_en_all_nopic_2026-03/Binary_decision_diagrams) — `decision-diagram-oracle`
-  * Binary decision diagram
-
-In computer science, a binary decision diagram (BDD) or branching program is a data structure that is used to represent a Boolean function. On a more abstract level, BDDs can be considered as a compressed representation of sets or rela
-* [Decision Diagrams](https://deepwiki.com/microsoft/Zen/4.2-decision-diagrams) — `decision-diagram-oracle`
-  * Decision Diagrams
-
-The Decision Diagram backend provides an efficient solver implementation for bounded analysis and state set operations on finite domain types. This backend uses Binary Decision Diagrams (BDDs) to represent and manipulate sets of program stat
-* [Binary decision diagram](http://www.taggedwiki.zubiaga.org/new_content/ac6d63bc1aad40d43c1f2f262002027f) — `decision-diagram-oracle`
-  * Binary decision diagram
-
-From Wikipedia, the free encyclopedia
-
-A binary decision diagram (BDD) or branching program, like a negation normal form (NNF) or a propositional directed acyclic graph (PDAG), is a data structure that is used to represent a Boolean fu
 * [Exact Synthesis of Reversible Logic Circuits using Model Checking](https://archive.org/details/arxiv-1702.07470) — `reversible-synthesis-bound`
   * Exact Synthesis of Reversible Logic Circuits using Model Checking
 

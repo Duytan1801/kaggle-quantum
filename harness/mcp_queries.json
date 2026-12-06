@@ -326,6 +326,19 @@
    "days": 365,
    "web": true,
    "why": "2609.04160 (2026-12-02): exact Toffoli/CNOT-count minimization is NP-hard, so H48 must exploit structure rather than solve exactly. This query keeps the bound literature swept so we learn which construction CLASSES are impossible instead of re-deriving it."
+  },
+  {
+   "id": "rs-decoder-ancilla-bound",
+   "leg": "dqi",
+   "query": "(\"Reed-Solomon\" OR BCH) AND (decoder OR decoding) AND (reversible OR quantum) AND (ancilla OR \"qubit count\" OR \"space complexity\" OR \"in-place\")",
+   "categories": [
+    "quant-ph",
+    "cs.IT"
+   ],
+   "max_results": 12,
+   "days": 365,
+   "web": true,
+   "why": "GOALS appendix #1: the only remaining gap-spanning mechanism is an RS decoder with fewer than 60 ancillas. Need a published in-place construction with a concrete ancilla count below the syndrome width (840 fixed qubits). Current family has all 60 used."
   }
  ],
  "web_queries": [

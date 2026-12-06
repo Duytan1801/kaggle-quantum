@@ -176,6 +176,9 @@ ever re-derives what we already know. Read this BEFORE any literature search.
 
 | 63 | 2603.24441 | Benchmarking Techniques for Decoded Quantum Interferometry (Bollmann, Hess) | ABS | **OUT-OF-SCOPE.** Explicit greedy LDPC decoder construction for Binary Paint Shop Problem / max-2-XORSAT, not the Reed-Solomon MBUC decoder at our instance (m=4095, n=70, b=12, r=2016). No gate count transferable to our 900q/316k DQI circuit. Surfaced by the 02:31 need_search on the private-mechanism question. | `work/recon/need_search_what-mechanism-do-top-teams-use-to-score-above-3.md` |
 
+| 64 | 2610.37847 | Exact verification of Givens rotation circuits for efficient QPE of iron-sulfur clusters (Fu, Shang) | ABS | **DEAD for this submission (decisive number).** Reports 9.5-14.3% total-Toffoli reduction on FeMoco DF-THC QPE via fused masked addition in Givens rotations. Our score cannot see it: the official verifier hard-codes Givens cost as `2*(N-1)*(2*beta-1) = 2*75*13 = 1950 T` with N=76 and beta=7 both task-fixed (`scoreinfra/costs_prepare.py:141-147`). No submitted byte can change that term; improving the real implementation does not change the scored heuristic model. Surfaced by the 2026-12-06 un-adjudicated-candidate triage. | `work/recon/lit_givens_verdict_2026-12-06.md` |
+| 65 | 2612.03014 | A linear-size, logarithmic-depth quantum constant adder with one dirty ancilla | ABS | **OUT-OF-SCOPE for this submission.** O(n) gates, one dirty ancilla, worst-case-optimal — but our DQI register contract fixes 840 syndrome qubits (70x12) and all 60 ancillas are used; a cleaner constant adder does not remove a fixed syndrome register, and no number ties it to our 316,113-T decoder. Surfaced by the 2026-12-06 un-adjudicated-candidate triage. | `work/recon/lit_givens_verdict_2026-12-06.md` |
+
 ## 2. Read queue — already downloaded by the MCP, never read
 
 Ordered by expected GM value of the idea, not by date.
