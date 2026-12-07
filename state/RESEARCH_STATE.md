@@ -3464,3 +3464,29 @@ artefact; it is the true peak live width of the decoder. Cutting to Q≤865 requ
 a new decoder arithmetic with lower inherent workspace (fewer than 25 concurrent
 helpers), not a rewrite, renumbering, or reuse of the existing circuit. Target
 remains Q≤865 / T≤345,100 (+0.98 GM), but it is a from-scratch algorithm project.
+
+### 2026-12-07 07:2x — H-DQI-LOWQ pre-build design pass: target corrected, lane NOT buildable from existing parts
+
+Wrote `work/recon/h_dqi_lowq_design.md` BEFORE building (per ACTIVE_BUILD.md step 1).
+**Correction found:** the earlier radix-3/packed-GF(2^12) idea was ILLEGAL —
+`validate_registers` requires exactly S0..S69 of degree 12, so the 840 syndrome qubits
+are a fixed contract. Only the 60 ancillas are reducible: Q = 840 + A, target A<=25
+(Q<=865, +0.98 GM), floor A=0 (Q=840, +1.58 GM). T budgets: <=345,100 at Q=865,
+<=366,300 at Q=840.
+
+Verified again from the lab's 157 DQI circuits: every owned lower-Q circuit FAILS the
+trade (Q=890 has T=332,642, Q²T 263.49e9 vs our 258.36e9 = 2% worse), so reducing Q
+without a T bound is a net loss.
+
+**Verdict: NOT BUILDABLE FROM EXISTING PARTS.** Achieving Q<=865 needs an in-place RS
+decoder holding <=2 GF(2^12) working registers (currently 5 = 60 qubits), re-emitted
+through the native KMX assembler whose upstream optimiser was not recovered. Neither
+exists on disk or in the public pool (need_search: Google OPI is 1,885q / 5.72M T —
+6x wider, 18x costlier). Per doctrine, the lane stays OPEN but is not promoted to a
+BUILD without a concrete construction with a live-width/T estimate. Do NOT emit guessed
+KMX bytes: gate rejection + a wasted daily slot for a predictable non-gain.
+
+**This is the user-provided-input blocker:** the missing ingredient is an in-place /
+low-working-register RS decoder source (or the original KMX scheduler). If the user can
+supply it, the lane becomes buildable immediately; otherwise no original construction
+exists in the workspace to ship a top-4 DQI.
