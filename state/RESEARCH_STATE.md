@@ -3536,3 +3536,85 @@ First kernel attempt failed (`AttributeError: module 'kickmix' has no attribute
 Mixed tree v165: frontier DQI + our BETTER chemistry (our λ_eff 46.86152786 beats
 the frontier's 46.86158679) + byte-identical invsqrt. GM 33.62448 → 33.62502
 (+0.00054). Gate GATE-OK, submitted ref 59482396.
+
+### 2026-12-07 15:5x — v165 CONFIRMED 33.62521 (+0.00076 GM); DQI lottery correction validated
+
+v165 (ref 59482396) is **COMPLETE at 33.62521** — exactly the frontier score and
+**+0.00076 GM** over v164 (33.62270 → 33.62445 → 33.62521). My earlier verdict
+that the frontier DQI was a "1,275x-adverse salt lottery" was **wrong for adoption**:
+the seed is a deterministic function of `sha256(dqi.kmb)`, and the board had already
+measured sha `0af13d33` at 33.62521. Adopting those exact bytes — re-verified this
+wake with an in-kernel official receipt (PASS 305,026,837,208.251, 0 value/0 phase
+errors @102,400 shots) — is a measured improvement, not a future random draw.
+The 48-salt expected-value analysis still applies to choosing a NEW DQI family blind,
+which is why the low-workspace build remains necessary for the +0.54 GM gap.
+
+**Lane status:** v165 reaches the public frontier ceiling (33.62521). No public tree
+beats it. The remaining gap to #4 (Quinn Gao 34.16873) is **+0.54352 GM** and needs
+the H-DQI-LOWQ from-scratch decoder arithmetic (Q<=865, T<=345,100).
+
+### 2026-12-07 16:0x — true HMR-aware liveness confirms the interval result (peak 900)
+
+Redid the combined-liveness measurement with correct HMR-aware tracking (a wire
+goes dead only on an explicit HMR reset, not on an interval heuristic):
+
+| stage | ops | TRUE peak live | syndrome wires ever reset |
+|---|---:|---:|---:|
+| decoder_return | 19.8M | **900** | 839/840 |
+| quantum_decoder_to_field_1 | 12.4M | **900** | 840/840 |
+| field_2_to_root_1330 | 9.1M | **900** | 777/840 |
+| root_1330_to_field_3 | 4.4M | **900** | 798/840 |
+| field_3_to_field_4 | 3.1M | 852 | 579/840 |
+
+The interval result was an upper bound; the correct measurement agrees. Syndrome
+wires ARE uncomputed mid-circuit (so reuse was a legitimate idea), but the helper
+set overlaps them at the peak. Wire renumbering is definitively closed.
+
+### 2026-12-07 16:1x — v165 board exceeded the receipt prediction by +0.000186; hosted DQI draw is better than local default-salt
+
+Recomputed the portfolio GM from the exact receipt legs for all three recent submissions:
+
+| version | predicted GM (from official receipts) | board | delta |
+|---|---:|---:|---:|
+| v163 | 33.622738 | 33.62270 | −0.000038 |
+| v164 | 33.624480 | 33.62445 | −0.000030 |
+| **v165** | **33.625024** | **33.62521** | **+0.000186** |
+
+v165's board score is **higher** than my local default-salt receipt prediction, so the
+hosted verifier's DQI draw for sha `0af13d33` is slightly *better* than the in-kernel
+default-salt run (305,026,837,208 local vs ~305,021,774,337 implied by the board). The
+portfolio still lands exactly on the public ceiling 33.62521 — no public tree exceeds
+it, and the lab's 157-measured DQI pool has no lower-cost candidate (best Q=900/T=318,959,
+repack noise). So there is no further public-DQI gain to harvest.
+
+Board is now #1 Entangled Team 35.49916 / #2 Z³C¹oherence 35.43960 / #4 Quinn Gao
+34.16873 — **gap +0.54352 GM**. The gap has grown (top teams moved up); it still needs
+the H-DQI-LOWQ from-scratch decoder arithmetic, which recon proved has no construction
+in any accessible corpus. This remains a user-provided-input blocker for the big jump.
+
+### 2026-12-07 09:1x — invsqrt width-36 is structurally required (true liveness), closing the last geometry lever
+
+The invsqrt score is `Q × toffoli-equivalent`; the verifier fixes the `x` register at
+22 qubits (`n_p=10 → width=2n_p+2`) and the rest is scratch. A one-qubit cut is priced
++0.315 GM, so two would close the +0.54352 GM gap — the same magnitude as DQI Q-cut.
+
+Tested wire relabeling as a shortcut (the verifier only requires 22 distinct x wires,
+so if peak live width < 36 the scratch could be renumbered down). Measured on our
+36q circuit `19ac00a3` (35,449 ops):
+
+* interval peak distinct wires = **36** at op 286
+* TRUE HMR-aware peak live wires = **36** at op 341 (before the first x-wire reset)
+* 9 of 22 x wires are reset mid-circuit, but all 36 wires are live simultaneously at
+  the input stage; x wires are first written at ops 6–21 and reset only at ops 465+,
+  so they hold the input during the peak — no reuse window exists.
+
+⇒ Q=36 is the circuit's true live width, not a naming artefact. The public pool also
+bottoms at Q=36 (`need_search` for a 35q inverse-square-root construction: 16 arXiv
+hits, none on-lane; only `1712.08254` is a qubit-optimized *square root*, a different
+algorithm). So the invsqrt leg is closed by the same structural measurement as DQI.
+
+**All three legs are now closed on every geometry axis:** DQI true peak 900, invsqrt
+true peak 36, chemistry λ_eff converged to 8 sig figs and loader rank floor capped by
+the 128-qubit verifier. The +0.54352 GM gap to #4 requires a NEW algorithm (low-workspace
+RS decoder or sub-36q inverse-square-root), none of which exists in any accessible
+corpus — a user-provided-source blocker, recorded in ACTIVE_BUILD.md.

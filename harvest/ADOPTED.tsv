@@ -2374,3 +2374,5 @@ To search for one, try 'kaggle search <query>'.
 2026-12-07 07:20:03	mandavisingh/vqcc-33-62521-credited-apex-archive	research-ledger	frontier 33.62521 = our k11 loader + DQI salt redraw; all legs closed by measurement
 2026-12-07 07:20:03	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	research-ledger	frontier 33.62521 = our k11 loader + DQI salt redraw; all legs closed by measurement
 2026-12-07 07:35:32	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	research-ledger	frontier saturated; in-place decoder recon found no construction
+2026-12-07 08:26:21	prvsiyan/vqcc-frontier-components	research-ledger	v165 reaches the public ceiling 33.62521; no public circuit above it
+2026-12-07 08:45:56	prvsiyan/vqcc-frontier-components	research-ledger	v165 at public ceiling 33.62521; no circuit above it
