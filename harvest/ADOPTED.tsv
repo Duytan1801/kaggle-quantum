@@ -2335,3 +2335,36 @@ To search for one, try 'kaggle search <query>'.
 2026-12-06 09:32:40	ozertuu/quantum-sim-linalg-cache	research-ledger	public-frontier saturated; lab closed all three legs by measurement (626 invsqrt probes, 110-circuit retro-score)
 2026-12-06 09:32:40	jazivxt/quantum-ready-payments	research-ledger	public-frontier saturated; lab closed all three legs by measurement (626 invsqrt probes, 110-circuit retro-score)
 2026-12-06 09:32:40	maoxin123/qcc-33-625-3-224-ccx-chemistry-loader	research-ledger	public-frontier saturated; lab closed all three legs by measurement (626 invsqrt probes, 110-circuit retro-score)
+2026-12-07 05:35:01	lestep/vqcc-hybrid-v36	research-ledger	frontier saturated; lab closed all three legs by measurement
+2026-12-07 05:35:01	ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation	research-ledger	frontier saturated; lab closed all three legs by measurement
+2026-12-07 05:35:01	varianceofx/vqcc-36-qubit-chemistry-v74	research-ledger	same k11 3224-CCX loader + V74 refit; invsqrt 60145.84 worse than our 60127.79; no gain
+2026-12-07 05:35:01	varianceofx/vqcc-chem-v74-pinned	research-ledger	same k11 3224-CCX loader + V74 refit; invsqrt 60145.84 worse than our 60127.79; no gain
+2026-12-07 05:35:01	prvsiyan/verifier-guided-quantum-circuit-optimization	research-ledger	verifier-guided optimization notebook; no circuit bytes above our v164
+2026-12-07 05:35:01	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	research-ledger	frontier saturated; lab closed all three legs by measurement
+2026-12-07 05:35:02	prvsiyan/vqcc-frontier-components	research-ledger	frontier saturated; lab closed all three legs by measurement
+2026-12-07 05:35:02	muhakabartay/vqcc-salt-lottery-unit-prices-width-maps	research-ledger	DQI salt lottery already priced: 0.00004 GM byte gain vs 0.051 GM failure penalty
+2026-12-07 05:35:02	alexchilton/33-63-lb-which-circuits-survive-private-salt	research-ledger	DQI salt lottery already priced: 0.00004 GM byte gain vs 0.051 GM failure penalty
+2026-12-07 05:35:02	mizeroluckygall/quantum-circuits-33-62521-one-norm-kink-loader	research-ledger	frontier 33.62521 = our k11 loader + 3fb3bafb DQI salt re-draw (1275x-adverse, declined)
+2026-12-07 05:35:02	manvenderraparia/vqcc-33-62344-submission-and-negative-results	research-ledger	frontier saturated; lab closed all three legs by measurement
+2026-12-07 05:35:02	mzishran/google-quantum-ai-short-loader-and-exact-refit	research-ledger	frontier saturated; lab closed all three legs by measurement
+2026-12-07 05:35:02	areebbb/qai-trim-the-loader-tune-the-circuit-33-62521	research-ledger	frontier 33.62521 = our k11 loader + 3fb3bafb DQI salt re-draw (1275x-adverse, declined)
+2026-12-07 05:35:02	manwithacat/vqcc-negative-results	research-ledger	frontier saturated; lab closed all three legs by measurement
+2026-12-07 05:35:02	manwithacat/vqcc-chemistry-negative-results	research-ledger	frontier saturated; lab closed all three legs by measurement
+2026-12-07 05:35:02	kozykappa/vqcc-33-62521-sota-apex-tightness-audit	research-ledger	frontier 33.62521 = our k11 loader + 3fb3bafb DQI salt re-draw (1275x-adverse, declined)
+2026-12-07 05:35:02	ozertuu/google-quantum-ai-vqcc-33-62521-sota-apex	research-ledger	frontier 33.62521 = our k11 loader + 3fb3bafb DQI salt re-draw (1275x-adverse, declined)
+2026-12-07 05:35:02	ozertuu/quantum-sim-linalg-cache	research-ledger	frontier saturated; lab closed all three legs by measurement
+2026-12-07 05:35:02	mos3santos/quantum-ai-vqcc-33-62344	research-ledger	frontier saturated; lab closed all three legs by measurement
+2026-12-07 05:35:02	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-62521	research-ledger	frontier 33.62521 = our k11 loader + 3fb3bafb DQI salt re-draw (1275x-adverse, declined)
+2026-12-07 05:35:02	evgendvorkin/spectra-to-structures-deep-eda-molecular-clues	research-ledger	frontier saturated; lab closed all three legs by measurement
+2026-12-07 05:35:02	avazaku/gauge-prox-sign-copy-qrom	research-ledger	frontier saturated; lab closed all three legs by measurement
+2026-12-07 05:35:03	manwithacat/the-real-150k-was-the-friends-we-made	research-ledger	frontier saturated; lab closed all three legs by measurement
+2026-12-07 05:35:03	manwithacat/vqcc-apache-public-circuits	research-ledger	frontier saturated; lab closed all three legs by measurement
+2026-12-07 05:35:03	evgendvorkin/google-quantum-ai-deep-eda-with-analogies	research-ledger	frontier saturated; lab closed all three legs by measurement
+2026-12-07 05:35:03	evgendvorkin/proba-2	research-ledger	frontier saturated; lab closed all three legs by measurement
+2026-12-07 05:35:03	mos3santos/quantum-ai-vqcc-33-62520	research-ledger	frontier 33.62521 = our k11 loader + 3fb3bafb DQI salt re-draw (1275x-adverse, declined)
+2026-12-07 05:35:03	markbarney/49-of-900-qubit-decoder-salts-draw-a-failed-shot	research-ledger	frontier saturated; lab closed all three legs by measurement
+2026-12-07 05:35:03	markbarney/vqcc-decoder-private-salt-odds	research-ledger	DQI salt lottery already priced: 0.00004 GM byte gain vs 0.051 GM failure penalty
+2026-12-07 05:35:03	dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction	research-ledger	frontier saturated; lab closed all three legs by measurement
+2026-12-07 05:35:03	zhurunda/vqcc-verified-sota-portfolio	research-ledger	frontier saturated; lab closed all three legs by measurement
+2026-12-07 05:35:03	jazivxt/quantum-ready-payments	research-ledger	frontier saturated; lab closed all three legs by measurement
+2026-12-07 05:35:03	ozertuu/google-quantum-ai-vqcc-33-62520-sota-apex	research-ledger	frontier 33.62521 = our k11 loader + 3fb3bafb DQI salt re-draw (1275x-adverse, declined)

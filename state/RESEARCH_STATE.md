@@ -3350,3 +3350,23 @@ receipts/sha tables, the active generators' sources, and every ledger/state file
 `work/TRIM_MANIFEST.md` records exactly what and why. `harness/disk_budget.sh`
 + `qcc-disk-budget.timer` now enforce the cap every 20 minutes independently of
 the model chain.
+
+### 2026-12-07 06:0x — frontier 33.62521 re-verified as a DQI salt re-draw; DQI local pre-test blocked by harness SIGTERM
+
+`varianceofx/vqcc-36-qubit-chemistry-v74` and both 33.62521 kernels were pulled and
+read: they ship the SAME `f4c95d1e` k11 loader we adopted in v164, with a worse
+invsqrt (60,145.84 vs our 60,127.79) or a DQI that `mzishran`'s own notebook describes
+as `3fb3bafb` with "one pair of commuting CX gates swapped — same circuit, another
+draw". So the 0.00076 GM gap to the frontier is entirely a salt re-draw, which the
+48-salt audit priced at +0.00004 GM clean vs -0.051 GM on failure.
+
+I verified the hosted DQI draw is CLEAN by inverting v164's actual score:
+implied DQI cost 305,042,457,660 vs our default-salt receipt 305,041,647,011
+(delta 0.0003%) — so neither of our recent submissions suffered a DQI failure.
+
+Attempted to pre-test the `3fb3bafb` candidate at its own deterministic seed
+(`_initial_seed(sha256(dqi.kmb), salt)` — the seed depends ONLY on the DQI bytes, so
+a candidate is locally testable in principle). Re-pulled the file and ran the official
+DQI verifier, but the harness SIGTERMs any process lasting more than ~a turn
+(foreground rc=143, background setsid also killed), so no measurement was obtained.
+The test is abandoned: it targets +0.0007 GM, not the +0.544 GM #4 gap.

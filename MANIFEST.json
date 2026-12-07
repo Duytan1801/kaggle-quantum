@@ -21,12 +21,12 @@
    "size": 41717
   },
   "state/KERNEL_WATCH.md": {
-   "sha256": "8a69cb512b00f036e991bd1838b9676825a56767b2c7699e10b072f4d5d04fe4",
-   "size": 210495
+   "sha256": "aeaa91f45da964a0f9d90ac6a7368b5a4afa48adaa0a280aa093a6228144f356",
+   "size": 211094
   },
   "state/RESEARCH_STATE.md": {
-   "sha256": "aa403b8e8baed5b2fa451af3fa07f6946242143c1f77043d36db89ae1e447524",
-   "size": 258204
+   "sha256": "a233752d20e35c3c479f0070146263f219a152a93cc8ad72162db2bf967000f1",
+   "size": 259534
   },
   "state/CALIBRATION.md": {
    "sha256": "587b09684cf3c03a4170c159339b32d49af12d00afd3271a029dd0aaa84c9a79",
@@ -37,24 +37,24 @@
    "size": 4803
   },
   "harvest/ADOPTED.tsv": {
-   "sha256": "2265624f13319cd36b417866af050f007c9eb549f581ba25692cf249693ef3b1",
-   "size": 411288
+   "sha256": "f04f84aba70a27288b29fb5d22dbd9b76438ab74901eb38c263d20aee8962b51",
+   "size": 416341
   },
   "harvest/watch.log": {
-   "sha256": "1ed1299664ba44a90cc9353bdda3dabfb759d2d24dff6d8c7d06733a38005619",
-   "size": 1164480
+   "sha256": "7135765ae61951cab1390cf18a9d7bc042a06e3416cad5f871c8599b6c0ab648",
+   "size": 1164781
   },
   "harvest/PENDING.tsv": {
-   "sha256": "748a8e06141432caf15de3a7cc3e9aff89f374be5f41651e90401bb3e1aaca13",
-   "size": 5509
+   "sha256": "cbc7254dc2eb0723328a8656eab64dfd6f5391eac0b5caf7b2814def402a5baf",
+   "size": 185
   },
   "harvest/SEEN.tsv": {
-   "sha256": "02cc0f59ae25b2f4e211182e040e8b1361205e9b4cd960ca5397da919d86e282",
-   "size": 190043
+   "sha256": "8bb9e518a7baf3b6b093e528ca7088b14ba68aa35a1b003e832d1cf8a264a897",
+   "size": 190137
   },
   "harvest/AUTHORS.txt": {
-   "sha256": "c78f7f0b1d52a157870f2280bb0369fae884e9d6d0d518a2cbe7639db687c526",
-   "size": 938
+   "sha256": "e796c9b2d4f5e18bfd88034d35d1654ee535b210711612b5a9a7de8adc3d2bd1",
+   "size": 1045
   },
   "harness/harvest_kernels.sh": {
    "sha256": "ff9d79fdbe96071916fd4b2eb214139178ee9b41bfd9782049fafc62a52e9a21",
@@ -2073,8 +2073,8 @@
    "size": 2354
   },
   "recon/active_research.md": {
-   "sha256": "275193cb0bb9abfd810a88ee6ad2534c1d1112faecb1151b421d14fa4ab121e7",
-   "size": 939
+   "sha256": "d919c5469ea14bdc902c7d46da55abd42afee39e43d9d6fcd37b7e17a8a3a2e1",
+   "size": 809
   },
   "recon/lit_paper_sensor_fix_2026-12-02.md": {
    "sha256": "d5feab8f27dbf0dc2fe76761f162dea07eb94ce5c25b7f54ad9e4a82b5da6205",
