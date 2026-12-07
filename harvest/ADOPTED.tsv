@@ -2379,3 +2379,7 @@ To search for one, try 'kaggle search <query>'.
 2026-12-07 09:38:01	avazaku/gauge-prox-sign-copy-qrom	research-ledger	v165 at public ceiling 33.62521; gauge-prox QROM off-lane
 2026-12-07 09:44:22	atakanaldemir/qcc-cost-surface-and-phase-checks	research-ledger	frontier saturated; no circuit above v165 33.62521
 2026-12-07 10:04:05	prvsiyan/verifier-guided-quantum-circuit-optimization	research-ledger	frontier saturated; v165 33.62521; no circuit above it
+2026-12-07 11:02:53	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	research-ledger	EDA/ablation notebooks, 33.29009 -- far below v165
+2026-12-07 11:02:53	ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation	research-ledger	EDA/ablation notebooks, 33.29009 -- far below v165
+2026-12-07 11:02:53	dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction	research-ledger	21.37712 fused DQI reproduction -- far below frontier
+2026-12-07 11:02:53	qiuqiuh/qcc-33-62521-verified-frontier-portfolio	research-ledger	pull returned 0 files from this identity; all listed 33.62521 kernels are the known tie group (ozertuu/areebbb/goodpjw2008/mizeroluckygall/kozykappa) already adjudicated; v165 33.62521 sits on this frontier
