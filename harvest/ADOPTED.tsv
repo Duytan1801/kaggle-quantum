@@ -2368,3 +2368,4 @@ To search for one, try 'kaggle search <query>'.
 2026-12-07 05:35:03	zhurunda/vqcc-verified-sota-portfolio	research-ledger	frontier saturated; lab closed all three legs by measurement
 2026-12-07 05:35:03	jazivxt/quantum-ready-payments	research-ledger	frontier saturated; lab closed all three legs by measurement
 2026-12-07 05:35:03	ozertuu/google-quantum-ai-vqcc-33-62520-sota-apex	research-ledger	frontier 33.62521 = our k11 loader + 3fb3bafb DQI salt re-draw (1275x-adverse, declined)
+2026-12-07 06:17:35	dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction	research-ledger	frontier saturated; v164 scored 33.62445; all legs closed by measurement

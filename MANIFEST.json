@@ -21,12 +21,12 @@
    "size": 41717
   },
   "state/KERNEL_WATCH.md": {
-   "sha256": "aeaa91f45da964a0f9d90ac6a7368b5a4afa48adaa0a280aa093a6228144f356",
-   "size": 211094
+   "sha256": "a17ae8ed4d9f44e7cda7ee21a5606d5476cfeefcce6cc3623d32281500d85c69",
+   "size": 213038
   },
   "state/RESEARCH_STATE.md": {
-   "sha256": "a233752d20e35c3c479f0070146263f219a152a93cc8ad72162db2bf967000f1",
-   "size": 259534
+   "sha256": "3fbc7ba34f680640f5d40f56a007eb4ccce2d25deb8d83ff9177a27582ce65f1",
+   "size": 265056
   },
   "state/CALIBRATION.md": {
    "sha256": "587b09684cf3c03a4170c159339b32d49af12d00afd3271a029dd0aaa84c9a79",
@@ -37,16 +37,16 @@
    "size": 4803
   },
   "harvest/ADOPTED.tsv": {
-   "sha256": "f04f84aba70a27288b29fb5d22dbd9b76438ab74901eb38c263d20aee8962b51",
-   "size": 416341
+   "sha256": "6970f7707668c7fe24b843cf009b65d3b0d910dfd6f3996da9cba7fb063339e1",
+   "size": 416510
   },
   "harvest/watch.log": {
-   "sha256": "7135765ae61951cab1390cf18a9d7bc042a06e3416cad5f871c8599b6c0ab648",
-   "size": 1164781
+   "sha256": "5c5df5e705f8637099ffe72a0057a7e137280cc69892a89b76221f27203035bf",
+   "size": 1164841
   },
   "harvest/PENDING.tsv": {
-   "sha256": "cbc7254dc2eb0723328a8656eab64dfd6f5391eac0b5caf7b2814def402a5baf",
-   "size": 185
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "size": 0
   },
   "harvest/SEEN.tsv": {
    "sha256": "8bb9e518a7baf3b6b093e528ca7088b14ba68aa35a1b003e832d1cf8a264a897",
@@ -2073,8 +2073,8 @@
    "size": 2354
   },
   "recon/active_research.md": {
-   "sha256": "d919c5469ea14bdc902c7d46da55abd42afee39e43d9d6fcd37b7e17a8a3a2e1",
-   "size": 809
+   "sha256": "a70312b081289f06a9f0743cfd0b5624f153714dacc1650e0b04a2bc37310a64",
+   "size": 997
   },
   "recon/lit_paper_sensor_fix_2026-12-02.md": {
    "sha256": "d5feab8f27dbf0dc2fe76761f162dea07eb94ce5c25b7f54ad9e4a82b5da6205",
@@ -2443,6 +2443,10 @@
   "recon/dqi_cost_model_2026-11-29.md": {
    "sha256": "956af4a4e90dde8b7d80228970395aa313b29ebe35e5012c68238a7cf528acb3",
    "size": 12421
+  },
+  "recon/need_search_lower-workspace-reed-solomon-syndrome-decoder-ci.md": {
+   "sha256": "9c986c857ae24d59d3b10ee058db82834aa9647aa2e7b99aa938095baaeafd73",
+   "size": 9060
   },
   "recon/dqi_public_census_2026-12-01.md": {
    "sha256": "ed0ee7c170545e0fde9f8342100a7bd4ab22ee38fd9fc423111f8fa8a9321bb0",

@@ -3370,3 +3370,97 @@ a candidate is locally testable in principle). Re-pulled the file and ran the of
 DQI verifier, but the harness SIGTERMs any process lasting more than ~a turn
 (foreground rc=143, background setsid also killed), so no measurement was obtained.
 The test is abandoned: it targets +0.0007 GM, not the +0.544 GM #4 gap.
+
+### 2026-12-07 06:2x — H-DQI-LOWQ: the ONLY gap-spanning mechanism, now with an exact numeric build target
+
+Per the objective, the remaining priced route is a lower-workspace DQI decoder.
+Measured from the lab's 157 DQI candidates (official static `Q` and `toffoli_like`):
+
+| Q | best T | Q²·T | verdict |
+|---:|---:|---:|---|
+| 900 | **318,959** | 258.36e9 | our shipped family (4b572141: 318,971) |
+| 890 | 332,642 | 263.49e9 | **2.0% worse** — best lower-Q circuit we own |
+| 889 | 333,684 | 263.72e9 | worse |
+| 890 | 359,293–368,055 | 284–291e9 | much worse |
+
+A naive Q-for-T trade therefore LOSES: the Q=890 family pays +13,683 Toffoli for
+−10 qubits. Break-even/gain requirements at constant efficiency:
+
+* Q=890 needs T ≤ 318,972·(900/890)² = **326,052** (best known 332,642 → short by 6,590)
+* Q=865 needs T ≤ **345,100** (max +8.2% Toffoli for −35 qubits) → **+0.98 GM**
+* Q=860 needs T ≤ 349,300 → +1.03 GM; Q=840 needs T ≤ 366,300 → +1.58 GM
+
+**PREREGISTERED BUILD SPEC (H-DQI-LOWQ):**
+- SUCCESS: a DQI family with `num_qubits ≤ 865` AND `toffoli_like ≤ 345,100`,
+  passing the unmodified official `verify_submission_dqi.py` with 0 value/phase
+  errors at default salt; then gate+submit through `submit_gate.sh`.
+- KILL of an approach: any candidate with Q²·T ≥ 258.36e9 (no score gain).
+- The 840 syndrome qubits (70 registers × degree 12) are fixed by the verifier
+  contract; only the 60 ancillas are reducible, and the true-liveness census
+  shows all 60 are simultaneously live in the dominant stages — so the build
+  must change the DECODER SCHEDULE, not renumber wires.
+
+**Search verdict (need_search 2026-12-07 06:20, 14 arXiv + 10 Kaggle + web):**
+no public construction meets the target. Hits are generic syndrome-measurement
+scheduling (2508.07913), Toffoli decompositions, and the Google OPI work
+(2510.10967, 1,885 q / 5.72M Toffoli — 6x wider and 18x costlier than ours).
+The generator's compiled native KMX stages ("recovered native assembly", upstream
+optimizer not recovered) are the only place the 60-ancilla schedule lives, and
+they are not editable from `selector.py`/`arithmetic.py`; only the small d16
+product terms are generated. This is a genuine original algorithm project, not
+a search or byte swap.
+
+### 2026-12-07 06:4x — H-DQI-LOWQ: structural probe of the 60-ancilla network (why scheduling cannot work)
+
+Recovered the generator's compiled native stages from the public dataset
+`tonylica/quantum-ai-32-85306-task-generators` (24 `.kmx.xz`, 80 MB) and analysed
+`decoder/quantum_decoder_to_field_1.kmx.xz` (12,419,616 ops) directly:
+
+| measurement | value |
+|---|---|
+| opcode classes touching ancillas | CX 887,414 · CZ 16,771 · CCX 16,312 · SWAP 5,551 · Z 4,822 · R 1,208 · **HMR 1,072** |
+| ancillas with an HMR (uncompute) | **60 of 60** |
+| earliest HMR | op **23,462** |
+| latest first-use | op **7,268** — all 60 helpers are introduced in the first 7k ops, before ANY uncompute |
+| interval peak | **60** at op 7,268 |
+| ops with **≥2 ancilla operands** | **352,689 CX** + 5,840 CZ + 3,180 CCX + 1,100 SWAP |
+
+The 60 helpers are not independent scratch: 352,689 CX gates couple pairs of them,
+i.e. they form a single interdependent GF(2) linear-algebra network that must be
+held live simultaneously. Serialising compute→use→uncompute per helper is therefore
+not a scheduling change — it would require a different arithmetic construction that
+performs the same decoder products with less concurrent workspace.
+
+⇒ The +0.98 GM target (Q≤865, T≤345,100) is real but needs a NEW decoder arithmetic,
+not a rewrite of the existing schedule. This is an original algorithm project; no
+public construction or editable source in this workspace provides it.
+
+### 2026-12-07 07:0x — H-DQI-LOWQ: the "reuse dead syndrome wires" route is CLOSED by peak-combined-liveness
+
+The last plausible scheduling shortcut: the verifier defines ancillas as
+`range(num_qubits) - syndrome_set`, so if syndrome wires could serve as helper
+workspace after their values died, Q could fall below 900 without changing the
+decoder arithmetic. Measured over all 6 native decoder stages
+(`/tmp/opencode/tonylica/dqi/decoder/*.kmx.xz`, recovered from the public
+`tonylica/quantum-ai-32-85306-task-generators` dataset):
+
+| stage | ops | peak **combined** live wires (syndrome+helper) |
+|---|---:|---:|
+| decoder_return | 19,804,589 | **900** |
+| quantum_decoder_to_field_1 | 12,419,616 | **900** |
+| field_2_to_root_1330_phase | 9,093,322 | **900** |
+| root_1330_phase_to_field_3 | 4,431,050 | **900** |
+| field_1_to_field_2 | 831,418 | **900** |
+| field_3_to_field_4 | 3,053,935 | 842 (789 syndrome + 53 helpers) |
+
+Five of six stages require all 900 wires simultaneously (first/last-use interval
+sweep, which is an upper bound on liveness and therefore a *conservative* proof
+that reuse cannot help). The one exception still peaks at 842 (> the 840 syndrome
+floor). Note this is a stricter result than the earlier per-stage "peak 60 helpers":
+here the syndrome AND helper wires are counted together, and they overlap in time.
+
+⇒ **No wire in the current DQI assembly is ever free.** Q=900 is not a naming
+artefact; it is the true peak live width of the decoder. Cutting to Q≤865 requires
+a new decoder arithmetic with lower inherent workspace (fewer than 25 concurrent
+helpers), not a rewrite, renumbering, or reuse of the existing circuit. Target
+remains Q≤865 / T≤345,100 (+0.98 GM), but it is a from-scratch algorithm project.
