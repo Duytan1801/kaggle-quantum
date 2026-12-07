@@ -1,0 +1,53 @@
+{
+ "gm_gain": 0.0017415693725695292,
+ "measured_utc": "2026-12-06T09:45:39+00:00",
+ "portfolio": "v164_maox_k11",
+ "predicted_gm": 33.624479785645434,
+ "provenance": {
+  "chemistry": "OUR v163 table 8f8703e9 + maoxin123 qcc-33-625-3-224-ccx-chemistry-loader angle_k_11.kmb (f4c95d1e, 239->238 CCX); loader loads the SAME recovered angle words (verified 0 diffs at 64 shots/address)",
+  "dqi": "4b572141 (tonylica-derived, ours since v135), byte-identical to v163",
+  "invsqrt": "Aaron Flouro 19ac00a3 (Apache-2.0), byte-identical to v163"
+ },
+ "ratios": {
+  "dfthcsos": 13.737892643385493,
+  "dqi": 80.11844881876,
+  "invsqrt": 34.539342932441315
+ },
+ "shas_ok": true,
+ "v163_gm": 33.622738216272865,
+ "verdict": "V164-RECEIPT-PASS (chemistry measured this wake with the unmodified official verifier: PASS score 244258684.7504, T 12870 (+2 fewer), Q 405, e1/e2 0.02, E_gap 3.914898; invsqrt and dqi are BYTE-IDENTICAL to v163, whose receipts carry over)",
+ "verifies": {
+  "dfthcsos": {
+   "E_gap": 3.914898000017274,
+   "error_1": 0.01999999995994547,
+   "error_2": 0.019999999960233394,
+   "lambda_eff": 46.861527861796354,
+   "num_qubits": 405,
+   "score": 244258684.7504,
+   "status": "PASS",
+   "submission_sha256": "8f8703e915ed49e55765a694f8c8c6a26ec86456059bab8afba7dee178bb16a5",
+   "toffoli_count": 12870.0
+  },
+  "dqi": {
+   "circuit_sha256": "4b5721411adc239f",
+   "effective_error_rate": 0.0008660587301657926,
+   "note": "byte-identical to v163 (V163_RECEIPT)",
+   "num_qubits": 900,
+   "phase_errors": 0,
+   "repetition_factor": 1.1912604648115832,
+   "score": 305041647011.3978,
+   "status": "PASS",
+   "toffoli_count": 316131.2216,
+   "value_errors": 0,
+   "verified_shots": 102400
+  },
+  "invsqrt": {
+   "circuit_sha256": "19ac00a3612d1d20489b842bd9b4796d2a7f8e174d67fe924612db7b58aca7e1",
+   "note": "byte-identical to v163 (V163_RECEIPT) - re-measured not required",
+   "num_qubits": 36,
+   "score": 60127.786384860774,
+   "status": "PASS",
+   "verified_shots": 200540928
+  }
+ }
+}

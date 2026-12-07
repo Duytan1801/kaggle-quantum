@@ -3311,3 +3311,23 @@ narrower. Nothing the lab can build, and nothing in the 110-circuit owned pool, 
 
 ⇒ **The invsqrt lane is closed by 626 built-circuit measurements**, on all three knob axes
 (env/stack-env, I39_CAPS, cfg-overlay) and against the whole owned pool.
+
+### 2026-12-07 01:5x — v164 SUBMITTED (ref 59464989): a public loader rewrite teaches a general mechanism (+0.00174 GM)
+
+`maoxin123/qcc-33-625-3-224-ccx-chemistry-loader` (flagged in the radar, then pulled and
+verified) ships `angle_k_11.kmb` `f4c95d1e` at **238 CCX** where we ship 239, with the same
+Q=128 and — verified locally — the **same recovered angle words** (0 diffs at 64
+shots/address). Their accompanying weights are *worse* than ours (λ_eff 46.86158679 vs our
+46.86152786), so the correct adoption is the mix: **their loader + our table**.
+
+Official verifier on the mix: **PASS, score 244,258,684.7504**, T 12,870 (3,224/pass),
+Q 405, e1 0.01999999996, e2 0.01999999996, E_gap 3.914898. GM 33.62448 → **+0.00174 GM**,
+better than both our v163 (244,296,642.59) and their own tree (244,258,991.93).
+
+**Why this matters beyond +0.00174 GM:** the gain is a *circuit-level* CCX extraction from
+a loader whose loaded words are unchanged. That is a **rewrite mechanism**, not a refit,
+and it is the first one that survives the 128-qubit cap. If the same extraction applies to
+k=0,1,5,7 (the other measurement-cache loaders) it is worth another ~4 CCX/pass; and if it
+is a general peephole over the loader netlist it is the rank-floor lever **without** needing
+more qubits. Next build: reproduce the extraction ourselves on our own k11 bytes to prove
+we can generate (not just adopt) it, then attempt k=0,1,5,7.
