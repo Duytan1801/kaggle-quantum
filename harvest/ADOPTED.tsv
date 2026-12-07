@@ -2376,3 +2376,6 @@ To search for one, try 'kaggle search <query>'.
 2026-12-07 07:35:32	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	research-ledger	frontier saturated; in-place decoder recon found no construction
 2026-12-07 08:26:21	prvsiyan/vqcc-frontier-components	research-ledger	v165 reaches the public ceiling 33.62521; no public circuit above it
 2026-12-07 08:45:56	prvsiyan/vqcc-frontier-components	research-ledger	v165 at public ceiling 33.62521; no circuit above it
+2026-12-07 09:38:01	avazaku/gauge-prox-sign-copy-qrom	research-ledger	v165 at public ceiling 33.62521; gauge-prox QROM off-lane
+2026-12-07 09:44:22	atakanaldemir/qcc-cost-surface-and-phase-checks	research-ledger	frontier saturated; no circuit above v165 33.62521
+2026-12-07 10:04:05	prvsiyan/verifier-guided-quantum-circuit-optimization	research-ledger	frontier saturated; v165 33.62521; no circuit above it

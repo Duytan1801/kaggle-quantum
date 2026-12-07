@@ -3618,3 +3618,27 @@ true peak 36, chemistry λ_eff converged to 8 sig figs and loader rank floor cap
 the 128-qubit verifier. The +0.54352 GM gap to #4 requires a NEW algorithm (low-workspace
 RS decoder or sub-36q inverse-square-root), none of which exists in any accessible
 corpus — a user-provided-source blocker, recorded in ACTIVE_BUILD.md.
+
+### 2026-12-07 17:1x — the newest RezOps briefing + kozykappa tightness audit read in full; v165 is on the frontier and the 48-TOFFOLI claim is invsqrt, not a new lever
+
+Read the full bodies of forum topics 765487 (RezOps briefing 06 Dec) and the pulled
+kernel `kozykappa/vqcc-33-62521-sota-apex-tightness-audit`:
+
+* Chemistry frontier moved to `b6725922b930` (maoxin 3,224-CCX loader v3) at
+  244,258,992 — but our v165 chem (244,258,684.75) is **strictly better by 307.25 cost
+  units**, so there is no adoption left. RezOps' own best-per-task GM is 33.62510 at
+  the default salt; the board's 33.6252x uses its own salt — which is why our v165's
+  board score (33.62521) sits above a default-salt re-verification.
+* The "48 TOFFolis that never run" claim (originally Korokke3 on kozykappa's audit) is
+  on **invsqrt `19ac00a3`**: 1,762 Toffoli gates, 1,433.25 run per shot, 48 never run,
+  "nothing else removable", rotation minimax leaves ~0.00014. So it is a pre-existing,
+  already-closed feature of the circuit — removing a never-run gate changes neither the
+  gate census nor the score (the score counts running gates). **No DQI or chemistry gain.**
+* The audit's own weight lane is closed too: nine tight-margin refits all 2.3–18.7 cost
+  units worse; C=44/43 breaks the 20 mHa rail.
+* Re-draws: an invsqrt CX swap scored 33.62343 vs 33.62344 (a tie, board-side noise);
+  DQI re-draws remain "a lottery with a large downside" — one failed shot ≈ 0.05 GM.
+  Our v165 already holds the clean frontier DQI.
+
+⇒ Both new intel items close against us. Our v165 is at the public frontier; the gap to
+#4 (34.16873) is +0.54352 GM and requires the same new algorithm as before.

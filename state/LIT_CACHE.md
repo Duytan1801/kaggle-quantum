@@ -183,6 +183,9 @@ ever re-derives what we already know. Read this BEFORE any literature search.
 
 | 67 | mizeroluckygall/quantum-circuits-33-62347-one-norm-kink-refit | CACHED+RUN (one-norm continuation source extracted) | **CONFIRMED AT 1e-9: our v163 table and this lineage are the SAME FIXED POINT.** Its 34 eps-smoothing continuation chains descend 46.865621582 -> 46.862062663 -> ... -> **46.861527858**, i.e. 4e-9 BELOW our v163 46.861527861796354. The delta costs 4e-9/46.86 = 8.5e-11 relative, = **+2.8e-11 GM** -- unmeasurable. The chemistry lambda_eff lane is converged to 8 significant figures; the shipped table sits at the joint optimum of the (W, H2_I) one-norm continuation. Its code (cell 13: exact-lambda_eff OWL-QN differentiable in W and H2_I with eps-smoothing through the |w| kink) is a runnable recipe but its marginal gain is noise. | `work/recon/chem_lambda_converged_2026-12-06.md` |
 
+| 68 | 2612.07146 | Qubit-Qumode Quantum Phase Estimation for Cavity QED | ABS | **OUT-OF-SCOPE.** Cavity-QED qumode phase estimation; no number applicable to our three fixed legs (invsqrt 36q/60127, DQI 900q/316k, chem 405q/13k). Surfaced by `amplitude-amplification` watch. | same |
+| 69 | 2612.07620 | Magnon squeezing via dynamically unstable magnon-photon interaction | ABS | **OUT-OF-SCOPE.** Condensed-matter magnon physics; no gate/ancilla count for our legs. Surfaced by `chemistry-hamiltonian` watch. | same |
+
 ## 2. Read queue — already downloaded by the MCP, never read
 
 Ordered by expected GM value of the idea, not by date.
