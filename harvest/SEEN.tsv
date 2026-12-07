@@ -176,6 +176,7 @@ dataset|ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation|2026-12-02T22:
 dataset|ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation|2026-12-03T09:19:51.377000
 dataset|ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation|2026-12-04T06:05:53.023000
 dataset|ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation|2026-12-06T06:03:48.150000
+dataset|ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation|2026-12-07T03:57:38.280000
 dataset|ghazarosbarseghyan91/vqcc-combo-candidates|2026-11-18T06:11:56.807000
 dataset|ghazarosbarseghyan91/vqcc-combo-candidates|2026-11-19T05:50:34.317000
 dataset|ghazarosbarseghyan91/vqcc-combo-candidates|2026-11-20T11:23:27.863000
@@ -895,6 +896,7 @@ dataset|uniquedomains/one-word-domain-lists|2026-11-30T04:51:29.147000
 dataset|uniquedomains/one-word-domain-lists|2026-12-01T04:24:03.990000
 dataset|varianceofx/vqcc-28075-verified-bundle|2026-11-16T09:45:01.747000
 dataset|varianceofx/vqcc-28147-verified-bundle|2026-11-18T08:05:37.463000
+dataset|varianceofx/vqcc-chem-v74-pinned|2026-12-07T03:01:18.220000
 dataset|varianceofx/vqcc-nov20-upgrade|2026-11-20T07:46:07.377000
 dataset|vibekaggler/santa-2026-v216-frontier-126756|2026-11-29T00:18:03.750000
 dataset|victorzhong0110/vqcc-dfthc-baseline-metrics|2026-11-10T12:16:16.890000
@@ -1291,6 +1293,7 @@ kernel|evgendvorkin/spectra-to-structures-deep-eda-molecular-clues|2026-11-28T13
 kernel|evgendvorkin/spectra-to-structures-deep-eda-molecular-clues|2026-12-01T08:56:40.627000
 kernel|evgendvorkin/spectra-to-structures-deep-eda-molecular-clues|2026-12-01T09:07:47.490000
 kernel|evgendvorkin/spectra-to-structures-deep-eda-molecular-clues|2026-12-03T19:21:25.403000
+kernel|evgendvorkin/spectra-to-structures-deep-eda-molecular-clues|2026-12-06T14:04:52.927000
 kernel|farhanazahra/quantum-quake-chemistry-gauge|2026-11-13T19:07:01.810000
 kernel|farhanazahra/quantum-quake-fast-invsqrt|2026-11-13T18:43:22.707000
 kernel|ghazarosbarseghyan91/qcc-28-17-4-022-toffoli-chemistry-loaders|2026-11-17T14:20:45.067000
@@ -1364,6 +1367,7 @@ kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-12-
 kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-12-06T02:01:14.377000
 kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-12-06T06:05:07.987000
 kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-12-06T13:20:06.127000
+kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-12-07T00:07:13.030000
 kernel|ghazarosbarseghyan91/vqcc-end-to-end|2026-11-13T20:45:58.597000
 kernel|ghazarosbarseghyan91/vqcc-goodpjw-13106-t-clean-dqi-v30-gate|2026-11-27T13:20:44.113000
 kernel|ghazarosbarseghyan91/vqcc-goodpjw-13106-t-clean-dqi-v30-gate|2026-12-03T10:39:07.033000
@@ -1638,6 +1642,9 @@ kernel|lestep/vqcc-hybrid-v36|2026-12-06T06:51:23.547000
 kernel|lestep/vqcc-hybrid-v36|2026-12-06T07:00:12.667000
 kernel|lestep/vqcc-hybrid-v36|2026-12-06T07:05:06.233000
 kernel|lestep/vqcc-hybrid-v36|2026-12-06T10:09:10.047000
+kernel|lestep/vqcc-hybrid-v36|2026-12-07T00:29:24.300000
+kernel|lestep/vqcc-hybrid-v36|2026-12-07T00:36:12.350000
+kernel|lestep/vqcc-hybrid-v36|2026-12-07T04:43:27.800000
 kernel|letusassume/verifiable-quantum-circuit-compilation-three-smal|2026-11-27T06:40:00.760000
 kernel|linxinshihuang/atlascat-identities-and-exposure-grains|2026-11-26T03:52:51.333000
 kernel|linxinshihuang/atlascat-identities-and-exposure-grains|2026-11-26T03:57:06.227000
@@ -2089,6 +2096,7 @@ kernel|prvsiyan/verifier-guided-quantum-circuit-optimization|2026-12-03T01:34:50
 kernel|prvsiyan/verifier-guided-quantum-circuit-optimization|2026-12-03T05:53:41.657000
 kernel|prvsiyan/verifier-guided-quantum-circuit-optimization|2026-12-03T22:30:59.667000
 kernel|prvsiyan/verifier-guided-quantum-circuit-optimization|2026-12-05T00:43:43.533000
+kernel|prvsiyan/verifier-guided-quantum-circuit-optimization|2026-12-07T01:31:45.423000
 kernel|radheshversharma/notebook77dad68819|2026-11-21T19:23:54.617000
 kernel|radheshversharma/notebook77dad68819|2026-12-02T19:38:40.973000
 kernel|ramprasadatluri/llm-speculative-decoding-rollback-early-warning|2026-11-22T02:39:40.137000
@@ -2261,6 +2269,7 @@ kernel|varianceofx/a-25-cheaper-dqi-decoder-is-not-a-rewrite|2026-11-18T08:16:38
 kernel|varianceofx/vqcc-28-24295-verified-byte-exact-reproduction|2026-11-20T07:46:30.043000
 kernel|varianceofx/vqcc-28075-verified-bundle-cost-models-re-derived|2026-11-17T01:08:32.530000
 kernel|varianceofx/vqcc-36-qubit-chemistry-refit|2026-12-01T06:14:07.043000
+kernel|varianceofx/vqcc-36-qubit-chemistry-v74|2026-12-07T03:03:30.703000
 kernel|varianceofx/vqcc-milestone-circuit-builder|2026-11-21T14:11:10.663000
 kernel|varianceofx/vqcc-phase-and-chemistry-compiler|2026-11-22T12:00:28.033000
 kernel|varianceofx/vqcc-three-t-phase-compiler|2026-11-22T06:45:55.110000

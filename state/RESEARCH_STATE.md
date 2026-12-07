@@ -3331,3 +3331,22 @@ k=0,1,5,7 (the other measurement-cache loaders) it is worth another ~4 CCX/pass;
 is a general peephole over the loader netlist it is the rank-floor lever **without** needing
 more qubits. Next build: reproduce the extraction ourselves on our own k11 bytes to prove
 we can generate (not just adopt) it, then attempt k=0,1,5,7.
+
+### 2026-12-07 05:2x — v164 scored 33.62445; 10 GB project cap enforced
+
+v164 (ref 59464989) is **COMPLETE at 33.62445** vs predicted 33.62448 — the
+maoxin123 k11 CCX extraction is confirmed on the board (+0.00175 GM). Board #4
+moved to Quinn Gao 34.16873, so the gap is +0.54428 GM.
+
+The 33.62521 public frontier is not a new mechanism: both kernels at that level
+ship the same `f4c95d1e` k11 loader, and `mzishran/...short-loader` states its DQI
+is `3fb3bafb` with "one pair of commuting CX gates swapped — same circuit,
+another draw". That is the salt re-draw measured at 48 salts as +0.00004 GM clean
+vs -0.051 GM on failure (1,275x-adverse); declined again.
+
+Per the user's explicit instruction, the whole project was capped at 10 GB:
+32 GB -> **2.9 GB**, keeping only the best/current trees (v163, v164), all
+receipts/sha tables, the active generators' sources, and every ledger/state file.
+`work/TRIM_MANIFEST.md` records exactly what and why. `harness/disk_budget.sh`
++ `qcc-disk-budget.timer` now enforce the cap every 20 minutes independently of
+the model chain.

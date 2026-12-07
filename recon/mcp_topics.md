@@ -1,6 +1,6 @@
 # Competition-discussion radar — Kaggle forum topics
 
-Generated 2026-12-07 00:08 UTC by `harness/topics_search.py`. 169 topic(s) exist; **2 NEW**, **2 still un-adjudicated**.
+Generated 2026-12-07 01:11 UTC by `harness/topics_search.py`. 169 topic(s) exist; **2 NEW**, **4 still un-adjudicated**.
 
 ## NEW this wake
 
@@ -111,5 +111,7 @@ and no team is new to the top ten. The gold line (rank 18 on 4,322 teams) is 33.
 
 | id | posted | title | excerpt |
 |---|---|---|---|
+| 765434 | 2026-12-06T12:04:26 | All five 33.62347 public notebooks submit essentially the same circuit | kozykappa / VQCC 33.62347 Frontier Archive + Tightness Audit areebbb / QAI Trim the Loader, Tune the Circuit 33.62347 mizeroluckygall / Quantum Circuits 33.62347 One-Norm Kink Refit goodpjw2008 / QCC Past the One-Norm Ki |
+| 765487 | 2026-12-06T17:25:16 | RezOps Briefing: the plateau moves up to 33.6252, a two-Toffoli chemis | Numbers are labelled: observed (leaderboard), author-reported (the author's official-verifier run), or re-verified by us (the unchanged official verifier, run locally at its default salt). Window: 05 Dec 17:00 UTC to 06  |
 | 765434 | 2026-12-06T12:04:26 | All five 33.62347 public notebooks submit essentially the same circuit | kozykappa / VQCC 33.62347 Frontier Archive + Tightness Audit areebbb / QAI Trim the Loader, Tune the Circuit 33.62347 mizeroluckygall / Quantum Circuits 33.62347 One-Norm Kink Refit goodpjw2008 / QCC Past the One-Norm Ki |
 | 765487 | 2026-12-06T17:25:16 | RezOps Briefing: the plateau moves up to 33.6252, a two-Toffoli chemis | Numbers are labelled: observed (leaderboard), author-reported (the author's official-verifier run), or re-verified by us (the unchanged official verifier, run locally at its default salt). Window: 05 Dec 17:00 UTC to 06  |
