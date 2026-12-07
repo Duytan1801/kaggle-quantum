@@ -3512,3 +3512,27 @@ or public releases. The H-DQI-LOWQ blocker stands as a genuine user-input requir
 query, which the disk-budget guard then deleted — a wasteful loop. Added a
 `NEED_PULL_MAX_BYTES` cap (default 600 MB) on both the zip and extracted payload;
 oversized releases are skipped with a `.skipped` note. Verified syntax.
+
+### 2026-12-07 14:5x — v165 SUBMITTED: corrected the DQI "lottery" error; frontier bytes adopted with a measured receipt
+
+**Correction of my own prior verdict.** I repeatedly declined the frontier DQI as
+a "salt lottery / 1,275x-adverse bet". That was wrong for adoption: the seed is
+`_initial_seed(sha256(dqi.kmb), salt)` — a deterministic function of the DQI
+BYTES ALONE — and the board had ALREADY scored the exact bytes `0af13d33` at
+33.62521. Adopting those bytes is therefore a measured, deterministic improvement,
+not a future random draw. (The 48-salt expected-value analysis remains correct
+for choosing a NEW DQI family blind, which is why the low-workspace build is still
+needed for the +0.54 GM gap.)
+
+Pulled `dqi.kmb` from `ozertuu/quantum-sim-linalg-cache`, verified sha
+`0af13d330e7...`. Built `work/tools/build_moat_frontier_dqi.py` → Kaggle kernel
+`qcc-frontier-dqi-receipt` v2, which ran the UNMODIFIED `verify_submission_dqi.py`
+in-kernel (local runs are SIGTERM'd): **PASS, score 305,026,837,208.251, 0 value /
+0 phase errors @ 102,400 shots, sha 0af13d33** — the required official DQI receipt.
+First kernel attempt failed (`AttributeError: module 'kickmix' has no attribute
+'Circuit'`) because the subprocess used the wrong kickmix; fixed by passing
+`PYTHONPATH=KICK:VER` in the subprocess env.
+
+Mixed tree v165: frontier DQI + our BETTER chemistry (our λ_eff 46.86152786 beats
+the frontier's 46.86158679) + byte-identical invsqrt. GM 33.62448 → 33.62502
+(+0.00054). Gate GATE-OK, submitted ref 59482396.

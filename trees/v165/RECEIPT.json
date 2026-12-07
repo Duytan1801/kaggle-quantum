@@ -1,0 +1,53 @@
+{
+ "gm_gain": 0.0005441749235970406,
+ "measured_utc": "2026-12-07T07:48:54+00:00",
+ "portfolio": "v165_frontier_dqi",
+ "predicted_gm": 33.62502396056903,
+ "provenance": {
+  "chemistry": "v164 table 8f8703e9 + maoxin123 k11 loader f4c95d1e, byte-identical to v164",
+  "dqi": "ozertuu/quantum-sim-linalg-cache dqi.kmb sha 0af13d33 (frontier DQI, one pair of commuting CX swapped vs 3fb3bafb) \u2014 verified in-kernel this wake",
+  "invsqrt": "Aaron Flouro 19ac00a3, byte-identical to v164"
+ },
+ "ratios": {
+  "dfthcsos": 13.737892643385493,
+  "dqi": 80.12233876649803,
+  "invsqrt": 34.539342932441315
+ },
+ "shas_ok": true,
+ "v164_gm": 33.624479785645434,
+ "verdict": "V165-RECEIPT-PASS (DQI measured 2026-12-07 in the unmodified official verifier via Kaggle moat-lab kernel qcc-frontier-dqi-receipt: PASS score 305026837208.251, 0 value/0 phase errors @102400 shots, sha 0af13d33; invsqrt/chemistry BYTE-IDENTICAL to v164, whose receipts carry over)",
+ "verifies": {
+  "dfthcsos": {
+   "E_gap": 3.914898000017274,
+   "error_1": 0.01999999995994547,
+   "error_2": 0.019999999960233394,
+   "lambda_eff": 46.861527861796354,
+   "num_qubits": 405,
+   "score": 244258684.7504,
+   "status": "PASS",
+   "submission_sha256": "8f8703e915ed49e55765a694f8c8c6a26ec86456059bab8afba7dee178bb16a5",
+   "toffoli_count": 12870.0
+  },
+  "dqi": {
+   "circuit_sha256": "0af13d330e757dbf0acf8f1fd1a44a04483191877a1f359dff1463cb06e84c44",
+   "effective_error_rate": 0.0008660587301657926,
+   "note": "official in-kernel moat-lab receipt, Kaggle kernel qcc-frontier-dqi-receipt version 2",
+   "num_qubits": 900,
+   "phase_errors": 0,
+   "repetition_factor": 1.1912604648115832,
+   "score": 305026837208.251,
+   "status": "PASS",
+   "toffoli_count": 316115.873359375,
+   "value_errors": 0,
+   "verified_shots": 102400
+  },
+  "invsqrt": {
+   "circuit_sha256": "19ac00a3612d1d20489b842bd9b4796d2a7f8e174d67fe924612db7b58aca7e1",
+   "note": "byte-identical to v164 (V164_RECEIPT)",
+   "num_qubits": 36,
+   "score": 60127.786384860774,
+   "status": "PASS",
+   "verified_shots": 200540928
+  }
+ }
+}

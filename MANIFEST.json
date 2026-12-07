@@ -21,12 +21,12 @@
    "size": 41717
   },
   "state/KERNEL_WATCH.md": {
-   "sha256": "a17ae8ed4d9f44e7cda7ee21a5606d5476cfeefcce6cc3623d32281500d85c69",
-   "size": 213038
+   "sha256": "9222e764ad96d977e5a6c99d30b4cb0dec89edefd52df7d122f1b175802b64ff",
+   "size": 214120
   },
   "state/RESEARCH_STATE.md": {
-   "sha256": "ce4c5bb3d175e95c66e25ed7ea6e8d883c5472b824a02c768b296ca69b0e8331",
-   "size": 268136
+   "sha256": "1f60c3068aae4e16d21354c4ea149d54d14d8cb556fdc40e156568a2c0eb50c3",
+   "size": 269676
   },
   "state/CALIBRATION.md": {
    "sha256": "587b09684cf3c03a4170c159339b32d49af12d00afd3271a029dd0aaa84c9a79",
@@ -37,20 +37,20 @@
    "size": 4803
   },
   "harvest/ADOPTED.tsv": {
-   "sha256": "2a076e311ee40b4e4ece09c8fe27c912a2c1b0b6083c77c33a614619eddf53e1",
-   "size": 417215
+   "sha256": "658f300ffee72a6d39c96b70dc10b9b7f4ca94f64dba9e7555d0444119f5b792",
+   "size": 417381
   },
   "harvest/watch.log": {
-   "sha256": "32ace769e44dc053bdb329428bfedb874d61416f2189df2658b1a0fbfd570217",
-   "size": 1165141
+   "sha256": "7530f14079ee81dd10a652a07961d6c07e24ae8d1ebe0dad29d2f383a0b4c0ae",
+   "size": 1165261
   },
   "harvest/PENDING.tsv": {
    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
    "size": 0
   },
   "harvest/SEEN.tsv": {
-   "sha256": "e755e7bc74c984eba65bfb7370dce0a579878fc153ac1eeaad8f8f98a10129ed",
-   "size": 190564
+   "sha256": "139c253d81a127ed5382f0895465c39fb7747f6dadcc8eef528a1379d6872fe6",
+   "size": 190663
   },
   "harvest/AUTHORS.txt": {
    "sha256": "d38714c5228431ef3898cc9586cd796a5371af64f951c74993dd20b8f0e14e00",
@@ -819,6 +819,10 @@
   "tools/evo_invsqrt.py": {
    "sha256": "6ffd511acdde10b0a58daffa2a5d4a20ee1f60db540ca114210f5f4e5ce18f35",
    "size": 3024
+  },
+  "tools/build_moat_frontier_dqi.py": {
+   "sha256": "991ae9e82dca50270d40fddbbb0f73c683b47dc87d06f00cca5ae838cce59515",
+   "size": 3705
   },
   "tools/chem_dbg.py": {
    "sha256": "7820808ad8402c8b7187f1afe3fe37e5d95494bbbed0be9fe8570072f9e38e74",
@@ -2077,8 +2081,8 @@
    "size": 2354
   },
   "recon/active_research.md": {
-   "sha256": "784c3fc36cd442f49d92b1f55146d4302e184e417b743e06750be61778e6086a",
-   "size": 1005
+   "sha256": "7949a30a018b21f45596f8fae0e6870677489e8d89ed89f067b506b7270498b8",
+   "size": 1037
   },
   "recon/lit_paper_sensor_fix_2026-12-02.md": {
    "sha256": "d5feab8f27dbf0dc2fe76761f162dea07eb94ce5c25b7f54ad9e4a82b5da6205",
@@ -2800,19 +2804,19 @@
    "sha256": "15a65f8ebcb7053c0dea85e5023d77805ba88359e0ce78ad40f5a80f8798c522",
    "size": 2826
   },
-  "trees/v164/SHA_TABLE.json": {
-   "sha256": "966bea79543fdbf341edb74a9598d833993d0c5b333f8d423b654a1cc1615021",
-   "size": 2089
+  "trees/v165/SHA_TABLE.json": {
+   "sha256": "7e2f0903ba4d791c4e48c173898e9cc974f70414084fbd3d4146c58ae051c466",
+   "size": 2090
   },
-  "trees/v164/RECEIPT.json": {
-   "sha256": "0d08c5b5d136a52eac5fcb0e10e13c81fa6ac27e48f17bf5eb08f6f2b7bca472",
-   "size": 2000
+  "trees/v165/RECEIPT.json": {
+   "sha256": "02fd0c0ff4fb8de5ec9dbb202c33b6fc68cb34ba856a4c501ce1890d72428662",
+   "size": 2068
   },
-  "trees/v164/submission.zip": {
-   "sha256": "d74b10d21ed983aca9211e7289ddfc4fb2a0e368cf1c5f36e73e285e2ffa9830",
-   "size": 77978306
+  "trees/v165/submission.zip": {
+   "sha256": "968156bdd62c903b142ff49a5428c096efecfa5ebfa54333e11123ddb9e8dd73",
+   "size": 151346173
   },
-  "trees/v164/README.txt": {
+  "trees/v165/README.txt": {
    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
    "size": 1
   }
