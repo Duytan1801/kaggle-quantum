@@ -3490,3 +3490,25 @@ KMX bytes: gate rejection + a wasted daily slot for a predictable non-gain.
 low-working-register RS decoder source (or the original KMX scheduler). If the user can
 supply it, the lane becomes buildable immediately; otherwise no original construction
 exists in the workspace to ship a top-4 DQI.
+
+### 2026-12-07 07:2x — H-DQI-LOWQ: full MCP recon finds no in-place decoder; --pull size-capped
+
+Followed the qcc-mcp-recon protocol: anti-rediscovery check of `LIT_CACHE.md`
+(row 26 `2511.20618` ancilla-free GF mult = DEAD for H48, not a decoder; row 33/35
+Khattar/Gu = already read) and `mcp_paper_cache.md` first, then new searches:
+
+* arXiv `abs:"Reed-Solomon" AND abs:"in-place" AND decoder` → 7 hits, ALL classical
+  coding theory (folded/list decoding, AG codes) — **zero quantum circuits**.
+* arXiv `syndrome decoding AND (ancilla-free|no ancilla|in-place) AND quantum` → **0 hits**.
+* `arxiv.semantic_search` unavailable (Pro dependency missing) — recorded, no retry loop.
+* `need_search.py --kaggle --pull` → 24 datasets; `tree=True` for public portfolios
+  but **none has source for a low-workspace decoder**; every lower-Q DQI is already
+  in the lab's 157-circuit pool (best Q=890/T=332,642, 2% worse).
+
+⇒ No in-place / low-working-register RS decoder construction exists in the literature
+or public releases. The H-DQI-LOWQ blocker stands as a genuine user-input requirement.
+
+**Harness fix:** `need_search.py --pull` re-downloaded 25 GB of public bundles from one
+query, which the disk-budget guard then deleted — a wasteful loop. Added a
+`NEED_PULL_MAX_BYTES` cap (default 600 MB) on both the zip and extracted payload;
+oversized releases are skipped with a `.skipped` note. Verified syntax.

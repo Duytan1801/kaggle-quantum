@@ -372,7 +372,16 @@ def kaggle_search(need: str, n: int = 8) -> dict[str, list[dict]]:
 
 
 def kaggle_pull(ref: str, kind: str, dest: pathlib.Path) -> pathlib.Path | None:
-    """Pull a Kaggle release into the durable cache, extract it, return the root."""
+    """Pull a Kaggle release into the cache, extract it, return the root.
+
+    Size guard (2026-12-07): an unbounded pull re-downloaded 25 GB of public
+    circuit bundles (24 datasets from one query), which the 10 GB disk-budget
+    guard then had to delete on the next cycle — a wasteful loop. Cap BOTH the
+    download and the extracted payload; a release larger than the cap is
+    skipped with a recorded note, since a tree that large cannot be adopted
+    inside the project budget anyway.
+    """
+    MAX_BYTES = int(os.environ.get('NEED_PULL_MAX_BYTES', str(600 * 1024**2)))
     dest.mkdir(parents=True, exist_ok=True)
     ex = dest / 'x'
     if ex.is_dir() and any(ex.iterdir()):
@@ -393,7 +402,20 @@ def kaggle_pull(ref: str, kind: str, dest: pathlib.Path) -> pathlib.Path | None:
             continue
         zips = sorted(dest.glob('*.zip'))
         if zips:
+            zsz = zips[0].stat().st_size
+            if zsz > MAX_BYTES:
+                (dest / '.skipped').write_text(
+                    f'{ref} zip {zsz} bytes > cap {MAX_BYTES}\n')
+                zips[0].unlink(missing_ok=True)
+                return None
             with __import__('zipfile').ZipFile(zips[0]) as z:
+                infos = z.infolist()
+                total = sum(i.file_size for i in infos)
+                if total > MAX_BYTES:
+                    (dest / '.skipped').write_text(
+                        f'{ref} extracted {total} bytes > cap {MAX_BYTES}\n')
+                    zips[0].unlink(missing_ok=True)
+                    return None
                 z.extractall(ex)
             zips[0].unlink(missing_ok=True)
         (dest / '.complete').write_text(ref)

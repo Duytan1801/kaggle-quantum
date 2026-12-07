@@ -2369,3 +2369,7 @@ To search for one, try 'kaggle search <query>'.
 2026-12-07 05:35:03	jazivxt/quantum-ready-payments	research-ledger	frontier saturated; lab closed all three legs by measurement
 2026-12-07 05:35:03	ozertuu/google-quantum-ai-vqcc-33-62520-sota-apex	research-ledger	frontier 33.62521 = our k11 loader + 3fb3bafb DQI salt re-draw (1275x-adverse, declined)
 2026-12-07 06:17:35	dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction	research-ledger	frontier saturated; v164 scored 33.62445; all legs closed by measurement
+2026-12-07 07:08:15	mandavisingh/vqcc-33-62335-credited-frontier-archive	research-ledger	frontier saturated; H-DQI-LOWQ design pass shows target not buildable from existing parts
+2026-12-07 07:08:15	mandavisingh/vqcc-33-62335-frontier-archive	research-ledger	frontier saturated; H-DQI-LOWQ design pass shows target not buildable from existing parts
+2026-12-07 07:20:03	mandavisingh/vqcc-33-62521-credited-apex-archive	research-ledger	frontier 33.62521 = our k11 loader + DQI salt redraw; all legs closed by measurement
+2026-12-07 07:20:03	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	research-ledger	frontier 33.62521 = our k11 loader + DQI salt redraw; all legs closed by measurement
