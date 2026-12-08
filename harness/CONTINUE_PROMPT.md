@@ -193,7 +193,10 @@ Report "new circuits built: N" before verdicts.
    adopting toward it, or (c) record the concrete research result that explains why no
    submission is possible today. "Nothing to do" is not an acceptable outcome.
 7. Update `work/RESEARCH_STATE.md` (status + evidence + re-rank), append a one-line status to
-   `KERNEL_WATCH.md`, then `bash harness/gh_sync.sh "wake sync <hypothesis> <what changed>"`.
+   `KERNEL_WATCH.md`, then `bash harness/gh_sync.sh --async "wake sync <hypothesis> <what changed>"`.
+   **Always use `--async`**: a full push takes 7-15 min; waiting on it in the
+   foreground is idle time. The detached child appends status to `work/gh_sync.log`;
+   keep working and let the next wake read it.
 
 ## Working rules (details in `work/RESEARCH_DOCTRINE.md`)
 PROBE ≤30 min · BUILD ≤1 day · SPRINT only for CONFIRMED ≥+0.05 GM · artifacts in files, not

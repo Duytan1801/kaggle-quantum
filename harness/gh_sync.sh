@@ -7,10 +7,23 @@
 #   tools/  work/tools scripts (the campaign's actual capability)
 #   trees/vN/ the GATED submission zip (exact submitted bytes) + sha table + receipt
 #
-# Usage: harness/gh_sync.sh [label]
+# Usage: harness/gh_sync.sh [--async] [label]
 # Token: $GH_TOKEN, else ~/.config/qcc/gh_token (mode 600). Never committed.
+#
+# 2026-12-08: --async added because a full push takes 7-15 min.  Wakes were
+# ending with a FOREGROUND `sleep 420` waiting for it -- literal idle time.
+# With --async the heavy push is detached and the wake returns immediately;
+# status is appended to work/gh_sync.log by the child.  No behaviour changes
+# without the flag, so existing callers are unaffected.
 set -u
 PROJ=/home/bandoc/Downloads/opencode
+if [ "${1:-}" = "--async" ]; then
+  shift
+  mkdir -p /tmp/opencode
+  setsid nohup bash "$0" "$@" >>"$PROJ/work/gh_sync.log" 2>&1 </dev/null &
+  echo "gh_sync: async push launched (status in work/gh_sync.log)"
+  exit 0
+fi
 LABEL="${1:-sync}"
 S=/tmp/opencode/ghstage
 LOG=$PROJ/work/gh_sync.log

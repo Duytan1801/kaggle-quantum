@@ -1,6 +1,6 @@
 # Model-driven search: github generator evaluator publish Pareto family of DQI decoder circuits trading qubits for Toffolis
 
-run 2026-12-08 05:29:45 (UTC) — `harness/need_search.py`
+run 2026-12-08 07:05:31 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -9,7 +9,10 @@ run 2026-12-08 05:29:45 (UTC) — `harness/need_search.py`
 ## Source repos (github) — generator + evaluator leads
 
 * [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  This repository provides an implementation of the Decoded Quantum Interferometry (DQI) algorithm originally introduced in arXiv:2408.08292.  ... { "creation_date": "20240418_143022", "circuit_size": "8x8", "num_qubits": 24, "circuit_depth": 42, "gate_counts": {"ecr": 30, "rz": 40,
+  Belief Propagation Quantum Matching (BPQM) - Advanced probabilistic decoding with configurable parameters
+Gauss-Jordan Elimination (GJE) - Deterministic algebraic decoding method
+Unambiguous State Discrimination (USD) - Quantum state discrimination approach
+Cirq Implementation - Google quantum compu
 
 * [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   The cost of a circuit is its TQ-cost: the executed Toffoli count times the peak number of live qubits. A gate controlled on a classical bit counts at its promoted arity. Clifford gates are free. The evaluator measures both numbers from the op stream. results.jsonl holds the certified values.

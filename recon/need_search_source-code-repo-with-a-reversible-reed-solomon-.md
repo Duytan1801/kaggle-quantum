@@ -1,6 +1,6 @@
 # Model-driven search: source-code repo with a reversible Reed-Solomon decoder generator and exact evaluator to turn into a DQI circuit candidate
 
-run 2026-12-08 05:29:36 (UTC) — `harness/need_search.py`
+run 2026-12-08 07:05:18 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -37,6 +37,10 @@ run 2026-12-08 05:29:36 (UTC) — `harness/need_search.py`
 
 ### datasets (20)
 
+* `noriresearch/verified-edtech-lms-assessment-tools-sample` (, 10811 B, 2026-12-08T06:01:25.390000)
+  Verified Open-Source LMS & Coding Labs
+* `plastictime/open-source-ai-github-weekly-tracker` (, 20764134 B, 2026-12-08T05:46:36.017000)
+  Open-Source AI on GitHub: Weekly Repo Tracker
 * `aslanahmedov/self-driving-carbehavioural-cloning` (, 18420532 B, 2026-12-08T03:15:13.833000)
   Self Driving Car
 * `bartoszkarski/seventeen-tasks-measurement-code` (, 4204626 B, 2026-12-08T00:05:27.933000)
@@ -73,10 +77,6 @@ run 2026-12-08 05:29:36 (UTC) — `harness/need_search.py`
   GLM-5.3 UD-IQ3_XXS rawseg part 2 of 3
 * `khaliddhaif/glm53-ud-iq3xxs-rawseg-p1` (, 99713394312 B, 2026-12-04T15:41:58.023000)
   GLM-5.3 UD-IQ3_XXS rawseg part 1 of 3
-* `haileycheng/gemma4-12b-swe-agent-runs` (, 2818930 B, 2026-12-03T15:30:53.483000)
-  Gemma 4 12B SWE Agent Runs on SWE-bench Verified
-* `panda21105/stratum-open-code-review-benchmark` (, 942296 B, 2026-12-03T14:13:18.267000)
-  stratum-open code review benchmark
 ### kernels (5)
 
 * `alexchilton/24-94-lb-verified-three-task-portfolio` (alex chilton,  B, 2026-11-15T05:03:20.680000)
