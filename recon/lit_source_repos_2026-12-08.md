@@ -112,3 +112,16 @@ The generator source is now durable at
 /tmp/opencode before. Next build step (H199): add a `--report-builders` pass that
 prints each builder's own (allocated_qubits, static Toffoli) so the Q/T surface can
 be measured instead of guessed, then sweep the helper schedule.
+
+## H199 measured numbers (from the generator's own probe)
+
+`check_key_boundary.py` (integration_v7) builds the key prefix with
+`set_max_qubits(889)`, asserts `b.num_allocated_qubits == 865` (840 syndrome +
+25 helpers = our ACTIVE_BUILD target width) and asserts
+`expected_prefix = 101884 - 300 - 418 - 3 - 3 + 32 ≈ 101,192` Toffoli-like.
+The full v7 circuit = 889 q / 384,003 static Toffoli.
+
+Break-even at Q=865 (our formula): T ≤ 318,972 x (900/865)^2 = 344,681.
+The prefix alone spends 101,192 of that budget and the family's whole circuit
+spends 384,003 → over budget by 39,322 even at 11 fewer qubits than ours.
+Two independent measurements dominate the family.

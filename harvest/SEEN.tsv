@@ -1074,6 +1074,9 @@ kernel|areebbb/qai-trim-the-loader-tune-the-circuit-33-62335|2026-12-03T11:04:41
 kernel|areebbb/qai-trim-the-loader-tune-the-circuit-33-62344|2026-12-04T03:01:51.767000
 kernel|areebbb/qai-trim-the-loader-tune-the-circuit-33-62347|2026-12-06T01:33:47.213000
 kernel|areebbb/qai-trim-the-loader-tune-the-circuit-33-62521|2026-12-06T19:30:56.473000
+kernel|areebbb/qai-trim-the-loader-tune-the-circuit-33-62521|2026-12-08T10:17:46.790000
+kernel|areebbb/qai-trim-the-loader-tune-the-circuit-33-62521|2026-12-08T10:24:08.300000
+kernel|areebbb/qai-trim-the-loader-tune-the-circuit-33-62524|2026-12-08T10:24:08.300000
 kernel|areebbb/santa-2026-frontier-audit-register-free-cone|2026-11-22T23:46:57.280000
 kernel|arizalfirdaus123/vqcc-df-thc-schur-nullspace-refit|2026-11-18T09:32:09.247000
 kernel|arsen123/casmi26-spectral-evidence-and-provenance-audit|2026-11-22T23:39:03.943000
@@ -1275,6 +1278,7 @@ kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-12-07T10
 kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-12-07T10:45:23.223000
 kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-12-07T14:12:29.683000
 kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-12-08T06:30:16.690000
+kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-12-08T10:02:41.150000
 kernel|dfenglei/vqcc-v6-28190-verified|2026-11-19T07:13:51.363000
 kernel|divyanshurathore0008/qcc-36344-fork|2026-12-05T08:28:29.457000
 kernel|dmitriigluzdov/casmi-26-from-spectra-to-structures|2026-10-21T14:37:15.207000
@@ -1403,6 +1407,7 @@ kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-12-
 kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-12-08T00:12:05.887000
 kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-12-08T03:34:30.047000
 kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-12-08T06:54:24.140000
+kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-12-08T10:36:08.413000
 kernel|ghazarosbarseghyan91/vqcc-end-to-end|2026-11-13T20:45:58.597000
 kernel|ghazarosbarseghyan91/vqcc-goodpjw-13106-t-clean-dqi-v30-gate|2026-11-27T13:20:44.113000
 kernel|ghazarosbarseghyan91/vqcc-goodpjw-13106-t-clean-dqi-v30-gate|2026-12-03T10:39:07.033000
@@ -2171,6 +2176,7 @@ kernel|ranjeet258/qcc-final-v32|2026-11-27T20:07:06.870000
 kernel|ranjeet258/qcc-final-verified-v31|2026-11-27T19:19:11.183000
 kernel|ranjeet258/qcc-final-verified-v31|2026-12-04T21:45:09.870000
 kernel|ranjeet258/qcc-final-verified-v31|2026-12-05T12:11:50.440000
+kernel|ranjeet258/qcc-final-verified-v31|2026-12-08T10:36:10.210000
 kernel|ranjeet258/qcc-nov12-verified-expanded-portfolio|2026-11-12T09:53:15.573000
 kernel|ratnachand/vqcc-verified-floor-and-circuit-anatomy|2026-11-18T20:06:36.700000
 kernel|ratnachand/vqcc-verified-floor-and-circuit-anatomy|2026-11-20T16:01:13.370000

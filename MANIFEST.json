@@ -21,12 +21,12 @@
    "size": 41717
   },
   "state/KERNEL_WATCH.md": {
-   "sha256": "a27b2a0d31f2b39c1e194d27ab8563c30f365c95614e56b61c62adc73337a4db",
-   "size": 233387
+   "sha256": "cf2bfad9cab851bdbcdf15585f5ecd78b3ab55e37274243bd497ec30ba09333c",
+   "size": 234612
   },
   "state/RESEARCH_STATE.md": {
-   "sha256": "7585838e853ac54df2a401fdd8dce2f9f647e15ab9ba726e4d4a0268fd4bb506",
-   "size": 286227
+   "sha256": "1aaf8069f5da2bf5c5e64cbe917a95c8697e1514470d48faaac2bd28c3ca3a7e",
+   "size": 287769
   },
   "state/CALIBRATION.md": {
    "sha256": "e1dde5093e4f6f600ea28c944012b83eec07474f2584838fccbdea9ee62aed79",
@@ -37,20 +37,20 @@
    "size": 4803
   },
   "harvest/ADOPTED.tsv": {
-   "sha256": "d1980cd1dac9d9551e8256443c53538ef14eb6b6191ebfb12393fe13b3fcac2d",
-   "size": 425862
+   "sha256": "222ac4cbccef3883df7d0bcdf3302a62289b90643f6d13d1ee30509abb26eef9",
+   "size": 426919
   },
   "harvest/watch.log": {
-   "sha256": "af29b6f7cd461c3650e629bcafdb8ed05b9c705a2a52ba2324695fd8f7ed3f6a",
-   "size": 1233795
+   "sha256": "dbf906c18846fd2e41ba953c0392dd5533fdc5c1a8bb4c3023829ecd95bd23d2",
+   "size": 1234095
   },
   "harvest/PENDING.tsv": {
-   "sha256": "4283fe59b4fd0e08d41e021a144d6d2106656a319e70a2bbb5562507c2f2ccc8",
-   "size": 674
+   "sha256": "03b2f111e786b140a6316fb25353ccc4cd6ca6ccf5bde8505c1a9011eb9fce64",
+   "size": 520
   },
   "harvest/SEEN.tsv": {
-   "sha256": "991fe0919505f67728b6778c908f363e325d471baacf8ae96cf1b5bd2f8b0d6b",
-   "size": 195369
+   "sha256": "41f6adf77d7eb71be32eab0275440e20d4e030023afbf36a43af02f13f56091a",
+   "size": 195894
   },
   "harvest/AUTHORS.txt": {
    "sha256": "1b4323417bfd312d5650816e32d372a8701e88b437f69067103039a748169fec",
@@ -2041,7 +2041,7 @@
    "size": 2354
   },
   "recon/need_search_github-generator-evaluator-publish-pareto-family.md": {
-   "sha256": "941ec91eec273d402ea1ba50540c885e4773956f72013d23453b0c164d09e271",
+   "sha256": "7cef8bca98b0b646a3770f99df1f87768116d14ea5a0672da2372ac82826ab2f",
    "size": 5434
   },
   "recon/mcp_search_2026-12-06T0303.md": {
@@ -2101,15 +2101,15 @@
    "size": 2354
   },
   "recon/active_research.md": {
-   "sha256": "1fdf1eddb20f53d130067959745988fae429df671f29af32532a3e45ed29b1d1",
-   "size": 930
+   "sha256": "ec41ad852b32ab0fcfba072990b7fcd9a8039efba1c7671b165995260be189c2",
+   "size": 976
   },
   "recon/lit_paper_sensor_fix_2026-12-02.md": {
    "sha256": "d5feab8f27dbf0dc2fe76761f162dea07eb94ce5c25b7f54ad9e4a82b5da6205",
    "size": 9306
   },
   "recon/need_search_source-code-repo-with-a-reversible-reed-solomon-.md": {
-   "sha256": "a396e7fa4d7cb2dcc43fd68ee0c7f4047ee2b0e82ce83d17527b5de61fa51d9d",
+   "sha256": "08254675861f4c69084d3f73c33d23a54da73148048fb46c2a86aeae78819174",
    "size": 5756
   },
   "recon/mcp_search_2026-12-07T0933.md": {
@@ -2117,8 +2117,8 @@
    "size": 83951
   },
   "recon/need_search_the-private-mechanism-behind-competition-scores-.md": {
-   "sha256": "1408838a8b44b5535535d6f51e01fc34b9929b94725564bcb50c045111905ff2",
-   "size": 6003
+   "sha256": "4cc01dbcea2824f0fce8516fd21bf2e76b7abff9dbefa5d4182023dcd2d102b1",
+   "size": 5932
   },
   "recon/chem_shape_landscape_2026-11-30.md": {
    "sha256": "05331c2638f5471120e41e08f5b82585ec2e94b5a52c97540f074141d2af7886",
@@ -2159,6 +2159,10 @@
   "recon/need_search_a-femoco-thc-factorization-with-rank-below-9-or-.md": {
    "sha256": "cb04ef516916a0c0195bf8d780527a613113950a724c87ad2ac943a0f6d251c7",
    "size": 2152
+  },
+  "recon/mcp_search_2026-12-08T1021.md": {
+   "sha256": "b641b8d197b1a39a43d54075642e4d243fa78230081542ac921c7b881258b314",
+   "size": 93355
   },
   "recon/mcp_search_2026-12-06T0324.md": {
    "sha256": "b44cb15faa5dc1d8a36150eba59582d30ba3e0b105c61255a5df05f4456f9ac4",
@@ -2249,8 +2253,8 @@
    "size": 2354
   },
   "recon/need_sweep.md": {
-   "sha256": "3654a62f5d898b019c82aa4a3480d81802431e51dae584036bbffe4ed8a3bcfb",
-   "size": 4629
+   "sha256": "054fbf2b0686f0c80fe7032ef998d35867bdb047d73037ca9a448bbaf5804294",
+   "size": 4557
   },
   "recon/mcp_search_2026-12-06T0204.md": {
    "sha256": "5e0c4bb18606adb36cb61662e0153bbac9d54cff8f1ef9d0d128a0fe91467561",
@@ -2265,7 +2269,7 @@
    "size": 2007
   },
   "recon/mcp_alerts.md": {
-   "sha256": "0ff2ff1ef3ba8832eb88bf42d1f40ca95782c38719b92af80c217112e55cdf24",
+   "sha256": "218eb0ae73d723d8b5bb9c12523ef60dbae6d895b37650a7e15ea1679aac2f52",
    "size": 346
   },
   "recon/h64b_conditional_routing_2026-12-06.md": {
@@ -2464,6 +2468,10 @@
    "sha256": "f1824d09ca5e52aefb5c4367c2a52bc682ce40f6069180dff6676d616c944d34",
    "size": 2354
   },
+  "recon/mcp_alerts_2026-12-08T1021.md": {
+   "sha256": "218eb0ae73d723d8b5bb9c12523ef60dbae6d895b37650a7e15ea1679aac2f52",
+   "size": 346
+  },
   "recon/lit_dqi_gate_reduction_2026-12-01.md": {
    "sha256": "be5945539ba250c52fb2b8c67db4756055bed5faa553f44a039ede69dabb6384",
    "size": 32091
@@ -2485,8 +2493,8 @@
    "size": 5251
   },
   "recon/mcp_topics.md": {
-   "sha256": "7530d64985779862a4b48b21f8f47be62dd9c7bc3073105868f38ded3fa4d754",
-   "size": 288
+   "sha256": "9c5eb932b0855c60126273998ee467a262d4e92ecc0b7c5b0571c810ffc02de7",
+   "size": 1204
   },
   "recon/mcp_alerts_2026-12-06T0404.md": {
    "sha256": "6ce02091a29ee023e1f45ac30da0f67ceadb4a991fc60df147f9c22011ea2ac9",
@@ -2517,7 +2525,7 @@
    "size": 5368
   },
   "recon/mcp_paper_cache.md": {
-   "sha256": "61527e42692f57e007172426be9987c9127a67dc702f268155323a72d0a8bba5",
+   "sha256": "bc829743685670239aaa4197eeba7ab2d8a75413cec15be1997df8aaf82785a6",
    "size": 284
   },
   "recon/mcp_alerts_2026-12-05T0026.md": {
@@ -2681,8 +2689,8 @@
    "size": 6203
   },
   "recon/mcp_search.md": {
-   "sha256": "6f4dca2189109d113a0ffa4152c87cbf8c8e57e5dae6746ce8dcf1f0e493a347",
-   "size": 91782
+   "sha256": "b641b8d197b1a39a43d54075642e4d243fa78230081542ac921c7b881258b314",
+   "size": 93355
   },
   "recon/h2_q45_cap18_second_loader.md": {
    "sha256": "3552fcbde37f3cff36dbae624161f03a6ee2643034940b0a821ff14ee05c483c",
@@ -2785,8 +2793,8 @@
    "size": 83143
   },
   "recon/lit_source_repos_2026-12-08.md": {
-   "sha256": "0a8acc75436b9093190b8db27a777497aac34b049a2f1881d4e9ddaace39c916",
-   "size": 6476
+   "sha256": "ba37f73e6e8801716aef40afc6ccb89e76942e71c70fb597c100b4c81d765bbb",
+   "size": 7150
   },
   "recon/frontier_recalc_2026-11-22.md": {
    "sha256": "21e371b8ca8a928cdb8e9b0c1153821d516342be4ecb65f933ea2d7dcdba07ef",

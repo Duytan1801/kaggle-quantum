@@ -2426,3 +2426,10 @@ To search for one, try 'kaggle search <query>'.
 2026-12-08 08:28:25	comp-kernels	research-ledger	24.80179 public LB, below our 33.62521
 2026-12-08 08:28:25	kalidenaiarys/24-80179-public-lb-quantum-circuit-compilation	research-ledger	24.80179 public LB, below our 33.62521
 2026-12-08 08:30:48	nursrijan/qcc-33-62521-optimal-verified-sota-v9	research-ledger	33.62521 tie group content (same 0af13d33 DQI), no tree above our ceiling; scanned 2026-12-08
+2026-12-08 10:05:58	evgendvorkin/google-quantum-ai-deep-eda-with-analogies	research-ledger	EDA notebook, scores 31.x, below ceiling, no tree
+2026-12-08 10:05:58	jindata	research-ledger	no tree above 33.62521
+2026-12-08 10:05:58	varianceofx/vqcc-36-qubit-chemistry-v74	research-ledger	33.62502 projection, tie group, no tree
+2026-12-08 10:07:09	evgendvorkin/proba-2	research-ledger	proba-2 atlas tree = v165 with older dqi 3fb3bafb + older npz 7834c8a4 = REGRESSION (research-ledger)
+2026-12-08 10:07:09	jinusun/vqcc-lb-33-62521-slack-step-kink-audit	research-ledger	proba-2 atlas tree = v165 with older dqi 3fb3bafb + older npz 7834c8a4 = REGRESSION (research-ledger)
+2026-12-08 10:39:51	areebbb/qai-trim-the-loader-tune-the-circuit-33-62521	research-ledger	pinned reference archive (sha ec54d42b) = our v165 members with their older npz 738527f3; already adjudicated 2026-12-08, source of the v166 build
+2026-12-08 10:39:51	dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction	research-ledger	fused DQI reproduction 21.37712, below ceiling, no tree

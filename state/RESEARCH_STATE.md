@@ -3773,3 +3773,27 @@ caller with fewer helper positions must "provide an explicit lifetime schedule a
 pass its own native phase, restoration and peak-width checks".
 
 H199 | **Re-compose this generator onto a sub-889 width (target Q=865 or 840) and measure Q^2T** | NEW/BUILD — the exact ACTIVE_BUILD spec ("an in-place RS decoder with <=2 GF(2^12) working registers, re-emitted through the native assembler") now has a source to work from. Cheapest discriminating test: instrument the 889 build to report each builder's own (allocated_qubits, static Toffoli) — the source already asserts 840/865 sub-builders — then trade helper positions against the documented phase budgets until Q^2T <= 2.581e11 at Q<=900 (break-even) or <= 2.283e11 at Q<=865 (+0.98 GM). Kill: no composition reaches Q^2T <= our current 2.581e11 within Q<=900.
+
+### 2026-12-08 10:4x — H199 MEASURED: the public generator family is dominated, with a number
+
+Instrumented the built generator (no code changes — its own `check_key_boundary.py`
+probes the sub-builders) and read the composition contract:
+
+* `check_key_boundary.py` builds the **key prefix** with `set_max_qubits(889)`,
+  asserts `b.num_allocated_qubits == 865` — i.e. exactly 840 syndrome wires +
+  **25 helpers, our ACTIVE_BUILD target width** — and `front.operation_statistics
+  ().num_toffoli_like` is asserted against `expected_prefix = 101884 - 300 - 418
+  - 3 - 3 + 32` ≈ **101,192 Toffoli-like for the PREFIX ALONE**.
+* The full v7 circuit is 889 q / 384,003 static Toffoli (built twice, byte-identical).
+* Break-even at Q=865 is T <= 344,681, so a Q=865 circuit has 344,681 of budget;
+  the prefix already spends ~101.2k of it and the family's full circuit spends
+  384,003 of it -> **over budget by 39,322 even ignoring the extra 24 qubits**.
+
+Conclusion: two independent measurements (Q²T 3.035e11 vs our 2.581e11; prefix-cost
+101,192 at the 25-helper target width) show the 889 generator family is dominated
+by our shipped 900q/318,972 circuit. H199's "adopt the shipped point" is KILLED.
+What it bought is the missing *source*: a reproducible generator with a
+helper-lifetime contract, which is the raw material for our own re-composition —
+but the arithmetic (384k T for the same function) is 20% worse than ours, so the
+decoder ARCHITECTURE in that lineage is not the lever; only its scheduling at
+25 helpers is.
