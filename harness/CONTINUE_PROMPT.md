@@ -61,13 +61,19 @@ thought of never runs. **You have a tool that searches for whatever you actually
 ```bash
 python3 harness/need_search.py "<what you are looking for, in plain words>"
 python3 harness/need_search.py "<your need>" --arxiv --web --kaggle   # all three
+python3 harness/need_search.py "<your need>" --source                # GitHub generator/evaluator CODE
 python3 harness/need_search.py "<your need>" --pull                   # also pull+scan Kaggle hits
 python3 harness/need_search.py --mine                                 # papers citing our circuit
 ```
 
 It hits **arXiv** (with an automatic fallback to Crossref/OpenAlex when the arXiv API
-403s this IP), the **open web** (langsearch), and **Kaggle** (datasets + competition
-kernels — where other people's solutions actually live). Results land in
+403s this IP), the **open web** (langsearch), **Kaggle** (datasets + competition
+kernels — where other people's solutions actually live), and **GitHub source code**
+(`--source`: domain-restricted web + GitHub API — where generators, op streams and
+exact evaluators actually live; 2026-12-08 root-cause fix: the 12x BM decoder source
+`andigu/uncompute` was invisible for a week because no channel searched code).
+A discovered repo is auto-enqueued as a `source` lab candidate by `evo_seed.py` and
+priced by `work/tools/source_adapter.py` (research-only, never submitted). Results land in
 `work/recon/need_search_<slug>.md`, deduped against `work/LIT_CACHE.md`, so re-running
 the same need is free.
 

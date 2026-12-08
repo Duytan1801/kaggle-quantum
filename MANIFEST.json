@@ -41,16 +41,16 @@
    "size": 422644
   },
   "harvest/watch.log": {
-   "sha256": "6a5ea51246ea6d9c48444d401e17605559d070eb2c3a10977f28fe5b78be4696",
-   "size": 1232355
+   "sha256": "b6b3f487de37e522d65df24cac4df61109700cfeef6da9a042b3018f0752860f",
+   "size": 1232415
   },
   "harvest/PENDING.tsv": {
-   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-   "size": 0
+   "sha256": "404be474fe22ac8cd19b42aa7090423f061ceb636b93f15b8d8202f86309a405",
+   "size": 123
   },
   "harvest/SEEN.tsv": {
-   "sha256": "ee4f902a4b7eb693525445caf3b9b424b5f1ae3bdd76cb730750f31ae2d5cb5a",
-   "size": 193681
+   "sha256": "cb3481e5a3b8d265c79bbdf8216abb4451c31090fce1ec2e0d1465d84ccf8d54",
+   "size": 193738
   },
   "harvest/AUTHORS.txt": {
    "sha256": "5e602a0be748c372d166898dbea30f52996c0766c06fcaec4d09b57dbd34c296",
@@ -109,8 +109,8 @@
    "size": 2188
   },
   "harness/CONTINUE_PROMPT.md": {
-   "sha256": "ecc3647a3ddf43a943d1192ec5cc43bc4155e258c71c6df581c202795a5970b1",
-   "size": 13491
+   "sha256": "e207d89c1b198ab59581c2fba352d6f99fe5464d78ea2190d5e376d15cc80201",
+   "size": 14025
   },
   "harness/watch_public.sh": {
    "sha256": "3231755f4e78934c23bc7132c6a372f043c093d3b32f1dc58b883c920b275e94",
@@ -2093,8 +2093,8 @@
    "size": 2354
   },
   "recon/active_research.md": {
-   "sha256": "c7919c1b2ca94af045c1c177f8ff58c2e76e06dc21408b87ffd2ca7fa57bfab0",
-   "size": 930
+   "sha256": "983922a2fb33e65ee41399e890173ff7bc4442f63909d0e994ba8766cd986ab4",
+   "size": 736
   },
   "recon/lit_paper_sensor_fix_2026-12-02.md": {
    "sha256": "d5feab8f27dbf0dc2fe76761f162dea07eb94ce5c25b7f54ad9e4a82b5da6205",
