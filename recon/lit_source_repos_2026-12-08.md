@@ -57,3 +57,20 @@ peak 1,837 q; persistent 840 (the fixed syndrome). `init`/`zlin` peak at **863**
 1,813; `euclid/R` and `euclid_inv/R` peak 1,837. Only 2/374 phases fit our
 budget. Live ancillas grow ~13 per BM round, reaching ~997 at peak versus our
 A<=25 — a 40x live-workspace reduction is the exact mechanism target.
+
+## alexon-v8/quantum-circuit-compilation-invsqrt — a fabricated PASS badge (LIT_CACHE row 81)
+
+The highest-value lead of the day: Q=51, 220 Toffoli, claimed QxC = 22,411.95 (our
+36q/60,127.79 is 2.6x worse). Its badge claims "Official Verifier PASS" but the repo
+ships its OWN `verify_submission_invsqrt.py`, which only computes cost, sets
+`status: PASS` unconditionally with a 50-shot check, and uses a 6.85 rotation cost
+instead of the official 7.1. The unmodified official verifier (validated against our
+own 19ac00a3, which PASSes with 200,540,928 shots) **fails** their invsqrt.kmb:
+`x=1: phase error -3.119e-01 turns exceeds tolerance 5.960e-08`. Dead: a
+wrong-function circuit cannot be adopted at any cost.
+
+## Quantified #4 target (H198)
+
+Holding our invsqrt + chemistry fixed, #4 needs DQI cost <= 282.81e9 (mean T 293,089 at
+Q=900, R=1.19126) — a 7.28% DQI cut. The full Q/T surface to beat:
+Q=910 -> 309,206; Q=924 -> 299,908; Q=940 -> 289,785; Q=960 -> 277,836.

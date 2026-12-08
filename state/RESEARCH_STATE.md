@@ -3739,3 +3739,17 @@ the harness now sweeps source code automatically for one.
 ### 2026-12-08 08:1x — v166: a public guarded-uncompute DQI above our ceiling (ADOPTION CANDIDATE)
 
 H197 | **Adopt the published guarded measurement-based uncomputation of our DQI (0af13d33 -> d856de9b)** | NEW/TESTING — the ONLY quantified route above the 33.62521 tie group. Mechanism is the one our LIT_CACHE row 62/2610.23832 flagged as "uncompute a temporary logical-AND wire with HMR + classically-controlled CZ, saving 1 Toffoli per wire"; we censused only 153 pairs but this construction qualifies a different pattern (branch-predicate intersection on 18 earlier AND products). Same 900 qubits, so the Q² term is unchanged: the gain is T-only, hence small (claimed +0.00003 GM) but real and byte-pinned. Tree built member-wise >= v165; official DQI verifier kernel running. Pre-registered kill: any official verifier error (value/phase), a cost >= 305,026,837,208.251, or a Q != 900 — then the release is a non-gain and is closed as research-ledger.
+
+### 2026-12-08 08:5x — H198: the EXACT DQI target that reaches #4 (score decomposition)
+
+Score decomposition from our own v165 receipt (invsqrt 60,127.786, dqi 305,026,837,208.251,
+chem 244,258,684.7504; invsqrt baseline 2,076,774.234):
+
+* holding our invsqrt + chemistry at their current level, #4 (Strusia 34.48370) needs the
+  **DQI ratio x1.0786** => DQI cost <= **282.81e9** => implied mean Toffoli **293,089** at
+  Q=900 and R=1.19126 (our mean T = 316,115.87) — a **7.28% / 23,027-Toffoli cut**;
+* #1 (Entangled 35.60678) needs DQI cost <= 256.88e9, mean T **266,222** (-15.8%);
+* break-even curve at fixed R: Q=910 -> T<=309,206; Q=924 -> 299,908; Q=940 -> 289,785;
+  Q=960 -> 277,836.
+
+H198 | **Any DQI with (Q, meanT) under the curve T <= 316115.87*(900/Q)^2 reaches #4** | NEW/TESTING — this is the priced target for the whole campaign, and it is a Q/T SURFACE, not a single byte: +40 qubits is worth -4% T, and the ACC1 forum intel (-31.6k DQI Toffolis for +24 qubits) sits exactly on this surface (Q=924 -> 299,908 allowed; that trade gives 284.5k, 5.2% under). Cheapest test: enumerate the public DQI pool for any circuit with Q>900 and T under the curve, then run the official verifier on any hit. Kill: a hit that fails the official verifier or lands above the curve.

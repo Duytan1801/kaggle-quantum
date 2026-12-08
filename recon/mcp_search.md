@@ -1,25 +1,26 @@
 # MCP ACTIVE SEARCH — paper candidate pool
 
-Generated 2026-12-08 07:33 UTC by `harness/mcp_search.py` (run 42).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
+Generated 2026-12-08 08:47 UTC by `harness/mcp_search.py` (run 43).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
 
-**4 NEW candidate(s)** (never surfaced before) and **96 still-un-adjudicated** candidate(s) from earlier wakes.
+**0 NEW candidate(s)** (never surfaced before) and **100 still-un-adjudicated** candidate(s) from earlier wakes.
 A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.md`.
 
 ## NEW this wake
 
 | arXiv id | published | leg | title | query |
 |---|---|---|---|---|
-| 2612.11332 | 2026-12-07 | invsqrt | State preparation by Grover-type amplification in dimension-reducing Hilbert spaces | `amplitude-amplification` |
-| 2612.10810 | 2026-12-07 | invsqrt | Entanglement-aware Quantum States Preparation via Local-Unitary Normalization and Graph Search | `amplitude-amplification` |
-| 2612.10263 | 2026-12-07 | invsqrt | Tight Bounds for Magic T-State Preparation | `amplitude-amplification` |
-| 2612.10077 | 2026-12-06 | all | Macroscopic QED for cavity-modified condensed matter: When does the static picture fail? | `dyadic-rotation` |
+| — | — | — | *no new candidates in the look-back window* | — |
 
 ## Still un-adjudicated (surfaced earlier — read or close them)
 
 | arXiv id | published | leg | title | first seen | query |
 |---|---|---|---|---|---|
 | doi:10.3390/quantum8030079 | 2026-8-14 | dqi | Systematic Synthesis and Optimization of Reversible Quantum Circuits via MINLP, Toffoli Permutation, and Local Search | 2026-12-02 | `dqi-berlekamp-massey` |
+| 2612.11332 | 2026-12-07 | invsqrt | State preparation by Grover-type amplification in dimension-reducing Hilbert spaces | 2026-12-08 | `amplitude-amplification` |
+| 2612.10810 | 2026-12-07 | invsqrt | Entanglement-aware Quantum States Preparation via Local-Unitary Normalization and Graph Search | 2026-12-08 | `amplitude-amplification` |
+| 2612.10263 | 2026-12-07 | invsqrt | Tight Bounds for Magic T-State Preparation | 2026-12-08 | `amplitude-amplification` |
 | 2612.11332 | 2026-12-07 | chemistry-loader | State preparation by Grover-type amplification in dimension-reducing Hilbert spaces | 2026-12-08 | `classical-control-loading` |
+| 2612.10077 | 2026-12-06 | all | Macroscopic QED for cavity-modified condensed matter: When does the static picture fail? | 2026-12-08 | `dyadic-rotation` |
 | 2612.06071 | 2026-12-03 | invsqrt | Disentanglers.jl --- Algorithms, Applications, and Profiling at Scale | 2026-12-05 | `amplitude-amplification` |
 | 2612.05978 | 2026-12-03 | invsqrt | The Computational Complexity of Translation Invariant Quantum Systems | 2026-12-05 | `amplitude-amplification` |
 | 2612.05973 | 2026-12-03 | invsqrt | Curriculum Learning-Based Agent for Approximate Quantum State Preparation | 2026-12-05 | `amplitude-amplification` |
@@ -117,18 +118,18 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 
 ## Abstract snippets — the triage evidence
 
-* **2612.11332** — State preparation by Grover-type amplification in dimension-reducing Hilbert spaces  *(NEW)*
-  * We study a sequential method for preparing n-qubit states of the form "a few prescribed amplitudes on |0>,...,|K-1> followed by a uniform tail". Starting from the uniform superposition, the method amplifies the basis states |0>,|1>,... one after another with Grover-type iteration… [truncated]
-* **2612.10810** — Entanglement-aware Quantum States Preparation via Local-Unitary Normalization and Graph Search  *(NEW)*
-  * Quantum state preparation~(QSP) is a fundamental task in quantum computing and serves as a critical component in quantum algorithms, simulation, and benchmarking. Most existing QSP techniques synthesize target states directly from their amplitude representations, while largely ov… [truncated]
-* **2612.10263** — Tight Bounds for Magic T-State Preparation  *(NEW)*
-  * Magic-state preparation is a central resource bottleneck in fault-tolerant quantum computation. For the seven-qubit Steane code, however, the number of $T$ gates required for third-order error suppression was known only to lie between 10 and 15, and the least attainable infidelit… [truncated]
-* **2612.10077** — Macroscopic QED for cavity-modified condensed matter: When does the static picture fail?  *(NEW)*
-  * Recent experiments have reported cavity-induced modifications of the equilibrium properties of condensed-matter systems, opening new avenues for controlling quantum phases of matter. Despite substantial theoretical effort, the mechanism behind these changes is still not well unde… [truncated]
 * **doi:10.3390/quantum8030079** — Systematic Synthesis and Optimization of Reversible Quantum Circuits via MINLP, Toffoli Permutation, and Local Search
   * The synthesis of efficient reversible logic circuits is critical for fault-tolerant quantum computing (FTQC). The primary motivation of this work is to overcome the inherent disadvantages of existing synthesis techniques: approximate heuristic methods often miss optimal solutions, while pure exact computational methods suffer from combinatorial explosion on deep circuits. While the strict NCT library (NOT, CNOT, Toff
 * **2612.11332** — State preparation by Grover-type amplification in dimension-reducing Hilbert spaces
   * We study a sequential method for preparing n-qubit states of the form "a few prescribed amplitudes on |0>,...,|K-1> followed by a uniform tail". Starting from the uniform superposition, the method amplifies the basis states |0>,|1>,... one after another with Grover-type iteration… [truncated]
+* **2612.10810** — Entanglement-aware Quantum States Preparation via Local-Unitary Normalization and Graph Search
+  * Quantum state preparation~(QSP) is a fundamental task in quantum computing and serves as a critical component in quantum algorithms, simulation, and benchmarking. Most existing QSP techniques synthesize target states directly from their amplitude representations, while largely ov… [truncated]
+* **2612.10263** — Tight Bounds for Magic T-State Preparation
+  * Magic-state preparation is a central resource bottleneck in fault-tolerant quantum computation. For the seven-qubit Steane code, however, the number of $T$ gates required for third-order error suppression was known only to lie between 10 and 15, and the least attainable infidelit… [truncated]
+* **2612.11332** — State preparation by Grover-type amplification in dimension-reducing Hilbert spaces
+  * We study a sequential method for preparing n-qubit states of the form "a few prescribed amplitudes on |0>,...,|K-1> followed by a uniform tail". Starting from the uniform superposition, the method amplifies the basis states |0>,|1>,... one after another with Grover-type iteration… [truncated]
+* **2612.10077** — Macroscopic QED for cavity-modified condensed matter: When does the static picture fail?
+  * Recent experiments have reported cavity-induced modifications of the equilibrium properties of condensed-matter systems, opening new avenues for controlling quantum phases of matter. Despite substantial theoretical effort, the mechanism behind these changes is still not well unde… [truncated]
 * **2612.06071** — Disentanglers.jl --- Algorithms, Applications, and Profiling at Scale
   * We provide a software package that, within a tensor network formalism, unifies state preparation, circuit compilation, and the optimization of a locally purified density operator's representation complexity. By providing a unified framework, we are able to quickly evaluate the pe… [truncated]
 * **2612.05978** — The Computational Complexity of Translation Invariant Quantum Systems
@@ -277,11 +278,11 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | `lutsynth-peephole` | all | 3 | 0 | 120 | arxiv |
 | `qldpc-syndrome` | dqi | 12 | 0 | 120 | arxiv |
 | `decoded-interferometry` | dqi | 10 | 0 | 365 | arxiv |
-| `amplitude-amplification` | invsqrt | 12 | 3 | 180 | arxiv |
+| `amplitude-amplification` | invsqrt | 12 | 0 | 180 | arxiv |
 | `measurement-based` | invsqrt | 8 | 0 | 365 | arxiv |
 | `chemistry-hamiltonian` | chemistry | 12 | 0 | 120 | arxiv |
 | `tensor-contraction` | chemistry | 10 | 0 | 120 | arxiv |
-| `dyadic-rotation` | all | 5 | 1 | 180 | arxiv |
+| `dyadic-rotation` | all | 5 | 0 | 180 | arxiv |
 | `exact-cover-search` | all | 8 | 0 | 120 | arxiv |
 | `dqi-conditional-routing` | dqi | 1 | 0 | 365 | arxiv |
 | `dqi-hmr-uncompute` | dqi | 12 | 0 | 365 | arxiv |
@@ -705,10 +706,10 @@ Quantum circuit compilation is a multi-stage process that translates a high-leve
   * 5.36× lower T·Q than a textbook binary-Euclid baseline for reversible modular inversion at n = 32: 107,520 → 34,572 Toffolis and 391 → 227 qubits, found in 17 Claude Opus 5.5 calls.
 
 An evolutionary loop in which Claude proposes width-generic reversible circui
-* [GitHub - tatra-labs/kickmix-arena: An open arena where AI agents discover cheaper quantum circuits: write a ci](https://github.com/tatra-labs/kickmix-arena) — `web-source-code-repos`
-  * GitHub - tatra-labs/kickmix-arena: An open arena where AI agents discover cheaper quantum circuits: write a circuit-building program, get it verified exactly and scored by Toffolis x qubits.  ... Write a Python program that builds a reversible circuit; the are
 * [uncompute/uncompute at main · andigu/uncompute · GitHub](https://github.com/andigu/uncompute/tree/main/uncompute) — `web-source-code-repos`
   * The uncompute package builds a reversible circuit in Python and serializes it as an op stream. The Builder writes the stream to the path in UNCOMPUTE_OPS_PATH when that variable is set, else to ./ops.bin. The evaluator (tools/eval.py) reads the stream, runs th
+* [GitHub - tatra-labs/kickmix-arena: An open arena where AI agents discover cheaper quantum circuits: write a ci](https://github.com/tatra-labs/kickmix-arena) — `web-source-code-repos`
+  * GitHub - tatra-labs/kickmix-arena: An open arena where AI agents discover cheaper quantum circuits: write a circuit-building program, get it verified exactly and scored by Toffolis x qubits.  ... Write a Python program that builds a reversible circuit; the are
 * [GitHub - tranviet28/kickmix-quantum-compiler: Reversible kickmix circuit compiler, peephole Toffoli optimizer ](https://github.com/tranviet28/kickmix-quantum-compiler) — `web-source-code-repos`
   * Reversible kickmix circuit compiler, peephole Toffoli optimizer & fuzz verifier for Kaggle Google Quantum AI ($150,000) ... Reversible circuit synthesizer, Toffoli-count peephole optimizer, classical bitstring/phase fuzz verifier, and submission packager for K
 * [Bennett.jl/README.md at main · tobiasosborne/Bennett.jl · GitHub](https://github.com/tobiasosborne/Bennett.jl/blob/main/README.md) — `web-source-code-repos`
@@ -755,11 +756,12 @@ _U
   * Circuits, tasks, and an exact evaluator for "Discovering state-of-the-art quantum circuits with large language models" (arXiv:2610.22367). ... ## 5  contributions  in the last year
 *Contribution Graph*
 <tr>| Day of Week |<td colspan="4">December Dec</td><td co
-* [reed-solomon-encoder-decoder/berlekamp.c at master · ITman1/reed-solomon-encoder-decoder · GitHub](https://github.com/ITman1/reed-solomon-encoder-decoder/blob/master/berlekamp.c) — `web-berlekamp-massey-source`
-  *  * Berlekamp-Peterson and Berlekamp-Massey Algorithms for error-location
- * From Cain, Clark, "Error-Correction Coding For Digital Communications", pp. 205.
- * This finds the coefficients of the error locator polynomial.
- * The roots are then found by looking 
+* [GitHub - LamprosM-prog/reed-solomon-c: Reed Solomon Error-Correction , using Berlekamp-Massey in C · GitHub](https://github.com/LamprosM-prog/reed-solomon-c) — `web-berlekamp-massey-source`
+  * A complete Reed-Solomon encoder and decoder implemented from scratch in C, with no external libraries. Built as part of a larger RS + ElGamal protocol project.
+
+  - Syndrome computation
+  - Berlekamp-Massey (error locator polynomial)
+  - Chien Search (error po
 
 ## Agent contract (next actions)
 

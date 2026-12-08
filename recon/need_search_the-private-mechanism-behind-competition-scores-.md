@@ -1,6 +1,6 @@
 # Model-driven search: the private mechanism behind competition scores above 34.16 on google-verifiable-quantum-circuit-compilation
 
-run 2026-12-08 07:04:58 (UTC) — `harness/need_search.py`
+run 2026-12-08 08:36:55 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -20,8 +20,9 @@ Score = ( prod_{b=1..3}  baseline_cost_b / cost_b ) ** (1/3) ... | invsqrt | Q=2
 * [Acceleratorer/quantum-circuit-compilation-clean](https://github.com/Acceleratorer/quantum-circuit-compilation-clean) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   For general quantum circuits, checking that a candidate does what it should is believed to be intractable: beyond roughly 40 qubits, it's out of reach for classical computers. The subroutines in this competition are different. They're built only from reversible classical gates, phase gates, and meas
 
-* [Inzainos/quantum-circuit-compilation](https://github.com/Inzainos/quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  Esta es una competición de compilación verificable de circuitos cuánticos organizada por Google Quantum AI (Kaggle, 2026). El objetivo es encontrar compilaciones más pequeñas y rápidas de subrutinas críticas (kickmix circuits) usando agentes de programación AI, optimización clásica y conocimientos a
+* [allu0786ansari/Google-Quantum-AI---Verifiable-Quantum-Circuit-Compilation](https://github.com/allu0786ansari/Google-Quantum-AI---Verifiable-Quantum-Circuit-Compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  Working repo for the Kaggle competition. The goal is to beat three reference quantum circuits (scored by geometric mean of baseline cost / our cost) while passing Google's verifiers. ... | invsqrt | Q × (Toffolis + T/4) | Q 260, 7,735 Toffolis, 1 T, 37 rotations | 2,076,774 |
+| dqi | R (ε₊) × Q² × T
 
 ## Kaggle
 

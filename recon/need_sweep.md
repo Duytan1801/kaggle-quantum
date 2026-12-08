@@ -1,4 +1,4 @@
-# Need-driven search sweep — 2026-12-08 07:04 UTC
+# Need-driven search sweep — 2026-12-08 08:36 UTC
 
 `harness/need_sweep.py` · **3 needs** (0 duplicates dropped)
 
@@ -12,7 +12,7 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 * [any-context/kaggle-google-quantum-ai](https://github.com/any-context/kaggle-google-quantum-ai) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [zikuanqi/google-verifiable-quantum-circuit-compilation](https://github.com/zikuanqi/google-verifiable-quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [Acceleratorer/quantum-circuit-compilation-clean](https://github.com/Acceleratorer/quantum-circuit-compilation-clean) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [Inzainos/quantum-circuit-compilation](https://github.com/Inzainos/quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [allu0786ansari/Google-Quantum-AI---Verifiable-Quantum-Circuit-Compilation](https://github.com/allu0786ansari/Google-Quantum-AI---Verifiable-Quantum-Circuit-Compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDA
 * `openlandscape/obesity-and-lung-cancer-drug-pipeline-lists` (, 30972 B, 2026-12-05T19:15:57.103000)
 * `atoosabiglari/sibuild-hvac-preliminary-research-report` (, 204822 B, 2026-11-13T20:37:34.703000)
 * `yaroslavgarashchenko/marching-cubes-reconstruction-of-machine-parts` (, 1388850 B, 2026-11-09T11:44:22.270000)
@@ -26,11 +26,11 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 * [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [fnazmul/Decoder_Reed_Solomon](https://github.com/fnazmul/Decoder_Reed_Solomon) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [MaricelPS/verifiable-quantum-compilation](https://github.com/MaricelPS/verifiable-quantum-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [nimrody/rs](https://github.com/nimrody/rs) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [MaricelPS/verifiable-quantum-compilation](https://github.com/MaricelPS/verifiable-quantum-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* `lilambd/world-ai-signals` (, 8314029 B, 2026-12-08T08:24:14.227000)
+* `irisyuan0103/squares-in-squares-best-public-bank-22-0787` (, 6754824 B, 2026-12-08T07:58:54.593000)
 * `noriresearch/verified-edtech-lms-assessment-tools-sample` (, 10811 B, 2026-12-08T06:01:25.390000)
-* `plastictime/open-source-ai-github-weekly-tracker` (, 20764134 B, 2026-12-08T05:46:36.017000)
-* `aslanahmedov/self-driving-carbehavioural-cloning` (, 18420532 B, 2026-12-08T03:15:13.833000)
 
 ## 3. [NEEDS.tsv] github generator evaluator publish Pareto family of DQI decoder circuits trading qubits for Toffolis
 *why:* GAP +0.55906 GM: need a Q<=865 / T<=345100 point; the published family has the shape, only the competition-contract adap
@@ -39,8 +39,8 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 
 * [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [lfd/dqi-kit](https://github.com/lfd/dqi-kit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [francescsabater/towards_dqi](https://github.com/francescsabater/towards_dqi) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [lfd/dqi-kit](https://github.com/lfd/dqi-kit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * `kosasihcorp/global-neurofibromatosis-information` (, 121018 B, 2026-12-07T11:12:58.130000)
 * `mh0386/toys-images` (, 53485433 B, 2026-12-06T13:12:47.473000)
 * `suyunu/lumoda-synthetic-fashion-retail` (, 626204073 B, 2026-12-03T12:15:28.367000)

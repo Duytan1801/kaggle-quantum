@@ -2422,3 +2422,7 @@ To search for one, try 'kaggle search <query>'.
 2026-12-08 07:46:37	alexchilton/33-63-lb-which-circuits-survive-private-salt	research-ledger	qcc-verified-frontier-portfolio kernel: pulled+scanned, no 18-file tree, no score above 33.62521
 2026-12-08 07:46:37	qiuqiuh/qcc-verified-frontier-portfolio	research-ledger	qcc-verified-frontier-portfolio kernel: pulled+scanned, no 18-file tree, no score above 33.62521
 2026-12-08 08:24:18	CORRECTION kalidenaiarys/vqcc-verified-circuit-refinement-33-62524-lb	killed-net-loss	official verifier: cost 307617949593 > v165 305026837208 (+0.85%%), 2 value errors, mean T only -2.16 (claim 45), R +0.85%% -> implied GM -0.0947; receipt work/receipts/V166_KALI_DQI_RECEIPT.json; NOT adopted
+2026-12-08 08:28:25	abhirupdas10/33-62524-lb-vqcc	research-ledger	re-publish of kαli's d856de9b guarded uncompute -- already KILLED by official verifier (cost +0.85%, 2 value errors, implied -0.0947 GM; LIT_CACHE row 80)
+2026-12-08 08:28:25	comp-kernels	research-ledger	24.80179 public LB, below our 33.62521
+2026-12-08 08:28:25	kalidenaiarys/24-80179-public-lb-quantum-circuit-compilation	research-ledger	24.80179 public LB, below our 33.62521
+2026-12-08 08:30:48	nursrijan/qcc-33-62521-optimal-verified-sota-v9	research-ledger	33.62521 tie group content (same 0af13d33 DQI), no tree above our ceiling; scanned 2026-12-08

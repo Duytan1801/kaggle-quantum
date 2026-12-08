@@ -1,6 +1,6 @@
 # Model-driven search: github generator evaluator publish Pareto family of DQI decoder circuits trading qubits for Toffolis
 
-run 2026-12-08 07:05:31 (UTC) — `harness/need_search.py`
+run 2026-12-08 08:37:09 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -19,16 +19,16 @@ Cirq Implementation - Google quantum compu
 
 |
 
+* [francescsabater/towards_dqi](https://github.com/francescsabater/towards_dqi) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  Develop a detailed **quantum circuit implementation** of the Decoded Quantum Interferometry (DQI) algorithm using a **quantum version of belief propagation**, a heuristic algorithm for decoding LDPC codes.
+
+- Implements a **full quantum-circuit realization of DQI**, including a **quantum binary beli
+
 * [lfd/dqi-kit](https://github.com/lfd/dqi-kit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   - 6 implemented classical decoders + the ability to implement custom decoders ... # Estimate the DQI solution quality for degree l = 3
 dqi = Dqi(max_lin_sat)
 print("DQI:", dqi.estimate_solution_quality(l=3))
  ... WEIGHTS produces one row per right-hand side and keeps the weights in a separate weight
-
-* [francescsabater/towards_dqi](https://github.com/francescsabater/towards_dqi) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  Develop a detailed **quantum circuit implementation** of the Decoded Quantum Interferometry (DQI) algorithm using a **quantum version of belief propagation**, a heuristic algorithm for decoding LDPC codes.
-
-- Implements a **full quantum-circuit realization of DQI**, including a **quantum binary beli
 
 ## Kaggle
 

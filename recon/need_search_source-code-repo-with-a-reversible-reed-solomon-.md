@@ -1,6 +1,6 @@
 # Model-driven search: source-code repo with a reversible Reed-Solomon decoder generator and exact evaluator to turn into a DQI circuit candidate
 
-run 2026-12-08 07:05:18 (UTC) — `harness/need_search.py`
+run 2026-12-08 08:37:03 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -19,9 +19,6 @@ run 2026-12-08 07:05:18 (UTC) — `harness/need_search.py`
 * [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   This repository provides an implementation of the Decoded Quantum Interferometry (DQI) algorithm originally introduced in arXiv:2408.08292. Detailed implementation choices, performance benchmarks, and extensions are described in our paper "Quantum Circuit Design for Decoded Quantum Interferometry" (
 
-* [MaricelPS/verifiable-quantum-compilation](https://github.com/MaricelPS/verifiable-quantum-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  GitHub - MaricelPS/verifiable-quantum-compilation: Own circuits for the Google Quantum AI verifiable compilation challenge: FeMoCo Hamiltonian compression, 1/√x phasing and a tower-field Reed–Solomon decoder for DQI. Score 2.27.  ... Own circuits for the Google Quantum AI verifiable compilation chal
-
 * [nimrody/rs](https://github.com/nimrody/rs) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
    * Generate the coefficients of a Reed-Solomon generator
  * polynomial of degree n (n = 2t).
@@ -33,10 +30,17 @@ run 2026-12-08 07:05:18 (UTC) — `harness/need_search.py`
  * We could encode simply by multiplying m(x) by g(x):
  *   c(x) = m(x)g(x) = c[0] + c
 
+* [MaricelPS/verifiable-quantum-compilation](https://github.com/MaricelPS/verifiable-quantum-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  GitHub - MaricelPS/verifiable-quantum-compilation: Own circuits for the Google Quantum AI verifiable compilation challenge: FeMoCo Hamiltonian compression, 1/√x phasing and a tower-field Reed–Solomon decoder for DQI. Score 2.27.  ... Own circuits for the Google Quantum AI verifiable compilation chal
+
 ## Kaggle
 
 ### datasets (20)
 
+* `lilambd/world-ai-signals` (, 8314029 B, 2026-12-08T08:24:14.227000)
+  World AI Signals (daily)
+* `irisyuan0103/squares-in-squares-best-public-bank-22-0787` (, 6754824 B, 2026-12-08T07:58:54.593000)
+  Squares in Squares - best public bank (22.0787)
 * `noriresearch/verified-edtech-lms-assessment-tools-sample` (, 10811 B, 2026-12-08T06:01:25.390000)
   Verified Open-Source LMS & Coding Labs
 * `plastictime/open-source-ai-github-weekly-tracker` (, 20764134 B, 2026-12-08T05:46:36.017000)
@@ -73,10 +77,6 @@ run 2026-12-08 07:05:18 (UTC) — `harness/need_search.py`
   Hugging Face Hub Datasets: Downloads and Licenses
 * `khaliddhaif/glm53-ud-iq3xxs-rawseg-p3` (, 82082014431 B, 2026-12-04T16:35:58.467000)
   GLM-5.3 UD-IQ3_XXS rawseg part 3 of 3
-* `khaliddhaif/glm53-ud-iq3xxs-rawseg-p2` (, 99292339598 B, 2026-12-04T16:11:32.170000)
-  GLM-5.3 UD-IQ3_XXS rawseg part 2 of 3
-* `khaliddhaif/glm53-ud-iq3xxs-rawseg-p1` (, 99713394312 B, 2026-12-04T15:41:58.023000)
-  GLM-5.3 UD-IQ3_XXS rawseg part 1 of 3
 ### kernels (5)
 
 * `alexchilton/24-94-lb-verified-three-task-portfolio` (alex chilton,  B, 2026-11-15T05:03:20.680000)
