@@ -51,8 +51,13 @@ def claim(leg: str, con, stale_minutes: int = 240) -> int | None:
                                time.localtime(time.time() - stale_minutes * 60))
         con.execute("UPDATE candidates SET status='PROPOSED' WHERE status='RUNNING' AND updated<?",
                     (cutoff,))
+        # 2026-12-08: a pure FIFO queue starved NEW mechanism candidates behind
+        # 743 exhausted invsqrt knob variants -- the lab was busy but made no
+        # progress.  Source-intake candidates (from need_search --source) jump
+        # the queue so a freshly discovered generator is priced THIS cycle.
         row = con.execute(
-            "SELECT id,name FROM candidates WHERE leg=? AND status='PROPOSED' ORDER BY id LIMIT 1",
+            "SELECT id,name FROM candidates WHERE leg=? AND status='PROPOSED' "
+            "ORDER BY CASE WHEN mechanism='source-intake' THEN 0 ELSE 1 END, id LIMIT 1",
             (leg,)).fetchone()
         if not row:
             con.commit()

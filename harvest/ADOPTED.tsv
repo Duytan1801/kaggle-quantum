@@ -2418,3 +2418,6 @@ To search for one, try 'kaggle search <query>'.
 2026-12-08 06:49:20	dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction	research-ledger	pulled+scanned 2026-12-08: no 18-file tree, no score above our 33.62521 (atlas max v50 proj 33.62502)
 2026-12-08 06:49:26	pablodiegoo/google-quantum-compilation-verified-circuits-atlas	research-ledger	verified-circuits atlas CSVs only, no tree, max v50 proj 33.62502 < 33.62521
 2026-12-08 07:04:45	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	research-ledger	auto re-seen release, already scanned this wake; no tree above 33.62521
+2026-12-08 07:46:37	kalidenaiarys/vqcc-verified-circuit-refinement-33-62524-lb	research-ledger	qcc-verified-frontier-portfolio kernel: pulled+scanned, no 18-file tree, no score above 33.62521
+2026-12-08 07:46:37	alexchilton/33-63-lb-which-circuits-survive-private-salt	research-ledger	qcc-verified-frontier-portfolio kernel: pulled+scanned, no 18-file tree, no score above 33.62521
+2026-12-08 07:46:37	qiuqiuh/qcc-verified-frontier-portfolio	research-ledger	qcc-verified-frontier-portfolio kernel: pulled+scanned, no 18-file tree, no score above 33.62521

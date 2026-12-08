@@ -940,6 +940,7 @@ kernel|abdelghanicharouiti/quantum-omni-v16-8-4-1|2026-11-20T23:14:10.197000
 kernel|abdelghanicharouiti/quantum-omni-v16-8-4-x|2026-11-20T22:58:21.120000
 kernel|abdelghanicharouiti/quantum-omni-v16-8-5|2026-11-20T23:33:51.700000
 kernel|abdelghanicharouiti/quantum-omni-v16-8-6|2026-11-20T23:56:39.233000
+kernel|abhirupdas10/33-62524-lb-vqcc|2026-12-08T07:51:54.357000
 kernel|abhirupdas10/public-lb-score-33-62521|2026-12-08T04:36:41.007000
 kernel|abhirupdas10/public-lb-score-33-62521|2026-12-08T04:54:38.023000
 kernel|abhirupdas10/public-lb-score-33-62521|2026-12-08T06:13:42.570000
@@ -1025,6 +1026,7 @@ kernel|alexchilton/33-62-lb-which-circuits-survive-private-salt|2026-12-03T07:22
 kernel|alexchilton/33-62-lb-which-circuits-survive-private-salt|2026-12-04T19:38:24.217000
 kernel|alexchilton/33-62-lb-which-circuits-survive-private-salt|2026-12-06T01:39:51.590000
 kernel|alexchilton/33-63-lb-which-circuits-survive-private-salt|2026-12-06T20:22:25.100000
+kernel|alexchilton/33-63-lb-which-circuits-survive-private-salt|2026-12-08T07:24:38.600000
 kernel|almondlabs/almond-labs-qcc-31-69054-demonstrable-advantage|2026-11-20T19:50:34.373000
 kernel|almondlabs/almond-labs-qcc-31-69692-demonstrable-advantage|2026-11-20T23:19:16.277000
 kernel|almondlabs/almond-labs-qcc-31-70105-demonstrable-advantage|2026-11-20T23:57:45.767000
@@ -1567,6 +1569,9 @@ kernel|junmiaotiao/qcc-portfolio-assembly|2026-12-02T13:54:37.707000
 kernel|kadirov0/before-you-spend-a-submission-141-vqcc-ideas|2026-12-01T09:51:19.440000
 kernel|kadirov0/the-atlas-of-dead-ends-141-hypotheses-we-tested|2026-11-25T19:21:30.760000
 kernel|kadirov0/vqcc-33-40-anatomy-what-each-qubit-is-worth|2026-12-01T09:51:02.493000
+kernel|kalidenaiarys/24-80179-public-lb-quantum-circuit-compilation|2026-11-05T18:12:05.817000
+kernel|kalidenaiarys/vqcc-verified-circuit-refinement-33-62524-lb|2026-12-07T20:54:09.253000
+kernel|kalidenaiarys/vqcc-verified-circuit-refinement-33-62524-lb|2026-12-08T07:25:53.107000
 kernel|kawh1111/qcomp-atlas-read|2026-11-20T14:14:18.477000
 kernel|kawh1111/qcomp-harvest-1118w|2026-11-18T13:15:00.827000
 kernel|kawh1111/qcomp-harvest-1124pc|2026-11-24T01:30:38.023000
@@ -1975,6 +1980,7 @@ kernel|niloydebbarma/quantum-circuit-compilation-pipeline|2026-12-05T17:06:02.40
 kernel|nursrijan/qcc-25-1508-optimal-verified-sota-portfolio|2026-11-09T06:54:01.510000
 kernel|nursrijan/qcc-25-2268-verified-sota-portfolio|2026-11-10T12:35:18.357000
 kernel|nursrijan/qcc-28-241-prelude3-dqi-6ef06081-chem-v7|2026-11-20T04:30:14.163000
+kernel|nursrijan/qcc-33-62521-optimal-verified-sota-v9|2026-12-08T05:15:31.547000
 kernel|nursrijan/santa-2026-frontier-milp-cost-alloc-v2|2026-11-20T04:36:25.240000
 kernel|olaflundstrom/notebook15e18f5413|2026-11-22T06:52:36.350000
 kernel|orecord/quantum-circuit-compilation-pipeline|2026-11-21T01:12:56.553000
@@ -2147,6 +2153,7 @@ kernel|qiuqiuh/qcc-refresh-v65w-sx-sy7-inverse|2026-11-04T09:09:54.073000
 kernel|qiuqiuh/qcc-refresh-v70z-k5-ay3-bound-dqi|2026-11-05T02:45:50.737000
 kernel|qiuqiuh/qcc-verified-baseline-20261103|2026-11-03T09:28:55.140000
 kernel|qiuqiuh/qcc-verified-frontier-portfolio|2026-12-07T10:30:52.933000
+kernel|qiuqiuh/qcc-verified-frontier-portfolio|2026-12-08T04:04:52.827000
 kernel|radheshversharma/notebook77dad68819|2026-11-21T19:23:54.617000
 kernel|radheshversharma/notebook77dad68819|2026-12-02T19:38:40.973000
 kernel|ramprasadatluri/llm-speculative-decoding-rollback-early-warning|2026-11-22T02:39:40.137000

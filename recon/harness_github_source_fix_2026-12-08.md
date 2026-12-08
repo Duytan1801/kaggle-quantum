@@ -99,3 +99,51 @@ Verified by re-running the exact need: `qarena-ai/rslocator: HTTP 404` →
 it **0** times; two other hits were canonicalised (`igorbz427/reed-solomon` →
 `IgorBZ427/Reed-Solomon`). A source candidate now has to be live before it can
 be priced.
+
+## Addendum 2 — the "you are idle" defects (2026-12-08 07:0x UTC)
+
+Diagnosed rather than guessed. Three real mechanical causes, all fixed:
+
+1. **False-idle heartbeat.** `lab_heartbeat.py` used `systemctl --user is-active
+   qcc-evo@<leg>`. Those are oneshots: inactive the instant a worker finishes,
+   so all three legs were reported `active:false` while workers were running.
+   Rewritten to measure REAL work (newest `evaluations` row joined by leg, worker
+   log mtimes, PROPOSED depth) with a 15-min active window; systemd state kept
+   as a diagnostic only. Also fixed a timezone bug found during verification:
+   `evo_engine.now()` writes LOCAL naive timestamps, and parsing them as UTC
+   made every leg permanently fresh.
+2. **Foreground sync wait.** A full `gh_sync.sh` push takes 7-15 min, and wakes
+   ended in `sleep 420`/`sleep 480` waiting for it — literal idle time. Added
+   `gh_sync.sh --async` (detached push, returns in 0 s) and changed step 7 of
+   `CONTINUE_PROMPT.md` to always use it.
+3. **Busy-idle queue starvation.** `evo_worker.claim()` was pure FIFO
+   (`ORDER BY id`), so newly discovered mechanism candidates sat behind 743
+   exhausted invsqrt knob variants. Now `ORDER BY CASE WHEN mechanism=
+   'source-intake' THEN 0 ELSE 1 END, id`. Additionally, `source_configs()`
+   assigned `leg='all'` to dynamic leads, but workers claim only concrete legs —
+   five source candidates could never be claimed. They now get a concrete leg
+   (default dqi) and the five already-stranded rows were repaired in the DB.
+
+Verified: heartbeat reports all three legs `active:true / working` from real
+artifacts; `gh_sync.sh --async` returns in 0 s; a one-shot dqi worker claimed
+c2230 (a source candidate) ahead of all older rows and priced it cleanly.
+
+## Addendum 3 — the last two busy-idle bugs
+
+4. **Backlog cap.** The invsqrt knob lane was closed by 626 probes but the seeder
+   emitted 6 more configs every 2 min, building a 743-row FIFO backlog. Added
+   `MAX_BACKLOG = 30` per leg in `evo_seed.main()` (NEW-mechanism/source-intake
+   candidates exempt), so the lab drains closed knobs and spends its cycles on
+   fresh mechanisms instead of grinding known non-gains.
+5. **Seeder abort on duplicate name.** `evo_engine.add()` deduped on config_hash
+   but not on the UNIQUE(name) column; a re-scan with the same name raised
+   `sqlite3.IntegrityError` and aborted the ENTIRE seeder cycle, starving the
+   lab. Now a colliding name is disambiguated with the config hash before INSERT.
+
+Verified: `evo_seed --leg all` returns cleanly (`4 PROPOSED, 36 already known`),
+invsqrt PROPOSED stayed at 729 (no new knobs), and new source candidates were
+enqueued with concrete dqi legs. A one-shot dqi worker claimed a source
+candidate ahead of all older rows. With the honest heartbeat, async sync and
+mechanism-priority queue, there is no mechanical idle state left: timers fire,
+the heartbeat reports real work, new discoveries are priced within one cycle,
+and wake turns never block on a push.

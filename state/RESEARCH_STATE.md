@@ -3735,3 +3735,7 @@ peak — a **40x** live-workspace reduction is needed. This is the exact, priced
 target for H196's mechanism port (recompute temporaries per round instead of
 holding them). No construction achieving it exists in any accessible corpus;
 the harness now sweeps source code automatically for one.
+
+### 2026-12-08 08:1x — v166: a public guarded-uncompute DQI above our ceiling (ADOPTION CANDIDATE)
+
+H197 | **Adopt the published guarded measurement-based uncomputation of our DQI (0af13d33 -> d856de9b)** | NEW/TESTING — the ONLY quantified route above the 33.62521 tie group. Mechanism is the one our LIT_CACHE row 62/2610.23832 flagged as "uncompute a temporary logical-AND wire with HMR + classically-controlled CZ, saving 1 Toffoli per wire"; we censused only 153 pairs but this construction qualifies a different pattern (branch-predicate intersection on 18 earlier AND products). Same 900 qubits, so the Q² term is unchanged: the gain is T-only, hence small (claimed +0.00003 GM) but real and byte-pinned. Tree built member-wise >= v165; official DQI verifier kernel running. Pre-registered kill: any official verifier error (value/phase), a cost >= 305,026,837,208.251, or a Q != 900 — then the release is a non-gain and is closed as research-ledger.

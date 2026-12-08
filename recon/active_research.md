@@ -1,14 +1,14 @@
-# Autonomous research cycle — 2026-12-08T07:07:19+00:00
+# Autonomous research cycle — 2026-12-08T08:07:30+00:00
 
 Derived from **the live hypothesis queue** and the model-registered needs, NOT from a fixed keyword list. Written by `harness/research_daemon.py` (systemd timer), read FIRST by the wake.
 
 queue had 10 needs; 0 were fresh; searched 0 this cycle.
 
 *No fresh needs* — switching to continuous artifact work (pulled modules not yet called).
-  * PULLED `pablodiegoo/google-quantum-compilation-verified-circuits-atlas` -> `/home/bandoc/Downloads/opencode/work/research/pulled/pablodiegoo__google-quantum-compilation-verified-circuits-atlas` (0 files, rc=1)
-  * PULLED `ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc` -> `/home/bandoc/Downloads/opencode/work/research/pulled/ghazarosbarseghyan91__vqcc-eda-errors-ablation-explainability-etc` (1 files, rc=0)
+  * PULLED `abhirupdas10/33-62524-lb-vqcc` -> `/home/bandoc/Downloads/opencode/work/research/pulled/abhirupdas10__33-62524-lb-vqcc` (1 files, rc=0)
+  * PULLED `nursrijan/qcc-33-62521-optimal-verified-sota-v9` -> `/home/bandoc/Downloads/opencode/work/research/pulled/nursrijan__qcc-33-62521-optimal-verified-sota-v9` (1 files, rc=0)
 ---
 
-**0 leads examined · 0 tree/source candidates on disk · cycle #711.**
+**0 leads examined · 0 tree/source candidates on disk · cycle #741.**
 
 A lead is not a result. Nothing is claimed until its bytes pass the official verifiers. Candidates go to the two-receipt gate.

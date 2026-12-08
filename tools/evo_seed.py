@@ -367,8 +367,12 @@ def source_configs(max_dynamic: int = 4) -> list[tuple[str, dict]]:
             ranked.append((score, ref, line))
     ranked.sort(key=lambda t: (-t[0], t[1]))
     for score, ref, line in ranked[:max_dynamic]:
-        leg = ('dqi' if re.search(r'dqi|reed|decoder|berlekamp|massey',
-                                  line, re.I) else 'all')
+        # Workers claim concrete legs only: leg='all' is NEVER claimed and sits
+        # PROPOSED forever (the "busy idle" defect).  Default to dqi, the only
+        # priced gap-spanning lane.
+        leg = ('invsqrt' if re.search(r'invsqrt|sqrt|inverse', line, re.I)
+               else 'chemistry' if re.search(r'chem|femo|hhl', line, re.I)
+               else 'dqi')
         out.append((f"source_{ref.replace('/', '_')}", {
             "builder": "source", "leg": leg,
             "repo": f"https://github.com/{ref}", "task": "",
@@ -390,6 +394,18 @@ def main() -> int:
     created = skipped = 0
     new = []
 
+    # ANTI-BUSY-IDLE (2026-12-08): the invsqrt knob space was closed by 626
+    # probed circuits, but this producer emitted 6 more configs every 2 min,
+    # building a 743-row backlog that the FIFO worker ground through forever
+    # while real mechanism candidates starved.  Cap the backlog per leg; NEW
+    # mechanisms (source-intake) are exempt so a fresh discovery always runs.
+    MAX_BACKLOG = 30
+    backlog = {}
+    for leg_name in ("invsqrt", "chemistry", "dqi"):
+        backlog[leg_name] = con.execute(
+            "SELECT count(*) FROM candidates WHERE leg=? AND status='PROPOSED'",
+            (leg_name,)).fetchone()[0]
+
     gen = []
     if a.leg in ("invsqrt", "all"):
         gen += isr_configs()
@@ -403,10 +419,16 @@ def main() -> int:
 
     for name, cfg in gen:
         leg = cfg.get("leg") or a.leg
+        mech = cfg.get("mechanism", "seed")
+        if mech != "source-intake" and backlog.get(leg, 0) >= MAX_BACKLOG:
+            skipped += 1
+            continue
         if a.dry_run:
             print(f"  would enqueue {leg:10s} {name}")
             continue
-        cid, made = E.add(leg, name, cfg, mechanism=cfg.get("mechanism", "seed"))
+        cid, made = E.add(leg, name, cfg, mechanism=mech)
+        if made and mech != "source-intake":
+            backlog[leg] = backlog.get(leg, 0) + 1
         if made:
             created += 1
             new.append((cid, leg, name))

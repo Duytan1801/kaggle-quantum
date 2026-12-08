@@ -155,6 +155,12 @@ def add(leg: str, name: str, config: dict, parent: int | None = None,
     row = c.execute("SELECT id FROM candidates WHERE config_hash=?", (h,)).fetchone()
     if row:
         return int(row["id"]), False
+    # A genuinely new config can reuse an existing NAME (two artifact scans of
+    # the same file, or a renamed leg).  The UNIQUE(name) constraint then raised
+    # sqlite3.IntegrityError and ABORTED THE WHOLE SEEDER CYCLE -- the producer
+    # stopped feeding the lab and it looked idle.  Disambiguate instead.
+    if c.execute("SELECT 1 FROM candidates WHERE name=?", (name,)).fetchone():
+        name = f"{name}_{h[:6]}"
     ts = now()
     island = island or f"{leg}:{mechanism or 'unassigned'}"
     cur = c.execute(

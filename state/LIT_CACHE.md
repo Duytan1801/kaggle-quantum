@@ -201,6 +201,8 @@ ever re-derives what we already know. Read this BEFORE any literature search.
 | 78 | 2612.04667 | The Computational Reach of Classical Analogues of Hamiltonian DQI | ABS | **OUT-OF-SCOPE.** HDQI pilot-state classical simulability conditions; no decoder gate count or qubit bound for our fixed RS-DQI instance. | same |
 | 79 | 2612.00999 | Coefficient-space computation and arithmetic tensor complexity | ABS | **OUT-OF-SCOPE.** VP/VNP lower bounds and set-multilinear identity tests; no circuit number for our chemistry loader. | same |
 
+| 77 | github.com/corcondor/gvqcc (2026-11 research log, pulled 2026-12-08) | SOURCE LOG | **RESEARCH-LEDGER, CONFIRMS CLOSURES, NO NEW LEVER.** Chemistry: "No chemistry improvement accepted. Retain full-verified Asterios C44/brot8 baseline" -- its 20 exact-table screens + 9,975 affine templates + 3 refits moved lambda_eff by only 1.1e-4; baseline 294,988,786 @ 427q/14,728T is 20.8% WORSE than our 244,258,684 @ 405q/12,870T and its lambda_eff 46.906589 is worse than our 46.861528. invsqrt: kept its 46-qubit e46 build ("for unchanged arithmetic and Q, generic rotation count >=35 cannot beat e46") -- its published `invsqrt_structural_walsh34.kmb` is 46q vs our 36q. DQI: GF(2^24) crosspoint dictionary (`dictionary_rank 576`, 64,449 linear dependencies) and a shared-AND rank-84 certificate for `(a,b,c)->(z1^ab, z2^ac)` with `distinct_factor_counts [42,84,84]` -- a decomposition-analysis input for the extract/middle stage, no circuit number attached. | `work/recon/lit_source_repos_2026-12-08.md` |
+
 ## 2. Read queue — already downloaded by the MCP, never read
 
 Ordered by expected GM value of the idea, not by date.

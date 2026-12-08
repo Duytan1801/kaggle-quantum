@@ -58,13 +58,15 @@ def leg_state(con: sqlite3.Connection, leg: str) -> dict:
     if legend.exists():
         last_log = max(last_log, legend.stat().st_mtime)
     age = time.time() - last_log if last_log else 1e9
-    # ts strings are 'YYYY-MM-DD HH:MM:SS' in UTC (E.record uses gmtime).
+    # evo_engine.now() writes LOCAL naive 'YYYY-MM-DD HH:MM:SS' into the DB
+    # (measured 2026-12-08: DB 14:04 vs UTC 07:04).  Parsing it as UTC made
+    # eval_age negative and every leg look permanently fresh.  Compare in
+    # local naive time instead.
     eval_age = 1e9
     if last_eval:
         try:
             t = dt.datetime.strptime(last_eval, "%Y-%m-%d %H:%M:%S")
-            eval_age = time.time() - t.replace(
-                tzinfo=dt.timezone.utc).timestamp()
+            eval_age = (dt.datetime.now() - t).total_seconds()
         except ValueError:
             pass
     fresh = min(age, eval_age) < ACTIVE_WINDOW
@@ -79,7 +81,7 @@ def leg_state(con: sqlite3.Connection, leg: str) -> dict:
         "active": fresh,
         "state": "working" if fresh else "idle-but-armed",
         "systemd": systemd_state(leg),
-        "last_eval_utc": last_eval,
+        "last_eval_local": last_eval,
         "last_log_age_s": int(age) if age < 1e8 else None,
         "proposed": depth,
     }
