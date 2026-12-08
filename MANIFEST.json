@@ -21,8 +21,8 @@
    "size": 41717
   },
   "state/KERNEL_WATCH.md": {
-   "sha256": "96344f3247550fb40bd0740dce34d851fa4724b37c5f83361ed4b13381a0a23f",
-   "size": 232705
+   "sha256": "a27b2a0d31f2b39c1e194d27ab8563c30f365c95614e56b61c62adc73337a4db",
+   "size": 233387
   },
   "state/RESEARCH_STATE.md": {
    "sha256": "7585838e853ac54df2a401fdd8dce2f9f647e15ab9ba726e4d4a0268fd4bb506",
@@ -41,16 +41,16 @@
    "size": 425862
   },
   "harvest/watch.log": {
-   "sha256": "82833c6755c7954f59d35a7e9fa8e487acaa3bfe99581655a4f6105c5a328b45",
-   "size": 1233735
+   "sha256": "af29b6f7cd461c3650e629bcafdb8ed05b9c705a2a52ba2324695fd8f7ed3f6a",
+   "size": 1233795
   },
   "harvest/PENDING.tsv": {
-   "sha256": "df64a0460e4a7f6d25c16a4c015cbd49eee5e381744217087428f03dcd791bd2",
+   "sha256": "4283fe59b4fd0e08d41e021a144d6d2106656a319e70a2bbb5562507c2f2ccc8",
    "size": 674
   },
   "harvest/SEEN.tsv": {
-   "sha256": "b89b2bceaf17af133f17f786c79b5acdff51d3b7b32f0cd644ac0a0670ebce8d",
-   "size": 195280
+   "sha256": "991fe0919505f67728b6778c908f363e325d471baacf8ae96cf1b5bd2f8b0d6b",
+   "size": 195369
   },
   "harvest/AUTHORS.txt": {
    "sha256": "1b4323417bfd312d5650816e32d372a8701e88b437f69067103039a748169fec",
@@ -2101,7 +2101,7 @@
    "size": 2354
   },
   "recon/active_research.md": {
-   "sha256": "af547c7e3c1cf75bbca7efa46ac18679226541ef0f157e28f73099e7e4e78c84",
+   "sha256": "1fdf1eddb20f53d130067959745988fae429df671f29af32532a3e45ed29b1d1",
    "size": 930
   },
   "recon/lit_paper_sensor_fix_2026-12-02.md": {
@@ -2640,6 +2640,10 @@
    "sha256": "e3bf81ca286d84dd982dcdc7c1558d011735a84f888c18b532b6ceedb1fc2c31",
    "size": 83143
   },
+  "recon/need_search_re-compose-this-generator-onto-a-sub-889-width-t.md": {
+   "sha256": "85343f0183ea85a2d0f60c3bb447f917fd3d3df33459f3467677d6e4493cdcbc",
+   "size": 3904
+  },
   "recon/need_search_dqi-decoder-circuit-fewer-than-900-qubits-865-qu.md": {
    "sha256": "cea3a7105e8674e9435455383575a4623ee888cd2f21bfbd85faa2ef3de691a5",
    "size": 5880
@@ -2781,8 +2785,8 @@
    "size": 83143
   },
   "recon/lit_source_repos_2026-12-08.md": {
-   "sha256": "8cc8ee85ca7cc6779d1411691c46c5b18796858bf70fa83b8aabc287bd56b072",
-   "size": 5447
+   "sha256": "0a8acc75436b9093190b8db27a777497aac34b049a2f1881d4e9ddaace39c916",
+   "size": 6476
   },
   "recon/frontier_recalc_2026-11-22.md": {
    "sha256": "21e371b8ca8a928cdb8e9b0c1153821d516342be4ecb65f933ea2d7dcdba07ef",

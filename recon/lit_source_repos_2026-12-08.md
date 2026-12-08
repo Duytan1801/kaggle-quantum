@@ -93,3 +93,22 @@ This unblocks ACTIVE_BUILD's stated blocker ("neither an in-place decoder source
 nor the KMX assembler exists on disk"): both the decoder source and the assembler
 are now on disk and reproducible. The lane's work is now a re-composition
 (H199), not a search.
+
+## Built-contract details for H199 (from the successful v7 build log)
+
+`build.json` of the reproduced build: Q=889, 455,590,024 bytes, 53,911 classical
+bits, `candidate = post_v3_fixed_v7_T_only`, `fixed_schedule = True`,
+`j_min = 15`, and 65 `runtime_bindings` (the parameter surface). Notables:
+`adaptive_gauge.expected_T_saving_exact = 21.650726134792` with
+`normalization_instructions_per_direction = 307013`,
+`adaptive_additional_quantum_bits = 0`,
+`adaptive_candidates = 64`, `adaptive_count_cap = 7`,
+`adaptive_fixed_zero_points = 69`,
+`finish_geometry.finish_module = projective_finish_infinity3` (modulus degree 32,
+infinity jet words 3, freed pivot field value 70).
+
+The generator source is now durable at
+`work/gens/b05204047elias_dqi_889q_generator/` (574 files) — it was volatile in
+/tmp/opencode before. Next build step (H199): add a `--report-builders` pass that
+prints each builder's own (allocated_qubits, static Toffoli) so the Q/T surface can
+be measured instead of guessed, then sweep the helper schedule.
