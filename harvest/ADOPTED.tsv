@@ -2383,3 +2383,29 @@ To search for one, try 'kaggle search <query>'.
 2026-12-07 11:02:53	ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation	research-ledger	EDA/ablation notebooks, 33.29009 -- far below v165
 2026-12-07 11:02:53	dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction	research-ledger	21.37712 fused DQI reproduction -- far below frontier
 2026-12-07 11:02:53	qiuqiuh/qcc-33-62521-verified-frontier-portfolio	research-ledger	pull returned 0 files from this identity; all listed 33.62521 kernels are the known tie group (ozertuu/areebbb/goodpjw2008/mizeroluckygall/kozykappa) already adjudicated; v165 33.62521 sits on this frontier
+2026-12-08 04:44:28	ramprasadatluri/vqcc-verifier-audited-sota-portfolio	research-ledger	33.62521 tie group or salt-odds analysis; v165 33.62521 sits at the public ceiling
+2026-12-08 04:44:28	qiuqiuh/qcc-33-62521-verified-frontier-portfolio	research-ledger	33.62521 tie group or salt-odds analysis; v165 33.62521 sits at the public ceiling
+2026-12-08 04:44:28	jazivxt/quantum-ready-payments	research-ledger	33.62521 tie group or salt-odds analysis; v165 33.62521 sits at the public ceiling
+2026-12-08 04:44:28	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	research-ledger	EDA/ablation notebooks, 33.29009 -- far below v165
+2026-12-08 04:44:28	rdaccel/qcc-33-62521-reproduction-ozertuu	research-ledger	33.62521 tie group or salt-odds analysis; v165 33.62521 sits at the public ceiling
+2026-12-08 04:44:28	rdaccel/qcc-33-62521-bundle-ozertuu	research-ledger	33.62521 tie group or salt-odds analysis; v165 33.62521 sits at the public ceiling
+2026-12-08 04:44:28	manwithacat/vqcc-negative-results	research-ledger	negative-results archive; conclusions already in LIT_CACHE
+2026-12-08 04:44:28	manwithacat/vqcc-chemistry-negative-results	research-ledger	negative-results archive; conclusions already in LIT_CACHE
+2026-12-08 04:44:29	avazaku/gauge-prox-sign-copy-qrom	research-ledger	gauge-prox chemistry 244318063 > our 244258684
+2026-12-08 04:44:29	evgendvorkin/spectra-to-structures-deep-eda-molecular-clues	research-ledger	EDA / harness / kink notebooks; no circuit above v165
+2026-12-08 04:44:29	darkgobelin/qc-chem-kink	research-ledger	EDA / harness / kink notebooks; no circuit above v165
+2026-12-08 04:44:29	mos3santos/google-quantum-ai-test2	research-ledger	EDA / harness / kink notebooks; no circuit above v165
+2026-12-08 04:44:29	zhurunda/vqcc-verified-sota-portfolio	research-ledger	33.62521 tie group or salt-odds analysis; v165 33.62521 sits at the public ceiling
+2026-12-08 04:44:29	forgottenl5/vqcc-notes-salt-checks-femoco-frontier-map	research-ledger	33.62521 tie group or salt-odds analysis; v165 33.62521 sits at the public ceiling
+2026-12-08 04:44:29	markbarney/49-of-900-qubit-decoder-salts-draw-a-failed-shot	research-ledger	33.62521 tie group or salt-odds analysis; v165 33.62521 sits at the public ceiling
+2026-12-08 04:44:29	markbarney/vqcc-decoder-private-salt-odds	research-ledger	33.62521 tie group or salt-odds analysis; v165 33.62521 sits at the public ceiling
+2026-12-08 04:44:29	dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction	research-ledger	21.37712 fused DQI reproduction -- far below frontier
+2026-12-08 04:44:29	qiuqiuh/qcc-verified-frontier-portfolio	research-ledger	33.62521 tie group or salt-odds analysis; v165 33.62521 sits at the public ceiling
+2026-12-08 04:44:29	mos3santos/quantum-ai-vqcc-33-623	research-ledger	EDA / harness / kink notebooks; no circuit above v165
+2026-12-08 04:44:29	qiuqiuh/qcc-refresh-v70z-k5-ay3-bound-dqi	research-ledger	33.62521 tie group or salt-odds analysis; v165 33.62521 sits at the public ceiling
+2026-12-08 04:44:29	qiuqiuh/qcc-refresh-v65w-sx-sy7-inverse-cleanup	research-ledger	33.62521 tie group or salt-odds analysis; v165 33.62521 sits at the public ceiling
+2026-12-08 04:44:29	qiuqiuh/qcc-refresh-v65w-sx-sy7-inverse	research-ledger	33.62521 tie group or salt-odds analysis; v165 33.62521 sits at the public ceiling
+2026-12-08 04:44:29	qiuqiuh/qcc-refresh-v64y-sx-sy6	research-ledger	33.62521 tie group or salt-odds analysis; v165 33.62521 sits at the public ceiling
+2026-12-08 04:44:29	qiuqiuh/qcc-verified-baseline-20261103	research-ledger	33.62521 tie group or salt-odds analysis; v165 33.62521 sits at the public ceiling
+2026-12-08 04:48:01	abhirupdas10/public-lb-score-33-62521	research-ledger	frontier saturated
+2026-12-08 04:56:46	abhirupdas10/public-lb-score-33-62521	research-ledger	frontier 33.62521 tie group; v165 33.62521 at ceiling

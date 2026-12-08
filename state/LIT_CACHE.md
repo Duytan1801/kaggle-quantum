@@ -186,6 +186,10 @@ ever re-derives what we already know. Read this BEFORE any literature search.
 | 68 | 2612.07146 | Qubit-Qumode Quantum Phase Estimation for Cavity QED | ABS | **OUT-OF-SCOPE.** Cavity-QED qumode phase estimation; no number applicable to our three fixed legs (invsqrt 36q/60127, DQI 900q/316k, chem 405q/13k). Surfaced by `amplitude-amplification` watch. | same |
 | 69 | 2612.07620 | Magnon squeezing via dynamically unstable magnon-photon interaction | ABS | **OUT-OF-SCOPE.** Condensed-matter magnon physics; no gate/ancilla count for our legs. Surfaced by `chemistry-hamiltonian` watch. | same |
 
+| 70 | 2612.09607 | Increasing the Distance of qLDPC Codes Using Time Vortices | ABS | **OUT-OF-SCOPE.** Staggered syndrome-extraction schedule raises qLDPC distance 8x at fixed qubits — CSS code hardware, not our fixed Reed-Solomon MBUC decoder. No gate/ancilla number for our three legs. | same |
+| 71 | 2612.09815 | Algorithmic error mitigation for Quantum Vector Symbolic Architectures | ABS | **OUT-OF-SCOPE.** Error mitigation for vector symbolic architectures; no circuit number for our legs. | same |
+| 72 | 2612.08202 | Towards utility-scale quantum computing using LoPi spin shuttling latticeworks | ABS | **OUT-OF-SCOPE.** Spin-shuttling hardware architecture; no gate count for our fixed legs. | same |
+
 ## 2. Read queue — already downloaded by the MCP, never read
 
 Ordered by expected GM value of the idea, not by date.

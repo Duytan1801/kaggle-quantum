@@ -3642,3 +3642,28 @@ kernel `kozykappa/vqcc-33-62521-sota-apex-tightness-audit`:
 
 ⇒ Both new intel items close against us. Our v165 is at the public frontier; the gap to
 #4 (34.16873) is +0.54352 GM and requires the same new algorithm as before.
+
+### 2026-12-08 05:0x — DQI structural gate census: 49.8M ops, 0 removable CCX
+
+The invsqrt got an exhaustive gate census (48 dead, 0 structurally removable); the
+DQI never did. Ran a static structural census over the 8 non-PA001 native stages of
+the recovered generator (`tonylica/quantum-ai-32-85306-task-generators`, re-pulled):
+
+| stage | ops | degenerate (target=control) | duplicate controls | back-to-back cancels |
+|---|---:|---:|---:|---:|
+| decoder_return | 19,804,589 | 0 | 0 | 0 |
+| quantum_decoder_to_field_1 | 12,419,616 | 0 | 0 | 0 |
+| field_2_to_root_1330_phase | 9,093,322 | 0 | 0 | 0 |
+| root_1330_phase_to_field_3 | 4,431,050 | 0 | 0 | 0 |
+| field_3_to_field_4 | 3,053,935 | 0 | 0 | 0 |
+| field_1_to_field_2 | 831,418 | 0 | 0 | 0 |
+| classical_decoder_entry | 138,583 | 0 | 0 | 0 |
+| registers | 54,145 | 0 | 0 | 0 |
+| **TOTAL** | **49,826,658** | **0** | **0** | **0** |
+
+Combined with the conditional-routing census (0 conjugates), the HMR-uncompute census
+(153 pairs vs 12,590 needed), the true-liveness census (peak 900; 352,689 cross-ancilla
+CX), and the invsqrt census (0 removable), **both decoder legs are structurally clean
+at the gate level**. The chemistry leg is closed at the weight level (λ_eff converged
+to 8 sig figs). All three legs are now closed on every measurable axis: geometry,
+gate structure, weights, and public adoption.
