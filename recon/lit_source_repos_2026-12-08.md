@@ -1,0 +1,40 @@
+# Source-code research logs surfaced by the new --source channel (2026-12-08)
+
+The GitHub code channel found two non-paper sources with numbers. Both are
+literature inputs (LIT_CACHE rows 73-74), not adopted bytes.
+
+## `Acceleratorer/quantum-circuit-compilation-clean` (research log, 2026-11-27)
+
+* `knowledge/directions/D-005-width-preserving-bm-history.md`: **closed no-go**.
+  Their source-owned exp-063 DQI = 356,677.49 mean T @ Q=890; a tie with their
+  leader needs <=279,171.55T (21.73%), the buffered screen gate 273,588.12T
+  (23.30%). The released BM circuit is 442,397T @ Q=1,837 => Q^2T about 6.75x
+  their tie allowance. The screen found no corresponding BM-history state in
+  their pinned builder. Projected portfolio 34.737 (+0.233 over their leader)
+  **only if** the 83,089T saving is achieved; subjective 5-15% success range.
+* `knowledge/directions/D-004-public-392k-dqi.md`: **parked**. Their exp-074 DQI
+  profile = 318,972 static Toffoli @ Q=900; `decoder_return` 109,515 (largest
+  stage), four D16 substitutions only 850T. Required mean-T cut 37,346.25
+  (11.81%) to match `Cat with 2 Qubits` at 34.50408 on 2026-11-26.
+* `knowledge/claims.md`: C-001 (width-preserving BM history recovery) remains
+  `hypothesis / confidence low / untested`.
+
+Verdict: **independent confirmation of our own BM closure, no transferable
+number to our generator**. Their 318,972 static Toffoli @ Q=900 matches our
+shipped family's 318,972 exactly — the two agents converged on the same public
+circuit, so the "independent" measurements are not independent evidence of a
+new mechanism.
+
+## `any-context/kaggle-google-quantum-ai` (score registry, 2025-10/11)
+
+Historical scores only (best public 1.11751, rank 710; submission registry max
+25.14). No score >=34, no 18-file tree. Its `tools/evo/` search kernels and
+`dqi_salt_summary.py` are interesting but the salt route is already closed by
+measurement in our ledger. Verdict: OUT-OF-SCOPE.
+
+## Conclusion
+
+The new code channel found real sources, and they confirm rather than overturn
+the closure: no tree above 33.62521, no portable BM number. H196's bytes route
+is killed; its mechanism port is still untested and remains the only active
+research question.

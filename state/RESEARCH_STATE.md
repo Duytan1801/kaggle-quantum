@@ -3686,3 +3686,25 @@ H196 | **Port the published Berlekamp–Massey + reconstruct-temporaries decoder
 invisible); the lab priced c2216 end-to-end (build PASS, static Q=1837/T=442397,
 model 1.49e12, semantics PASS, source_only=true, no official stage); a repo with
 no `meta.json` fails cleanly (`NO_METRICS`) with no crash.
+
+### 2026-12-08 06:0x — H196 bytes route KILLED by a measurement of the published family
+
+H196's bytes-adoption route had a pre-registered kill: the published Pareto
+family has no point with Q<=865. Enumerated every `meta.json` in the discovered
+source repo (`andigu/uncompute`, 16 published circuits):
+
+| DQI task | published circuit | Q | Toffoli |
+|---|---|---:|---:|
+| dqi-reed-solomon | discovered (BM) | 1,837 | 442,397 |
+| dqi-reed-solomon | khattar-eea baseline | 1,938 | 5,125,070 |
+| dqi-hermitian | discovered | 2,395 | 926,912 |
+
+**Minimum published DQI Q = 1,837** — 972 qubits above our 865 ceiling and
+937 above our peak-live 900; no Pareto point under budget exists in the code.
+Bytes route **KILLED** (consistent with c2216 `competition_fit=FALSE`).
+The BM *mechanism* port remains an untested hypothesis: an independent research
+log (`Acceleratorer/quantum-circuit-compilation-clean`, LIT_CACHE row 73) closed
+its own "width-preserving BM history recovery" screen **no-go** on 2026-11-27
+(442,397T @ 1,837q = 6.75x its tie allowance; claim C-001 still untested), but
+that screen ran on THEIR builder, not our `tonylica` generator — it cannot kill
+our mechanism port by measurement. No new number transfers to our three legs.

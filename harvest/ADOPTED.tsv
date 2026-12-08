@@ -2409,3 +2409,5 @@ To search for one, try 'kaggle search <query>'.
 2026-12-08 04:44:29	qiuqiuh/qcc-verified-baseline-20261103	research-ledger	33.62521 tie group or salt-odds analysis; v165 33.62521 sits at the public ceiling
 2026-12-08 04:48:01	abhirupdas10/public-lb-score-33-62521	research-ledger	frontier saturated
 2026-12-08 04:56:46	abhirupdas10/public-lb-score-33-62521	research-ledger	frontier 33.62521 tie group; v165 33.62521 at ceiling
+2026-12-08 05:44:35	lestep/vqcc-hybrid-v36	research-ledger	pulled 2026-12-08: VQCC Hybrid V36 kernel, no 18-file tree (ds_scan trees=0), no score above 33.62521; research-ledger only
+2026-12-08 05:51:59	lestep/vqcc-hybrid-v36	research-ledger	duplicate re-seen by radar after adjudication; already in ADOPTED.tsv, no tree
