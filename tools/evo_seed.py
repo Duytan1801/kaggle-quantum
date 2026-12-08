@@ -324,6 +324,17 @@ def source_configs(max_dynamic: int = 4) -> list[tuple[str, dict]]:
             "mechanism": "source-intake", "why": why, "timeout": 600,
         }))
     seen = {r for r, _, _, _ in SOURCE_REPOS}
+    # A web-index hit is a lead, not a repo: need_search.py validates GitHub
+    # refs against the live API and records dead ones here.  Never enqueue a
+    # ref that was measured 404 (e.g. the stale `qarena-ai/rslocator` hit).
+    stale: set[str] = set()
+    vf = ROOT / 'work/recon/github_repo_validity.json'
+    if vf.exists():
+        try:
+            stale = {k for k, v in json.loads(vf.read_text()).items()
+                     if v.get('ok') is False}
+        except Exception:                               # noqa: BLE001
+            pass
     ranked: list[tuple[int, str, str]] = []          # (score, ref, line)
     for md in sorted((ROOT / 'work/recon').glob('need_search_*.md')):
         txt = md.read_text(errors='replace')
@@ -338,6 +349,8 @@ def source_configs(max_dynamic: int = 4) -> list[tuple[str, dict]]:
                 continue
             ref = f'{m.group(1)}/{m.group(2)}'
             if ref in seen or ref.lower().startswith('topics/'):
+                continue
+            if ref.lower() in stale:
                 continue
             if not SOURCE_STRONG.search(line):
                 continue

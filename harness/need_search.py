@@ -65,6 +65,11 @@ import time
 ROOT = pathlib.Path('/home/bandoc/Downloads/opencode')
 RECON = ROOT / 'work/recon'
 STATE = RECON / 'need_search_state.json'
+# 2026-12-08: a langsearch hit named `qarena-ai/rslocator`, a GitHub repo that
+# returns 404.  The web index caches dead/renamed URLs, so a source hit is not a
+# repo until it is CHECKED.  This durable ledger is shared with evo_seed.py,
+# which must not enqueue a stale ref into the build queue.
+GH_VALID = RECON / 'github_repo_validity.json'
 LIT = ROOT / 'work/LIT_CACHE.md'
 LITLOG = ROOT / 'work/LIT_LOG.md'
 
@@ -353,6 +358,64 @@ def _gh_token() -> str:
         return ''
 
 
+def _load_gh_valid() -> dict:
+    try:
+        return json.loads(GH_VALID.read_text())
+    except Exception:                                   # noqa: BLE001
+        return {}
+
+
+def _save_gh_valid(d: dict) -> None:
+    RECON.mkdir(parents=True, exist_ok=True)
+    GH_VALID.write_text(json.dumps(d, indent=1, sort_keys=True))
+
+
+def validate_gh_ref(ref: str, ttl_days: int = 7) -> tuple[bool, str]:
+    """Check a GitHub ref against the live API; return (exists, resolved_ref).
+
+    langsearch's web index caches dead and renamed URLs (2026-12-08:
+    `qarena-ai/rslocator` returned as a BUILDER-CANDIDATE but 404s).  A cached
+    web hit is a LEAD, not a repo.  Results are cached for `ttl_days` so a
+    repeated need does not burn API calls; a renamed repo is followed and its
+    new owner/repo returned so the candidate points at live bytes.
+    """
+    import urllib.error
+    import urllib.request
+    key = ref.lower()
+    cache = _load_gh_valid()
+    ent = cache.get(key) or {}
+    age = time.time() - float(ent.get('ts', 0))
+    if 0 <= age < ttl_days * 86400:
+        return bool(ent.get('ok')), ent.get('resolved') or ref
+    ok, resolved = False, ref
+    try:
+        req = urllib.request.Request(
+            f'{GITHUB_API}/repos/{ref}',
+            headers={'User-Agent': 'qcc-need-search/1.0',
+                     'Accept': 'application/vnd.github+json',
+                     **({'Authorization': f'Bearer {_gh_token()}'}
+                        if _gh_token() else {})})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            data = json.loads(r.read().decode('utf-8', 'ignore'))
+            ok = bool(data.get('full_name'))
+            resolved = data.get('full_name') or ref
+    except urllib.error.HTTPError as e:
+        ok, resolved = False, ref
+        log(f'stale github ref {ref}: HTTP {e.code}')
+    except Exception as e:                              # noqa: BLE001
+        # A transport failure is NOT proof of staleness; keep the lead and
+        # retry next time rather than silently deleting a real repo.
+        log(f'github validation inconclusive for {ref}: {str(e)[:100]}')
+        return True, ref
+    cache[key] = {'ok': ok, 'resolved': resolved, 'ts': time.time()}
+    _save_gh_valid(cache)
+    return ok, resolved
+
+
+# Set by source_search() so main() can report what the validator dropped.
+STALE_SOURCE_HITS: list[str] = []
+
+
 def source_search(need: str, n: int = 8) -> list[dict]:
     """Find SOURCE CODE repos for a need: domain-restricted web + GitHub API.
 
@@ -393,6 +456,24 @@ def source_search(need: str, n: int = 8) -> list[dict]:
         if not any(x['ref'].lower() == r['ref'].lower() for x in dedup):
             dedup.append(r)
     out = dedup
+    # A cached web hit is a LEAD, not a repo.  Check each ref against the live
+    # GitHub API before it can become a BUILDER-CANDIDATE or a lab candidate.
+    # This is what would have caught `qarena-ai/rslocator` (404) on 2026-12-08.
+    STALE_SOURCE_HITS.clear()
+    verified: list[dict] = []
+    for r in out:
+        ref = r.get('ref', '')
+        if not ref or '/' not in ref:
+            continue
+        ok, resolved = validate_gh_ref(ref)
+        if not ok:
+            STALE_SOURCE_HITS.append(ref)
+            continue
+        if resolved.lower() != ref.lower():
+            r['ref'], r['url'] = resolved, f'https://github.com/{resolved}'
+            r['content'] = f'renamed from {ref}. ' + r.get('content', '')
+        verified.append(r)
+    out = verified
     # Repos that name a generator/evaluator/decoder rank first -- those are the
     # ones that can become a `source` build candidate, not just a mention.
     out.sort(key=lambda r: (bool(SOURCE_MARKERS.search(
@@ -647,6 +728,11 @@ def main() -> int:
             if r.get('content'):
                 lines.append(f'  {r["content"][:300]}')
             lines.append('')
+        if STALE_SOURCE_HITS:
+            lines += [f'*dropped {len(STALE_SOURCE_HITS)} stale/dead repo hit(s) '
+                      '(verified against the live GitHub API): '
+                      + ', '.join(f'`{r}`' for r in STALE_SOURCE_HITS[:6])
+                      + ' — do NOT enqueue these.*', '']
 
     # ---- Kaggle -----------------------------------------------------------
     kg_datasets = 0

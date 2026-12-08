@@ -38,3 +38,13 @@ The new code channel found real sources, and they confirm rather than overturn
 the closure: no tree above 33.62521, no portable BM number. H196's bytes route
 is killed; its mechanism port is still untested and remains the only active
 research question.
+
+## Kaggle `yuna5577/vqcc-33-62521-why-330-teams-tie-measured` (2026-12-08)
+
+Independent measurement notebook, no tree. Numbers (LIT_CACHE row 76):
+332 teams tie at 33.62521; chemistry C=44 would be +0.07 but the best single
+column drop lands at **several hundred mHa vs a 20 mHa bound**, and a penalised
+L-BFGS refit at C=44 also failed; DQI has ~**0.87 expected failures** per scoring
+run and one failure costs ~**−0.051**; invsqrt cost is a hash-seeded random draw
+(4x shots → half the spread). All three independently confirm our closures.
+Verdict: research-ledger, no transferable gain.

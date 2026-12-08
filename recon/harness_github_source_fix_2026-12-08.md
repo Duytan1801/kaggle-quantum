@@ -79,3 +79,23 @@ is 1.837 q / 442k Toff on a different contract; porting the BM +
 reconstruct-temporaries mechanism to our verifier (Q<=865 / T<=345,100) is the
 next build decision, now visible and priced instead of invisible. The loop stays
 honest: no submission bytes are ever produced from a source candidate.
+
+## Addendum — stale web-index hits (same wake, user-spotted)
+
+The first `--source` run reported `qarena-ai/rslocator` as a BUILDER-CANDIDATE;
+a direct GitHub API check returns **404** — langsearch's index caches dead and
+renamed repo URLs, so a cached hit is a *lead*, not a repo. Fixed:
+
+* `need_search.py::validate_gh_ref()` checks every source hit against the live
+  GitHub API (7-day cache in `work/recon/github_repo_validity.json`), drops 404s,
+  and follows renames to the canonical `owner/repo`. Transport errors are kept
+  as leads rather than silently deleted.
+* `main()` now writes a `*dropped N stale/dead repo hit(s)*` line into the digest.
+* `evo_seed.py::source_configs()` reads the same validity ledger and refuses to
+  enqueue any ref with `ok=false`.
+
+Verified by re-running the exact need: `qarena-ai/rslocator: HTTP 404` →
+"dropped 1 stale/dead repo hit(s) — do NOT enqueue these"; the seeder mentions
+it **0** times; two other hits were canonicalised (`igorbz427/reed-solomon` →
+`IgorBZ427/Reed-Solomon`). A source candidate now has to be live before it can
+be priced.
