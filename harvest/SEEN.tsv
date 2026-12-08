@@ -129,6 +129,7 @@ dataset|evgendvorkin/proba-2|2026-12-01T08:53:24.247000
 dataset|evgendvorkin/proba-2|2026-12-01T19:27:09.217000
 dataset|evgendvorkin/proba-2|2026-12-03T14:07:30.103000
 dataset|evgendvorkin/proba-2|2026-12-06T13:04:21.727000
+dataset|evgendvorkin/proba-2|2026-12-08T09:30:44.490000
 dataset|evgendvorkin/santa-2026-arithmetic-program-atlas|2026-11-27T12:54:24.747000
 dataset|evgendvorkin/santa-2026-arithmetic-program-atlas|2026-11-28T09:36:07.750000
 dataset|evgendvorkin/santa-2026-arithmetic-program-atlas|2026-11-28T21:21:11.930000
@@ -1308,6 +1309,7 @@ kernel|evgendvorkin/google-quantum-ai-deep-eda-with-analogies|2026-12-01T09:01:1
 kernel|evgendvorkin/google-quantum-ai-deep-eda-with-analogies|2026-12-01T19:41:05.803000
 kernel|evgendvorkin/google-quantum-ai-deep-eda-with-analogies|2026-12-03T14:13:36.503000
 kernel|evgendvorkin/google-quantum-ai-deep-eda-with-analogies|2026-12-06T13:12:32.410000
+kernel|evgendvorkin/google-quantum-ai-deep-eda-with-analogies|2026-12-08T09:33:59.953000
 kernel|evgendvorkin/spectra-to-structures-deep-eda-molecular-clues|2026-11-17T18:53:19.870000
 kernel|evgendvorkin/spectra-to-structures-deep-eda-molecular-clues|2026-11-19T12:22:57.713000
 kernel|evgendvorkin/spectra-to-structures-deep-eda-molecular-clues|2026-11-22T15:54:21.470000
@@ -1558,6 +1560,7 @@ kernel|jinusun/vqcc-lb-33-62285-frontier-headroom-audit|2026-12-03T00:20:11.1170
 kernel|jinusun/vqcc-lb-33-62317-slack-tightened-chem-audit|2026-12-03T00:20:11.117000
 kernel|jinusun/vqcc-lb-33-62317-slack-tightened-chem-audit|2026-12-03T03:27:11.500000
 kernel|jinusun/vqcc-lb-33-62344-slack-step-kink-audit|2026-12-04T08:37:19.467000
+kernel|jinusun/vqcc-lb-33-62521-slack-step-kink-audit|2026-12-08T09:12:02.737000
 kernel|junmiaotiao/qcc-28-155-public-frontier-combo-r|2026-11-17T14:51:20.607000
 kernel|junmiaotiao/qcc-28-181-public-frontier-combo-s|2026-11-17T18:23:31.713000
 kernel|junmiaotiao/qcc-28-181-public-frontier-combo-u|2026-11-17T23:12:18.110000

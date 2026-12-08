@@ -74,3 +74,22 @@ wrong-function circuit cannot be adopted at any cost.
 Holding our invsqrt + chemistry fixed, #4 needs DQI cost <= 282.81e9 (mean T 293,089 at
 Q=900, R=1.19126) — a 7.28% DQI cut. The full Q/T surface to beat:
 Q=910 -> 309,206; Q=924 -> 299,908; Q=940 -> 289,785; Q=960 -> 277,836.
+
+## b05204047elias/vqcc-dqi-889q-source-tree — the generator our lane said did not exist
+
+Built locally from source (our kickmix, 149 s reproducible):
+`BUILT dqi.kmb 7cbe8ecf6f6e... / 455590024 bytes in 149s` — matching the vendor's
+SHA table exactly. Generator asserts **Q=889, 384,003 static Toffoli-like**.
+
+* Comparison: ours 900q / 318,972 static / cost 305.026e9; theirs Q²T = 3.035e11
+  vs our 2.581e11 → **17.6% worse** → the shipped point is not adoptable.
+* `WIDTH_COMPATIBILITY.md`: "The selected source model keeps the complete maximum
+  at Q889... No whole-circuit width gain is claimed by this composition." The
+  Q=840/865 assertions in v5b/v6 are internal sub-builders, not full widths.
+* Helper family across variants: 10/18/22/24/30; documented phase budgets
+  (62-T quotient phase, 191-T matched prefixes, 195-T returns, transpose14).
+
+This unblocks ACTIVE_BUILD's stated blocker ("neither an in-place decoder source
+nor the KMX assembler exists on disk"): both the decoder source and the assembler
+are now on disk and reproducible. The lane's work is now a re-composition
+(H199), not a search.

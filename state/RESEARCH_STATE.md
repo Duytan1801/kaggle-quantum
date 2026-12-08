@@ -3753,3 +3753,23 @@ chem 244,258,684.7504; invsqrt baseline 2,076,774.234):
   Q=960 -> 277,836.
 
 H198 | **Any DQI with (Q, meanT) under the curve T <= 316115.87*(900/Q)^2 reaches #4** | NEW/TESTING — this is the priced target for the whole campaign, and it is a Q/T SURFACE, not a single byte: +40 qubits is worth -4% T, and the ACC1 forum intel (-31.6k DQI Toffolis for +24 qubits) sits exactly on this surface (Q=924 -> 299,908 allowed; that trade gives 284.5k, 5.2% under). Cheapest test: enumerate the public DQI pool for any circuit with Q>900 and T under the curve, then run the official verifier on any hit. Kill: a hit that fails the official verifier or lands above the curve.
+
+### 2026-12-08 09:0x — H199: the DQI generator our lane said does not exist (BUILT, 149 s)
+
+`b05204047elias/vqcc-dqi-889q-source-tree` is a complete Apache-2.0 DQI generator
+(574 source files, `build.sh ENGINE VER OUT`). **Built it locally from our own
+kickmix in 149 s**: dqi.kmb sha 7cbe8ecf, 455,590,024 bytes, asserts Q = 889 qubits
+and 384,003 static Toffoli-like gates. End-to-end build evidence:
+`BUILT dqi.kmb 7cbe8ecf... / build.sh: 455590024 bytes in 149s`.
+
+Measured comparison (Q^2 x T_static): ours 900 x 318,972 = 2.581e11;
+theirs 889 x 384,003 = 3.035e11 -> **17.6% worse**, so the shipped point is NOT
+adoptable. But this closes the ACTIVE_BUILD blocker "no generator exists": the
+source is a *parameterized family* — helper counts 10/18/22/24/30 across the
+integration variants (v4/v5/v5b/v6/v7), per-phase Toffoli budgets documented in
+the READMEs (62-T quotient phase, 191-T prefixes, 195-T returns), and an explicit
+helper-lifetime-schedule contract in `WIDTH_COMPATIBILITY.md` stating that a
+caller with fewer helper positions must "provide an explicit lifetime schedule and
+pass its own native phase, restoration and peak-width checks".
+
+H199 | **Re-compose this generator onto a sub-889 width (target Q=865 or 840) and measure Q^2T** | NEW/BUILD — the exact ACTIVE_BUILD spec ("an in-place RS decoder with <=2 GF(2^12) working registers, re-emitted through the native assembler") now has a source to work from. Cheapest discriminating test: instrument the 889 build to report each builder's own (allocated_qubits, static Toffoli) — the source already asserts 840/865 sub-builders — then trade helper positions against the documented phase budgets until Q^2T <= 2.581e11 at Q<=900 (break-even) or <= 2.283e11 at Q<=865 (+0.98 GM). Kill: no composition reaches Q^2T <= our current 2.581e11 within Q<=900.

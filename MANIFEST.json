@@ -1,8 +1,8 @@
 {
  "files": {
   "state/LIT_CACHE.md": {
-   "sha256": "10d229959fbba3a7996ca2f3253081de07704535d5a8e56ba1005e1b613a12fe",
-   "size": 91076
+   "sha256": "d8f16915f7233c1b72e02f31e427eca8d81dba21d0fac26107831aba0fbe586f",
+   "size": 92124
   },
   "state/RESEARCH_DOCTRINE.md": {
    "sha256": "3c847a2466c47e1d4aa05e9714a3a6bffeefc5d8f68ec2657cdf171798d996c2",
@@ -21,12 +21,12 @@
    "size": 41717
   },
   "state/KERNEL_WATCH.md": {
-   "sha256": "6b006d6141ce5d8e6c232ef4ec7f42a060b37016de9b8996a50dcad62d3fb818",
-   "size": 231708
+   "sha256": "96344f3247550fb40bd0740dce34d851fa4724b37c5f83361ed4b13381a0a23f",
+   "size": 232705
   },
   "state/RESEARCH_STATE.md": {
-   "sha256": "4583f073fb5960d84381feeb43f60694a8d189cad2fb98cb1e4ddce2119ccb78",
-   "size": 284390
+   "sha256": "7585838e853ac54df2a401fdd8dce2f9f647e15ab9ba726e4d4a0268fd4bb506",
+   "size": 286227
   },
   "state/CALIBRATION.md": {
    "sha256": "e1dde5093e4f6f600ea28c944012b83eec07474f2584838fccbdea9ee62aed79",
@@ -41,20 +41,20 @@
    "size": 425862
   },
   "harvest/watch.log": {
-   "sha256": "c6de5cd9a60c43cfc5b4feb2f28fe194bc6312296820ff242edf4da6eb6f6d44",
-   "size": 1233555
+   "sha256": "82833c6755c7954f59d35a7e9fa8e487acaa3bfe99581655a4f6105c5a328b45",
+   "size": 1233735
   },
   "harvest/PENDING.tsv": {
-   "sha256": "28c1029940c6e9f45cd7d15aedf61f9be858368f823fbb0acd364d0b3cd26402",
-   "size": 149
+   "sha256": "df64a0460e4a7f6d25c16a4c015cbd49eee5e381744217087428f03dcd791bd2",
+   "size": 674
   },
   "harvest/SEEN.tsv": {
-   "sha256": "0a489d18bcd765a9e1385b4c2cba686e21a79d0f5995c5319bc942164b5f06ce",
-   "size": 195054
+   "sha256": "b89b2bceaf17af133f17f786c79b5acdff51d3b7b32f0cd644ac0a0670ebce8d",
+   "size": 195280
   },
   "harvest/AUTHORS.txt": {
-   "sha256": "7d14ce180dcaf12ab677407053444bc723bf16c174e0edce0983438dfbb1dc07",
-   "size": 1091
+   "sha256": "1b4323417bfd312d5650816e32d372a8701e88b437f69067103039a748169fec",
+   "size": 1099
   },
   "harness/harvest_kernels.sh": {
    "sha256": "ff9d79fdbe96071916fd4b2eb214139178ee9b41bfd9782049fafc62a52e9a21",
@@ -2101,8 +2101,8 @@
    "size": 2354
   },
   "recon/active_research.md": {
-   "sha256": "afbb022e88b94c939fe301fee767d5642d9090f3f9ee66c6485d3373c37904c8",
-   "size": 770
+   "sha256": "af547c7e3c1cf75bbca7efa46ac18679226541ef0f157e28f73099e7e4e78c84",
+   "size": 930
   },
   "recon/lit_paper_sensor_fix_2026-12-02.md": {
    "sha256": "d5feab8f27dbf0dc2fe76761f162dea07eb94ce5c25b7f54ad9e4a82b5da6205",
@@ -2271,6 +2271,10 @@
   "recon/h64b_conditional_routing_2026-12-06.md": {
    "sha256": "947d1da1611f07a57be0ff3c4f37978c16c1b066e0e3b2d8ebd7410671f12e99",
    "size": 10453
+  },
+  "recon/need_search_cheapest-test-enumerate-the-public-dqi-pool-for-.md": {
+   "sha256": "72c54017a5d570cfc60dcb5d55ec73dd7cf416e4852c59375fab4349a64ef3ed",
+   "size": 6611
   },
   "recon/need_search_who-shipped-a-dqi-generator-or-decoder-circuit.md": {
    "sha256": "ce1ef17b347d4931dd4772f420e38721f53f2beacfdc7496a62ec4db99bc37ee",
@@ -2777,8 +2781,8 @@
    "size": 83143
   },
   "recon/lit_source_repos_2026-12-08.md": {
-   "sha256": "34cc1b9affacca4057c82b0e0440d58be881367f710049a9171dfaac024f40d9",
-   "size": 4324
+   "sha256": "8cc8ee85ca7cc6779d1411691c46c5b18796858bf70fa83b8aabc287bd56b072",
+   "size": 5447
   },
   "recon/frontier_recalc_2026-11-22.md": {
    "sha256": "21e371b8ca8a928cdb8e9b0c1153821d516342be4ecb65f933ea2d7dcdba07ef",
