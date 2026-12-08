@@ -2414,3 +2414,6 @@ To search for one, try 'kaggle search <query>'.
 2026-12-08 06:13:13	yuna5577/vqcc-33-62521-why-330-teams-tie-measured	research-ledger	pulled+scanned 2026-12-08: no 18-file tree; independent measurement confirms closures (C=44 fails 20mHa bound, DQI 0.87 expected failures, invsqrt hash-seeded draw) -- LIT_CACHE row 76
 2026-12-08 06:13:13	lestep/vqcc-hybrid-v36	research-ledger	pulled+scanned 2026-12-08: no 18-file tree; independent measurement confirms closures (C=44 fails 20mHa bound, DQI 0.87 expected failures, invsqrt hash-seeded draw) -- LIT_CACHE row 76
 2026-12-08 06:28:34	abhirupdas10/public-lb-score-33-62521	research-ledger	re-seen version 2026-12-08: 33.62521 tie group, no tree above our ceiling
+2026-12-08 06:49:20	pablodiegoo/google-quantum-salt-survival-toffoli-audit	research-ledger	pulled+scanned 2026-12-08: no 18-file tree, no score above our 33.62521 (atlas max v50 proj 33.62502)
+2026-12-08 06:49:20	dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction	research-ledger	pulled+scanned 2026-12-08: no 18-file tree, no score above our 33.62521 (atlas max v50 proj 33.62502)
+2026-12-08 06:49:26	pablodiegoo/google-quantum-compilation-verified-circuits-atlas	research-ledger	verified-circuits atlas CSVs only, no tree, max v50 proj 33.62502 < 33.62521
