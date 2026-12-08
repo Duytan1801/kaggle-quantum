@@ -2413,3 +2413,4 @@ To search for one, try 'kaggle search <query>'.
 2026-12-08 05:51:59	lestep/vqcc-hybrid-v36	research-ledger	duplicate re-seen by radar after adjudication; already in ADOPTED.tsv, no tree
 2026-12-08 06:13:13	yuna5577/vqcc-33-62521-why-330-teams-tie-measured	research-ledger	pulled+scanned 2026-12-08: no 18-file tree; independent measurement confirms closures (C=44 fails 20mHa bound, DQI 0.87 expected failures, invsqrt hash-seeded draw) -- LIT_CACHE row 76
 2026-12-08 06:13:13	lestep/vqcc-hybrid-v36	research-ledger	pulled+scanned 2026-12-08: no 18-file tree; independent measurement confirms closures (C=44 fails 20mHa bound, DQI 0.87 expected failures, invsqrt hash-seeded draw) -- LIT_CACHE row 76
+2026-12-08 06:28:34	abhirupdas10/public-lb-score-33-62521	research-ledger	re-seen version 2026-12-08: 33.62521 tie group, no tree above our ceiling

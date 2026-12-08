@@ -3708,3 +3708,30 @@ its own "width-preserving BM history recovery" screen **no-go** on 2026-11-27
 (442,397T @ 1,837q = 6.75x its tie allowance; claim C-001 still untested), but
 that screen ran on THEIR builder, not our `tonylica` generator — it cannot kill
 our mechanism port by measurement. No new number transfers to our three legs.
+
+### 2026-12-08 06:3x — H196 port target quantified from the publisher's own liveness profile
+
+Read `liveness.json` of `andigu/uncompute` `tasks/dqi-reed-solomon/circuits/discovered`
+(the exact 442,397 T / 1,837 q circuit). 374 phases with per-phase peak qubits:
+
+| phase | peak qubits | Toffoli |
+|---|---:|---:|
+| init | **863** | 0 |
+| zlin | **863** | 0 |
+| bm/seed | 887 | 0 |
+| bm/r00 | 942 | 83 |
+| bm/r01 | 990 | 396 |
+| bm/r68 | 1,813 | 3,588 |
+| euclid/R (peak) | **1,837** | 27,231 |
+| euclid_inv/R | 1,837 | 27,231 |
+
+**Only 2 of 374 phases are at/below our Q<=865 ceiling.** The circuit opens at
+863 q (840 syndrome + 23 ancillas — already inside our budget) and then grows
+~13 live ancillas per BM round to 1,813 by r68, peaking at 1,837 in Euclid.
+So the published decoder's own data proves the width problem is **live temporaries
+accumulating across 69 BM rounds**, not the syndrome register: the 840 required
+syndrome wires leave A<=25, while the published design holds ~997 ancillas at
+peak — a **40x** live-workspace reduction is needed. This is the exact, priced
+target for H196's mechanism port (recompute temporaries per round instead of
+holding them). No construction achieving it exists in any accessible corpus;
+the harness now sweeps source code automatically for one.

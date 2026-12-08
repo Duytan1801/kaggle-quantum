@@ -197,6 +197,10 @@ ever re-derives what we already know. Read this BEFORE any literature search.
 
 | 76 | kaggle yuna5577/vqcc-33-62521-why-330-teams-tie-measured (2026-12-08) | KERNEL MEASUREMENT (pulled 2026-12-08) | CONFIRMS CLOSURE | **RESEARCH-LEDGER, no new lever.** 332 teams tie at 33.62521. Chemistry: C=44 would be +0.07 but "the best single drop still lands at several hundred mHa against a 20 mHa bound"; offline penalised L-BFGS refit at C=44 also failed — matches our λ_eff convergence closure. DQI: ~0.87 expected failures/scoring run on the public dqi.kmb, one failure ~-0.051 — explains the byte-conservatism, no alternative construction. invsqrt cost is a hash-seeded random draw (4x shots -> half spread) — matches our salt/draw closure. No 18-file tree. | `work/recon/lit_source_repos_2026-12-08.md` |
 
+| 77 | 2612.06204 | Shallow quantum circuits beat prime modular circuits | ABS | **OUT-OF-SCOPE.** QNC0 vs AC0[p] separation on board games; complexity class result, no reversible gate/ancilla count for our legs. | same |
+| 78 | 2612.04667 | The Computational Reach of Classical Analogues of Hamiltonian DQI | ABS | **OUT-OF-SCOPE.** HDQI pilot-state classical simulability conditions; no decoder gate count or qubit bound for our fixed RS-DQI instance. | same |
+| 79 | 2612.00999 | Coefficient-space computation and arithmetic tensor complexity | ABS | **OUT-OF-SCOPE.** VP/VNP lower bounds and set-multilinear identity tests; no circuit number for our chemistry loader. | same |
+
 ## 2. Read queue — already downloaded by the MCP, never read
 
 Ordered by expected GM value of the idea, not by date.

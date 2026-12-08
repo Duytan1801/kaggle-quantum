@@ -48,3 +48,12 @@ L-BFGS refit at C=44 also failed; DQI has ~**0.87 expected failures** per scorin
 run and one failure costs ~**−0.051**; invsqrt cost is a hash-seeded random draw
 (4x shots → half the spread). All three independently confirm our closures.
 Verdict: research-ledger, no transferable gain.
+
+## Liveness profile of the published BM decoder (H196 port target)
+
+From the repo's own `circuits/discovered/liveness.json`: 374 phases; overall
+peak 1,837 q; persistent 840 (the fixed syndrome). `init`/`zlin` peak at **863**
+(inside our 865 budget); `bm/seed` 887, `bm/r00` 942, `bm/r01` 990 … `bm/r68`
+1,813; `euclid/R` and `euclid_inv/R` peak 1,837. Only 2/374 phases fit our
+budget. Live ancillas grow ~13 per BM round, reaching ~997 at peak versus our
+A<=25 — a 40x live-workspace reduction is the exact mechanism target.
