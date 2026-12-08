@@ -1062,3 +1062,14 @@ Every pre-registered gain ≥+0.05 GM was killed by a measurement of built bytes
 CONFIRMED prediction was the +0.00008 GM adoption. The campaign's predictor was well
 calibrated on small adoption gains and consistently over-optimistic on mechanism gains —
 the gap is private/architecture-scale, not an adjudication error.
+
+### 2026-12-08 — harness discovery calibration (prediction vs measured)
+
+*Prediction:* the DQI breakthrough mechanism was already published with code and
+would surface immediately if the harness searched GitHub source code and had a
+builder to ingest it. *Measured:* a single `--source` need search for
+"andigu uncompute generator evaluator op stream" returned `andigu/uncompute` as
+BUILDER-CANDIDATE; a generic need returned 8 other real repos; the need-sweep
+digest surfaced 5 previously-invisible DQI repos; the lab priced the discovered
+circuit at Q=1837 / T=442,397 / 460,761 ops in one eval. **Prediction CONFIRMED.**
+Root cause was a missing sensor + missing intake path, not a missing paper.

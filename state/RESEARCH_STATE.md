@@ -3667,3 +3667,22 @@ CX), and the invsqrt census (0 removable), **both decoder legs are structurally 
 at the gate level**. The chemistry leg is closed at the weight level (λ_eff converged
 to 8 sig figs). All three legs are now closed on every measurable axis: geometry,
 gate structure, weights, and public adoption.
+
+### 2026-12-08 05:3x — H196: source-mechanism intake (the "found it a week late" fix)
+
+**STATUS: NEW / ACTIVE** — this is a harness-capability change, not a score change.
+
+The +0.55906 GM gap needs an algorithmic DQI decoder. The published mechanism
+(arXiv 2610.22367, LIT_CACHE row 35) has been in our ledger since 2026-12-01, but
+its **source code** — generator, op stream, exact evaluator — was never searchable
+because the harness had no GitHub code channel, and the WATCH verdict had no
+intake path. Both fixed this wake (see `work/recon/harness_github_source_fix_2026-12-08.md`).
+
+H196 | **Port the published Berlekamp–Massey + reconstruct-temporaries decoder onto the competition contract (Q<=865, T<=345,100)** | SOURCE FOUND and lab-priced: `andigu/uncompute` `tasks/dqi-reed-solomon` = (1,837 q, 442,397 Toff, 460,761 ops), ~12x cheaper than Khattar (5.1e6/1,938) via BM locator solve + reconstruct-temporaries + a Pareto qubit/gate family. Over both budgets as published (c2216 `competition_fit=FALSE`), so bytes are NOT adopt-able; the mechanism must be ported to our verifier's op stream. Needs a constructor/adapter that emits a Q<=865 / T<=345,100 point — now swept automatically by `need_search.py --source` (wired into Stage 0.7). Kill if the published Pareto family's minimum Q is structurally >865 at any T, or if the op-stream format has no adapter to our verifier. Pre-register before any compile attempt.
+
+**Verified this wake:** new `--source` channel finds `andigu/uncompute` by name;
+`need_sweep` surfaces it plus `lfd/dqi-kit`, `francescsabater/towards_dqi`,
+`BankNatchapol/DQI-Circuit`, `zikuanqi/...`, `MaricelPS/...` (all previously
+invisible); the lab priced c2216 end-to-end (build PASS, static Q=1837/T=442397,
+model 1.49e12, semantics PASS, source_only=true, no official stage); a repo with
+no `meta.json` fails cleanly (`NO_METRICS`) with no crash.

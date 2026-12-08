@@ -30,6 +30,7 @@ from __future__ import annotations
 import argparse
 import json
 import pathlib
+import re
 import sys
 
 ROOT = pathlib.Path("/home/bandoc/Downloads/opencode")
@@ -289,6 +290,81 @@ def artifact_configs() -> list[tuple[str, dict]]:
     return out
 
 
+# ---------------------------------------------------------------------------
+# 2026-12-08: source-repo intake.  `need_search.py --source` writes GitHub
+# generator/evaluator leads into work/recon/need_search_*.md; this turns those
+# leads into lab candidates so a discovered mechanism gets PRICED instead of
+# just noted.  A curated on-lane repo is always included (the one that was found
+# a week late); dynamic leads are strongly filtered and capped so a generic
+# web search cannot flood the queue with unrelated code.
+# ---------------------------------------------------------------------------
+SOURCE_REPOS = [
+    ("andigu/uncompute", "dqi", "dqi-reed-solomon",
+     "arXiv 2610.22367: 12x BM decoder gain, generator + op stream + evaluator"),
+    # Surfaced by the new --source channel on 2026-12-08; named DQI generator /
+    # circuit repos that no earlier sensor could see. Price their own numbers.
+    ("lfd/dqi-kit", "dqi", "",
+     "named DQI generator kit surfaced by need_search --source"),
+    ("francescsabater/towards_dqi", "dqi", "",
+     "DQI circuit source surfaced by need_search --source"),
+    ("BankNatchapol/DQI-Circuit", "dqi", "",
+     "DQI circuit source surfaced by need_search --source"),
+]
+SOURCE_STRONG = re.compile(
+    r'\b(uncompute|evaluator|generator|quantum|reversible|decoder|toffoli|'
+    r'berlekamp|reed.?solomon|dqi|ancilla)\b', re.I)
+
+
+def source_configs(max_dynamic: int = 4) -> list[tuple[str, dict]]:
+    out = []
+    for ref, leg, task, why in SOURCE_REPOS:
+        out.append((f"source_{ref.replace('/', '_')}", {
+            "builder": "source", "leg": leg,
+            "repo": f"https://github.com/{ref}", "task": task,
+            "mechanism": "source-intake", "why": why, "timeout": 600,
+        }))
+    seen = {r for r, _, _, _ in SOURCE_REPOS}
+    ranked: list[tuple[int, str, str]] = []          # (score, ref, line)
+    for md in sorted((ROOT / 'work/recon').glob('need_search_*.md')):
+        txt = md.read_text(errors='replace')
+        if '## Source repos' not in txt:
+            continue
+        section = txt.split('## Source repos', 1)[1].split('\n## ', 1)[0]
+        for line in section.splitlines():
+            if not line.startswith('* ['):
+                continue
+            m = re.search(r'github\.com/([^/]+)/([^/\s)]+)', line)
+            if not m:
+                continue
+            ref = f'{m.group(1)}/{m.group(2)}'
+            if ref in seen or ref.lower().startswith('topics/'):
+                continue
+            if not SOURCE_STRONG.search(line):
+                continue
+            seen.add(ref)
+            # Rank: a named generator/evaluator/DQI repo outranks a generic
+            # Reed-Solomon C library.  Otherwise the first need-search file
+            # consumes all slots with low-value leads.
+            score = sum(3 for k in ('uncompute', 'evaluator', 'generator',
+                                    'dqi', 'berlekamp', 'verifiable-quantum')
+                        if k in (ref + ' ' + line).lower())
+            score += sum(1 for k in ('reed', 'decoder', 'quantum', 'toffoli',
+                                     'circuit', 'compilation')
+                         if k in (ref + ' ' + line).lower())
+            ranked.append((score, ref, line))
+    ranked.sort(key=lambda t: (-t[0], t[1]))
+    for score, ref, line in ranked[:max_dynamic]:
+        leg = ('dqi' if re.search(r'dqi|reed|decoder|berlekamp|massey',
+                                  line, re.I) else 'all')
+        out.append((f"source_{ref.replace('/', '_')}", {
+            "builder": "source", "leg": leg,
+            "repo": f"https://github.com/{ref}", "task": "",
+            "mechanism": "source-intake", "timeout": 600,
+            "relevance": score,
+        }))
+    return out
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--leg", default="all",
@@ -308,6 +384,9 @@ def main() -> int:
         gen += overlay_configs()
     if a.leg in ("dqi", "chemistry", "all"):
         gen += artifact_configs()
+    # Source-repo intake is cross-leg (the discovered repo may be invsqrt or
+    # chemistry too); enqueue it on every producer run for every leg choice.
+    gen += [c for c in source_configs() if a.leg in ("all", c[1].get("leg", "all"))]
 
     for name, cfg in gen:
         leg = cfg.get("leg") or a.leg

@@ -1,24 +1,21 @@
 # MCP ACTIVE SEARCH — paper candidate pool
 
-Generated 2026-12-08 04:51 UTC by `harness/mcp_search.py` (run 40).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
+Generated 2026-12-08 05:20 UTC by `harness/mcp_search.py` (run 41).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
 
-**3 NEW candidate(s)** (never surfaced before) and **107 still-un-adjudicated** candidate(s) from earlier wakes.
+**0 NEW candidate(s)** (never surfaced before) and **101 still-un-adjudicated** candidate(s) from earlier wakes.
 A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.md`.
 
 ## NEW this wake
 
 | arXiv id | published | leg | title | query |
 |---|---|---|---|---|
-| 2612.09607 | 2026-12-06 | dqi | Increasing the Distance of qLDPC Codes Using Time Vortices | `qldpc-syndrome` |
-| 2612.09815 | 2026-12-06 | all | Algorithmic error mitigation for Quantum Vector Symbolic Architectures through iterative retraining | `exact-cover-search` |
-| 2612.08202 | 2026-12-04 | all | Towards utility-scale quantum computing using 'LoPi' spin shuttling latticeworks | `competition-task-vocab` |
+| — | — | — | *no new candidates in the look-back window* | — |
 
 ## Still un-adjudicated (surfaced earlier — read or close them)
 
 | arXiv id | published | leg | title | first seen | query |
 |---|---|---|---|---|---|
 | doi:10.3390/quantum8030079 | 2026-8-14 | dqi | Systematic Synthesis and Optimization of Reversible Quantum Circuits via MINLP, Toffoli Permutation, and Local Search | 2026-12-02 | `dqi-berlekamp-massey` |
-| 2612.09815 | 2026-12-06 | dqi | Algorithmic error mitigation for Quantum Vector Symbolic Architectures through iterative retraining | 2026-12-08 | `dqi-hmr-uncompute` |
 | 2612.06071 | 2026-12-03 | invsqrt | Disentanglers.jl --- Algorithms, Applications, and Profiling at Scale | 2026-12-05 | `amplitude-amplification` |
 | 2612.05978 | 2026-12-03 | invsqrt | The Computational Complexity of Translation Invariant Quantum Systems | 2026-12-05 | `amplitude-amplification` |
 | 2612.05973 | 2026-12-03 | invsqrt | Curriculum Learning-Based Agent for Approximate Quantum State Preparation | 2026-12-05 | `amplitude-amplification` |
@@ -44,7 +41,6 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | 2611.39639 | 2026-11-29 | chemistry | Resource-Efficient Counterdiabatic VQE in Symmetry-Reduced Active Spaces | 2026-12-01 | `chemistry-hamiltonian` |
 | 2611.39899 | 2026-11-29 | dqi | Symmetry-Reduced Optimization of Quantum-Controlled Causal Order for Multiparameter Metrology | 2026-12-03 | `dqi-rev-lower-bound` |
 | 2611.38459 | 2026-11-28 | invsqrt | Optimal Local Preparation of Two-Dimensional Topological States across the Tenfold Way | 2026-12-01 | `amplitude-amplification` |
-| doi:10.66977/xsci.2611.005e | 2026-11-28 | all | Nine Days on P vs NP with AI: Faster Path Search and the Worst-Case Cost of Changing One Answer | 2026-12-03 | `reversible-synthesis-bound` |
 | 2611.38233 | 2026-11-27 | invsqrt | Toward Universal Fault-Tolerant Quantum Computation with the Self-Correcting 6D 2-Form $\mathbb{CP}^3$ Code | 2026-12-01 | `amplitude-amplification` |
 | 2611.37604 | 2026-11-27 | invsqrt | Quantum computation of nuclear observables using LCU techniques | 2026-12-01 | `amplitude-amplification` |
 | 2611.37787 | 2026-11-27 | chemistry | Analog preparation of absolutely maximally entangled states | 2026-12-01 | `chemistry-hamiltonian` |
@@ -81,7 +77,6 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | 2610.23405 | 2026-10-16 | invsqrt | Quantum Circuits for Variable-Coefficient Vlasov Dynamics via Schrödingerisation | 2026-12-03 | `ancilla-space-tradeoff` |
 | 2610.20515 | 2026-10-14 | all | Petz Recovery through a Single Polar Transformation for Approximate Quantum Error Correction | 2026-12-03 | `competition-task-vocab` |
 | 2610.13283 | 2026-10-09 | dqi | Circuit Design Problems in Binary Polynomial Quantum Optimization | 2026-12-03 | `dqi-rev-lower-bound` |
-| 2610.13283 | 2026-10-09 | all | Circuit Design Problems in Binary Polynomial Quantum Optimization | 2026-12-03 | `reversible-synthesis-bound` |
 | 2610.06753 | 2026-10-05 | dqi | Discovering New Problems for Decoded Quantum Interferometry | 2026-12-01 | `decoded-interferometry` |
 | 2610.06667 | 2026-10-05 | dqi | Quantum Gibbs State Preparation via Relative Decoding: From Fast-Mixing Sources to Broader Target Classes | 2026-12-01 | `decoded-interferometry` |
 | 2610.06807 | 2026-10-05 | dqi | Polynomial-time classical algorithms for mean-field models up to the glass transition | 2026-12-03 | `dqi-rev-lower-bound` |
@@ -109,34 +104,23 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | 2609.05737 | 2026-09-04 | dqi | SAQC: A SAT-Aware Compilation Framework for QAOA-Based Quantum Optimization | 2026-12-01 | `dqi-hmr-uncompute` |
 | 2608.26840 | 2026-08-27 | chemistry-loader | Quantum Rare-Event Estimation for Ising Graphical Models with Belief-Propagation State Preparation | 2026-12-03 | `factorized-boolean` |
 | 2608.22801 | 2026-08-24 | all | An Exactness Barrier for ZX-Calculus Optimization of Synthesized Clifford+T Circuits | 2026-12-01 | `lutsynth-peephole` |
-| 2607.27971 | 2026-07-30 | all | Optimizing Memory Efficiency and Index Ordering to Simulate Quantum Circuits Using Tensor Decision Diagrams | 2026-12-03 | `reversible-synthesis-bound` |
 | 2607.13816 | 2026-07-15 | dqi | Quantum Algorithm for Elliptic Curve Discrete Logarithms with Space-Efficient Point Addition | 2026-12-02 | `dqi-modular-arith` |
 | 2607.11713 | 2026-07-13 | invsqrt | Quantum Arithmetic Circuits in Public-Key Cryptography | 2026-12-01 | `measurement-based` |
 | 2607.06219 | 2026-07-07 | dqi | Classical Reversible Computation by Quantum Coherence | 2026-12-02 | `dqi-hmr-uncompute` |
 | 2606.30741 | 2026-06-29 | chemistry-loader | Theory and practice of Trotter product formulas for quantum chemistry | 2026-12-01 | `algebraic-decomp` |
 | 2605.24182 | 2026-05-22 | chemistry-loader | Quantum-Adaptive KS($\varphi$): A Parameterized Three-Qubit Gate Family Embedding Toffoli with Measurement-Free Phase Kickback and Intrinsic Error Non-Amplification | 2026-12-01 | `relative-phase-toffoli` |
-| openalex:W7204503624 | 2026-04-28 | all | End-to-End Quantum Circuit Optimization using ZX-Calculus | 2026-12-03 | `reversible-synthesis-bound` |
-| 2604.13812 | 2026-04-15 | all | AlphaCNOT: Learning CNOT Minimization with Model-Based Planning | 2026-12-03 | `reversible-synthesis-bound` |
-| doi:10.2478/qic-2026-0008 | 2026-03-01 | all | Quantum Circuit Optimization Techniques: A Literature Survey | 2026-12-03 | `reversible-synthesis-bound` |
+| 2604.25962 | 2026-04-28 | all | Coherent Rollout Oracles for Finite-Horizon Sequential Decision Problems | 2026-12-03 | `reversible-synthesis-bound` |
 | 2602.13472 | 2026-02-13 | dqi | Non-Uniform Quantum Fourier Transform | 2026-12-02 | `dqi-additive-fft` |
 | 2602.11603 | 2026-02-12 | dqi | Dissipative continuation for ground-state preparation at chemical transition states | 2026-12-02 | `dqi-conditional-routing` |
-| openalex:W7236952839 | 2026-01-01 | all | Quantum Algorithms for Constraint Optimization and Circuit Synthesis. A NISQ journey | 2026-12-02 | `reversible-synthesis-bound` |
-| doi:10.2139/ssrn.7451155 | 2026 | dqi | Nonvolatile reversible switching between aferromagnetic semiconductor and a half-metal in aT-CoCl2/Al2S3 multiferroic heterostructure | 2026-12-02 | `dqi-berlekamp-massey` |
+| 2602.09302 | 2026-02-10 | all | A Theory for Probabilistic Polynomial-Time Reasoning | 2026-12-03 | `reversible-synthesis-bound` |
 | doi:10.2139/ssrn.7345875 | 2026 | dqi | Universal Half-Quantum Conductance Reduction by a Compensated Electromagnetic Barrier in a Quantum Wire | 2026-12-02 | `dqi-berlekamp-massey` |
+| doi:10.2139/ssrn.7451155 | 2026 | dqi | Nonvolatile reversible switching between aferromagnetic semiconductor and a half-metal in aT-CoCl2/Al2S3 multiferroic heterostructure | 2026-12-02 | `dqi-berlekamp-massey` |
 | 2512.24982 | 2025-12-31 | invsqrt | Any Clifford+T circuit can be controlled with constant T-depth overhead | 2026-12-01 | `measurement-based` |
 
 ## Abstract snippets — the triage evidence
 
-* **2612.09607** — Increasing the Distance of qLDPC Codes Using Time Vortices  *(NEW)*
-  * Instead of measuring all checks simultaneously, time vortices are space-time defects obtained by staggering the syndrome-extraction schedule of a quantum code. Here, we show that time vortices can increase the distance of qLDPC codes without adding a single qubit or check. We fin… [truncated]
-* **2612.09815** — Algorithmic error mitigation for Quantum Vector Symbolic Architectures through iterative retraining  *(NEW)*
-  * Quantum Vector Symbolic Architectures (QHDC) enable exponential state-space compression for neuromorphic computing, but executing Multiply-Add-Permute operations on Noisy Intermediate-Scale Quantum (NISQ) hardware remains challenging. Conventional designs rely on Linear Combinati… [truncated]
-* **2612.08202** — Towards utility-scale quantum computing using 'LoPi' spin shuttling latticeworks  *(NEW)*
-  * High-speed, high-fidelity spin qubit shuttling has been demonstrated in silicon devices. We explore the implications for full-scale QEC in a Looped Pipeline (LoPi) architecture. Using silicon-specific noise models we confirm that surface codes with strong logical error suppressio… [truncated]
 * **doi:10.3390/quantum8030079** — Systematic Synthesis and Optimization of Reversible Quantum Circuits via MINLP, Toffoli Permutation, and Local Search
   * The synthesis of efficient reversible logic circuits is critical for fault-tolerant quantum computing (FTQC). The primary motivation of this work is to overcome the inherent disadvantages of existing synthesis techniques: approximate heuristic methods often miss optimal solutions, while pure exact computational methods suffer from combinatorial explosion on deep circuits. While the strict NCT library (NOT, CNOT, Toff
-* **2612.09815** — Algorithmic error mitigation for Quantum Vector Symbolic Architectures through iterative retraining
-  * Quantum Vector Symbolic Architectures (QHDC) enable exponential state-space compression for neuromorphic computing, but executing Multiply-Add-Permute operations on Noisy Intermediate-Scale Quantum (NISQ) hardware remains challenging. Conventional designs rely on Linear Combinati… [truncated]
 * **2612.06071** — Disentanglers.jl --- Algorithms, Applications, and Profiling at Scale
   * We provide a software package that, within a tensor network formalism, unifies state preparation, circuit compilation, and the optimization of a locally purified density operator's representation complexity. By providing a unified framework, we are able to quickly evaluate the pe… [truncated]
 * **2612.05978** — The Computational Complexity of Translation Invariant Quantum Systems
@@ -187,8 +171,6 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
   * Indefinite causal order can enhance quantum metrology by exploiting coherence between different query orders. Quantum circuits with quantum control of causal order (QC-QCs) provide a circuit realization of indefinite causal order with dynamic and coherent control over the order o… [truncated]
 * **2611.38459** — Optimal Local Preparation of Two-Dimensional Topological States across the Tenfold Way
   * How does topology constrain the circuit complexity of quantum-state preparation? We establish optimal depth bounds for the exact preparation of two-dimensional topological insulators and superconductors. Using quantum signal processing implemented through local Kitaev-honeycomb b… [truncated]
-* **doi:10.66977/xsci.2611.005e** — Nine Days on P vs NP with AI: Faster Path Search and the Worst-Case Cost of Changing One Answer
-  * For nine active research days I directed AI agents in an investigation of P versus NP. Changing one answer in an eight-row truth table can increase its minimum circuit size from two gates to six. For every number m of input bits at least three, the greatest possible increase is exactly m+1 gates when binary AND, binary OR and unary NOT each cost one. With free wire inversions the sharp increase is m for m at least tw
 * **2611.38233** — Toward Universal Fault-Tolerant Quantum Computation with the Self-Correcting 6D 2-Form $\mathbb{CP}^3$ Code
   * We study the 2-form $\mathbb{CP}^3$ code, a 6D loop homological code that encodes exactly one logical qubit on a space of $\mathbb{CP}^3$ topology. We prove that it is a self-correcting quantum memory on families of refined lattices: below a temperature independent of the lattice… [truncated]
 * **2611.37604** — Quantum computation of nuclear observables using LCU techniques
@@ -247,6 +229,16 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
   * We present an end-to-end resource estimation of Shor's algorithm on superconducting cat qubits, from its mathematical description to the allocation and scheduling of physical qubits on a chip layout. We review modern versions of Shor's algorithm for RSA, ECDLP and FFDLP, and make… [truncated]
 * **2610.36070** — Equilibrium Learning of Quantum Circuits
   * Equilibrium learning trains a physical system using observables of its relaxed states. We extend this principle to gate-based quantum circuits by embedding a parametrized circuit in a Feynman-Kitaev (FK) Hamiltonian and imposing the compilation target either through an output cla… [truncated]
+* **2610.33834** — Initial-State Preparation for Strongly Correlated Molecules from Matrix Product States: Benchmarking and Environment-Aware Divide-and-Conquer Compilation
+  * Compiling classically optimized matrix product states (MPSs) into quantum circuits is a promising route to initial-state preparation for strongly correlated molecules, but the accuracy, gate cost, and classical scalability of existing MPS compilation methods have not been systema… [truncated]
+* **2610.33139** — The Cost of a Real Grover Oracle: Minecraft Seed Search from Software to Quantum Hardware
+  * We present the resource estimation of how known-constant arithmetic changes the cost of a Grover oracle for Minecraft 1.13.1 seed recovery, an application of quantum search to procedural content generation. The oracle developed here combines a structure-placement predicate with a… [truncated]
+* **2610.33139** — The Cost of a Real Grover Oracle: Minecraft Seed Search from Software to Quantum Hardware
+  * We present the resource estimation of how known-constant arithmetic changes the cost of a Grover oracle for Minecraft 1.13.1 seed recovery, an application of quantum search to procedural content generation. The oracle developed here combines a structure-placement predicate with a… [truncated]
+* **2610.31554** — ArcTN: Efficient Tensor-Network Contraction Planning for Quantum Circuit Simulation
+  * Tensor-network simulation of quantum circuits depends on contraction orders with low computational cost and small intermediate tensors, found without excessive planning time. We present ArcTN, a contraction-order optimization framework with two search presets. Light keeps plannin… [truncated]
+* **2610.23405** — Quantum Circuits for Variable-Coefficient Vlasov Dynamics via Schrödingerisation
+  * High-dimensional Vlasov equations present promising use cases for quantum simulation, but their transport coefficients must be implemented coherently in order to preserve a compact quantum representation. We develop explicit Schrödingerised circuits for prescribed external field… [truncated]
 
 ## Why each query exists
 
@@ -285,14 +277,14 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | `algebraic-decomp` | chemistry-loader | 1 | 0 | 180 | arxiv |
 | `relative-phase-toffoli` | chemistry-loader | 4 | 0 | 365 | arxiv |
 | `lutsynth-peephole` | all | 3 | 0 | 120 | arxiv |
-| `qldpc-syndrome` | dqi | 12 | 1 | 120 | arxiv |
+| `qldpc-syndrome` | dqi | 12 | 0 | 120 | arxiv |
 | `decoded-interferometry` | dqi | 10 | 0 | 365 | arxiv |
 | `amplitude-amplification` | invsqrt | 12 | 0 | 180 | arxiv |
 | `measurement-based` | invsqrt | 8 | 0 | 365 | arxiv |
 | `chemistry-hamiltonian` | chemistry | 12 | 0 | 120 | arxiv |
 | `tensor-contraction` | chemistry | 10 | 0 | 120 | arxiv |
 | `dyadic-rotation` | all | 4 | 0 | 180 | arxiv |
-| `exact-cover-search` | all | 8 | 1 | 120 | arxiv |
+| `exact-cover-search` | all | 8 | 0 | 120 | arxiv |
 | `dqi-conditional-routing` | dqi | 1 | 0 | 365 | arxiv |
 | `dqi-hmr-uncompute` | dqi | 12 | 0 | 365 | arxiv |
 | `dqi-additive-fft` | dqi | 1 | 0 | 365 | openalex |
@@ -303,10 +295,10 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | `ancilla-space-tradeoff` | invsqrt | 12 | 0 | 365 | arxiv |
 | `factorized-boolean` | chemistry-loader | 6 | 0 | 365 | arxiv |
 | `classical-control-loading` | chemistry-loader | 2 | 0 | 365 | arxiv |
-| `competition-task-vocab` | all | 12 | 1 | 365 | arxiv |
+| `competition-task-vocab` | all | 12 | 0 | 365 | arxiv |
 | `decision-diagram-oracle` | chemistry-loader | 1 | 0 | 365 | arxiv |
-| `reversible-synthesis-bound` | all | 8 | 0 | 365 | openalex |
-| `rs-decoder-ancilla-bound` | dqi | 1 | 0 | 365 | openalex |
+| `reversible-synthesis-bound` | all | 2 | 0 | 365 | arxiv |
+| `rs-decoder-ancilla-bound` | dqi | 1 | 0 | 365 | arxiv |
 
 ## Web sweep (langsearch) — leads only, never evidence
 

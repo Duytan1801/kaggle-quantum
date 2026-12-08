@@ -123,11 +123,15 @@ def phrases(need: str) -> list[str]:
     """One need -> several phrasings. A single phrasing is a single point of failure."""
     core = keyword_core(need)
     out = []
-    for p in (need[:140], core[:80]):
+    for p in (need[:140], core[:80],
+              f'{core[:70]} generator evaluator source code'):
         p = p.strip(' ,;:-')
         if len(p) >= 12 and p not in out:
             out.append(p)
-    return out[:2]
+    # Keep code-shaped phrasings: a need phrased as a hypothesis ("a low-workspace
+    # decoder") matches nothing; the same need phrased as an artifact ("decoder
+    # generator evaluator source code github") is how the repo actually surfaces.
+    return out[:3]
 
 
 def needs_from_registry() -> list[dict]:
@@ -179,8 +183,10 @@ def needs_from_research_state(max_rows: int = 8) -> list[dict]:
 def run_need_search(need: str, timeout: int) -> dict:
     """Run the model-driven search for one need; never raises."""
     try:
+        # 2026-12-08: --source added.  The breakthrough generator was in a
+        # GitHub repo the whole time and NO channel searched source code.
         r = subprocess.run([sys.executable, str(NEED_SEARCH), need,
-                            '--arxiv', '--kaggle', '-n', '5'],
+                            '--arxiv', '--kaggle', '--source', '-n', '5'],
                            capture_output=True, text=True,
                            timeout=timeout, cwd=str(ROOT))
     except subprocess.TimeoutExpired:

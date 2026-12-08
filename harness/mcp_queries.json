@@ -353,6 +353,18 @@
    "query": "quantum circuit compilation Toffoli gate count reduction new method 2026",
    "count": 6,
    "why": "Broad catch-all for gate-count methods we do not have a query for."
+  },
+  {
+   "id": "web-source-code-repos",
+   "query": "github quantum circuit generator evaluator source code reversible decoder Toffoli ancilla",
+   "count": 10,
+   "why": "2026-12-08 root-cause fix: the DQI breakthrough source (andigu/uncompute, generator + op stream + exact evaluator) lived on GitHub for a week and no sensor searched code. Search where generators and evaluators are actually published, not just where papers are."
+  },
+  {
+   "id": "web-berlekamp-massey-source",
+   "query": "github.com andigu uncompute berlekamp massey reconstruct temporary values DQI reed solomon decoder circuit",
+   "count": 8,
+   "why": "2026-12-08: mechanism in LIT_CACHE row 35 (12x gate reduction, Pareto qubit/gate family) was filed WATCH with no intake path. Keep the code artifacts of that paper swept, not just the abstract."
   }
  ]
 }

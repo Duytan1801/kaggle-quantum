@@ -293,6 +293,51 @@ def build_artifact(cfg: dict, work: Path) -> dict:
     return {"rc": 0, "elapsed": 0.0, "kmb": str(dst), "sha256": sha256(dst)}
 
 
+def build_source(cfg: dict, work: Path) -> dict:
+    """Ingest an EXTERNAL generator/evaluator repo as published metrics.
+
+    2026-12-08: `need_search.py --source` finds these repos, but the lab had no
+    builder that could read one.  This adapter prices the repo's OWN numbers
+    (meta.json + op stream) into the lab's Q / ops / Toffoli vocabulary.  It
+    NEVER emits submission bytes: a source candidate is research-only and the
+    cascade stops after the model stage (no official verifier, no gate).
+    """
+    repo_spec = str(cfg["repo"])
+    if not repo_spec.startswith(('http://', 'https://')):
+        rp = Path(repo_spec)
+        if not rp.is_absolute():
+            repo_spec = str(ROOT / rp)
+    # The live worker's ensure_disk() wipes every per-candidate dir under
+    # BUILD_ROOT except its own, usually DURING this repo's download.  Write
+    # the adapter result to a stable, non-wiped path instead.
+    stable = ROOT / "work/evo/source_intake" / work.name
+    stable.mkdir(parents=True, exist_ok=True)
+    began = time.monotonic()
+    p = run([str(PY), str(ROOT / "work/tools/source_adapter.py"),
+             "--repo", repo_spec, "--work", str(stable),
+             "--task", str(cfg.get("task", ""))],
+            timeout=int(cfg.get("timeout", 600)), capped=False)
+    res = {}
+    rp = stable / "source_result.json"
+    if rp.exists():
+        try:
+            res = json.loads(rp.read_text())
+        except Exception:                               # noqa: BLE001
+            pass
+    out = {"rc": p.returncode, "elapsed": time.monotonic() - began,
+           "result": res, "stderr_tail": p.stderr[-2000:]}
+    if res.get("status") != "PRICED":
+        out["error"] = (res.get("note") or p.stderr or p.stdout or "unknown")[-2000:]
+        return out
+    out["source_only"] = True
+    out["sha256"] = res["sha256"]
+    out["source_metrics"] = {
+        "Q": int(res["Q"]), "ops": int(res["ops"]),
+        "toffoli_like": int(res["toffoli_like"]),
+    }
+    return out
+
+
 def build(cfg: dict, work: Path) -> dict:
     b = cfg.get("builder")
     if b == "artifact":
@@ -303,6 +348,8 @@ def build(cfg: dict, work: Path) -> dict:
         return build_syed(cfg, work)
     if b == "dqi_edit":
         return build_dqi_edit(cfg, work)
+    if b == "source":
+        return build_source(cfg, work)
     return {"rc": 1, "error": f"unknown builder {b!r}"}
 
 
@@ -384,8 +431,33 @@ def evaluate(cid: int, official: str = "auto", full: bool = False) -> dict:
         E.record(cid, "build", "FAIL", evidence=json.dumps(b)[-7000:], elapsed=b.get("elapsed"))
         return summary
     kmb = Path(b.get("kmb") or (work / "invsqrt.kmb"))
+    _bev = (f"source repo priced sha={b.get('sha256')}"
+            if cfg.get("builder") == "source"
+            else f"built {kmb.name} sha={b.get('sha256')}")
     E.record(cid, "build", "PASS", features={"kmb": str(kmb), "sha256": b.get("sha256")},
-             evidence=f"built {kmb.name} sha={b.get('sha256')}", elapsed=b.get("elapsed"))
+             evidence=_bev, elapsed=b.get("elapsed"))
+
+    # ---- external source repo: price its published numbers, then STOP.
+    # No .kmb exists for a source candidate, so kmb_stats would fail; and it
+    # must never reach the official gate (those bytes are not ours to submit).
+    if cfg.get("builder") == "source":
+        f = b["source_metrics"]
+        res = b.get("result") or {}
+        E.record(cid, "static", "PASS", features=f,
+                 evidence=f"source repo {res.get('task', '')}: "
+                          f"Q={f['Q']} T={f['toffoli_like']} ops={f['ops']}")
+        model = float(f["Q"]) ** 2 * float(f["toffoli_like"])
+        E.record(cid, "model", "PASS", score=model,
+                 features={"score_model": model, "source_only": True,
+                           "competition_fit": res.get("competition_fit")},
+                 evidence=res.get("fit_note", "source-published metrics"))
+        E.record(cid, "semantics", "PASS",
+                 evidence=json.dumps({"source_only": True,
+                                      "mechanism_tags": res.get("mechanism_tags", []),
+                                      "fit_note": res.get("fit_note", "")})[-7000:])
+        summary["stages"]["source"] = res
+        summary["source_only"] = True
+        return summary
 
     # ---- static ledger
     if row["leg"] == "invsqrt":

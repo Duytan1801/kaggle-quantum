@@ -42,6 +42,7 @@ Usage
     python3 harness/need_search.py "who shipped a 885 qubit dqi" --kaggle
     python3 harness/need_search.py "invsqrt 35 qubit" --arxiv --web
     python3 harness/need_search.py "..." --pull        # also pull+scan Kaggle hits
+    python3 harness/need_search.py "..." --source     # GitHub generator/evaluator code
     python3 harness/need_search.py --mine             # papers citing OUR circuit
 
 Exit codes: 0 = at least one fresh hit, 1 = nothing new (closed by the ledger),
@@ -256,7 +257,8 @@ def _parse_sse(body: str) -> dict:
         return {}
 
 
-def web_search(query: str, count: int = 6) -> list[dict]:
+def web_search(query: str, count: int = 6,
+               include_domains: list[str] | None = None) -> list[dict]:
     sid, body = _rpc({'jsonrpc': '2.0', 'id': 0, 'method': 'initialize',
                       'params': {'protocolVersion': '2025-03-26',
                                  'capabilities': {},
@@ -264,16 +266,139 @@ def web_search(query: str, count: int = 6) -> list[dict]:
                                                 'version': '1.0.0'}}}, None)
     sid = sid or ''
     _rpc({'jsonrpc': '2.0', 'method': 'notifications/initialized'}, sid)
+    args: dict = {'query': query, 'count': count}
+    if include_domains:
+        args['includeDomains'] = include_domains
     _, body = _rpc({'jsonrpc': '2.0', 'id': 1, 'method': 'tools/call',
-                    'params': {'name': 'web_search',
-                               'arguments': {'query': query, 'count': count}}}, sid)
+                    'params': {'name': 'web_search', 'arguments': args}}, sid)
     d = _parse_sse(body)
     try:
         txt = d['result']['content'][0]['text']
-        return json.loads(txt).get('results', []) or json.loads(txt)
+        data = json.loads(txt) if isinstance(txt, str) else txt
+        if isinstance(data, list):
+            return [x for x in data if isinstance(x, dict)]
+        if isinstance(data, dict):
+            # Normal schema is {"results":[{title,url,snippet|content|text}]}.
+            # A parse-error object has no `results`; returning the dict itself
+            # used to leak its STRING KEYS into callers, where `r.get` crashed
+            # the whole source channel (2026-12-08).
+            rows = data.get('results') or data.get('items') or []
+            return [x for x in rows if isinstance(x, dict)] if isinstance(rows, list) else []
+        return []
     except Exception:                                       # noqa: BLE001
         log(f'web parse failed: {str(body)[:200]}')
         return []
+
+
+# ------------------------------------------------------- source-code / GitHub ---
+# WHY THIS CHANNEL EXISTS (2026-12-08, the "we had the paper for a week and never
+# found its source" bug).  The campaign's three sensors were arXiv, the open web
+# and Kaggle.  NONE searched GitHub SOURCE CODE -- yet the breakthrough mechanism
+# for the whole DQI leg (Berlekamp-Massey + reconstruct temporaries + a Pareto
+# qubit/gate family) was published WITH its generator, op stream and exact
+# evaluator in `github.com/andigu/uncompute`, and its paper had been sitting in
+# `work/LIT_CACHE.md` row 35 since 2026-12-01 with a "WATCH" verdict.  A search
+# that never looks where code lives cannot find code; a mechanism filed WATCH
+# with no intake path stays a note forever.  This channel closes both holes:
+# it is wired into `need_sweep.py` (Stage 0.7) and the discovered repo is fed to
+# the `source` builder in `work/tools/evo_eval.py`.
+GITHUB_API = 'https://api.github.com'
+SOURCE_MARKERS = re.compile(
+    r'\b(generator|evaluator|grader|circuit|decoder|source|code|ops|opstream|'
+    r'reversible|synthesis|compiler|implementation|repo|repository|github|'
+    r'berlekamp|massey|reed.?solomon|toffoli|ancilla)\b', re.I)
+
+
+def github_repo_search(need: str, n: int = 8) -> list[dict]:
+    """Public GitHub repository search (no auth required, 10 req/min anonymous).
+
+    Falls back to the campaign's GitHub token from ~/.config/qcc/gh_token when
+    the anonymous rate limit is hit.  Secrets are read here and never written
+    to any file in the repo.
+    """
+    import urllib.parse
+    import urllib.request
+    q = urllib.parse.quote(f'{need} in:name,description,readme')
+    url = f'{GITHUB_API}/search/repositories?q={q}&sort=updated&per_page={n}'
+    for token in ('', _gh_token()):
+        headers = {'Accept': 'application/vnd.github+json',
+                   'User-Agent': 'qcc-need-search/1.0'}
+        if token:
+            headers['Authorization'] = f'Bearer {token}'
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=60) as r:
+                data = json.loads(r.read().decode('utf-8', 'ignore'))
+            items = data.get('items') or []
+            return [{
+                'ref': it.get('full_name', ''),
+                'url': it.get('html_url', ''),
+                'title': it.get('full_name', ''),
+                'content': (it.get('description') or '')[:400],
+                'when': it.get('pushed_at', ''),
+                'stars': it.get('stargazers_count', 0),
+                'source': 'github-api',
+            } for it in items if it.get('full_name')]
+        except Exception as e:                              # noqa: BLE001
+            log(f'github api search failed: {str(e)[:120]}')
+            continue
+    return []
+
+
+def _gh_token() -> str:
+    p = pathlib.Path.home() / '.config/qcc/gh_token'
+    try:
+        return p.read_text().strip() if p.exists() else ''
+    except OSError:
+        return ''
+
+
+def source_search(need: str, n: int = 8) -> list[dict]:
+    """Find SOURCE CODE repos for a need: domain-restricted web + GitHub API.
+
+    Returns repos flagged by `SOURCE_MARKERS`.  A hit is a lead, not evidence:
+    the numbers still have to be read from the repo's own meta/generator/evaluator.
+    """
+    out: list[dict] = []
+    try:
+        web = web_search(f'{need} generator evaluator source code', n,
+                         include_domains=['github.com'])
+        for r in web or []:
+            if not isinstance(r, dict):
+                continue
+            url = str(r.get('url', ''))
+            if 'github.com/' not in url:
+                continue
+            parts = url.rstrip('/').split('/')
+            ref = '/'.join(parts[-2:]) if len(parts) >= 2 else url
+            if '/blob/' in url or '/tree/' in url:
+                # A file page, not the repo itself -- recover the owner/repo.
+                m = re.search(r'github\.com/([^/]+)/([^/]+)', url)
+                ref = f'{m.group(1)}/{m.group(2)}' if m else ref
+            blob = (r.get('content') or r.get('snippet')
+                    or r.get('text') or '')
+            out.append({'ref': ref, 'url': f'https://github.com/{ref}',
+                        'title': r.get('title', ref),
+                        'content': str(blob)[:400],
+                        'when': '', 'stars': 0, 'source': 'langsearch:github'})
+    except Exception as e:                                  # noqa: BLE001
+        log(f'github web search failed: {str(e)[:120]}')
+    for r in github_repo_search(need, n):
+        if not any(x['ref'].lower() == r['ref'].lower() for x in out):
+            out.append(r)
+    # Many web hits are file pages (README.md, circuit.py) of the SAME repo.
+    # Collapse to one row per owner/repo so the digest is readable.
+    dedup: list[dict] = []
+    for r in out:
+        if not any(x['ref'].lower() == r['ref'].lower() for x in dedup):
+            dedup.append(r)
+    out = dedup
+    # Repos that name a generator/evaluator/decoder rank first -- those are the
+    # ones that can become a `source` build candidate, not just a mention.
+    out.sort(key=lambda r: (bool(SOURCE_MARKERS.search(
+        (r.get('title', '') + ' ' + r.get('content', '')))), r.get('stars', 0)),
+        reverse=True)
+    return out[:n]
 
 
 # ------------------------------------------------------------------- Kaggle ---
@@ -437,6 +562,9 @@ def main() -> int:
     ap.add_argument('--arxiv', action='store_true')
     ap.add_argument('--web', action='store_true')
     ap.add_argument('--kaggle', action='store_true')
+    ap.add_argument('--source', '--github', action='store_true',
+                    dest='source',
+                    help='search GitHub/source-code repos for a generator+evaluator')
     ap.add_argument('--pull', action='store_true',
                     help='pull and scan the Kaggle hits')
     ap.add_argument('--mine', action='store_true',
@@ -467,7 +595,7 @@ def main() -> int:
     fresh_total = 0
 
     # ---- arXiv ------------------------------------------------------------
-    if a.arxiv or not (a.web or a.kaggle or a.mine):
+    if a.arxiv or not (a.web or a.kaggle or a.mine or a.source):
         known = ledger_ids()
         hits = asyncio.run(arxiv_search(need or '', ['quant-ph', 'cs.ET'], a.num))
         fresh = []
@@ -502,9 +630,27 @@ def main() -> int:
             lines.append(f'  {(r.get("content") or r.get("snippet") or "")[:300]}')
             lines.append('')
 
+    # ---- source-code repos (GitHub) --------------------------------------
+    if (a.source or not (a.arxiv or a.web or a.kaggle or a.mine)) and need:
+        repos = source_search(need, a.num)
+        fresh_total += len(repos)
+        lines += ['## Source repos (github) — generator + evaluator leads', '']
+        if not repos:
+            lines += ['*no source repos found — try a more concrete need '
+                      '(name the algorithm, not the hypothesis).*', '']
+        for r in repos:
+            flag = ('**BUILDER-CANDIDATE**' if SOURCE_MARKERS.search(
+                (r.get('title', '') + ' ' + r.get('content', ''))) else 'lead')
+            lines.append(f'* [{r.get("ref", "")}]({r.get("url", "")}) '
+                         f'({r.get("source", "")}, {r.get("stars", 0)} stars, '
+                         f'{r.get("when", "")}) — {flag}')
+            if r.get('content'):
+                lines.append(f'  {r["content"][:300]}')
+            lines.append('')
+
     # ---- Kaggle -----------------------------------------------------------
     kg_datasets = 0
-    if (a.kaggle or a.pull or not (a.arxiv or a.web or a.mine)) and need:
+    if (a.kaggle or a.pull or not (a.arxiv or a.web or a.mine or a.source)) and need:
         kg = kaggle_search(need, a.num)
         kg_datasets = len(kg['datasets'])
         lines += ['## Kaggle', '']
@@ -534,7 +680,7 @@ def main() -> int:
     out = RECON / f'need_search_{key}.md'
     out.write_text('\n'.join(lines) + '\n')
     save_state(state)
-    log(f'wrote {out} ({fresh_total} fresh arxiv hits, '
+    log(f'wrote {out} ({fresh_total} fresh hits, '
         f'{kg_datasets} kg datasets)')
     return 0 if fresh_total else 1
 
