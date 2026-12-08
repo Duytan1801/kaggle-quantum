@@ -1,6 +1,6 @@
 # MCP paper cache — papers already downloaded (do NOT re-read)
 
-Generated 2026-12-07 10:53 UTC from `/home/bandoc/.arxiv-mcp-server/papers` (39 papers).
+Generated 2026-12-08 00:22 UTC from `/home/bandoc/.arxiv-mcp-server/papers` (39 papers).
 
 | arXiv id | published | title |
 |---|---|---|
