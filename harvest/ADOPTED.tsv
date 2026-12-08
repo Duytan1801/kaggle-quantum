@@ -2421,3 +2421,4 @@ To search for one, try 'kaggle search <query>'.
 2026-12-08 07:46:37	kalidenaiarys/vqcc-verified-circuit-refinement-33-62524-lb	research-ledger	qcc-verified-frontier-portfolio kernel: pulled+scanned, no 18-file tree, no score above 33.62521
 2026-12-08 07:46:37	alexchilton/33-63-lb-which-circuits-survive-private-salt	research-ledger	qcc-verified-frontier-portfolio kernel: pulled+scanned, no 18-file tree, no score above 33.62521
 2026-12-08 07:46:37	qiuqiuh/qcc-verified-frontier-portfolio	research-ledger	qcc-verified-frontier-portfolio kernel: pulled+scanned, no 18-file tree, no score above 33.62521
+2026-12-08 08:24:18	CORRECTION kalidenaiarys/vqcc-verified-circuit-refinement-33-62524-lb	killed-net-loss	official verifier: cost 307617949593 > v165 305026837208 (+0.85%%), 2 value errors, mean T only -2.16 (claim 45), R +0.85%% -> implied GM -0.0947; receipt work/receipts/V166_KALI_DQI_RECEIPT.json; NOT adopted

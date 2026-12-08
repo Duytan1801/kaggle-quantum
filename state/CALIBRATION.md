@@ -1073,3 +1073,17 @@ BUILDER-CANDIDATE; a generic need returned 8 other real repos; the need-sweep
 digest surfaced 5 previously-invisible DQI repos; the lab priced the discovered
 circuit at Q=1837 / T=442,397 / 460,761 ops in one eval. **Prediction CONFIRMED.**
 Root cause was a missing sensor + missing intake path, not a missing paper.
+
+### 2026-12-08 — H197 prediction vs measurement (the first release above our ceiling)
+
+*Prediction (from the public kernel title/claim):* the guarded measurement-based
+uncompute lifts LB 33.62521 -> 33.62524 (+0.00003 GM) by saving 45 Toffolis on 18
+AND-product sites at the same 900 qubits. *Measured by the official unmodified
+verifier at 102,400 shots/default salt:* mean Toffoli 316,115.873 -> 316,113.718
+(**2.16 saved, not 45**), **2 value errors** (v165 had 0), R 1.19126 -> 1.20139
+(+0.85%), DQI cost 305.026e9 -> 307.618e9 (+0.85%). Net GM **-0.0947**.
+**Prediction REJECTED by measurement.** The claim came from two private seeds; the
+official default-salt run includes the added value errors in the error bound.
+Verdict: adopting it would have cost 0.09 GM. This is the campaign's second
+"verify before submit" save and it prices the HMR uncompute family as a net loss
+on our exact circuit.

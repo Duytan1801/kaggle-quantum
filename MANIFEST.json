@@ -1,8 +1,8 @@
 {
  "files": {
   "state/LIT_CACHE.md": {
-   "sha256": "b4f33090c2c9a3a574e19017e0dd84d70ad8321ae5ad0d255f203681ef14c041",
-   "size": 89508
+   "sha256": "bf2871289f1be7019ff570f98a383c53b0ade73c7e59f8253f80613060013edd",
+   "size": 90178
   },
   "state/RESEARCH_DOCTRINE.md": {
    "sha256": "3c847a2466c47e1d4aa05e9714a3a6bffeefc5d8f68ec2657cdf171798d996c2",
@@ -21,28 +21,28 @@
    "size": 41717
   },
   "state/KERNEL_WATCH.md": {
-   "sha256": "d6890093f92491bfc969dae8e54aaa6accdd2256097164d4712319cfbd08ffbf",
-   "size": 229038
+   "sha256": "bef9a1225b897044d7542d7a943059141f77061e01b9b4416789e37426500987",
+   "size": 229936
   },
   "state/RESEARCH_STATE.md": {
    "sha256": "decf393ba338dc444645ab5fefd6bed8b0081b5deb16e1717980ad9f9dfedbad",
    "size": 283099
   },
   "state/CALIBRATION.md": {
-   "sha256": "260d56fc964488712b46df0141edfa5006bc1a5456ab50ffc55042096a9a35d8",
-   "size": 68102
+   "sha256": "e1dde5093e4f6f600ea28c944012b83eec07474f2584838fccbdea9ee62aed79",
+   "size": 69007
   },
   "state/GOALS.md": {
    "sha256": "77fc7de379202b7b3733673a603f0bf4cafabe733dd10fa2ae515dfc7443a6e4",
    "size": 4803
   },
   "harvest/ADOPTED.tsv": {
-   "sha256": "ac90184dd210b62a659c5d2b40990f9fa5458c8a2d71d339439783e54572ebc0",
-   "size": 424923
+   "sha256": "950ba1697ebf687908d19e0f57874f83453de47f5eb1eac83dc2d68d9bdb9128",
+   "size": 425238
   },
   "harvest/watch.log": {
-   "sha256": "d88a106758a9078fe160661df6828d49d2f1241c8b6e3195f7f072f9ef489d40",
-   "size": 1233195
+   "sha256": "a5689287726bc756cf4d053aa5031ee54c40bede1b1cbdfc2da77bad79c74c77",
+   "size": 1233315
   },
   "harvest/PENDING.tsv": {
    "sha256": "0358ec69248522eb1b18fb343da2e6c8e0b2d67ad5f88766e9e650083c20dd37",
@@ -2097,7 +2097,7 @@
    "size": 2354
   },
   "recon/active_research.md": {
-   "sha256": "e4741ab926191df63dd059d70e6b4d5a86abdaa16674135a9456da1939094e69",
+   "sha256": "d391b889b02eecfc1636cd42e13d707dec20830d418b53a26d908c3a43cafd24",
    "size": 934
   },
   "recon/lit_paper_sensor_fix_2026-12-02.md": {
