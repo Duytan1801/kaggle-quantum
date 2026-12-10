@@ -210,6 +210,9 @@ ever re-derives what we already know. Read this BEFORE any literature search.
 
 | 83 | github.com/cotrum/BFWHT-DQI + github.com/BCG-X-Official/dqi (pulled 2026-12-10) | SOURCE REPOS | **OUT-OF-SCOPE.** A block-Walsh-Hadamard DQI prototype (tests + `instances/tiny.json`, no circuit bytes) and a synthetic-data DQI demo. Neither carries a Reed-Solomon decoder circuit or a gate/ancilla number for our instance. Targeted need-search for a Q=865 / 25-ancilla in-place decoder found only already-priced sources (2510.10967, andigu/uncompute, lfd/dqi-kit). | `work/recon/lit_source_repos_2026-12-08.md` |
 
+| 84 | 2612.14542 | The Cost of Nonlinearity in Fault-Tolerant Quantum Neural Networks | ABS | **OUT-OF-SCOPE.** Precision-adaptive reversible activation compiler (sigmoid 19-113 Toffoli at 16-bit); our three legs use fixed angle loaders / RS decoding / amplitude phasing, no nonlinear activation. No number applies. | same |
+| 85 | 2612.14103 | Logical Compiler for Pauli-based Computation with QLDPC Codes | ABS | **OUT-OF-SCOPE.** Fault-tolerant QLDPC ISA scheduling (magic-state factories, PPM parallelism); no gate/ancilla count for our fixed verifiers. | same |
+
 ## 2. Read queue — already downloaded by the MCP, never read
 
 Ordered by expected GM value of the idea, not by date.

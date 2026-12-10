@@ -597,6 +597,7 @@ dataset|manwithacat/vqcc-apache-public-circuits|2026-12-03T07:37:20.877000
 dataset|manwithacat/vqcc-apache-public-circuits|2026-12-06T13:15:36.760000
 dataset|manwithacat/vqcc-apache-public-circuits|2026-12-09T17:56:35.403000
 dataset|manwithacat/vqcc-apache-public-circuits|2026-12-10T01:35:05.443000
+dataset|manwithacat/vqcc-apache-public-circuits|2026-12-10T03:41:34.090000
 dataset|manwithacat/vqcc-bilinear-agent-evaluation|2026-10-31T23:15:32.900000
 dataset|manwithacat/vqcc-chemistry-negative-results|2026-11-18T18:09:14.117000
 dataset|manwithacat/vqcc-chemistry-negative-results|2026-11-20T17:26:20
@@ -1442,6 +1443,7 @@ kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-12-
 kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-12-08T10:36:08.413000
 kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-12-09T13:31:41.563000
 kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-12-10T00:15:52.430000
+kernel|ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc|2026-12-10T04:00:20.583000
 kernel|ghazarosbarseghyan91/vqcc-end-to-end|2026-11-13T20:45:58.597000
 kernel|ghazarosbarseghyan91/vqcc-goodpjw-13106-t-clean-dqi-v30-gate|2026-11-27T13:20:44.113000
 kernel|ghazarosbarseghyan91/vqcc-goodpjw-13106-t-clean-dqi-v30-gate|2026-12-03T10:39:07.033000
@@ -1620,6 +1622,7 @@ kernel|kadirov0/before-you-spend-a-submission-141-vqcc-ideas|2026-12-01T09:51:19
 kernel|kadirov0/the-atlas-of-dead-ends-141-hypotheses-we-tested|2026-11-25T19:21:30.760000
 kernel|kadirov0/vqcc-33-40-anatomy-what-each-qubit-is-worth|2026-12-01T09:51:02.493000
 kernel|kalidenaiarys/24-80179-public-lb-quantum-circuit-compilation|2026-11-05T18:12:05.817000
+kernel|kalidenaiarys/vqcc-apex-chemistry-offset-refit|2026-12-10T03:52:30.027000
 kernel|kalidenaiarys/vqcc-verified-circuit-refinement-33-62524-lb|2026-12-07T20:54:09.253000
 kernel|kalidenaiarys/vqcc-verified-circuit-refinement-33-62524-lb|2026-12-08T07:25:53.107000
 kernel|kalidenaiarys/vqcc-verified-circuit-refinement-33-62699-lb|2026-12-09T18:30:23.353000
@@ -1866,6 +1869,7 @@ kernel|manwithacat/the-real-150k-was-the-friends-we-made|2026-12-03T07:51:04.620
 kernel|manwithacat/the-real-150k-was-the-friends-we-made|2026-12-06T13:32:43.280000
 kernel|manwithacat/the-real-150k-was-the-friends-we-made|2026-12-09T18:15:42.347000
 kernel|manwithacat/the-real-150k-was-the-friends-we-made|2026-12-10T01:54:51.253000
+kernel|manwithacat/the-real-150k-was-the-friends-we-made|2026-12-10T04:02:39.407000
 kernel|manwithacat/vqcc-agent-toolkit-tour|2026-11-15T19:03:15.273000
 kernel|manwithacat/vqcc-hedge-wizardry-notebook|2026-11-18T12:30:22.747000
 kernel|manwithacat/vqcc-hedge-wizardry-notebook|2026-11-19T20:25:07.780000
@@ -1970,6 +1974,8 @@ kernel|mizeroluckygall/quantum-circuits-33-62521-one-norm-kink-loader|2026-12-06
 kernel|mizeroluckygall/quantum-circuits-33-62524-guarded-dqi-uncompute|2026-12-08T10:55:46.990000
 kernel|mizeroluckygall/quantum-circuits-33-62524-guarded-dqi-uncompute|2026-12-08T11:16:17.787000
 kernel|mizeroluckygall/quantum-circuits-33-62699-cost-surface-release|2026-12-09T17:27:51.667000
+kernel|mizeroluckygall/quantum-circuits-33-6319-3-220-ccx-chem-loader|2026-12-09T17:27:51.667000
+kernel|mizeroluckygall/quantum-circuits-33-6319-3-220-ccx-chem-loader|2026-12-10T03:54:18.737000
 kernel|mizeroluckygall/quantum-circuits-37q-split-block-refit|2026-11-21T06:23:08.997000
 kernel|mizeroluckygall/quantum-circuits-39q-portfolio-refit|2026-11-20T17:01:57.323000
 kernel|mizeroluckygall/quantum-circuits-4-022-toffoli-chemistry-loaders|2026-11-20T08:55:13.153000

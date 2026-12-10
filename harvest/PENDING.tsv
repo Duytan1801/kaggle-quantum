@@ -1,11 +1,14 @@
+kernel	manwithacat/the-real-150k-was-the-friends-we-made	2026-12-10 04:03:32	The Real $150K Was the Friends We Made	manwithacat	2026-12-10T04:02:39.407000	comp-kernels
+kernel	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	2026-12-10 04:03:32	VQCC EDA, errors, ablation, explainability, etc	Ghazaros Barseghyan	2026-12-10T04:00:20.583000	comp-kernels
+kernel	mizeroluckygall/quantum-circuits-33-6319-3-220-ccx-chem-loader	2026-12-10 04:03:32	Quantum Circuits | 33.6319 3,220-CCX Chem Loader	Mizero Lucky Gall	2026-12-10T03:54:18.737000	comp-kernels
+kernel	kalidenaiarys/vqcc-apex-chemistry-offset-refit	2026-12-10 03:53:17	VQCC | Apex Chemistry Offset Refit	Kaliden Aiarys	2026-12-10T03:52:30.027000	comp-kernels
+dataset	manwithacat/vqcc-apache-public-circuits	2026-12-10 04:03:35	VQCC public circuits (Apache-2.0)	manwithacat	2026-12-10T03:41:34.090000	search:vqcc
 dataset	ozertuu/quantum-sim-linalg-cache	2026-12-10 02:27:40	Quantum Sim Linalg Cache	ozertuu	2026-12-10T02:23:34.313000	global-updated
 kernel	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-62699	2026-12-10 02:17:27	QCC | Past the One-Norm Kink | LB 33.62699	goodpjw2008	2026-12-10T02:10:20.813000	comp-kernels
 kernel	maoxin123/qcc-33-632-3-220-ccx-chemistry-loader	2026-12-10 02:27:39	QCC 33.632 | 3,220-CCX Chemistry Loader	maoxin123	2026-12-10T01:58:52.030000	comp-kernels
 kernel	maoxin123/qcc-33-625-3-224-ccx-chemistry-loader	2026-12-10 02:07:14	QCC 33.625 | 3,224-CCX Chemistry Loader	maoxin123	2026-12-10T01:58:52.030000	comp-kernels
 kernel	jakomina/kickmix-v1	2026-12-10 01:52:54	kickmix-v1	Jacobo Tlacaelel Mina Rodriguez (jako)	2026-12-10T01:43:07.193000	comp-kernels
-dataset	manwithacat/vqcc-apache-public-circuits	2026-12-10 01:55:32	VQCC public circuits (Apache-2.0)	manwithacat	2026-12-10T01:35:05.443000	user:manwithacat
 kernel	lestep/vqcc-hybrid-v36	2026-12-10 01:01:49	VQCC  Hybrid V36	Leonid Stepanov	2026-12-10T00:57:05.427000	comp-kernels
-kernel	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	2026-12-10 00:17:05	VQCC EDA, errors, ablation, explainability, etc	Ghazaros Barseghyan	2026-12-10T00:15:52.430000	comp-kernels
 kernel	leoprovorov/the-unbearable-lightness-of-quantum-circuits	2026-12-10 00:06:53	🪶 The Unbearable Lightness of Quantum Circuits	AlekseiProvorov	2026-12-10T00:00:37.583000	comp-kernels
 kernel	proamari/qcc-field-guide-inside-the-15-angle-loaders	2026-12-09 23:56:40	QCC Field Guide: Inside the 15 Angle Loaders	Marina Afanaseva	2026-12-09T22:49:04.647000	comp-kernels
 kernel	evgendvorkin/spectra-to-structures-deep-eda-molecular-clues	2026-12-10 00:49:15	🧬Spectra to Structures Deep EDA & Molecular Clues	evgendvorkin	2026-12-09T21:27:32.107000	user:evgendvorkin

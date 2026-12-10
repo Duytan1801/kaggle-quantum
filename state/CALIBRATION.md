@@ -1098,3 +1098,14 @@ invsqrt 19ac00a3 ⇒ GM **33.62642** (+0.00121 over v165's 33.62521).
 moat-lab official receipt (306,423,123,329.59, **1 value error**, net −0.049 GM)
 and not submitted. The 33.62700 public kernel uses the already-killed d856de9b
 DQI and its title is a projection, not an observed LB score. Submission ref 59627520, gate sha 1f22dd074571a4e5. **MEASURED: 33.62620 COMPLETE** (predicted 33.62642, error -0.00022) = **+0.00099 over v165 33.62521** — the first score gain since v163.
+
+### 2026-12-10 — v169 / v170 predictions vs measured
+
+* v169 (submitted ref 59633600): NEW verified chemistry table b324f7ea (official
+  244,114,635.975 vs v168's 244,220,532.916) + official-zero-error DQI 4b572141 +
+  invsqrt 19ac00a3. **Predicted 33.63106** (+0.00486 over v168's measured 33.62620).
+* v170 (submitted ref 59634359): Apex offset-refit table 39e4f582 (official
+  244,113,710.947, 925 better than v169's chemistry) + identical DQI/invsqrt.
+  **Predicted 33.63110** (+0.00004 over v169). Both await COMPLETE.
+* The public 33.63185 kernels bundle the KILLED d856de9b DQI; only their verified
+  chemistry was adopted, never their DQI bytes.
