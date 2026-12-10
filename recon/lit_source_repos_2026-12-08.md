@@ -125,3 +125,15 @@ Break-even at Q=865 (our formula): T ≤ 318,972 x (900/865)^2 = 344,681.
 The prefix alone spends 101,192 of that budget and the family's whole circuit
 spends 384,003 → over budget by 39,322 even at 11 fewer qubits than ours.
 Two independent measurements dominate the family.
+
+## Family surface measured through the lab builder
+
+| variant | static T | Q | note |
+|---|---:|---|---|
+| integration_v7 | 384,003 | 889 | the shipped package build (sha 7cbe8ecf) |
+| integration_v6 | 383,992 | 889 | sha e69fd546, 45,821,580 ops, 130 s |
+| integration_v5b | — | — | build fails: NATIVE_COMPONENT_GATES.json absent (needs `prepare_component_gates.py`) |
+| integration_v4 / v5 | — | — | pinned hosts only |
+
+Both buildable points are dominated by our 900 q / 318,972 circuit. The value is
+the BUILD PATH: `worker` → `dqi_gen` builder → measured (Q, static T) in ~130 s.

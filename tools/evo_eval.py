@@ -338,6 +338,48 @@ def build_source(cfg: dict, work: Path) -> dict:
     return out
 
 
+def build_dqi_gen(cfg: dict, work: Path) -> dict:
+    """Build a DQI from the durable public generator source (2026-12-08).
+
+    ACTIVE_BUILD had "no in-place decoder source / no KMX assembler exists on
+    disk" as its blocker.  Both now do (`work/gens/b05204047elias_dqi_889q_generator`,
+    Apache-2.0, byte-reproducible), so the lab can build and PRICE generator
+    variants: each takes ~130-170 s and reports measured (Q, static Toffoli).
+
+    This is research-only: the built bytes are never submitted and never reach
+    the official gate (they are 400 MB and dominated anyway).
+    """
+    variant = str(cfg.get('variant', 'integration_v7'))
+    stable = ROOT / "work/evo/source_intake" / f"dqigen_{work.name}"
+    stable.mkdir(parents=True, exist_ok=True)
+    began = time.monotonic()
+    p = run([str(PY), str(ROOT / 'work/tools/dqi_gen_build.py'),
+             '--variant', variant, '--work', str(stable)],
+            timeout=int(cfg.get('timeout', 2400)), capped=False)
+    res = {}
+    rp = stable / variant / 'gen_result.json'
+    if rp.exists():
+        try:
+            res = json.loads(rp.read_text())
+        except Exception:                               # noqa: BLE001
+            pass
+    out = {"rc": p.returncode, "elapsed": time.monotonic() - began,
+           "result": {k: res.get(k) for k in
+                      ('variant', 'Q', 'static_T', 'ops', 'bytes', 'sha256',
+                       'status')},
+           "stderr_tail": p.stderr[-1500:] or (res.get('error') or '')[-1500:]}
+    if res.get('status') not in ('MEASURED', 'BUILT_NO_STATS'):
+        out['error'] = (res.get('error') or p.stderr or p.stdout or 'unknown')[-1500:]
+        return out
+    out['source_only'] = True
+    out['sha256'] = res.get('sha256')
+    out['source_metrics'] = {
+        'Q': int(res.get('Q') or 0), 'ops': int(res.get('ops') or 0),
+        'toffoli_like': int(res.get('static_T') or 0),
+    }
+    return out
+
+
 def build(cfg: dict, work: Path) -> dict:
     b = cfg.get("builder")
     if b == "artifact":
@@ -350,6 +392,8 @@ def build(cfg: dict, work: Path) -> dict:
         return build_dqi_edit(cfg, work)
     if b == "source":
         return build_source(cfg, work)
+    if b == "dqi_gen":
+        return build_dqi_gen(cfg, work)
     return {"rc": 1, "error": f"unknown builder {b!r}"}
 
 
@@ -440,7 +484,7 @@ def evaluate(cid: int, official: str = "auto", full: bool = False) -> dict:
     # ---- external source repo: price its published numbers, then STOP.
     # No .kmb exists for a source candidate, so kmb_stats would fail; and it
     # must never reach the official gate (those bytes are not ours to submit).
-    if cfg.get("builder") == "source":
+    if cfg.get("builder") in ("source", "dqi_gen"):
         f = b["source_metrics"]
         res = b.get("result") or {}
         E.record(cid, "static", "PASS", features=f,

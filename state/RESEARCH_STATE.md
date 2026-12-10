@@ -3797,3 +3797,38 @@ helper-lifetime contract, which is the raw material for our own re-composition �
 but the arithmetic (384k T for the same function) is 20% worse than ours, so the
 decoder ARCHITECTURE in that lineage is not the lever; only its scheduling at
 25 helpers is.
+
+### 2026-12-08 11:0x — H199 delivered: the generator is wired into the lab as a BUILD mechanism
+
+`work/tools/dqi_gen_build.py` + `build_dqi_gen` in `evo_eval.py` + `dqi_gen_configs()`
+in `evo_seed.py` turn the public generator into a priced lab mechanism. Verified
+end-to-end: candidate c2308 (`dqigen_integration_v6`) → **BUILT in 130.6 s**, Q=889,
+static_T=**383,992**, 45,821,580 ops, sha **e69fd546** (byte-identical to the vendor
+package build). The five variants are enqueued (c2305-c2309) and research-only
+(`source_only=true`, never the official gate).
+
+Measured family surface (static Toffoli, all at Q=889):
+
+| variant | static T | verdict vs our 900q/318,972 |
+|---|---:|---|
+| integration_v4 | not built (no pinned components) | — |
+| integration_v5b | fails: missing NATIVE_COMPONENT_GATES.json | needs `prepare_component_gates.py` |
+| integration_v6 | **383,992** | Q²T 3.026e11 vs our 2.581e11 → 17.3% worse |
+| integration_v7 | 384,003 | Q²T 3.035e11 → 17.6% worse |
+
+So the family's best point is 17% worse. The lane's remaining work is a source edit
+(helper-lifetime schedule) and a rebuild — which now takes one command.
+
+### 2026-12-10 00:4x — H200: v167 hybrid — the first verified chemistry improvement paired with an older but zero-failure DQI
+
+New public releases after the 2026-12-08 frontier shift use `d856de9b` (the
+measurement-guarded DQI we KILLED: +0.85% cost, 2 value errors at default salt)
+plus a **new chemistry word table** (`dfthcsos/submission.npz` sha 284ab474,
+15 re-hashed loaders). I verified the chemistry member with the UNMODIFIED
+official `dfthcsos/verify.py`: **PASS**, score **244,220,532.916** vs our
+244,258,684.750 (**−0.0156%**), λ_eff **46.8614906** vs our 46.8615279, T
+**12,868** vs 12,870, Q=405 unchanged. Combined with our DQI that is
+**+0.00175 GM → 33.62696**; the 33.62700 kernel title is a PROJECTION, not an
+observed LB score (not found in the board pages), and its DQI is the killed one.
+
+H200 | **Submit the v167 hybrid = new verified chemistry + 3fb3bafb DQI + our byte-identical invsqrt** | NEW/TESTING — `work/trees/v167/` (18 files, sha table `work/sha_tables/sha_table_v167.txt`). Our exact 0af13d33 bytes were pruned from every local/mirror/Kaggle source (public pool moved to d856de9b), so the hybrid uses the older `3fb3bafb`, reported 305,020,134,069 zero-failure (vs our 305,026,837,208.251 — essentially tied). Pre-registered kill: moat-lab official DQI receipt with cost > 305,026,837,208.251 or any value/phase error. On PASS: gate + submit. If it fails, the chemistry improvement is still banked as a verified recipe for the next rebuild.

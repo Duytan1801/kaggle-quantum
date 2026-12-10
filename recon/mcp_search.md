@@ -1,24 +1,27 @@
 # MCP ACTIVE SEARCH — paper candidate pool
 
-Generated 2026-12-08 10:21 UTC by `harness/mcp_search.py` (run 44).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
+Generated 2026-12-10 00:08 UTC by `harness/mcp_search.py` (run 45).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
 
-**2 NEW candidate(s)** (never surfaced before) and **101 still-un-adjudicated** candidate(s) from earlier wakes.
+**4 NEW candidate(s)** (never surfaced before) and **102 still-un-adjudicated** candidate(s) from earlier wakes.
 A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.md`.
 
 ## NEW this wake
 
 | arXiv id | published | leg | title | query |
 |---|---|---|---|---|
-| doi:10.5281/zenodo.24614971 | 2026-11-28 | chemistry-loader | Evocative structures: Reflexive stochastic magmas as an informational baseline for evolutionary and life processes, cognition and mathematics | `algebraic-decomp` |
-| doi:10.17613/x3v03-kff11 | 2026-11-11 | chemistry-loader | Neutrosophic Quantum Computing | `algebraic-decomp` |
+| 2612.13434 | 2026-12-08 | invsqrt | Overlapotron: Zero-Shot Molecular Transfer for Quantum State Preparation | `amplitude-amplification` |
+| 2612.12829 | 2026-12-08 | invsqrt | Norm-Tight Block-Encodings for Quantum Matrix Functions: Unifying Fractional Dynamics and Non-Hermitian Polynomials | `amplitude-amplification` |
+| 2612.13462 | 2026-12-08 | chemistry | Beyond Exact Equivalence: Verifying Approximate Quantum Compilation with Pauli Propagation | `chemistry-hamiltonian` |
+| 2612.12736 | 2026-12-08 | chemistry | Nested Local Optimization of Tensor-Network Contraction Trees for Quantum Simulation | `tensor-contraction` |
 
 ## Still un-adjudicated (surfaced earlier — read or close them)
 
 | arXiv id | published | leg | title | first seen | query |
 |---|---|---|---|---|---|
-| doi:10.3390/electronics15174014 | 2026-9-4 | all | DIFT: Division- and Inverse-Square-Root-Free Fixed-Point Approximation of Transformer Normalization for Hardware-Oriented Inference | 2026-12-02 | `competition-task-vocab` |
+| doi:10.3390/quantum8030079 | 2026-8-14 | dqi | Systematic Synthesis and Optimization of Reversible Quantum Circuits via MINLP, Toffoli Permutation, and Local Search | 2026-12-02 | `dqi-chien-forney` |
 | doi:10.3390/quantum8030079 | 2026-8-14 | dqi | Systematic Synthesis and Optimization of Reversible Quantum Circuits via MINLP, Toffoli Permutation, and Local Search | 2026-12-02 | `dqi-berlekamp-massey` |
-| doi:10.3390/info17080733 | 2026-7-29 | all | SRE-IDF: A Square Root Exponential Inverse Document Frequency Weighting Scheme for Automated Short Answer Grading | 2026-12-02 | `competition-task-vocab` |
+| doi:10.1007/s10601-026-09399-0 | 2026-7-18 | dqi | Optimizing multiple-control Toffoli quantum circuit design with constraint programming | 2026-12-02 | `dqi-chien-forney` |
+| doi:10.31224/6865 | 2026-4-19 | dqi | Systematic Optimization of Quantum Circuits via Toffoli Permutation and Local Search | 2026-12-02 | `dqi-chien-forney` |
 | 2612.11332 | 2026-12-07 | invsqrt | State preparation by Grover-type amplification in dimension-reducing Hilbert spaces | 2026-12-08 | `amplitude-amplification` |
 | 2612.10810 | 2026-12-07 | invsqrt | Entanglement-aware Quantum States Preparation via Local-Unitary Normalization and Graph Search | 2026-12-08 | `amplitude-amplification` |
 | 2612.10263 | 2026-12-07 | invsqrt | Tight Bounds for Magic T-State Preparation | 2026-12-08 | `amplitude-amplification` |
@@ -42,10 +45,8 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | 2611.40851 | 2026-11-30 | chemistry | Scalable Multi-GPU Multiset Tensor Network State for Quantum Dynamics | 2026-12-02 | `tensor-contraction` |
 | 2611.41566 | 2026-11-30 | all | Implications of Sub-Exponential Counting for Quantum Advantage | 2026-12-02 | `exact-cover-search` |
 | 2612.00320 | 2026-11-30 | invsqrt | Resource-Efficient Quantum Implementation of the Stockwell Transform | 2026-12-03 | `ancilla-space-tradeoff` |
-| 2611.39896 | 2026-11-29 | invsqrt | Integration Amplitude Loading as a General Primitive for Quantum Monte Carlo Integration in Finance | 2026-12-01 | `amplitude-amplification` |
 | 2611.39639 | 2026-11-29 | chemistry | Resource-Efficient Counterdiabatic VQE in Symmetry-Reduced Active Spaces | 2026-12-01 | `chemistry-hamiltonian` |
 | 2611.39899 | 2026-11-29 | dqi | Symmetry-Reduced Optimization of Quantum-Controlled Causal Order for Multiparameter Metrology | 2026-12-03 | `dqi-rev-lower-bound` |
-| doi:10.66977/xsci.2611.005e | 2026-11-28 | all | Nine Days on P vs NP with AI: Faster Path Search and the Worst-Case Cost of Changing One Answer | 2026-12-03 | `reversible-synthesis-bound` |
 | 2611.37787 | 2026-11-27 | chemistry | Analog preparation of absolutely maximally entangled states | 2026-12-01 | `chemistry-hamiltonian` |
 | doi:10.1088/2631-8695/aec0fe | 2026-11-27 | dqi | Experimental realisation of reversible quantum half adder and half-subtractor on IBM quantum device with coherence–decoherence noise analysis | 2026-12-02 | `dqi-berlekamp-massey` |
 | 2611.36406 | 2026-11-26 | chemistry | Efficient local counterdiabatic driving | 2026-12-01 | `chemistry-hamiltonian` |
@@ -53,11 +54,12 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | 2611.35335 | 2026-11-25 | chemistry | A common-gate-set, accuracy-matched comparison of quantum thermal-state preparation algorithms | 2026-12-01 | `chemistry-hamiltonian` |
 | 2611.34266 | 2026-11-25 | chemistry | Quantum Algorithm for Direct Estimation of Energy-Level Differences via Quantum Dynamics Simulation | 2026-12-01 | `chemistry-hamiltonian` |
 | 2611.35237 | 2026-11-25 | chemistry | Sidestepping the Sign Problem with Tensor Networks for Lattice Gauge Theory | 2026-12-01 | `tensor-contraction` |
-| 2611.31458 | 2026-11-23 | chemistry | A fermionic framework for quantum machine learning benchmarks | 2026-12-03 | `chemistry-hamiltonian` |
+| 2611.34889 | 2026-11-25 | all | The Price of Quantum Advantage in Computational Chemistry | 2026-12-03 | `competition-task-vocab` |
 | 2611.25352 | 2026-11-19 | dqi | Compiling Constraints into Neuromorphic Ising Machines | 2026-12-01 | `qldpc-syndrome` |
 | 2611.26604 | 2026-11-19 | chemistry | Scalable Simulation of Strongly Correlated Fermions with Neural Gaussian Tensor Networks | 2026-12-01 | `tensor-contraction` |
 | 2611.22621 | 2026-11-17 | dqi | Entanglement Lower Bounds for Symmetric Quantum Circuits | 2026-12-03 | `dqi-rev-lower-bound` |
 | 2611.19801 | 2026-11-15 | chemistry | Exact environment checkpointing for memory-limited DMRG and TDVP | 2026-12-01 | `tensor-contraction` |
+| 2611.16398 | 2026-11-12 | all | Loss of the quadratic speedup in Grover search under local and coherent noise | 2026-12-03 | `competition-task-vocab` |
 | 2611.13852 | 2026-11-10 | chemistry | Assessing the expressive power of a gauge-invariant PEPS ansatz across a topological phase transition | 2026-12-01 | `tensor-contraction` |
 | 2611.12985 | 2026-11-08 | dqi | Parametric Proof-Carrying Compilation for Quantum Error-Correction | 2026-12-01 | `qldpc-syndrome` |
 | 2611.11044 | 2026-11-08 | chemistry | Exact sampling beyond Fock inputs and linear optics: photon-number superpositions, photonic matrix-product states, adaptive and non-linear circuits | 2026-12-01 | `tensor-contraction` |
@@ -69,13 +71,14 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | 2610.40988 | 2026-10-29 | all | Variational Programs with Open Clocks | 2026-12-01 | `dyadic-rotation` |
 | 2610.40573 | 2026-10-29 | dqi | What Can Be Computed with Indefinite Causal Structure? | 2026-12-03 | `dqi-rev-lower-bound` |
 | 2610.38193 | 2026-10-28 | dqi | Barren Plateaus in Quantum Linear Combinations: Interference and Lie-Algebraic Control | 2026-12-03 | `dqi-rev-lower-bound` |
+| 2610.37839 | 2026-10-27 | all | Shor's algorithm compiled on cat qubits: 22 593 qubits for RSA-2048 in 3.14 days | 2026-12-02 | `competition-task-vocab` |
 | 2610.36070 | 2026-10-26 | dqi | Equilibrium Learning of Quantum Circuits | 2026-12-03 | `dqi-rev-lower-bound` |
+| 2610.33834 | 2026-10-24 | all | Initial-State Preparation for Strongly Correlated Molecules from Matrix Product States: Benchmarking and Environment-Aware Divide-and-Conquer Compilation | 2026-12-03 | `competition-task-vocab` |
 | 2610.33139 | 2026-10-23 | dqi | The Cost of a Real Grover Oracle: Minecraft Seed Search from Software to Quantum Hardware | 2026-12-02 | `dqi-hmr-uncompute` |
 | 2610.33139 | 2026-10-23 | invsqrt | The Cost of a Real Grover Oracle: Minecraft Seed Search from Software to Quantum Hardware | 2026-12-02 | `ancilla-space-tradeoff` |
-| 2610.31554 | 2026-10-22 | chemistry | ArcTN: Efficient Tensor-Network Contraction Planning for Quantum Circuit Simulation | 2026-12-01 | `tensor-contraction` |
 | 2610.23405 | 2026-10-16 | invsqrt | Quantum Circuits for Variable-Coefficient Vlasov Dynamics via Schrödingerisation | 2026-12-03 | `ancilla-space-tradeoff` |
+| 2610.20515 | 2026-10-14 | all | Petz Recovery through a Single Polar Transformation for Approximate Quantum Error Correction | 2026-12-03 | `competition-task-vocab` |
 | 2610.13283 | 2026-10-09 | dqi | Circuit Design Problems in Binary Polynomial Quantum Optimization | 2026-12-03 | `dqi-rev-lower-bound` |
-| 2610.13283 | 2026-10-09 | all | Circuit Design Problems in Binary Polynomial Quantum Optimization | 2026-12-03 | `reversible-synthesis-bound` |
 | 2610.06753 | 2026-10-05 | dqi | Discovering New Problems for Decoded Quantum Interferometry | 2026-12-01 | `decoded-interferometry` |
 | 2610.06667 | 2026-10-05 | dqi | Quantum Gibbs State Preparation via Relative Decoding: From Fast-Mixing Sources to Broader Target Classes | 2026-12-01 | `decoded-interferometry` |
 | 2610.06807 | 2026-10-05 | dqi | Polynomial-time classical algorithms for mean-field models up to the glass transition | 2026-12-03 | `dqi-rev-lower-bound` |
@@ -83,53 +86,59 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | 2610.03697 | 2026-10-02 | dqi | On The Complexity of Redundancy-Free Quantum Hamiltonians | 2026-12-01 | `decoded-interferometry` |
 | 2610.03645 | 2026-10-02 | dqi | Exponential quantum space advantage in random data streams | 2026-12-01 | `decoded-interferometry` |
 | 2610.03566 | 2026-10-02 | dqi | Gibbs state preparation through quantum decoding | 2026-12-01 | `decoded-interferometry` |
+| 2610.03393 | 2026-10-02 | all | Multivariate quantum signal processing with optimal query complexity | 2026-12-03 | `competition-task-vocab` |
 | 2610.02029 | 2026-10-01 | all | (A Variant of) Clifford Circuit Synthesis is NP-Complete | 2026-12-01 | `exact-cover-search` |
 | 2610.03800 | 2026-10-01 | dqi | Exponentially Compressed and Garbage-Free Alias Sampling for Polynomial State Preparation | 2026-12-02 | `dqi-hmr-uncompute` |
 | 2610.03800 | 2026-10-01 | invsqrt | Exponentially Compressed and Garbage-Free Alias Sampling for Polynomial State Preparation | 2026-12-02 | `ancilla-space-tradeoff` |
+| doi:10.36227/techrxiv.176948226.67196109/v1 | 2026-1-27 | dqi | A Quantum Cost 9 Reversible Full Adder with Single-Toffoli Complexity | 2026-12-02 | `dqi-chien-forney` |
 | doi:10.36227/techrxiv.176948226.67196109/v1 | 2026-1-27 | dqi | A Quantum Cost 9 Reversible Full Adder with Single-Toffoli Complexity | 2026-12-02 | `dqi-berlekamp-massey` |
 | 2609.39448 | 2026-09-30 | invsqrt | Parallel classical simulation of noisy shallow circuits: no quantum advantage in 1D | 2026-12-03 | `ancilla-space-tradeoff` |
+| 2609.39941 | 2026-09-30 | all | Fast and Sure-ious Quantum Process Tomography | 2026-12-03 | `competition-task-vocab` |
 | 2609.36574 | 2026-09-29 | dqi | Shared Phase Arithmetic for Parallel Quantum Rotations | 2026-12-02 | `dqi-hmr-uncompute` |
+| 2609.36694 | 2026-09-29 | all | Optimized Randomized Hamiltonian Simulation via Average-Error Analysis | 2026-12-03 | `competition-task-vocab` |
 | 2609.31605 | 2026-09-25 | invsqrt | Measurement-Based Uncomputation from an Error Correction Perspective | 2026-12-01 | `measurement-based` |
 | 2609.28882 | 2026-09-24 | invsqrt | Efficient Record-and-Replay Arithmetic for Quantum Elliptic-Curve Point Addition | 2026-12-02 | `ancilla-space-tradeoff` |
 | 2609.26591 | 2026-09-22 | invsqrt | A New Method For Manipulating Circuits, Application To Quantum Adders | 2026-12-03 | `ancilla-space-tradeoff` |
+| 2609.17835 | 2026-09-15 | all | Depth analysis of the Quantum Approximate Optimization Algorithm with a Grover mixer | 2026-12-03 | `competition-task-vocab` |
 | 2609.16208 | 2026-09-14 | all | Link-middle-cut lower bounds for Clifford circuit synthesis | 2026-12-01 | `exact-cover-search` |
-| doi:10.5281/zenodo.22693784 | 2026-09-10 | chemistry-loader | Quantum Measurement under AASC | 2026-12-02 | `algebraic-decomp` |
 | 2609.11153 | 2026-09-10 | chemistry-loader | Optimal T-Count for Block Encodings of Fermionic and Spin Hamiltonians | 2026-12-03 | `classical-control-loading` |
 | 2609.09147 | 2026-09-08 | dqi | Green's Functions from Sample-based Krylov Quantum Diagonalization: An Impurity Solver for Dynamical Mean-Field Theory | 2026-12-03 | `dqi-modular-arith` |
 | 2609.05737 | 2026-09-04 | all | SAQC: A SAT-Aware Compilation Framework for QAOA-Based Quantum Optimization | 2026-12-01 | `exact-cover-search` |
 | 2609.05737 | 2026-09-04 | dqi | SAQC: A SAT-Aware Compilation Framework for QAOA-Based Quantum Optimization | 2026-12-01 | `dqi-hmr-uncompute` |
 | 2608.26840 | 2026-08-27 | chemistry-loader | Quantum Rare-Event Estimation for Ising Graphical Models with Belief-Propagation State Preparation | 2026-12-03 | `factorized-boolean` |
 | 2608.22801 | 2026-08-24 | all | An Exactness Barrier for ZX-Calculus Optimization of Synthesized Clifford+T Circuits | 2026-12-01 | `lutsynth-peephole` |
-| openalex:W7201930845 | 2026-08-08 | chemistry-loader | Accelerating Quantum Chemistry through Compressed Hamiltonian Representation and Efficient Quantum Analytic Energy Gradient Algorithms | 2026-12-02 | `algebraic-decomp` |
-| 2607.27971 | 2026-07-30 | all | Optimizing Memory Efficiency and Index Ordering to Simulate Quantum Circuits Using Tensor Decision Diagrams | 2026-12-03 | `reversible-synthesis-bound` |
 | 2607.13816 | 2026-07-15 | dqi | Quantum Algorithm for Elliptic Curve Discrete Logarithms with Space-Efficient Point Addition | 2026-12-02 | `dqi-modular-arith` |
 | 2607.11713 | 2026-07-13 | invsqrt | Quantum Arithmetic Circuits in Public-Key Cryptography | 2026-12-01 | `measurement-based` |
 | 2607.06219 | 2026-07-07 | dqi | Classical Reversible Computation by Quantum Coherence | 2026-12-02 | `dqi-hmr-uncompute` |
+| 2606.30741 | 2026-06-29 | chemistry-loader | Theory and practice of Trotter product formulas for quantum chemistry | 2026-12-01 | `algebraic-decomp` |
 | 2605.24182 | 2026-05-22 | chemistry-loader | Quantum-Adaptive KS($\varphi$): A Parameterized Three-Qubit Gate Family Embedding Toffoli with Measurement-Free Phase Kickback and Intrinsic Error Non-Amplification | 2026-12-01 | `relative-phase-toffoli` |
-| openalex:W7204503624 | 2026-04-28 | all | End-to-End Quantum Circuit Optimization using ZX-Calculus | 2026-12-03 | `reversible-synthesis-bound` |
-| 2604.13812 | 2026-04-15 | all | AlphaCNOT: Learning CNOT Minimization with Model-Based Planning | 2026-12-03 | `reversible-synthesis-bound` |
-| doi:10.2478/qic-2026-0008 | 2026-03-01 | all | Quantum Circuit Optimization Techniques: A Literature Survey | 2026-12-03 | `reversible-synthesis-bound` |
+| 2604.25962 | 2026-04-28 | all | Coherent Rollout Oracles for Finite-Horizon Sequential Decision Problems | 2026-12-03 | `reversible-synthesis-bound` |
 | 2602.13472 | 2026-02-13 | dqi | Non-Uniform Quantum Fourier Transform | 2026-12-02 | `dqi-additive-fft` |
 | 2602.11603 | 2026-02-12 | dqi | Dissipative continuation for ground-state preparation at chemical transition states | 2026-12-02 | `dqi-conditional-routing` |
-| openalex:W7236952839 | 2026-01-01 | all | Quantum Algorithms for Constraint Optimization and Circuit Synthesis. A NISQ journey | 2026-12-02 | `reversible-synthesis-bound` |
+| 2602.09302 | 2026-02-10 | all | A Theory for Probabilistic Polynomial-Time Reasoning | 2026-12-03 | `reversible-synthesis-bound` |
+| doi:10.67698/pjpcr.2026.0189 | 2026 | dqi | Variational Quantum Eigensolver Resource Estimation for Molecular Hydrogen Chains on Near-Term Fault-Tolerant Hardware: Circuit Depth, Gate Count, and Error Mitigation Overhead | 2026-12-02 | `dqi-chien-forney` |
 | doi:10.2139/ssrn.7345875 | 2026 | dqi | Universal Half-Quantum Conductance Reduction by a Compensated Electromagnetic Barrier in a Quantum Wire | 2026-12-02 | `dqi-berlekamp-massey` |
 | doi:10.2139/ssrn.7451155 | 2026 | dqi | Nonvolatile reversible switching between aferromagnetic semiconductor and a half-metal in aT-CoCl2/Al2S3 multiferroic heterostructure | 2026-12-02 | `dqi-berlekamp-massey` |
-| doi:10.21203/rs.3.rs-7980062/v1 | 2025-12-8 | all | Qrisp Implementation and Resource Analysis of a T-Count-Optimized Non-Restoring Quantum Square-Root Circuit | 2026-12-02 | `competition-task-vocab` |
 | 2512.24982 | 2025-12-31 | invsqrt | Any Clifford+T circuit can be controlled with constant T-depth overhead | 2026-12-01 | `measurement-based` |
-| doi:10.1088/1361-6420/ae2e38 | 2025-12-30 | all | An iterative algorithm for the square-root Lasso | 2026-12-02 | `competition-task-vocab` |
 
 ## Abstract snippets — the triage evidence
 
-* **doi:10.5281/zenodo.24614971** — Evocative structures: Reflexive stochastic magmas as an informational baseline for evolutionary and life processes, cognition and mathematics  *(NEW)*
-  * We introduce evocative structures, a framework in which life processes, cognition, and mathematics are instances of one mathematical object. The basic object is a stochastic magma: a countable set of expressions whose binary interaction returns a subprobability distribution and can fail. Language models motivate the definition; the theorems concern semimeasures and the universal mixture of algorithmic information the
-* **doi:10.17613/x3v03-kff11** — Neutrosophic Quantum Computing  *(NEW)*
-  * Quantum computing has emerged as one of the most important developments at the intersectionof mathematics, physics, computer science, and information theory. By exploitingthe principles of quantum mechanics, including superposition, entanglement, interference,and measurement, quantum computation provides a distinctive framework for processinginformation. Its mathematical foundations have inspired extensive research i
-* **doi:10.3390/electronics15174014** — DIFT: Division- and Inverse-Square-Root-Free Fixed-Point Approximation of Transformer Normalization for Hardware-Oriented Inference
-  * On resource-constrained edge hardware, fixed-point Transformer inference is constrained by GEMM kernels and non-GEMM normalization paths. In LayerNorm and Softmax, division, inverse square root, and denominator reciprocal operations complicate fixed-point datapath design. We propose DIFT (Division and Inverse-Square-root-Free Transformer normalization), a fixed-point scheme that removes division and inverse square ro
+* **2612.13434** — Overlapotron: Zero-Shot Molecular Transfer for Quantum State Preparation  *(NEW)*
+  * Fault-tolerant quantum algorithms for chemistry need an initial state with high overlap with the target state. Current methods build that state for one molecule at a time, from a classical solution of that same molecule or from a per-molecule quantum optimization. In this paper,… [truncated]
+* **2612.12829** — Norm-Tight Block-Encodings for Quantum Matrix Functions: Unifying Fractional Dynamics and Non-Hermitian Polynomials  *(NEW)*
+  * Unitary block-encodings of matrix functions $f(A)/C$ use $\mathcal{O}(C\|u_0\|/\|f(A)u_0\|)$ state-preparation queries, yet structure-blind scales $C$ can exceed the optimal class norm $C_\star$ exponentially. We introduce norm-tight output block-encodings ($C=Θ(C_\star)$) attain… [truncated]
+* **2612.13462** — Beyond Exact Equivalence: Verifying Approximate Quantum Compilation with Pauli Propagation  *(NEW)*
+  * Trustworthy quantum computing requires verifying that compilation preserves circuit functionality within an acceptable error budget, particularly in the era of AI-proposed and implemented optimizations. Transformations such as Clifford+T synthesis introduce controlled approximati… [truncated]
+* **2612.12736** — Nested Local Optimization of Tensor-Network Contraction Trees for Quantum Simulation  *(NEW)*
+  * Exact contraction of finite tensor networks is a central task in the classical simulation of quantum many-body systems and quantum circuits, but its arithmetic cost depends on the contraction tree. Local optimization improves a tree one window at a time, but the exponential cost… [truncated]
 * **doi:10.3390/quantum8030079** — Systematic Synthesis and Optimization of Reversible Quantum Circuits via MINLP, Toffoli Permutation, and Local Search
   * The synthesis of efficient reversible logic circuits is critical for fault-tolerant quantum computing (FTQC). The primary motivation of this work is to overcome the inherent disadvantages of existing synthesis techniques: approximate heuristic methods often miss optimal solutions, while pure exact computational methods suffer from combinatorial explosion on deep circuits. While the strict NCT library (NOT, CNOT, Toff
-* **doi:10.3390/info17080733** — SRE-IDF: A Square Root Exponential Inverse Document Frequency Weighting Scheme for Automated Short Answer Grading
-  * Grading short answers on a large scale is a significant challenge for academic institutions and online learning platforms. This study proposes a Square Root Exponential Inverse Document Frequency (SRE-IDF) weighting scheme to address this challenge. The proposed SRE-IDF scheme reshapes the decay curve of the traditional IDF. It suppresses common filler terms while preserving the discriminative importance of concept-b
+* **doi:10.3390/quantum8030079** — Systematic Synthesis and Optimization of Reversible Quantum Circuits via MINLP, Toffoli Permutation, and Local Search
+  * The synthesis of efficient reversible logic circuits is critical for fault-tolerant quantum computing (FTQC). The primary motivation of this work is to overcome the inherent disadvantages of existing synthesis techniques: approximate heuristic methods often miss optimal solutions, while pure exact computational methods suffer from combinatorial explosion on deep circuits. While the strict NCT library (NOT, CNOT, Toff
+* **doi:10.1007/s10601-026-09399-0** — Optimizing multiple-control Toffoli quantum circuit design with constraint programming
+  * Abstract As quantum technology advances, the efficient design of quantum circuits has become an important area of research. This paper provides an introduction to the MCT quantum circuit design problem for reversible Boolean functions with the necessary background in quantum computing to comprehend the problem. While this is a well-studied problem, optimization models that minimize the true objective have only been e
+* **doi:10.31224/6865** — Systematic Optimization of Quantum Circuits via Toffoli Permutation and Local Search
+  * The synthesis of efficient reversible logic circuits is critical for fault-tolerant quantum computing. While standard libraries often treat the Toffoli gate as an atomic unit, its realization in the NCV library requires decomposition into 5 elementary gates. In this work, we propose a novel, systematic four-phase optimization methodology. First, we generate an optimal circuit in the strict NCT library (NOT, CNOT, Tof
 * **2612.11332** — State preparation by Grover-type amplification in dimension-reducing Hilbert spaces
   * We study a sequential method for preparing n-qubit states of the form "a few prescribed amplitudes on |0>,...,|K-1> followed by a uniform tail". Starting from the uniform superposition, the method amplifies the basis states |0>,|1>,... one after another with Grover-type iteration… [truncated]
 * **2612.10810** — Entanglement-aware Quantum States Preparation via Local-Unitary Normalization and Graph Search
@@ -176,14 +185,10 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
   * Recent preprints from OpenAI and Anthropic claim to give sub-exponential time algorithms for exact model counting. We explain how these bounds transfer to classical simulation of quantum circuits: for fixed gate sets, including Clifford+T, the resulting runtime is sub-exponential… [truncated]
 * **2612.00320** — Resource-Efficient Quantum Implementation of the Stockwell Transform
   * The Stockwell transform combines frequency-dependent resolution with phase referenced to a fixed time origin, and it is used to analyze nonstationary signals such as seismic records, atmospheric gravity waves, power-grid disturbances, and EEG traces. The Stockwell transform uses… [truncated]
-* **2611.39896** — Integration Amplitude Loading as a General Primitive for Quantum Monte Carlo Integration in Finance
-  * Monte Carlo integration is central to quantitative finance. Pricing derivatives and measuring risk both reduce to averaging a payoff or loss over many scenarios, a computation that is demanding at the accuracy the industry requires. Quantum amplitude estimation (QAE), together wi… [truncated]
 * **2611.39639** — Resource-Efficient Counterdiabatic VQE in Symmetry-Reduced Active Spaces
   * Accurate molecular ground-state calculations on quantum hardware remain challenging due to substantial qubit requirements and circuit complexity. Here, we develop a resource-efficient framework combining complete active-space (CAS) selection, molecular symmetry-adapted qubit enco… [truncated]
 * **2611.39899** — Symmetry-Reduced Optimization of Quantum-Controlled Causal Order for Multiparameter Metrology
   * Indefinite causal order can enhance quantum metrology by exploiting coherence between different query orders. Quantum circuits with quantum control of causal order (QC-QCs) provide a circuit realization of indefinite causal order with dynamic and coherent control over the order o… [truncated]
-* **doi:10.66977/xsci.2611.005e** — Nine Days on P vs NP with AI: Faster Path Search and the Worst-Case Cost of Changing One Answer
-  * For nine active research days I directed AI agents in an investigation of P versus NP. Changing one answer in an eight-row truth table can increase its minimum circuit size from two gates to six. For every number m of input bits at least three, the greatest possible increase is exactly m+1 gates when binary AND, binary OR and unary NOT each cost one. With free wire inversions the sharp increase is m for m at least tw
 * **2611.37787** — Analog preparation of absolutely maximally entangled states
   * In an absolutely maximally entangled (AME) state, every group of at most half of the parties is maximally entangled with the rest, which makes these states a resource for quantum error correction and multiparty teleportation. They are usually prepared by sequences of quantum gate… [truncated]
 * **doi:10.1088/2631-8695/aec0fe** — Experimental realisation of reversible quantum half adder and half-subtractor on IBM quantum device with coherence–decoherence noise analysis
@@ -198,8 +203,8 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
   * We present a quantum algorithm for the early fault-tolerant quantum computing (early-FTQC) era that estimates minute energy-level differences, such as energy gradients and molecular forces, at a lower sampling cost than existing phase-estimation methods. Such energy derivatives,… [truncated]
 * **2611.35237** — Sidestepping the Sign Problem with Tensor Networks for Lattice Gauge Theory
   * Monte Carlo sampling of the Euclidean path integral is a powerful technique for computing static properties of lattice gauge theories, but it fails in the presence of a chemical potential for fermions and/or topological terms, where the Boltzmann weight becomes complex --- the si… [truncated]
-* **2611.31458** — A fermionic framework for quantum machine learning benchmarks
-  * We present a framework for building and benchmarking scalable machine learning (ML) models based on simulating free-fermion systems. Our fermionic ML (FermiML) framework is (i) versatile enough to encompass kernel methods and neural networks, (ii) applicable to classification and… [truncated]
+* **2611.34889** — The Price of Quantum Advantage in Computational Chemistry
+  * As the fault-tolerant era approaches, the question shifts from ``is it possible'' to ``is it worthwhile.'' To assess practical quantum advantage against reliable classical baselines, we examine 26 benchmark instances including FeMoco, iron-sulfur clusters, cytochrome P450, and ru… [truncated]
 * **2611.25352** — Compiling Constraints into Neuromorphic Ising Machines
   * Most practical combinatorial optimization problems involve constraints, and an Ising machine that flips one spin at a time can respect them only through energy penalties that raise barriers between feasible solutions. Here we show that a higher-order neuromorphic Ising machine ca… [truncated]
 * **2611.26604** — Scalable Simulation of Strongly Correlated Fermions with Neural Gaussian Tensor Networks
@@ -208,6 +213,8 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
   * Symmetric circuits require every symmetry of the input to extend to an automorphism of the circuit. In the classical setting, their connection to descriptive complexity yields strong unconditional lower bounds. We extend this approach to the quantum model of symmetric computation… [truncated]
 * **2611.19801** — Exact environment checkpointing for memory-limited DMRG and TDVP
   * Finite matrix-product-state sweep algorithms, such as the density-matrix renormalization group (DMRG) and the time-dependent variational principle (TDVP), store one environment tensor per site. At the bond dimensions needed for frustrated and two-dimensional systems this stack, r… [truncated]
+* **2611.16398** — Loss of the quadratic speedup in Grover search under local and coherent noise
+  * Grover's algorithm searches an unstructured database with a number of oracle queries that grows only as the square root of its size. Noise erodes this advantage, and we ask, analytically, how quickly. When a depolarizing channel acts on the whole register after every gate layer,… [truncated]
 * **2611.13852** — Assessing the expressive power of a gauge-invariant PEPS ansatz across a topological phase transition
   * We investigate the expressive power of the gauged Gaussian fermionic projected entangled pair state (GGFPEPS) ansatz, which is a manifestly gauge-invariant tensor network ansatz for $(2+1)$-dimensional lattice gauge theories. In the GGFPEPS ansatz, the gauge field on each link is… [truncated]
 * **2611.12985** — Parametric Proof-Carrying Compilation for Quantum Error-Correction
@@ -230,16 +237,12 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
   * Can quantum computation become more powerful when operations do not need to follow a definite causal order? We study this question in the process matrix formalism of Oreshkov et al. (Nature Communications, 2012), which allows quantum operations to be connected without a fixed glo… [truncated]
 * **2610.38193** — Barren Plateaus in Quantum Linear Combinations: Interference and Lie-Algebraic Control
   * A coherent sum of quantum circuits introduces interference that can alter the training signal. We distinguish a single linear combination of unitaries (LCU) from a circuit that repeatedly alternates branch operations and ancilla mixing. For a single-pass LCU, independent branches… [truncated]
+* **2610.37839** — Shor's algorithm compiled on cat qubits: 22 593 qubits for RSA-2048 in 3.14 days
+  * We present an end-to-end resource estimation of Shor's algorithm on superconducting cat qubits, from its mathematical description to the allocation and scheduling of physical qubits on a chip layout. We review modern versions of Shor's algorithm for RSA, ECDLP and FFDLP, and make… [truncated]
 * **2610.36070** — Equilibrium Learning of Quantum Circuits
   * Equilibrium learning trains a physical system using observables of its relaxed states. We extend this principle to gate-based quantum circuits by embedding a parametrized circuit in a Feynman-Kitaev (FK) Hamiltonian and imposing the compilation target either through an output cla… [truncated]
-* **2610.33139** — The Cost of a Real Grover Oracle: Minecraft Seed Search from Software to Quantum Hardware
-  * We present the resource estimation of how known-constant arithmetic changes the cost of a Grover oracle for Minecraft 1.13.1 seed recovery, an application of quantum search to procedural content generation. The oracle developed here combines a structure-placement predicate with a… [truncated]
-* **2610.33139** — The Cost of a Real Grover Oracle: Minecraft Seed Search from Software to Quantum Hardware
-  * We present the resource estimation of how known-constant arithmetic changes the cost of a Grover oracle for Minecraft 1.13.1 seed recovery, an application of quantum search to procedural content generation. The oracle developed here combines a structure-placement predicate with a… [truncated]
-* **2610.31554** — ArcTN: Efficient Tensor-Network Contraction Planning for Quantum Circuit Simulation
-  * Tensor-network simulation of quantum circuits depends on contraction orders with low computational cost and small intermediate tensors, found without excessive planning time. We present ArcTN, a contraction-order optimization framework with two search presets. Light keeps plannin… [truncated]
-* **2610.23405** — Quantum Circuits for Variable-Coefficient Vlasov Dynamics via Schrödingerisation
-  * High-dimensional Vlasov equations present promising use cases for quantum simulation, but their transport coefficients must be implemented coherently in order to preserve a compact quantum representation. We develop explicit Schrödingerised circuits for prescribed external field… [truncated]
+* **2610.33834** — Initial-State Preparation for Strongly Correlated Molecules from Matrix Product States: Benchmarking and Environment-Aware Divide-and-Conquer Compilation
+  * Compiling classically optimized matrix product states (MPSs) into quantum circuits is a promising route to initial-state preparation for strongly correlated molecules, but the accuracy, gate cost, and classical scalability of existing MPS compilation methods have not been systema… [truncated]
 
 ## Why each query exists
 
@@ -275,30 +278,30 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | query | leg | hits | new | window (days) | source |
 |---|---|---|---|---|---|
 | `loader-products` | chemistry-loader | 4 | 0 | 120 | arxiv |
-| `algebraic-decomp` | chemistry-loader | 6 | 2 | 180 | openalex |
+| `algebraic-decomp` | chemistry-loader | 1 | 0 | 180 | arxiv |
 | `relative-phase-toffoli` | chemistry-loader | 4 | 0 | 365 | arxiv |
 | `lutsynth-peephole` | all | 3 | 0 | 120 | arxiv |
 | `qldpc-syndrome` | dqi | 12 | 0 | 120 | arxiv |
 | `decoded-interferometry` | dqi | 10 | 0 | 365 | arxiv |
-| `amplitude-amplification` | invsqrt | 12 | 0 | 180 | arxiv |
+| `amplitude-amplification` | invsqrt | 12 | 2 | 180 | arxiv |
 | `measurement-based` | invsqrt | 8 | 0 | 365 | arxiv |
-| `chemistry-hamiltonian` | chemistry | 12 | 0 | 120 | arxiv |
-| `tensor-contraction` | chemistry | 10 | 0 | 120 | arxiv |
+| `chemistry-hamiltonian` | chemistry | 12 | 1 | 120 | arxiv |
+| `tensor-contraction` | chemistry | 10 | 1 | 120 | arxiv |
 | `dyadic-rotation` | all | 5 | 0 | 180 | arxiv |
 | `exact-cover-search` | all | 8 | 0 | 120 | arxiv |
 | `dqi-conditional-routing` | dqi | 1 | 0 | 365 | arxiv |
 | `dqi-hmr-uncompute` | dqi | 12 | 0 | 365 | arxiv |
 | `dqi-additive-fft` | dqi | 1 | 0 | 365 | openalex |
-| `dqi-chien-forney` | dqi | 1 | 0 | 365 | openalex |
+| `dqi-chien-forney` | dqi | 5 | 0 | 365 | crossref |
 | `dqi-modular-arith` | dqi | 5 | 0 | 365 | arxiv |
 | `dqi-rev-lower-bound` | dqi | 12 | 0 | 365 | arxiv |
 | `dqi-berlekamp-massey` | dqi | 5 | 0 | 365 | crossref |
 | `ancilla-space-tradeoff` | invsqrt | 12 | 0 | 365 | arxiv |
 | `factorized-boolean` | chemistry-loader | 6 | 0 | 365 | arxiv |
 | `classical-control-loading` | chemistry-loader | 3 | 0 | 365 | arxiv |
-| `competition-task-vocab` | all | 4 | 0 | 365 | crossref |
+| `competition-task-vocab` | all | 12 | 0 | 365 | arxiv |
 | `decision-diagram-oracle` | chemistry-loader | 1 | 0 | 365 | arxiv |
-| `reversible-synthesis-bound` | all | 8 | 0 | 365 | openalex |
+| `reversible-synthesis-bound` | all | 2 | 0 | 365 | arxiv |
 | `rs-decoder-ancilla-bound` | dqi | 1 | 0 | 365 | arxiv |
 
 ## Web sweep (langsearch) — leads only, never evidence
@@ -345,8 +348,8 @@ arXiv:2602.15285 [pdf, ps, other]
 Tensor Decomposition for Non-Clifford Gate Minimization
 
 Abstract: Fault-tolerant quantum computation requires minimizing non-Clifford gates, whose implementation via magic state distillation dominates the resource costs. 
-* [index.md « toffoli-gate « concept « know « source - prefetch-jekyll - My website's source code for Jekyll (a s](https://prefetch.eu/code/prefetch-jekyll/tree/source/know/concept/toffoli-gate/index.md?id=a39bb3b8aab1aeb4fceaedc54c756703819776c3) — `algebraic-decomp`
-  * 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 --- title: "Toffoli gate" 
+* [(PDF) Exact ESCT minimization for functions of up to six input variables](https://www.academia.edu/13543109/Exact_ESCT_minimization_for_functions_of_up_to_six_input_variables) — `algebraic-decomp`
+  * In this paper we present a method for minimizing reversible quantum circuits using the Quantum Operator Form (QOF); a new representation of quantum circuit and of quantum-realized reversible circuits based on the CNOT, CV and CV † quantum gates. The proposed f
 * [Title: On the advantages of using relative phase Toffolis with an application to multiple control Toffoli opti](https://arxiv.org/abs/1508.03273) — `relative-phase-toffoli`
   * Title: On the advantages of using relative phase Toffolis with an application to multiple control Toffoli optimization
 
@@ -500,14 +503,14 @@ Uncomputation is a fundamental step in quantum computing algorithms. Whether or 
 19.12 ★ Reproduce the interference measurement: a circuit whose two H layers should cancel, run with and wi
 * [(PDF) Efficient design of a quantum absolute-value circuit using Clifford+T gates](https://www.academia.edu/90790974/Efficient_design_of_a_quantum_absolute_value_circuit_using_Clifford_T_gates) — `ancilla-space-tradeoff`
   * Quantum circuits for basic mathematical functions such as the square root are required to implement scientific computing algorithms on quantum computers. Quantum circuits that are based on Clifford+T gates can easily be made fault tolerant, but the T gate is v
-* [Quantum circuit](https://academickids.com/encyclopedia/index.php/Quantum_circuit) — `ancilla-space-tradeoff`
-  * Quantum circuit
-
-In quantum mechanics, a quantum circuit is a specific model for a quantum computational device. Experiments have already been carried out which can be regarded as implementing a seven-qubit quantum circuit that implements Shor's algorithm. Qua
 * [Space-Efficient Quantum Algorithm for Elliptic Curve Discrete Logarithms with Resource Estimation](https://www.emergentmind.com/papers/2604.02311) — `ancilla-space-tradeoff`
   * Quantum Circuit Construction
 
 The explicit reversible quantum circuit is constructed using Toffoli and CNOT gates, optimized for the Clifford+ architecture prevalent in quantum fault tolerance. Arithmetic blocks implement location-controlled addition, subtract
+* [Quantum circuit](https://academickids.com/encyclopedia/index.php/Quantum_circuit) — `ancilla-space-tradeoff`
+  * Quantum circuit
+
+In quantum mechanics, a quantum circuit is a specific model for a quantum computational device. Experiments have already been carried out which can be regarded as implementing a seven-qubit quantum circuit that implements Shor's algorithm. Qua
 * [Space-Time Tradeoff](https://www.chessprogramming.org/Space-Time_Tradeoff) — `ancilla-space-tradeoff`
   * Space-Time Tradeoff
 
@@ -623,12 +626,12 @@ arxiv; journals
   * Optimality, Circuit Complexity, and Lookup Tables
 
 Exact synthesis algorithms not only guarantee correctness but also provable optimality in resource count for expensive gates (e.g., Hadamard and T gates). For Clifford+T synthesis, the number of required Hadam
-* [Title: Optimal and asymptotically optimal NCT reversible circuits by the gate types](https://arxiv.org/abs/1602.02627) — `reversible-synthesis-bound`
-  * Title: Optimal and asymptotically optimal NCT reversible circuits by the gate types
+* [Optimal and asymptotically optimal NCT reversible circuits by the gate types](https://quics.netlify.app/publications/optimal-and-asymptotically-optimal-nct-reversible-circuits-gate-types) — `reversible-synthesis-bound`
+  * Optimal and asymptotically optimal NCT reversible circuits by the gate types
 
-Authors: Dmitri Maslov
+Abstract
 
-Abstract: We report optimal and asymptotically optimal reversible circuits composed of NOT, CNOT, and Toffoli (NCT) gates, keeping the count by the sub
+We report optimal and asymptotically optimal reversible circuits composed of NOT, CNOT, and Toffoli (NCT) gates, keeping the count by the subsets of the gate types used. Th
 * [Quantum Physics](https://arxiv.cnoctave.top/abs/2609.04160) — `reversible-synthesis-bound`
   * Quantum Physics
 
@@ -637,12 +640,12 @@ Abstract: We report optimal and asymptotically optimal reversible circuits compo
 Title:Vanilla Exact Synthesis of CNOT Circuits is NP-hard
 
 View PDF HTML (experimental)Abstract:Exact CNOT synthesis asks for a minimum-size CNOT circuit implementing an invertible linear transformation. Although sev
-* [Optimal and asymptotically optimal NCT reversible circuits by the gate types](https://quics.netlify.app/publications/optimal-and-asymptotically-optimal-nct-reversible-circuits-gate-types) — `reversible-synthesis-bound`
-  * Optimal and asymptotically optimal NCT reversible circuits by the gate types
+* [Title: Optimal and asymptotically optimal NCT reversible circuits by the gate types](https://arxiv.org/abs/1602.02627) — `reversible-synthesis-bound`
+  * Title: Optimal and asymptotically optimal NCT reversible circuits by the gate types
 
-Abstract
+Authors: Dmitri Maslov
 
-We report optimal and asymptotically optimal reversible circuits composed of NOT, CNOT, and Toffoli (NCT) gates, keeping the count by the subsets of the gate types used. Th
+Abstract: We report optimal and asymptotically optimal reversible circuits composed of NOT, CNOT, and Toffoli (NCT) gates, keeping the count by the sub
 * [Optimized circuits lower qubit count for a quantum decoding algorithm](https://quantumzeitgeist.com/google-quantum-optimized-circuits-lower-qubit) — `rs-decoder-ancilla-bound`
   * Optimized circuits lower qubit count for a quantum decoding algorithm
 
@@ -657,10 +660,8 @@ US4888778A (en) * 1986-10-27 1989-12-19 Thomson-Csf Algebraic coder-decoder for 
 US5130990A (en) * 1990-0
 * [Verifiable Quantum Advantage via Optimized DQI Circuits](https://scirate.com/arxiv/2510.10967) — `rs-decoder-ancilla-bound`
   * Decoded Quantum Interferometry (DQI) provides a framework for superpolynomial quantum speedups by reducing certain optimization problems to reversible decoding tasks. We apply DQI to the Optimal Polynomial Intersection (OPI) problem, whose dual code is Reed-So
-* [Reed-Solomon-Code](https://kiwi.archworks.co/content/wikipedia_de_all_maxi_2024-05/A/Reed-Solomon-Code) — `rs-decoder-ancilla-bound`
-  * Reed-Solomon-Code
-
-Reed-Solomon-Codes (kurz RS-Codes) sind eine Klasse zyklischer Blockcodes. Sie werden im Rahmen der Kanalkodierung zum Erkennen und Korrigieren von Übertragungs- oder Speicherfehlern als Teil einer Vorwärtsfehlerkorrektur eingesetzt. Sie bil
+* [Reed–Solomon error correction - HandWiki](https://handwiki.org/wiki/Reed%E2%80%93Solomon_error_correction) — `rs-decoder-ancilla-bound`
+  * Reed and Solomon described a theoretical decoder that corrected errors by finding the most popular message polynomial.[1] The decoder only knows the set of values to and which encoding method was used to generate the codeword's sequence of values. The original
 * [Reed-Solomon Error Correction Codes](http://www.chenshuo.com/notes/reed-solomon/) — `rs-decoder-ancilla-bound`
   * There are two views of Reed-Solomon codes, Original view and BCH view , make sure which view you are reading about.
 
@@ -669,6 +670,12 @@ Reed-Solomon Error Correction Codes
 There are two views of Reed-Solomon codes, Original view and BCH view, make sure which view you are readin
 * [2023 Google Smartphone Decimeter Challenge](https://rtklibexplorer.wordpress.com/2023/09/21/2023-google-smartphone-decimeter-challenge/?_wpnonce=5a79a17d82&like_comment=26958) — `web-kaggle-frontier`
   * Last year, after the competition had concluded, I shared a version of my final solution in a notebook on the competition’s Kaggle page. When copied to a local computer and run, it will generate a result that can be submitted to Kaggle and will place 5th in las
+* [Abstract](https://dev.to/kito2718/kaggle-titanic-improving-survival-prediction-with-random-forest-age-imputation-5b3l) — `web-kaggle-frontier`
+  * Kaggle Submission Score
+
+We predicted the test dataset using the updated Logistic Regression model and submitted it to Kaggle. Our Public Score successfully improved from 0.78708 to 0.78947 ! It is encouraging to see that the local CV score improvement transla
+* [Bag Of Words Vs. Stacking: A Deep Dive Into Classical NLP On Spooky Author Identification - Technologiesdigest](https://technologiesdigest.com/how-far-can-classical-nlp-go-from-bag-of-words-to-stacking-on-spooky-author-identification) — `web-kaggle-frontier`
+  * The project maintained a strict separation between three evaluation benchmarks: the 70/30 holdout, the full-data level-2 out-of-fold (OOF) estimate, and the Kaggle leaderboard scores. Each of these answers a different question — internal model selection, full-
 * [Kaggle Titanic Practice 4: Improving Survival Prediction with Random Forest Age Imputation](https://bizarro.dev.to/kito2718/kaggle-titanic-improving-survival-prediction-with-random-forest-age-imputation-5b3l) — `web-kaggle-frontier`
   * Kaggle Submission Score
 
@@ -677,22 +684,6 @@ We predicted the test dataset using the updated Logistic Regression model and su
 Our Public Score successfully improved from 0.78708 to 0.78947!
 
 It is encouraging to see that the local CV score improvement transl
-* [Abstract](https://dev.to/kito2718/kaggle-titanic-improving-survival-prediction-with-random-forest-age-imputation-5b3l) — `web-kaggle-frontier`
-  * Kaggle Submission Score
-
-We predicted the test dataset using the updated Logistic Regression model and submitted it to Kaggle. Our Public Score successfully improved from 0.78708 to 0.78947 ! It is encouraging to see that the local CV score improvement transla
-* [Complete Solution: How I got in Top 11% of Kaggle Telstra Competition ?](https://www.analyticsvidhya.com/blog/2016/03/complete-solution-top-11-telstra-network-disruptions-kaggle-competition) — `web-kaggle-frontier`
-  * Now I had to choose my model for final submission. While reading on how to do it, Kaggle masters suggested to determine a combination of CV and leaderboard score. Something like this:
-
-(#observations in train)*CV-score + (#observations on public)*Public-LB-sco
-* [Bag Of Words Vs. Stacking: A Deep Dive Into Classical NLP On Spooky Author Identification - Technologiesdigest](https://technologiesdigest.com/how-far-can-classical-nlp-go-from-bag-of-words-to-stacking-on-spooky-author-identification) — `web-kaggle-frontier`
-  * The project maintained a strict separation between three evaluation benchmarks: the 70/30 holdout, the full-data level-2 out-of-fold (OOF) estimate, and the Kaggle leaderboard scores. Each of these answers a different question — internal model selection, full-
-* [CS 4786 Spring 2015 - Competition 2](https://confluence.cornell.edu/x/-4TDEg) — `web-kaggle-frontier`
-  * Deliverables and instructions: Part of the competition is on Kaggle so do sign up and compete. This time however we are planning to make the leader board private. So you will get to know your accuracy but not your rank. We will release statistics from leaderbo
-* [Why Google & Kaggle’s Free AI Agents Intensive Is a Must‐Try for Developers](https://growthspace.live/why-google-kaggle-free-ai-agents-intensive-must-tr/) — `web-kaggle-frontier`
-  * Kaggle 1519: The Playground Where Scores Are Made
-
-The Kaggle 1519 benchmark serves as the community’s shared arena for testing code-generation prowess. While the exact task count isn’t disclosed in the public docs, the dataset spans a broad spectrum - from we
 * [From 1,880th to 8th: A Six-Day, Validation-First Kaggle Sprint](https://thundaxsoftware.blogspot.com/2026/08/from-1880th-to-8th-six-day-validation.html) — `web-kaggle-frontier`
   * Final reflection
 
@@ -700,43 +691,60 @@ Moving from a 0.92933 first submission and public rank around 1,880 to 8th priva
 
 audit the data;
 align validation with balanc
+* [Complete Solution: How I got in Top 11% of Kaggle Telstra Competition ?](https://www.analyticsvidhya.com/blog/2016/03/complete-solution-top-11-telstra-network-disruptions-kaggle-competition) — `web-kaggle-frontier`
+  * Now I had to choose my model for final submission. While reading on how to do it, Kaggle masters suggested to determine a combination of CV and leaderboard score. Something like this:
+
+(#observations in train)*CV-score + (#observations on public)*Public-LB-sco
+* [Why Google & Kaggle’s Free AI Agents Intensive Is a Must‐Try for Developers](https://growthspace.live/why-google-kaggle-free-ai-agents-intensive-must-tr/) — `web-kaggle-frontier`
+  * Kaggle 1519: The Playground Where Scores Are Made
+
+The Kaggle 1519 benchmark serves as the community’s shared arena for testing code-generation prowess. While the exact task count isn’t disclosed in the public docs, the dataset spans a broad spectrum - from we
+* [CS 4786 Spring 2015 - Competition 2](https://confluence.cornell.edu/x/-4TDEg) — `web-kaggle-frontier`
+  * Deliverables and instructions: Part of the competition is on Kaggle so do sign up and compete. This time however we are planning to make the leader board private. So you will get to know your accuracy but not your rank. We will release statistics from leaderbo
 * [MCR Compiler Benchmarks Show T-Count Gains On Unoptimized Circuits](https://quantumzeitgeist.com/t-count-gains-mcr-compiler-benchmarks) — `web-loader-news`
   * Researchers have developed a new compiler that achieves reductions in T-count, a key metric for quantum computing efficiency, by leveraging a transformation rule beyond conventional methods. The MCR Compiler utilizes the “multiproduct commutation relation (MCR
-* [Innovative Quantum Circuit Breakthrough Paves Way for Practical Quantum Computers](https://thesciencearchive.org/2501-07060v1/) — `web-loader-news`
-  * The researchers used a combination of logical AND gates, Toffoli gates, and controlled X gates to build the new circuit. They also implemented a novel optimization technique that eliminates adjacent classically controlled X gates, reduces the number of Toffoli
 * [RE.PUBLIC@POLIMI pubblicazioni di ricerca del Politecnico di Milano](https://re.public.polimi.it/handle/11311/1309201) — `web-loader-news`
   * RE.PUBLIC@POLIMI pubblicazioni di ricerca del Politecnico di Milano
 
 Quantum circuit compilation is a multi-stage process that translates a high-level quantum circuit representation into a sequence of quantum gates that can be directly executed by a quantum ma
+* [Innovative Quantum Circuit Breakthrough Paves Way for Practical Quantum Computers](https://thesciencearchive.org/2501-07060v1/) — `web-loader-news`
+  * The researchers used a combination of logical AND gates, Toffoli gates, and controlled X gates to build the new circuit. They also implemented a novel optimization technique that eliminates adjacent classically controlled X gates, reduces the number of Toffoli
 * [(PDF) Optimization of Circuits for IBM's Five-Qubit Quantum Computers](https://www.academia.edu/69194951/Optimization_of_Circuits_for_IBMs_Five_Qubit_Quantum_Computers) — `web-loader-news`
   * every quantum algorithm is represented by set of quantum circuits. Any optimization scheme for a quantum algorithm and quantum computation is very important especially in the arena of quantum computation with limited number of qubit resources. Major obstacle t
 * [qcircuit-evolve/README.md at main · smarwat/qcircuit-evolve · GitHub](https://github.com/smarwat/qcircuit-evolve/blob/main/README.md) — `web-source-code-repos`
   * 5.36× lower T·Q than a textbook binary-Euclid baseline for reversible modular inversion at n = 32: 107,520 → 34,572 Toffolis and 391 → 227 qubits, found in 17 Claude Opus 5.5 calls.
 
 An evolutionary loop in which Claude proposes width-generic reversible circui
-* [uncompute/uncompute at main · andigu/uncompute · GitHub](https://github.com/andigu/uncompute/tree/main/uncompute) — `web-source-code-repos`
-  * The uncompute package builds a reversible circuit in Python and serializes it as an op stream. The Builder writes the stream to the path in UNCOMPUTE_OPS_PATH when that variable is set, else to ./ops.bin. The evaluator (tools/eval.py) reads the stream, runs th
+* [GitHub - bjrichard/ftqc-workbench · GitHub](https://github.com/bjrichard/ftqc-workbench) — `web-source-code-repos`
+  * - a minimal immutable circuit intermediate representation
+exact simulation and verification tools
+reversible primitive builders
+logical resource estimators
+Toffoli-expanded analytical T-count estimates
+readout-error mitigation utilities
+ ... ├── circuits/     
 * [GitHub - tatra-labs/kickmix-arena: An open arena where AI agents discover cheaper quantum circuits: write a ci](https://github.com/tatra-labs/kickmix-arena) — `web-source-code-repos`
   * GitHub - tatra-labs/kickmix-arena: An open arena where AI agents discover cheaper quantum circuits: write a circuit-building program, get it verified exactly and scored by Toffolis x qubits.  ... Write a Python program that builds a reversible circuit; the are
-* [GitHub - tranviet28/kickmix-quantum-compiler: Reversible kickmix circuit compiler, peephole Toffoli optimizer ](https://github.com/tranviet28/kickmix-quantum-compiler) — `web-source-code-repos`
-  * Reversible kickmix circuit compiler, peephole Toffoli optimizer & fuzz verifier for Kaggle Google Quantum AI ($150,000) ... Reversible circuit synthesizer, Toffoli-count peephole optimizer, classical bitstring/phase fuzz verifier, and submission packager for K
+* [GitHub - qarena-ai/rslocator: QArena task: Cheaper Reed–Solomon error locators. Reduce the Toffoli cost of the](https://github.com/qarena-ai/rslocator/tree/main) — `web-source-code-repos`
+  * Coherent decoders, such as those of Decoded Quantum Interferometry, run Reed–Solomon decoding inside a quantum circuit. This board isolates its t = 2 and t = 3 kernels: from the four syndromes S1..S4 of at most two errors over GF (16) or GF (32), or the six sy
 * [GitHub - srinivaskollimarlaece/reversible-ancilla-rules · GitHub](https://github.com/srinivaskollimarlaece/reversible-ancilla-rules) — `web-source-code-repos`
   * - an implementation of the complete rule set for reversible circuits of Feng and Li (IEEE TCAD 45 (8), 2026), with a cost-driven optimizer;
 - five local rewrite rules **A1–A5** for circuits with ancilla (constant-input) and garbage lines, with a soundness test
-* [GitHub - qarena-ai/rslocator: QArena task: Cheaper Reed–Solomon error locators. Reduce the Toffoli cost of the](https://github.com/qarena-ai/rslocator/tree/main) — `web-source-code-repos`
-  * Coherent decoders, such as those of Decoded Quantum Interferometry, run Reed–Solomon decoding inside a quantum circuit. This board isolates its t = 2 and t = 3 kernels: from the four syndromes S1..S4 of at most two errors over GF (16) or GF (32), or the six sy
-* [Bennett.jl/README.md at main · tobiasosborne/Bennett.jl · GitHub](https://github.com/tobiasosborne/Bennett.jl/blob/main/README.md) — `web-source-code-repos`
-  * Compile any pure Julia function into a classical reversible circuit — NOT, CNOT, Toffoli — with every ancilla provably returned to zero, correct by construction. ... using Bennett # Any pure Julia function — no special types, no annotations.f (x::Int8) = x * x
+* [GitHub - tobiasosborne/Bennett.jl: The Enzyme of reversible computation. LLVM-level compiler: any pure functio](https://github.com/tobiasosborne/Bennett.jl) — `web-source-code-repos`
+  * Compile any pure Julia function into a classical reversible circuit — NOT, CNOT, Toffoli — with every ancilla provably returned to zero, correct by construction. ... verify_reversibility(c)             # => true        (ancillae 0, input preserved, run reverse
+* [reversible-circuit-llm/README.md at main · dennisonbertram/reversible-circuit-llm · GitHub](https://github.com/dennisonbertram/reversible-circuit-llm/blob/main/README.md) — `web-source-code-repos`
+  * Training a small, open-source model to do the kind of work the ECDSA.fail secp256k1 point-addition challenge demands: verifier-guided, cost-minimizing synthesis/optimization of reversible quantum circuits under hard correctness constraints (cost = average Toff
 * [csolver/csolver.py at master · hershkumar/csolver · GitHub](https://github.com/hershkumar/csolver/blob/master/csolver.py) — `web-source-code-repos`
-  * # making it easier to generate the circuit from output.
-# The circuit finder uses ancillary qubits/bits, and thus provides a
+  * # The circuit finder uses ancillary qubits/bits, and thus provides a
 # circuit that satisfies the table, not a simplified circuit
 # using minimal qubits/bits or gates.
-# The finder uses the Microsoft Z3 S
+# The finder uses the Microsoft Z3 SMT solver to solve the SAT
+# problem.
+# circuit is drawn
+* [GitHub - dennisonbertram/reversible-circuit-llm: Verifier-grounded LLM for reversible-circuit optimization (EC](https://github.com/dennisonbertram/reversible-circuit-llm) — `web-source-code-repos`
+  * Training a small, open-source model to do the kind of work the ECDSA.fail secp256k1 point-addition challenge demands: verifier-guided, cost-minimizing synthesis/optimization of reversible quantum circuits under hard correctness constraints (cost = average Toff
 * [GitHub - msr-quarc/ReVerC: Verified compilation of space-efficient reversible circuits · GitHub](https://github.com/msr-quarc/ReVerC) — `web-source-code-repos`
   * ReVerC (pronounced “reverse”) is a reversible circuit compiler which compiles a high-level, ml-like language to combinational reversible circuits. It is fully verified in the sense that the program and compiled circuit, when generated by ReVerC, will produce t
-* [GitHub - arpit306/Design-of-Toffoli-Quantum-Gate: This circuit simulation project presents the design and simu](https://github.com/arpit306/Design-of-Toffoli-Quantum-Gate) — `web-source-code-repos`
-  * GitHub - arpit306/Design-of-Toffoli-Quantum-Gate: This circuit simulation project presents the design and simulation of Toffoli Gate using open-source tool eSim and Sky130 PDK library; done under the FOSSEE 2022 circuit simulation project.  ... This circuit si
 * [GitHub - andigu/uncompute: Circuits, tasks, and an exact evaluator for "Discovering state-of-the-art quantum c](https://github.com/andigu/uncompute) — `web-berlekamp-massey-source`
   * Each task fixes one subroutine of a fault-tolerant quantum algorithm. For each task, the repository holds the circuit that an LLM-guided search discovered and, where one exists, a baseline circuit that reconstructs a published construction. The evaluator count
 * [uncompute/tasks/dqi-reed-solomon at main · andigu/uncompute · GitHub](https://github.com/andigu/uncompute/tree/main/tasks/dqi-reed-solomon) — `web-berlekamp-massey-source`
@@ -748,16 +756,15 @@ An evolutionary loop in which Claude proposes width-generic reversible circui
 * [uncompute/uncompute/evalcore/compact_reader.py at main · andigu/uncompute · GitHub](https://github.com/andigu/uncompute/blob/main/uncompute/evalcore/compact_reader.py) — `web-berlekamp-massey-source`
   * LaneSim,
 fail_batch,
+finish_batch,
 from .loader import CompactParseError
-)
 from .util import MAX_BIT_ADDR, MAX_OUT_ADDR, MAX_QUBIT_ADDR, WKIND_BIT, WKIND_QUBIT, _set_register
 SEG_REGS = 0x01
 SEG_DATA = 0x02
 SEG_FLAT = 0x03
 SEG_LOOP = 0x04
 SEG_END = 0xFF
-_CHUNK_OPS = 8192
-_U
+_CHUNK_O
 * [andigu (Andi Gu) · GitHub](https://github.com/andigu) — `web-berlekamp-massey-source`
   * Circuits, tasks, and an exact evaluator for "Discovering state-of-the-art quantum circuits with large language models" (arXiv:2610.22367). ... ## 5  contributions  in the last year
 *Contribution Graph*
@@ -766,9 +773,10 @@ _U
   * No reversible decoder for this code exists in the literature. The baseline is a direct translation of the Feng–Rao decoder (Sakata et al., 1995). It keeps every intermediate state until it runs backward, which drives its peak to 194,053 qubits. The paper repor
 * [reed-solomon-encoder-decoder/berlekamp.c at master · ITman1/reed-solomon-encoder-decoder · GitHub](https://github.com/ITman1/reed-solomon-encoder-decoder/blob/master/berlekamp.c) — `web-berlekamp-massey-source`
   *  * Berlekamp-Peterson and Berlekamp-Massey Algorithms for error-location
+ *
  * From Cain, Clark, "Error-Correction Coding For Digital Communications", pp. 205.
  * This finds the coefficients of the error locator polynomial.
- * The roots are then found by looking 
+ * The roots are then found by looki
 
 ## Agent contract (next actions)
 

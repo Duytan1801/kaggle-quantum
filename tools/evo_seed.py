@@ -382,6 +382,27 @@ def source_configs(max_dynamic: int = 4) -> list[tuple[str, dict]]:
     return out
 
 
+def dqi_gen_configs() -> list[tuple[str, dict]]:
+    """The five generator variants, as measured build candidates (2026-12-08).
+
+    ACTIVE_BUILD's blocker ("no in-place decoder source / no KMX assembler")
+    is closed: the public Apache-2.0 generator is durable and reproducible
+    (`work/gens/b05204047elias_dqi_889q_generator`).  Each variant is a
+    measured (Q, static Toffoli) point on the family's Q/T surface, and the
+    builder (`dqi_gen`) is the path any future source edit will take.
+    """
+    out = []
+    for variant in ("integration_v4", "integration_v5", "integration_v5b",
+                    "integration_v6", "integration_v7"):
+        out.append((f"dqigen_{variant}", {
+            "builder": "dqi_gen", "leg": "dqi", "variant": variant,
+            "mechanism": "source-intake",
+            "why": "public generator variant, measured for the Q/T surface",
+            "timeout": 2400,
+        }))
+    return out
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--leg", default="all",
@@ -416,6 +437,8 @@ def main() -> int:
     # Source-repo intake is cross-leg (the discovered repo may be invsqrt or
     # chemistry too); enqueue it on every producer run for every leg choice.
     gen += [c for c in source_configs() if a.leg in ("all", c[1].get("leg", "all"))]
+    if a.leg in ("dqi", "all"):
+        gen += dqi_gen_configs()
 
     for name, cfg in gen:
         leg = cfg.get("leg") or a.leg
