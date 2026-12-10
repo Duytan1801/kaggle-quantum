@@ -1,15 +1,16 @@
 # MCP ACTIVE SEARCH — paper candidate pool
 
-Generated 2026-12-10 02:35 UTC by `harness/mcp_search.py` (run 47).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
+Generated 2026-12-10 03:23 UTC by `harness/mcp_search.py` (run 48).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
 
-**0 NEW candidate(s)** (never surfaced before) and **101 still-un-adjudicated** candidate(s) from earlier wakes.
+**2 NEW candidate(s)** (never surfaced before) and **99 still-un-adjudicated** candidate(s) from earlier wakes.
 A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.md`.
 
 ## NEW this wake
 
 | arXiv id | published | leg | title | query |
 |---|---|---|---|---|
-| — | — | — | *no new candidates in the look-back window* | — |
+| 2612.14542 | 2026-12-09 | invsqrt | The Cost of Nonlinearity in Fault-Tolerant Quantum Neural Networks | `amplitude-amplification` |
+| 2612.14103 | 2026-12-08 | chemistry | Logical Compiler for Pauli-based Computation with QLDPC Codes | `chemistry-hamiltonian` |
 
 ## Still un-adjudicated (surfaced earlier — read or close them)
 
@@ -38,7 +39,6 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | 2612.01736 | 2026-12-01 | dqi | On Benchmarking Quantum Algorithms Without Quantum Computers | 2026-12-02 | `decoded-interferometry` |
 | 2612.02030 | 2026-12-01 | invsqrt | A Variational Lattice Boltzmann Approach to Quantum Computational Fluid Dynamics: Platform, Error Budget, and Verification | 2026-12-02 | `amplitude-amplification` |
 | 2612.01220 | 2026-12-01 | invsqrt | Gauged optimization of locally purified density operators | 2026-12-02 | `amplitude-amplification` |
-| 2611.41854 | 2026-11-30 | invsqrt | Encoding Gravitational Waves on Quantum Computers | 2026-12-02 | `amplitude-amplification` |
 | 2611.40503 | 2026-11-30 | chemistry | Quantum simulation of non-Markovian dynamics with coupled Lindblad pseudomodes: Exact momentum-space factorization and fault-tolerant resources | 2026-12-02 | `chemistry-hamiltonian` |
 | 2611.40851 | 2026-11-30 | chemistry | Scalable Multi-GPU Multiset Tensor Network State for Quantum Dynamics | 2026-12-02 | `tensor-contraction` |
 | 2611.41566 | 2026-11-30 | all | Implications of Sub-Exponential Counting for Quantum Advantage | 2026-12-02 | `exact-cover-search` |
@@ -50,7 +50,6 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | 2611.36406 | 2026-11-26 | chemistry | Efficient local counterdiabatic driving | 2026-12-01 | `chemistry-hamiltonian` |
 | 2611.36680 | 2026-11-26 | invsqrt | Quantum Step Recursion: Complexity Classes, Exact Spectra, and Structural Separations | 2026-12-03 | `ancilla-space-tradeoff` |
 | 2611.35335 | 2026-11-25 | chemistry | A common-gate-set, accuracy-matched comparison of quantum thermal-state preparation algorithms | 2026-12-01 | `chemistry-hamiltonian` |
-| 2611.34266 | 2026-11-25 | chemistry | Quantum Algorithm for Direct Estimation of Energy-Level Differences via Quantum Dynamics Simulation | 2026-12-01 | `chemistry-hamiltonian` |
 | 2611.35237 | 2026-11-25 | chemistry | Sidestepping the Sign Problem with Tensor Networks for Lattice Gauge Theory | 2026-12-01 | `tensor-contraction` |
 | 2611.34889 | 2026-11-25 | all | The Price of Quantum Advantage in Computational Chemistry | 2026-12-03 | `competition-task-vocab` |
 | 2611.25352 | 2026-11-19 | dqi | Compiling Constraints into Neuromorphic Ising Machines | 2026-12-01 | `qldpc-syndrome` |
@@ -113,12 +112,16 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | 2602.13472 | 2026-02-13 | dqi | Non-Uniform Quantum Fourier Transform | 2026-12-02 | `dqi-additive-fft` |
 | 2602.11603 | 2026-02-12 | dqi | Dissipative continuation for ground-state preparation at chemical transition states | 2026-12-02 | `dqi-conditional-routing` |
 | 2602.09302 | 2026-02-10 | all | A Theory for Probabilistic Polynomial-Time Reasoning | 2026-12-03 | `reversible-synthesis-bound` |
-| doi:10.2139/ssrn.7345875 | 2026 | dqi | Universal Half-Quantum Conductance Reduction by a Compensated Electromagnetic Barrier in a Quantum Wire | 2026-12-02 | `dqi-berlekamp-massey` |
 | doi:10.2139/ssrn.7451155 | 2026 | dqi | Nonvolatile reversible switching between aferromagnetic semiconductor and a half-metal in aT-CoCl2/Al2S3 multiferroic heterostructure | 2026-12-02 | `dqi-berlekamp-massey` |
+| doi:10.2139/ssrn.7345875 | 2026 | dqi | Universal Half-Quantum Conductance Reduction by a Compensated Electromagnetic Barrier in a Quantum Wire | 2026-12-02 | `dqi-berlekamp-massey` |
 | 2512.24982 | 2025-12-31 | invsqrt | Any Clifford+T circuit can be controlled with constant T-depth overhead | 2026-12-01 | `measurement-based` |
 
 ## Abstract snippets — the triage evidence
 
+* **2612.14542** — The Cost of Nonlinearity in Fault-Tolerant Quantum Neural Networks  *(NEW)*
+  * Running a neural network coherently, for example as the oracle of Grover search or amplitude estimation, requires every activation to be a reversible Clifford+T circuit. We give a precision-adaptive compiler that returns the cheapest such circuit for a target error, built around… [truncated]
+* **2612.14103** — Logical Compiler for Pauli-based Computation with QLDPC Codes  *(NEW)*
+  * A fault-tolerant quantum compiler translates a high-level quantum algorithm into a logical instruction set architecture (ISA) suited to the underlying error-correcting code and system architecture. For quantum low-density parity-check (QLDPC) codes, Pauli-based computation (PBC)… [truncated]
 * **doi:10.3390/quantum8030079** — Systematic Synthesis and Optimization of Reversible Quantum Circuits via MINLP, Toffoli Permutation, and Local Search
   * The synthesis of efficient reversible logic circuits is critical for fault-tolerant quantum computing (FTQC). The primary motivation of this work is to overcome the inherent disadvantages of existing synthesis techniques: approximate heuristic methods often miss optimal solutions, while pure exact computational methods suffer from combinatorial explosion on deep circuits. While the strict NCT library (NOT, CNOT, Toff
 * **2612.13434** — Overlapotron: Zero-Shot Molecular Transfer for Quantum State Preparation
@@ -165,8 +168,6 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
   * High-fidelity Computational Fluid Dynamics (CFD) on classical computers is limited by memory and data movement. Quantum computers offer a different trade: a flow field on N grid points can be held in log_2 N qubits. Whether this compact representation can yield a faster solver is… [truncated]
 * **2612.01220** — Gauged optimization of locally purified density operators
   * Classical simulation of open quantum systems requires compressing mixed-state representations. Locally purified density operators (LPDOs) keep these representations positive by introducing auxiliary degrees of freedom, but require compression methods adapted to this structure. We… [truncated]
-* **2611.41854** — Encoding Gravitational Waves on Quantum Computers
-  * State preparation is a bottleneck for analyzing gravitational-wave detections on quantum computers, as gravitational waves generated by colliding neutron stars comprise $\mathcal{O}(10^{5})$ to $\mathcal{O}(10^{7})$ frequency nodes. We report the first encoding of complete gravit… [truncated]
 * **2611.40503** — Quantum simulation of non-Markovian dynamics with coupled Lindblad pseudomodes: Exact momentum-space factorization and fault-tolerant resources
   * Non-Markovian open-system dynamics can be cast in Lindblad form by embedding the memory of the environment in a small set of damped bosonic modes, known as pseudomodes. When the pseudomodes are allowed to couple to each other, the resulting completely positive generator reproduce… [truncated]
 * **2611.40851** — Scalable Multi-GPU Multiset Tensor Network State for Quantum Dynamics
@@ -189,8 +190,6 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
   * We develop two quantum extensions of Step Recursion and establish a distinction between computational completeness and exact operator expressibility. Fixed-workspace iteration characterizes random-access quantum time polynomial in descent depth under suitable clock assumptions, w… [truncated]
 * **2611.35335** — A common-gate-set, accuracy-matched comparison of quantum thermal-state preparation algorithms
   * Quantum thermal-state preparation algorithms report costs in incommensurable currencies: oracle queries, Hamiltonian evolution time, or device gate depth. We show that the gap between an algorithm's own currency and a realizable circuit is method-dependent: under second-order pro… [truncated]
-* **2611.34266** — Quantum Algorithm for Direct Estimation of Energy-Level Differences via Quantum Dynamics Simulation
-  * We present a quantum algorithm for the early fault-tolerant quantum computing (early-FTQC) era that estimates minute energy-level differences, such as energy gradients and molecular forces, at a lower sampling cost than existing phase-estimation methods. Such energy derivatives,… [truncated]
 * **2611.35237** — Sidestepping the Sign Problem with Tensor Networks for Lattice Gauge Theory
   * Monte Carlo sampling of the Euclidean path integral is a powerful technique for computing static properties of lattice gauge theories, but it fails in the presence of a chemical potential for fermions and/or topological terms, where the Boltzmann weight becomes complex --- the si… [truncated]
 * **2611.34889** — The Price of Quantum Advantage in Computational Chemistry
@@ -279,9 +278,9 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | `lutsynth-peephole` | all | 3 | 0 | 120 | arxiv |
 | `qldpc-syndrome` | dqi | 12 | 0 | 120 | arxiv |
 | `decoded-interferometry` | dqi | 10 | 0 | 365 | arxiv |
-| `amplitude-amplification` | invsqrt | 12 | 0 | 180 | arxiv |
+| `amplitude-amplification` | invsqrt | 12 | 1 | 180 | arxiv |
 | `measurement-based` | invsqrt | 8 | 0 | 365 | arxiv |
-| `chemistry-hamiltonian` | chemistry | 12 | 0 | 120 | arxiv |
+| `chemistry-hamiltonian` | chemistry | 12 | 1 | 120 | arxiv |
 | `tensor-contraction` | chemistry | 10 | 0 | 120 | arxiv |
 | `dyadic-rotation` | all | 5 | 0 | 180 | arxiv |
 | `exact-cover-search` | all | 8 | 0 | 120 | arxiv |
@@ -724,12 +723,10 @@ readout-error mitigation utilities
 * [GitHub - srinivaskollimarlaece/reversible-ancilla-rules · GitHub](https://github.com/srinivaskollimarlaece/reversible-ancilla-rules) — `web-source-code-repos`
   * - an implementation of the complete rule set for reversible circuits of Feng and Li (IEEE TCAD 45 (8), 2026), with a cost-driven optimizer;
 - five local rewrite rules **A1–A5** for circuits with ancilla (constant-input) and garbage lines, with a soundness test
-* [GitHub - qarena-ai/rslocator: QArena task: Cheaper Reed–Solomon error locators. Reduce the Toffoli cost of the](https://github.com/qarena-ai/rslocator/tree/main) — `web-source-code-repos`
-  * Coherent decoders, such as those of Decoded Quantum Interferometry, run Reed–Solomon decoding inside a quantum circuit. This board isolates its t = 2 and t = 3 kernels: from the four syndromes S1..S4 of at most two errors over GF (16) or GF (32), or the six sy
 * [GitHub - tobiasosborne/Bennett.jl: The Enzyme of reversible computation. LLVM-level compiler: any pure functio](https://github.com/tobiasosborne/Bennett.jl) — `web-source-code-repos`
   * Compile any pure Julia function into a classical reversible circuit — NOT, CNOT, Toffoli — with every ancilla provably returned to zero, correct by construction. ... verify_reversibility(c)             # => true        (ancillae 0, input preserved, run reverse
-* [reversible-circuit-llm/README.md at main · dennisonbertram/reversible-circuit-llm · GitHub](https://github.com/dennisonbertram/reversible-circuit-llm/blob/main/README.md) — `web-source-code-repos`
-  * Training a small, open-source model to do the kind of work the ECDSA.fail secp256k1 point-addition challenge demands: verifier-guided, cost-minimizing synthesis/optimization of reversible quantum circuits under hard correctness constraints (cost = average Toff
+* [GitHub - qarena-ai/rslocator: QArena task: Cheaper Reed–Solomon error locators. Reduce the Toffoli cost of the](https://github.com/qarena-ai/rslocator/tree/main) — `web-source-code-repos`
+  * Coherent decoders, such as those of Decoded Quantum Interferometry, run Reed–Solomon decoding inside a quantum circuit. This board isolates its t = 2 and t = 3 kernels: from the four syndromes S1..S4 of at most two errors over GF (16) or GF (32), or the six sy
 * [csolver/csolver.py at master · hershkumar/csolver · GitHub](https://github.com/hershkumar/csolver/blob/master/csolver.py) — `web-source-code-repos`
   * # The circuit finder uses ancillary qubits/bits, and thus provides a
 # circuit that satisfies the table, not a simplified circuit
@@ -737,6 +734,8 @@ readout-error mitigation utilities
 # The finder uses the Microsoft Z3 SMT solver to solve the SAT
 # problem.
 # circuit is drawn
+* [reversible-circuit-llm/README.md at main · dennisonbertram/reversible-circuit-llm · GitHub](https://github.com/dennisonbertram/reversible-circuit-llm/blob/main/README.md) — `web-source-code-repos`
+  * Training a small, open-source model to do the kind of work the ECDSA.fail secp256k1 point-addition challenge demands: verifier-guided, cost-minimizing synthesis/optimization of reversible quantum circuits under hard correctness constraints (cost = average Toff
 * [GitHub - msr-quarc/ReVerC: Verified compilation of space-efficient reversible circuits · GitHub](https://github.com/msr-quarc/ReVerC) — `web-source-code-repos`
   * ReVerC (pronounced “reverse”) is a reversible circuit compiler which compiles a high-level, ml-like language to combinational reversible circuits. It is fully verified in the sense that the program and compiled circuit, when generated by ReVerC, will produce t
 * [GitHub - dennisonbertram/reversible-circuit-llm: Verifier-grounded LLM for reversible-circuit optimization (EC](https://github.com/dennisonbertram/reversible-circuit-llm) — `web-source-code-repos`

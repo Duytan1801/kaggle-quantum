@@ -1,6 +1,6 @@
 # Model-driven search: the private mechanism behind competition scores above 34.16 on google-verifiable-quantum-circuit-compilation
 
-run 2026-12-10 02:28:26 (UTC) — `harness/need_search.py`
+run 2026-12-10 03:20:22 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -16,14 +16,17 @@ run 2026-12-10 02:28:26 (UTC) — `harness/need_search.py`
 
 - 评分: S = Q × C,Q = 总 qubit 数,C = 每 shot 平均 Toffoli 等效成本 (Toffoli + T/4;Clifford 
 
-* [zjukop3/google-quantum-circuit-compilation-2026-support](https://github.com/zjukop3/google-quantum-circuit-compilation-2026-support) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  The competition scores three independent circuit-compilation benchmarks. The overall score is the geometric mean of the three cost ratios against a reference implementation:
-
-Score = ( prod_{b=1..3}  baseline_cost_b / cost_b ) ** (1/3) ... | invsqrt | Q=260, T=7,735, C=7,987.59, score 2,076,774.23 |
+* [Acceleratorer/quantum-circuit-compilation-clean](https://github.com/Acceleratorer/quantum-circuit-compilation-clean) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  For general quantum circuits, checking that a candidate does what it should is believed to be intractable: beyond roughly 40 qubits, it's out of reach for classical computers. The subroutines in this competition are different. They're built only from reversible classical gates, phase gates, and meas
 
 * [allu0786ansari/Google-Quantum-AI---Verifiable-Quantum-Circuit-Compilation](https://github.com/allu0786ansari/Google-Quantum-AI---Verifiable-Quantum-Circuit-Compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   Working repo for the Kaggle competition. The goal is to beat three reference quantum circuits (scored by geometric mean of baseline cost / our cost) while passing Google's verifiers. ... | invsqrt | Q × (Toffolis + T/4) | Q 260, 7,735 Toffolis, 1 T, 37 rotations | 2,076,774 |
 | dqi | R (ε₊) × Q² × T
+
+* [zjukop3/google-quantum-circuit-compilation-2026-support](https://github.com/zjukop3/google-quantum-circuit-compilation-2026-support) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  The competition scores three independent circuit-compilation benchmarks. The overall score is the geometric mean of the three cost ratios against a reference implementation:
+
+Score = ( prod_{b=1..3}  baseline_cost_b / cost_b ) ** (1/3) ... | invsqrt | Q=260, T=7,735, C=7,987.59, score 2,076,774.23 |
 
 ## Kaggle
 

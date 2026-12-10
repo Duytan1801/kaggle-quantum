@@ -1,6 +1,6 @@
 # Model-driven search: source-code repo with a reversible Reed-Solomon decoder generator and exact evaluator to turn into a DQI circuit candidate
 
-run 2026-12-10 02:28:35 (UTC) — `harness/need_search.py`
+run 2026-12-10 03:20:32 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -31,6 +31,8 @@ run 2026-12-10 02:28:35 (UTC) — `harness/need_search.py`
 
 ### datasets (20)
 
+* `aslanahmedov/self-driving-carbehavioural-cloning` (, 18420532 B, 2026-12-10T03:16:54.953000)
+  Self Driving Car
 * `haileycheng/hugging-face-hub-datasets` (, 57142830 B, 2026-12-10T02:14:00.610000)
   Hugging Face Hub Datasets: Downloads and Licenses
 * `removezero/2026-background-removal-api-and-batch-benchmark` (, 289191 B, 2026-12-09T17:00:50.907000)
@@ -39,8 +41,6 @@ run 2026-12-10 02:28:35 (UTC) — `harness/need_search.py`
   LLM Evaluation Results: Every Eval Ever
 * `ltrngnhn/trunglam-rq2-data-20261209` (, 278818 B, 2026-12-09T08:40:31.440000)
   Trung Lam RQ2 Gold-Context Data
-* `aslanahmedov/self-driving-carbehavioural-cloning` (, 18420532 B, 2026-12-09T03:15:45.130000)
-  Self Driving Car
 * `artafather/tedx-talks-speaking-pace` (, 5871422 B, 2026-12-08T16:52:14.103000)
   TEDx Talks Speaking Pace (WPM per 10 s)
 * `noriresearch/verified-edtech-lms-assessment-tools-sample` (, 10811 B, 2026-12-08T06:01:25.390000)

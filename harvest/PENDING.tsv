@@ -1,10 +1,7 @@
-kernel	dionysuscamus/qcc-33-63185-ozertuu-apex-copy	2026-12-10 02:58:18	QCC 33.63185 ozertuu Apex Copy	Dionysus Camus	2026-12-10T02:35:58.580000	comp-kernels
-kernel	ozertuu/google-quantum-ai-vqcc-33-63185-sota-apex	2026-12-10 02:27:39	Google Quantum AI VQCC 33.63185 SOTA Apex	Ertuğrul Özer	2026-12-10T02:24:48.597000	comp-kernels
 dataset	ozertuu/quantum-sim-linalg-cache	2026-12-10 02:27:40	Quantum Sim Linalg Cache	ozertuu	2026-12-10T02:23:34.313000	global-updated
 kernel	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-62699	2026-12-10 02:17:27	QCC | Past the One-Norm Kink | LB 33.62699	goodpjw2008	2026-12-10T02:10:20.813000	comp-kernels
 kernel	maoxin123/qcc-33-632-3-220-ccx-chemistry-loader	2026-12-10 02:27:39	QCC 33.632 | 3,220-CCX Chemistry Loader	maoxin123	2026-12-10T01:58:52.030000	comp-kernels
 kernel	maoxin123/qcc-33-625-3-224-ccx-chemistry-loader	2026-12-10 02:07:14	QCC 33.625 | 3,224-CCX Chemistry Loader	maoxin123	2026-12-10T01:58:52.030000	comp-kernels
-kernel	manwithacat/the-real-150k-was-the-friends-we-made	2026-12-10 02:07:14	The Real $150K Was the Friends We Made	manwithacat	2026-12-10T01:54:51.253000	comp-kernels
 kernel	jakomina/kickmix-v1	2026-12-10 01:52:54	kickmix-v1	Jacobo Tlacaelel Mina Rodriguez (jako)	2026-12-10T01:43:07.193000	comp-kernels
 dataset	manwithacat/vqcc-apache-public-circuits	2026-12-10 01:55:32	VQCC public circuits (Apache-2.0)	manwithacat	2026-12-10T01:35:05.443000	user:manwithacat
 kernel	lestep/vqcc-hybrid-v36	2026-12-10 01:01:49	VQCC  Hybrid V36	Leonid Stepanov	2026-12-10T00:57:05.427000	comp-kernels
@@ -28,7 +25,6 @@ kernel	dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction	2026-12-09 23
 kernel	emmanuelmirekumensah/quantum-invsqrt-single-task-public-inproc	2026-12-09 23:56:40	Quantum invsqrt single-task public inproc	Emmanuel Mireku Mensah	2026-12-09T02:27:34.403000	comp-kernels
 kernel	emmanuelmirekumensah/quantum-invsqrt-single-task-public-v3	2026-12-09 23:56:40	Quantum invsqrt single-task public v3	Emmanuel Mireku Mensah	2026-12-09T02:08:44.603000	comp-kernels
 kernel	emmanuelmirekumensah/quantum-invsqrt-single-task-public-v2	2026-12-09 23:56:40	Quantum invsqrt single-task public v2	Emmanuel Mireku Mensah	2026-12-09T01:52:18.177000	comp-kernels
-kernel	manwithacat/vqcc-negative-results	2026-12-10 00:50:13	VQCC Negative Results	manwithacat	2026-12-09T01:50:54.093000	user:manwithacat
 kernel	emmanuelmirekumensah/quantum-invsqrt-single-task-public	2026-12-09 23:56:40	Quantum invsqrt single-task public	Emmanuel Mireku Mensah	2026-12-09T01:38:11.013000	comp-kernels
 dataset	ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation	2026-12-09 23:56:42	VQCC 33.29009 portfolio and ablation parts	ghazarosbarseghyan91	2026-12-08T15:26:27.883000	search:qcc
 kernel	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-62524	2026-12-09 23:56:40	QCC | Past the One-Norm Kink | LB 33.62524	goodpjw2008	2026-12-08T13:12:35.397000	comp-kernels

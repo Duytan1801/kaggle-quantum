@@ -1,0 +1,86 @@
+{
+ "verdict": "V169-RECEIPT-PASS (NEW chemistry table b324f7ea + 15 matched loaders measured with the unmodified official dfthcsos verifier: PASS score 244114635.9751, T 12862, Q 405; DQI 4b572141 and invsqrt 19ac00a3 byte-identical to v164/v168 with official zero-error receipts carried over)",
+ "shas_ok": true,
+ "measured_utc": "2026-12-10T03:35:00Z",
+ "portfolio": {
+  "dqi.kmb": "4b5721411adc239f61fc11c773a2358b75dfe7cb15586efae4f0459c77d77e52",
+  "invsqrt.kmb": "19ac00a3612d1d20489b842bd9b4796d2a7f8e174d67fe924612db7b58aca7e1",
+  "dfthcsos/submission.npz": "b324f7ea853eea2a1cbb56e799875edd67be472b9c05e495bc257370499433cb"
+ },
+ "verifies": {
+  "dfthcsos": {
+   "status": "PASS",
+   "score": 244114635.97508943,
+   "lambda_eff": 46.86302189339243,
+   "toffoli_count": 12862.0,
+   "num_qubits": 405,
+   "brot": 7,
+   "batch_size": 5,
+   "num_circuits": 15,
+   "reaction_depth": 1172,
+   "num_ops": 610470,
+   "verified_shots": 78016,
+   "submission_sha256": "d25465b1363c2673b828231ade875732b53d6391e2bc3ff194c020324a9dc3a2",
+   "resources": {
+    "brot": 7,
+    "keep_bits": 10,
+    "angles_toffoli_per_pass": 3220.0,
+    "angles_toffoli": 6440.0,
+    "angles_qubits": 128,
+    "angles_selection_qubits": 11,
+    "angles_persistent_qubits": 35,
+    "angles_temporary_qubits": 82,
+    "outer_state_prep_toffoli": 335,
+    "inner_state_prep_toffoli": 4137,
+    "givens_rotations_toffoli": 1950,
+    "outer_state_prep_persistent_qubits": 40,
+    "outer_state_prep_temporary_qubits": 90,
+    "outer_state_prep_qubits": 130,
+    "inner_state_prep_persistent_qubits": 43,
+    "inner_state_prep_temporary_qubits": 287,
+    "inner_state_prep_qubits": 330,
+    "heuristic_persistent_qubits": 83,
+    "heuristic_temporary_qubits": 287,
+    "heuristic_toffoli": 6422,
+    "heuristic_qubits": 370,
+    "persistent_qubits": 118,
+    "temporary_qubits": 287,
+    "toffoli": 12862.0,
+    "qubits": 405,
+    "angles_within_cap": true
+   },
+   "metrics": {
+    "error_1": 0.01999859046411105,
+    "error_2": 0.019998816813272258,
+    "Lambda": 282.4426792842362,
+    "E_SOS": -22144.188249232986,
+    "E_gap": 3.9148992329864996,
+    "lambda_eff": 46.86302189339243,
+    "gap_in_domain": true
+   }
+  },
+  "dqi": {
+   "circuit_sha256": "4b5721411adc239f",
+   "effective_error_rate": 0.0008660587301657926,
+   "note": "byte-identical to v163 (V163_RECEIPT)",
+   "num_qubits": 900,
+   "phase_errors": 0,
+   "repetition_factor": 1.1912604648115832,
+   "score": 305041647011.3978,
+   "status": "PASS",
+   "toffoli_count": 316131.2216,
+   "value_errors": 0,
+   "verified_shots": 102400
+  },
+  "invsqrt": {
+   "circuit_sha256": "19ac00a3612d1d20489b842bd9b4796d2a7f8e174d67fe924612db7b58aca7e1",
+   "note": "byte-identical to v164 (V164_RECEIPT)",
+   "num_qubits": 36,
+   "score": 60127.786384860774,
+   "status": "PASS",
+   "verified_shots": 200540928
+  }
+ },
+ "predicted_gm": 33.63106,
+ "provenance": "NEW verified chemistry from ozertuu/33.63185 SOTA Apex + official-zero-error 4b572141 DQI + byte-identical invsqrt"
+}

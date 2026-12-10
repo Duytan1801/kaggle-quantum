@@ -21,8 +21,8 @@
    "size": 41717
   },
   "state/KERNEL_WATCH.md": {
-   "sha256": "4aba5b6cb140ddca562328e5f1ded2c094fd0ea7afe4eddfa5c4046d4ce4c58b",
-   "size": 241469
+   "sha256": "2f8187f4600391e6fd0c687cdf349ad72934c7259688fd366375d4f4e081f005",
+   "size": 242248
   },
   "state/RESEARCH_STATE.md": {
    "sha256": "3f37a096de53b31d69963e808ea6ed40c8740b4b234ca86dfba8d0fc0a39d136",
@@ -37,16 +37,16 @@
    "size": 4803
   },
   "harvest/ADOPTED.tsv": {
-   "sha256": "d300d0f52f2a97cccce654f1f5f91f370c9c6bb6f789f775b4697aad6d57dafd",
-   "size": 434310
+   "sha256": "047d28b66ce516b2a811728ee27e6ddcd3163c2797a5bf5e489d742c9e266bbb",
+   "size": 435359
   },
   "harvest/watch.log": {
-   "sha256": "dcfb715caa8351646600ca13d6dd1e1c43f792a33c2b3d5580879a683374053a",
-   "size": 1286775
+   "sha256": "24bb70c36b8709e05b474bca75812ff9432298d7e28d813aca3441567a2276a4",
+   "size": 1287023
   },
   "harvest/PENDING.tsv": {
-   "sha256": "c0261b64628660791c49d82e8884e9ef32eab79f29c0c28b98a307797c318bd2",
-   "size": 6967
+   "sha256": "cdacfdc4d863c4d2627f1fcb979b25aa62b849bf967164c6e6e0886d98151701",
+   "size": 6327
   },
   "harvest/SEEN.tsv": {
    "sha256": "8b4b316d273ab566bde5005b0bcf9c7673b973edb09979083558e8062089fcf2",
@@ -2049,7 +2049,7 @@
    "size": 2354
   },
   "recon/need_search_github-generator-evaluator-publish-pareto-family.md": {
-   "sha256": "3f5087d1a2a158825e49f9535ebaea38dc8b9b4b33230f7dc59929179e7b00d0",
+   "sha256": "473c4993e47a8c5e49fca53294d3a8854cac38d7e3e52aa2d60f2d6168e1e1c0",
    "size": 5410
   },
   "recon/mcp_search_2026-12-06T0303.md": {
@@ -2104,6 +2104,10 @@
    "sha256": "607d9adeb2e7e7138ea1818d6c61024d244743325fe0708a30361e2047a1f52b",
    "size": 8362
   },
+  "recon/mcp_alerts_2026-12-10T0323.md": {
+   "sha256": "9cec6c4cd83a29ea2c177e57d1f51f39560ed2ddc1055d9aaddf4dc2190b1f6e",
+   "size": 346
+  },
   "recon/chem_loader_plan_gen_scope_2026-12-01.md": {
    "sha256": "3d92ae463b2d35f193f1f93f88543937f5f8bea29d5a8a14378b6078c0d8529a",
    "size": 4291
@@ -2113,7 +2117,7 @@
    "size": 2354
   },
   "recon/active_research.md": {
-   "sha256": "ab682a521dfafaa2c6396ae49e9ad7bc5902f08907e1c0036c60ad6fd804de79",
+   "sha256": "97ab023b71cfcd0258facfb7b26e62f65decffb65c220ef7bc85694d897b09a4",
    "size": 968
   },
   "recon/lit_paper_sensor_fix_2026-12-02.md": {
@@ -2121,7 +2125,7 @@
    "size": 9306
   },
   "recon/need_search_source-code-repo-with-a-reversible-reed-solomon-.md": {
-   "sha256": "724b6d4feb042e9c6747ac5e459ae0fcd67f6ca31540a799534ca0965bee9e26",
+   "sha256": "0b0ed42e411841034318e4aed6ae13045614c6ec527ac36757e437063a118fad",
    "size": 5794
   },
   "recon/mcp_search_2026-12-07T0933.md": {
@@ -2129,8 +2133,8 @@
    "size": 83951
   },
   "recon/need_search_the-private-mechanism-behind-competition-scores-.md": {
-   "sha256": "e0891b148b3efbf68877d6ef5b34c0d571be4b90f30d2b121788d857132d7706",
-   "size": 6042
+   "sha256": "8f3d462053ed06ded198b0dc3b1cafa097b1fde5940e3e43d3124d2c9701e540",
+   "size": 6523
   },
   "recon/chem_shape_landscape_2026-11-30.md": {
    "sha256": "05331c2638f5471120e41e08f5b82585ec2e94b5a52c97540f074141d2af7886",
@@ -2265,8 +2269,8 @@
    "size": 2354
   },
   "recon/need_sweep.md": {
-   "sha256": "e92775612f8ba9c605d6e6faeb83c78d26b661c8776b8c1ffa3742677685ced4",
-   "size": 4675
+   "sha256": "95fee58eaafab3eef7ee410b28fa6690e330c3f2342324471a9bb7e68edc50ac",
+   "size": 4744
   },
   "recon/mcp_search_2026-12-06T0204.md": {
    "sha256": "5e0c4bb18606adb36cb61662e0153bbac9d54cff8f1ef9d0d128a0fe91467561",
@@ -2281,7 +2285,7 @@
    "size": 2007
   },
   "recon/mcp_alerts.md": {
-   "sha256": "03fc7ae42ee0fd2360002fc5b0168de33069f9c1ed1b86b98fe303dcd76e5a82",
+   "sha256": "9cec6c4cd83a29ea2c177e57d1f51f39560ed2ddc1055d9aaddf4dc2190b1f6e",
    "size": 346
   },
   "recon/h64b_conditional_routing_2026-12-06.md": {
@@ -2509,7 +2513,7 @@
    "size": 5251
   },
   "recon/mcp_topics.md": {
-   "sha256": "74095811cd302a3aae3cd788580c5512ca86d8261f6ec9fe6de48e72f51943ac",
+   "sha256": "25638f75b158c0df26e0c69dc420280acc8036bdd0ccaaf923b071d42a0db612",
    "size": 288
   },
   "recon/mcp_alerts_2026-12-06T0404.md": {
@@ -2545,7 +2549,7 @@
    "size": 346
   },
   "recon/mcp_paper_cache.md": {
-   "sha256": "9b1816c62d17396cc5d41de2140d1897598aab013d04b52a3264ced9c050ebcc",
+   "sha256": "b5e2d0f3a63d48046a43b6739edd9d0f4072f32a2dcdea39f9aebd1813c60443",
    "size": 284
   },
   "recon/mcp_alerts_2026-12-05T0026.md": {
@@ -2672,6 +2676,10 @@
    "sha256": "14cde0eca111ceb07c1012a34acd12c45a98fd0aa1788cb6d9055d7b8f7c57a2",
    "size": 83981
   },
+  "recon/mcp_search_2026-12-10T0323.md": {
+   "sha256": "7655cd501ae5430daebb1184eae9de19e4e4384006db9f21486c05331b7fcdbd",
+   "size": 91908
+  },
   "recon/mcp_search_2026-12-06T0217.md": {
    "sha256": "e3bf81ca286d84dd982dcdc7c1558d011735a84f888c18b532b6ceedb1fc2c31",
    "size": 83143
@@ -2717,8 +2725,8 @@
    "size": 6203
   },
   "recon/mcp_search.md": {
-   "sha256": "7863ab7d4886aaf1b73dffc4e218570439449e1b2b5d9c424d6b9772305b6aa4",
-   "size": 92032
+   "sha256": "7655cd501ae5430daebb1184eae9de19e4e4384006db9f21486c05331b7fcdbd",
+   "size": 91908
   },
   "recon/h2_q45_cap18_second_loader.md": {
    "sha256": "3552fcbde37f3cff36dbae624161f03a6ee2643034940b0a821ff14ee05c483c",
@@ -2976,19 +2984,19 @@
    "sha256": "15a65f8ebcb7053c0dea85e5023d77805ba88359e0ce78ad40f5a80f8798c522",
    "size": 2826
   },
-  "trees/v168/SHA_TABLE.json": {
-   "sha256": "6d902869f77a81deabf21d527d2ef6200f79b089309b4eafb036c29ea0b62ee9",
+  "trees/v169/SHA_TABLE.json": {
+   "sha256": "7f60b2da7049d8c922149e023a38222789fb2829aa8f25f61f537eee50b990e9",
    "size": 2089
   },
-  "trees/v168/RECEIPT.json": {
-   "sha256": "74058859a3aceccedd3487d12b5d55e6061cad559007b42abc2f2df721d0867b",
-   "size": 3069
+  "trees/v169/RECEIPT.json": {
+   "sha256": "0dd6d3e7cccf29fa6fad2e3286e4edfed8a47f1b72cdbea82cafb617b38e6a89",
+   "size": 3006
   },
-  "trees/v168/submission.zip": {
-   "sha256": "1f22dd074571a4e5c0c72e199d2df9043d5e68d3cc7a6d55099f48907e1f3b1f",
-   "size": 78066790
+  "trees/v169/submission.zip": {
+   "sha256": "92b09cda12426912b649794e5ac588a2832d28b60f79a1edac5035bda5d234f7",
+   "size": 78083564
   },
-  "trees/v168/README.txt": {
+  "trees/v169/README.txt": {
    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
    "size": 1
   }
