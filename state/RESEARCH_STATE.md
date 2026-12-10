@@ -3832,3 +3832,18 @@ official `dfthcsos/verify.py`: **PASS**, score **244,220,532.916** vs our
 observed LB score (not found in the board pages), and its DQI is the killed one.
 
 H200 | **Submit the v167 hybrid = new verified chemistry + 3fb3bafb DQI + our byte-identical invsqrt** | NEW/TESTING — `work/trees/v167/` (18 files, sha table `work/sha_tables/sha_table_v167.txt`). Our exact 0af13d33 bytes were pruned from every local/mirror/Kaggle source (public pool moved to d856de9b), so the hybrid uses the older `3fb3bafb`, reported 305,020,134,069 zero-failure (vs our 305,026,837,208.251 — essentially tied). Pre-registered kill: moat-lab official DQI receipt with cost > 305,026,837,208.251 or any value/phase error. On PASS: gate + submit. If it fails, the chemistry improvement is still banked as a verified recipe for the next rebuild.
+
+### 2026-12-10 01:0x — H200 KILLED; v168 submitted (first submission in 3 days)
+
+* H200 (new chemistry + 3fb3bafb DQI) **KILLED** by its official moat-lab receipt:
+  `PASS` cost **306,423,123,329.59** (vs ours 305,026,837,208.251, +0.458%),
+  **1 value error**, Q=900, mean T=316,111.13. Net with the chemistry gain =
+  **−0.049 GM** ⇒ 33.57581. Not submitted. Receipt: kernel
+  `badboyhalo1801/qcc-v167-dqi-receipt`, output `v167_dqi_receipt.json`.
+* **v168 SUBMITTED** ref **59627520**: new verified chemistry + official-zero-error
+  4b572141 DQI + byte-identical invsqrt. Gate GATE-OK sha 1f22dd074571a4e5;
+  predicted 33.62642 (+0.00121). No-silent-day rule satisfied via option (a).
+* Capability loss recorded: our exact 0af13d33 DQI bytes were pruned from local
+  scratch, work/trees, the GitHub mirror (sha tables/receipts only) and every
+  public Kaggle source (all moved to d856de9b), so no new-chem+0af13d33 hybrid
+  could be built. The 4b572141 DQI from v164 was the best available substitute.

@@ -1351,6 +1351,7 @@ kernel|evgendvorkin/spectra-to-structures-deep-eda-molecular-clues|2026-12-01T09
 kernel|evgendvorkin/spectra-to-structures-deep-eda-molecular-clues|2026-12-03T19:21:25.403000
 kernel|evgendvorkin/spectra-to-structures-deep-eda-molecular-clues|2026-12-06T14:04:52.927000
 kernel|evgendvorkin/spectra-to-structures-deep-eda-molecular-clues|2026-12-07T22:02:46.933000
+kernel|evgendvorkin/spectra-to-structures-deep-eda-molecular-clues|2026-12-09T21:27:32.107000
 kernel|farhanazahra/quantum-quake-chemistry-gauge|2026-11-13T19:07:01.810000
 kernel|farhanazahra/quantum-quake-fast-invsqrt|2026-11-13T18:43:22.707000
 kernel|forgottenl5/vqcc-notes-salt-checks-femoco-frontier-map|2026-12-07T15:28:09.633000
@@ -1452,6 +1453,7 @@ kernel|goodpjw2008/qcc-past-the-one-norm-kink-lb-33-62344|2026-12-04T13:31:24.40
 kernel|goodpjw2008/qcc-past-the-one-norm-kink-lb-33-62347|2026-12-06T00:04:18.073000
 kernel|goodpjw2008/qcc-past-the-one-norm-kink-lb-33-62521|2026-12-06T15:13:14.313000
 kernel|goodpjw2008/qcc-past-the-one-norm-kink-lb-33-62524|2026-12-08T13:12:35.397000
+kernel|goodpjw2008/qcc-past-the-one-norm-kink-lb-33-62699|2026-12-10T00:38:26.693000
 kernel|goodpjw2008/qcc-public-best-loader-table-swap-lb-33-0753|2026-11-21T01:30:44.910000
 kernel|goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-21011|2026-11-24T20:54:34.437000
 kernel|goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-21179|2026-11-25T01:06:16.333000
@@ -1575,6 +1577,7 @@ kernel|ishankarnick/santa-2026-frontier-programs-132-716|2026-11-21T06:40:32.580
 kernel|issacizrealdavis/vqcc-literal-knob-bench-exact-if-then-search|2026-11-19T06:42:19.747000
 kernel|iwanttorungemma9b/vqcc-df-thc-loaders-what-worked-and-what-didn-t|2026-11-05T01:10:21.207000
 kernel|iwanttorungemma9b/vqcc-what-our-team-tried-and-the-evidence|2026-11-10T18:03:18.747000
+kernel|jakomina/extraction-molecular|2026-10-18T23:42:53.697000
 kernel|jakomina/kickmix-v1|2026-12-09T22:50:52.137000
 kernel|jazivxt/quantum-ready-payments|2026-12-05T20:23:50.893000
 kernel|jazivxt/quantum-ready-payments|2026-12-06T09:20:56.007000
@@ -1678,6 +1681,7 @@ kernel|kozykappa/vqcc-tests|2026-11-27T14:57:48.307000
 kernel|kozykappa/vqcc-tests|2026-11-29T05:45:06.530000
 kernel|kozykappa/vqcc-tests|2026-11-29T06:56:29.453000
 kernel|leksik/vqcc-december-public-portfolio-check|2026-12-04T00:49:03.407000
+kernel|leoprovorov/full-xor-chemistry-no-borrowed-bits|2026-11-05T22:57:23.043000
 kernel|leoprovorov/the-unbearable-lightness-of-quantum-circuits|2026-12-09T12:33:06.900000
 kernel|leoprovorov/the-unbearable-lightness-of-quantum-circuits|2026-12-10T00:00:37.583000
 kernel|leotang09/vqcc-t7421-eligible|2026-11-23T09:51:11.077000
@@ -1727,6 +1731,8 @@ kernel|lestep/vqcc-hybrid-v36|2026-12-08T05:35:27.770000
 kernel|lestep/vqcc-hybrid-v36|2026-12-08T05:44:08.537000
 kernel|lestep/vqcc-hybrid-v36|2026-12-08T06:00:28.830000
 kernel|lestep/vqcc-hybrid-v36|2026-12-09T09:26:13.297000
+kernel|lestep/vqcc-hybrid-v36|2026-12-10T00:48:14.423000
+kernel|lestep/vqcc-hybrid-v36|2026-12-10T00:57:05.427000
 kernel|letusassume/verifiable-quantum-circuit-compilation-three-smal|2026-11-27T06:40:00.760000
 kernel|linxinshihuang/atlascat-identities-and-exposure-grains|2026-11-26T03:52:51.333000
 kernel|linxinshihuang/atlascat-identities-and-exposure-grains|2026-11-26T03:57:06.227000
@@ -1871,6 +1877,7 @@ kernel|manwithacat/vqcc-negative-results|2026-12-03T17:22:09.107000
 kernel|manwithacat/vqcc-negative-results|2026-12-06T06:13:55.330000
 kernel|manwithacat/vqcc-negative-results|2026-12-06T17:20:56.343000
 kernel|manwithacat/vqcc-negative-results|2026-12-08T00:53:24.863000
+kernel|manwithacat/vqcc-negative-results|2026-12-09T01:50:54.093000
 kernel|manwithacat/vqcc-quantum-voodoo|2026-11-20T23:06:23.397000
 kernel|manwithacat/working-with-a-chemistry-loader-end-to-end|2026-11-21T21:08:37.093000
 kernel|maoxin123/lb-25-09-syed-circuits-refit-chem-weights|2026-11-07T14:11:23.483000
@@ -1978,6 +1985,7 @@ kernel|mos3santos/quantum-ai-vqcc-33-62344|2026-12-05T15:10:47.790000
 kernel|mos3santos/quantum-ai-vqcc-33-62344|2026-12-06T15:20:33.973000
 kernel|mos3santos/quantum-ai-vqcc-33-623|2026-12-06T15:20:33.973000
 kernel|mos3santos/quantum-ai-vqcc-33-62520|2026-12-06T12:16:43.873000
+kernel|mos3santos/quantum-ai-vqcc-33-62524|2026-12-06T12:16:43.873000
 kernel|mos3santos/quantum-ai-vqcc-33-625|2026-12-09T15:38:02.463000
 kernel|mos3santos/quantum-circuits|2026-11-11T19:07:00.293000
 kernel|mos3santos/vqcc-fast-runner-33-40544|2026-12-02T13:22:35.097000
@@ -2370,6 +2378,8 @@ kernel|thomasgamet/quantum-attempt-reset|2026-12-03T04:23:38.067000
 kernel|thomasgamet/quantum-attempt-reset|2026-12-03T04:34:01.050000
 kernel|thomasgamet/quantum-attempt-reset|2026-12-04T16:38:33.270000
 kernel|thomasgamet/quantum-attempt-reset|2026-12-09T22:35:20.523000
+kernel|thomasgamet/quantum-attempt-reset|2026-12-10T00:47:22.697000
+kernel|thomasgamet/quantum-attempt-reset|2026-12-10T00:58:07.963000
 kernel|tonylica/quantum-ai-32-85306-ready|2026-11-21T00:32:25.477000
 kernel|topeseun100/quantum-circuit-compilation-original-work-sprint|2026-11-12T02:24:43.650000
 kernel|topeseun100/quantum-circuit-compilation-original-work-sprint|2026-11-21T00:45:09.103000

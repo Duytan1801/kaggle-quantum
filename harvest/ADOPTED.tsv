@@ -2433,3 +2433,13 @@ To search for one, try 'kaggle search <query>'.
 2026-12-08 10:07:09	jinusun/vqcc-lb-33-62521-slack-step-kink-audit	research-ledger	proba-2 atlas tree = v165 with older dqi 3fb3bafb + older npz 7834c8a4 = REGRESSION (research-ledger)
 2026-12-08 10:39:51	areebbb/qai-trim-the-loader-tune-the-circuit-33-62521	research-ledger	pinned reference archive (sha ec54d42b) = our v165 members with their older npz 738527f3; already adjudicated 2026-12-08, source of the v166 build
 2026-12-08 10:39:51	dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction	research-ledger	fused DQI reproduction 21.37712, below ceiling, no tree
+2026-12-10 01:00:14	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-62699	research-ledger	pulled+scanned 2026-12-10: chemistry npz 284ab474 = table adopted into v168 (verified 244220532.916); DQI d856de9b killed net-loss; no better tree
+2026-12-10 01:00:14	areebbb/qai-trim-the-loader-tune-the-circuit-33-62699	research-ledger	pulled+scanned 2026-12-10: chemistry npz 284ab474 = table adopted into v168 (verified 244220532.916); DQI d856de9b killed net-loss; no better tree
+2026-12-10 01:00:14	zitaili/vqcc-33-62699-repro-areebbb-wave20	research-ledger	pulled+scanned 2026-12-10: chemistry npz 284ab474 = table adopted into v168 (verified 244220532.916); DQI d856de9b killed net-loss; no better tree
+2026-12-10 01:00:14	kalidenaiarys/vqcc-verified-circuit-refinement-33-62699-lb	research-ledger	pulled+scanned 2026-12-10: chemistry npz 284ab474 = table adopted into v168 (verified 244220532.916); DQI d856de9b killed net-loss; no better tree
+2026-12-10 01:00:14	abhirupdas10/verified-quantum-compilation-lb-33-62697	research-ledger	pulled+scanned 2026-12-10: chemistry npz 284ab474 = table adopted into v168 (verified 244220532.916); DQI d856de9b killed net-loss; no better tree
+2026-12-10 01:00:27	pablodiegoo/google-quantum-compilation-verified-circuits-atlas	research-ledger	dataset scanned 2026-12-10: no tree/components better than v168; chemistry 284ab474 adopted, DQI d856de9b killed
+2026-12-10 01:00:27	ozertuu/quantum-sim-linalg-cache	research-ledger	dataset scanned 2026-12-10: no tree/components better than v168; chemistry 284ab474 adopted, DQI d856de9b killed
+2026-12-10 01:00:27	rdaccel/qcc-33-62524-bundle-ozertuu	research-ledger	dataset scanned 2026-12-10: no tree/components better than v168; chemistry 284ab474 adopted, DQI d856de9b killed
+2026-12-10 01:00:27	manwithacat/vqcc-own-circuit-generators	research-ledger	dataset scanned 2026-12-10: no tree/components better than v168; chemistry 284ab474 adopted, DQI d856de9b killed
+2026-12-10 01:00:27	manwithacat/vqcc-chemistry-negative-results	research-ledger	dataset scanned 2026-12-10: no tree/components better than v168; chemistry 284ab474 adopted, DQI d856de9b killed

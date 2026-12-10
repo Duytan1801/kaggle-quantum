@@ -25,32 +25,32 @@
    "size": 237303
   },
   "state/RESEARCH_STATE.md": {
-   "sha256": "50dda158c78ae808f2e1a41a23710075b51f88353d902f9b372dadac90f4e712",
-   "size": 290415
+   "sha256": "ee052983e33af1728dbb1417635ac1082e0212be320da504e1de84b975413007",
+   "size": 291427
   },
   "state/CALIBRATION.md": {
-   "sha256": "e1dde5093e4f6f600ea28c944012b83eec07474f2584838fccbdea9ee62aed79",
-   "size": 69007
+   "sha256": "d9f697aaf1399965258e3df43f79a86588da7de7719aecf78880e703bbe8d229",
+   "size": 69752
   },
   "state/GOALS.md": {
    "sha256": "77fc7de379202b7b3733673a603f0bf4cafabe733dd10fa2ae515dfc7443a6e4",
    "size": 4803
   },
   "harvest/ADOPTED.tsv": {
-   "sha256": "222ac4cbccef3883df7d0bcdf3302a62289b90643f6d13d1ee30509abb26eef9",
-   "size": 426919
+   "sha256": "a168322c8a36790aa260187a50809ed6ec921704cdb4af3c9675c566b3a3db42",
+   "size": 429056
   },
   "harvest/watch.log": {
-   "sha256": "c6902a8acdb5bc613c6b7ca2a9d182d1651dfb74af3d6b8334f4396d06bc10c5",
-   "size": 1285969
+   "sha256": "27b69ae46129f07b2d9e0b41fada3579f6941d098067897ea1ab59686b2d9531",
+   "size": 1286093
   },
   "harvest/PENDING.tsv": {
-   "sha256": "21bff855120ecc8f0fbac37d20bfe1c0a4d57abc97e82daec6058ef1bb7046d7",
-   "size": 8888
+   "sha256": "f792885a1a0abe9e1660d48e67090106954d4d84898b49403fe686ebc4505de1",
+   "size": 8188
   },
   "harvest/SEEN.tsv": {
-   "sha256": "7977e05bab18ceba074ccc532c4c2e8d6a9e50328cdeca503c0dcbc3c0b1d52f",
-   "size": 200342
+   "sha256": "1e3f30215bda3d071ed9d47682586a96b8efbf454688b83e87912d29183b12c3",
+   "size": 201055
   },
   "harvest/AUTHORS.txt": {
    "sha256": "60b48f364b99e89c400d44cb4e82ae8776fe4566720f2cd225a4590a6294e7f3",
@@ -2113,8 +2113,8 @@
    "size": 2354
   },
   "recon/active_research.md": {
-   "sha256": "5923ed1d87791fae6a42ce1378df3cdd6b69d64f14205ddbb564d8cefccbeaf3",
-   "size": 994
+   "sha256": "c81df98b06efa90cdf384049106613c305cae3148f27516217b446a1cf568b30",
+   "size": 892
   },
   "recon/lit_paper_sensor_fix_2026-12-02.md": {
    "sha256": "d5feab8f27dbf0dc2fe76761f162dea07eb94ce5c25b7f54ad9e4a82b5da6205",

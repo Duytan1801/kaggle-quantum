@@ -1087,3 +1087,15 @@ official default-salt run includes the added value errors in the error bound.
 Verdict: adopting it would have cost 0.09 GM. This is the campaign's second
 "verify before submit" save and it prices the HMR uncompute family as a net loss
 on our exact circuit.
+
+### 2026-12-10 — v168 prediction vs measured (PENDING at 01:05 UTC)
+
+*Prediction:* new verified chemistry (npz 284ab474, official local score
+244,220,532.916 vs our 244,258,684.750) paired with the official-zero-error DQI
+4b572141 (305,041,647,011.398 vs our 305,026,837,208.251) and byte-identical
+invsqrt 19ac00a3 ⇒ GM **33.62642** (+0.00121 over v165's 33.62521).
+*Rejected alternative:* H200 (same chemistry + 3fb3bafb) was **KILLED** by its
+moat-lab official receipt (306,423,123,329.59, **1 value error**, net −0.049 GM)
+and not submitted. The 33.62700 public kernel uses the already-killed d856de9b
+DQI and its title is a projection, not an observed LB score. Submission ref
+59627520, gate sha 1f22dd074571a4e5; awaiting COMPLETE.
