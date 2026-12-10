@@ -1,6 +1,6 @@
 # Model-driven search: github generator evaluator publish Pareto family of DQI decoder circuits trading qubits for Toffolis
 
-run 2026-12-10 01:30:49 (UTC) — `harness/need_search.py`
+run 2026-12-10 02:28:42 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -11,24 +11,24 @@ run 2026-12-10 01:30:49 (UTC) — `harness/need_search.py`
 * [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   This repository provides an implementation of the Decoded Quantum Interferometry (DQI) algorithm originally introduced in arXiv:2408.08292. Detailed implementation choices, performance benchmarks, and extensions are described in our paper "Quantum Circuit Design for Decoded Quantum Interferometry" (
 
-* [BCG-X-Official/dqi](https://github.com/BCG-X-Official/dqi) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  Develop a detailed **quantum circuit implementation** of the Decoded Quantum Interferometry (DQI) algorithm using a **quantum version of belief propagation**, a heuristic algorithm for decoding LDPC codes.
-
-- Implements a **full quantum-circuit realization of DQI**, including a **quantum binary beli
-
-* [cotrum/BFWHT-DQI](https://github.com/cotrum/BFWHT-DQI) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  The repository contains the complete seven-stage DQI circuit, backend-free exact state calculations, gate-level Qiskit construction, decoder resource accounting, one deterministic example, and focused tests. ... As a representative operation-count estimate, for $n=64$ $n=64$, $m=2^{21}$ $m=2^ {21}$,
-
 * [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   The cost of a circuit is its TQ-cost: the executed Toffoli count times the peak number of live qubits. A gate controlled on a classical bit counts at its promoted arity. Clifford gates are free. The evaluator measures both numbers from the op stream. results.jsonl holds the certified values.
 
 |
 
+* [cotrum/BFWHT-DQI](https://github.com/cotrum/BFWHT-DQI) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  The repository contains the complete seven-stage DQI circuit, backend-free exact state calculations, gate-level Qiskit construction, decoder resource accounting, one deterministic example, and focused tests. ... As a representative operation-count estimate, for $n=64$ $n=64$, $m=2^{21}$ $m=2^ {21}$,
+
+* [BCG-X-Official/dqi](https://github.com/BCG-X-Official/dqi) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  Develop a detailed **quantum circuit implementation** of the Decoded Quantum Interferometry (DQI) algorithm using a **quantum version of belief propagation**, a heuristic algorithm for decoding LDPC codes.
+
+- Implements a **full quantum-circuit realization of DQI**, including a **quantum binary beli
+
 ## Kaggle
 
 ### datasets (20)
 
-* `kurtvalcorza/insect-3d-reconstruction` (,  B, 2026-12-10T01:23:02.357000)
+* `kurtvalcorza/insect-3d-reconstruction` (, 6947026677 B, 2026-12-10T01:23:02.357000)
   Turntable 3D references: dragonfly, toy, beetle
 * `rcbarke/wheatley-csi-v1-cd0bf4a889c0` (, 727516432 B, 2026-12-08T19:30:56.573000)
   wheatley_csi_v1__cd0bf4a889c0

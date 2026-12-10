@@ -1,6 +1,6 @@
 # Model-driven search: the private mechanism behind competition scores above 34.16 on google-verifiable-quantum-circuit-compilation
 
-run 2026-12-10 01:30:27 (UTC) — `harness/need_search.py`
+run 2026-12-10 02:28:26 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -8,21 +8,22 @@ run 2026-12-10 01:30:27 (UTC) — `harness/need_search.py`
 
 ## Source repos (github) — generator + evaluator leads
 
+* [any-context/kaggle-google-quantum-ai](https://github.com/any-context/kaggle-google-quantum-ai) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  The competition scores three independent circuit-compilation benchmarks. The overall score is the geometric mean of the three cost ratios against a reference implementation: ... We showed s can be carried as a compact binary register and re-expanded on demand inside the two control paths that actual
+
 * [zikuanqi/google-verifiable-quantum-circuit-compilation](https://github.com/zikuanqi/google-verifiable-quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   Google Quantum AI 举办的比赛,总奖金 $150,000。目标:优化 容错量子算法中占主导成本的子程序电路,降低 空间-时间成本 (qubits × Toffoli)。核心工具是 kickmix —— 一个 C++20/Python 的电路构建与经典模拟库 (Qualtran 的一部分)。 ... - 失败率 ε 经 Clopper-Pearson 上界 ε⁺ (置信 1−2⁻¹²⁸)约束,用于部分评分或拒绝提交。
 
 - 评分: S = Q × C,Q = 总 qubit 数,C = 每 shot 平均 Toffoli 等效成本 (Toffoli + T/4;Clifford 
 
-* [any-context/kaggle-google-quantum-ai](https://github.com/any-context/kaggle-google-quantum-ai) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  The competition scores three independent circuit-compilation benchmarks. The overall score is the geometric mean of the three cost ratios against a reference implementation: ... We showed s can be carried as a compact binary register and re-expanded on demand inside the two control paths that actual
-
-* [Acceleratorer/quantum-circuit-compilation-clean](https://github.com/Acceleratorer/quantum-circuit-compilation-clean) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  For general quantum circuits, checking that a candidate does what it should is believed to be intractable: beyond roughly 40 qubits, it's out of reach for classical computers. The subroutines in this competition are different. They're built only from reversible classical gates, phase gates, and meas
-
 * [zjukop3/google-quantum-circuit-compilation-2026-support](https://github.com/zjukop3/google-quantum-circuit-compilation-2026-support) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   The competition scores three independent circuit-compilation benchmarks. The overall score is the geometric mean of the three cost ratios against a reference implementation:
 
 Score = ( prod_{b=1..3}  baseline_cost_b / cost_b ) ** (1/3) ... | invsqrt | Q=260, T=7,735, C=7,987.59, score 2,076,774.23 |
+
+* [allu0786ansari/Google-Quantum-AI---Verifiable-Quantum-Circuit-Compilation](https://github.com/allu0786ansari/Google-Quantum-AI---Verifiable-Quantum-Circuit-Compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  Working repo for the Kaggle competition. The goal is to beat three reference quantum circuits (scored by geometric mean of baseline cost / our cost) while passing Google's verifiers. ... | invsqrt | Q × (Toffolis + T/4) | Q 260, 7,735 Toffolis, 1 T, 37 rotations | 2,076,774 |
+| dqi | R (ε₊) × Q² × T
 
 ## Kaggle
 
@@ -76,7 +77,7 @@ Score = ( prod_{b=1..3}  baseline_cost_b / cost_b ) ** (1/3) ... | invsqrt | Q=2
   Why #1 Is #1: Gap Analysis Across 6 Competitions
 * `xiatian223/qcc-plateau-toolkit` (xiatian223,  B, 2026-10-27T08:53:16.440000)
   QCC Plateau Toolkit
-* `manwithacat/the-real-150k-was-the-friends-we-made` (manwithacat,  B, 2026-12-09T18:15:42.347000)
+* `manwithacat/the-real-150k-was-the-friends-we-made` (manwithacat,  B, 2026-12-10T01:54:51.253000)
   The Real $150K Was the Friends We Made
 * `pablodiegoo/google-quantum-compilation-starter-notebook` (Pablo Diego Pereira,  B, 2026-12-03T15:47:32.680000)
   Google Quantum Compilation Starter Notebook

@@ -1,6 +1,6 @@
 # Model-driven search: source-code repo with a reversible Reed-Solomon decoder generator and exact evaluator to turn into a DQI circuit candidate
 
-run 2026-12-10 01:30:39 (UTC) — `harness/need_search.py`
+run 2026-12-10 02:28:35 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -31,6 +31,8 @@ run 2026-12-10 01:30:39 (UTC) — `harness/need_search.py`
 
 ### datasets (20)
 
+* `haileycheng/hugging-face-hub-datasets` (, 57142830 B, 2026-12-10T02:14:00.610000)
+  Hugging Face Hub Datasets: Downloads and Licenses
 * `removezero/2026-background-removal-api-and-batch-benchmark` (, 289191 B, 2026-12-09T17:00:50.907000)
   2026 Background Removal API & Batch Benchmark
 * `haileycheng/llm-evaluation-results-every-eval-ever` (, 1945388 B, 2026-12-09T09:42:20.590000)
@@ -69,8 +71,6 @@ run 2026-12-10 01:30:39 (UTC) — `harness/need_search.py`
   MoE LLM GGUF collection for Kaggle T4
 * `ipinfo/ipinfo-country-asn` (, 41717241 B, 2026-12-05T11:12:47.457000)
   IPinfo - IP to Country and ASN Data
-* `divijverma/dark-store-perishables-synthetic` (, 48534180 B, 2026-12-05T08:33:39.177000)
-  Dark Store Perishables: Sales vs True Demand
 ### kernels (5)
 
 * `alexchilton/24-94-lb-verified-three-task-portfolio` (alex chilton,  B, 2026-11-15T05:03:20.680000)

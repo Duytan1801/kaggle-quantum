@@ -1,3 +1,7 @@
+kernel	ozertuu/google-quantum-ai-vqcc-33-63185-sota-apex	2026-12-10 02:27:39	Google Quantum AI VQCC 33.63185 SOTA Apex	Ertuğrul Özer	2026-12-10T02:24:48.597000	comp-kernels
+dataset	ozertuu/quantum-sim-linalg-cache	2026-12-10 02:27:40	Quantum Sim Linalg Cache	ozertuu	2026-12-10T02:23:34.313000	global-updated
+kernel	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-62699	2026-12-10 02:17:27	QCC | Past the One-Norm Kink | LB 33.62699	goodpjw2008	2026-12-10T02:10:20.813000	comp-kernels
+kernel	maoxin123/qcc-33-632-3-220-ccx-chemistry-loader	2026-12-10 02:27:39	QCC 33.632 | 3,220-CCX Chemistry Loader	maoxin123	2026-12-10T01:58:52.030000	comp-kernels
 kernel	maoxin123/qcc-33-625-3-224-ccx-chemistry-loader	2026-12-10 02:07:14	QCC 33.625 | 3,224-CCX Chemistry Loader	maoxin123	2026-12-10T01:58:52.030000	comp-kernels
 kernel	manwithacat/the-real-150k-was-the-friends-we-made	2026-12-10 02:07:14	The Real $150K Was the Friends We Made	manwithacat	2026-12-10T01:54:51.253000	comp-kernels
 kernel	jakomina/kickmix-v1	2026-12-10 01:52:54	kickmix-v1	Jacobo Tlacaelel Mina Rodriguez (jako)	2026-12-10T01:43:07.193000	comp-kernels
@@ -11,7 +15,6 @@ kernel	mzishran/google-quantum-ai-verified-loader-refit	2026-12-09 23:56:40	Goog
 kernel	mizeroluckygall/quantum-circuits-33-62699-cost-surface-release	2026-12-09 23:56:40	Quantum Circuits | 33.62699 Cost Surface Release	Mizero Lucky Gall	2026-12-09T17:27:51.667000	comp-kernels
 kernel	ozertuu/google-quantum-ai-vqcc-33-62700-sota-apex	2026-12-09 23:56:40	Google Quantum AI VQCC 33.62700 SOTA Apex	Ertuğrul Özer	2026-12-09T16:32:36.697000	comp-kernels
 kernel	ranjeet258/google-quantum-ai	2026-12-09 23:45:59	Google Quantum AI 	ranjeet258	2026-12-09T16:17:39.840000	user:ranjeet258
-kernel	dzung271828/vqcc-frontier-portfolio-verification	2026-12-09 23:56:40	VQCC frontier portfolio verification	tsukasa	2026-12-09T16:02:54.093000	comp-kernels
 kernel	atakanaldemir/qcc-cost-surface-and-phase-checks	2026-12-09 23:56:40	QCC: Cost Surface and Phase Checks	Atakan Aldemir	2026-12-09T15:43:59.113000	comp-kernels
 kernel	mos3santos/quantum-ai-vqcc-33-625	2026-12-09 23:56:40	 Quantum AI VQCC -33.625	Márcio Santos	2026-12-09T15:38:02.463000	comp-kernels
 kernel	avazaku/gauge-prox-sign-copy-qrom	2026-12-09 23:56:40	Gauge-Prox + Sign-Copy QROM	Sargis Khachatryan	2026-12-09T15:15:31.890000	comp-kernels
@@ -20,8 +23,6 @@ kernel	mos3santos/google-quantum-ai-test2	2026-12-09 23:56:40	 Google Quantum AI
 kernel	jinusun/vqcc-lb-33-62524-slack-step-kink-audit	2026-12-09 23:56:40	VQCC | LB 33.62524 | Slack Step + Kink Audit	jindata	2026-12-09T12:01:34.287000	comp-kernels
 kernel	prvsiyan/quantum-circuit-compilation-visual-guide	2026-12-09 23:45:53	Quantum Circuit Compilation: Visual Guide	prvsiyan	2026-12-09T11:21:43.250000	user:prvsiyan
 kernel	rdaccel/qcc-33-62524-reproduction-ozertuu	2026-12-09 23:46:05	QCC 33.62524 reproduction (ozertuu)	rdaccel	2026-12-09T10:15:45.327000	user:rdaccel
-kernel	danielvking/vqcc-headroom-audit-where-the-headroom-really-is	2026-12-09 23:56:40	VQCC headroom audit — where the headroom really is	Daniel Osinor Momoh	2026-12-09T09:04:20.847000	comp-kernels
-kernel	prvsiyan/verifier-guided-quantum-circuit-optimization	2026-12-09 23:45:53	Verifier-Guided Quantum Circuit Optimization	prvsiyan	2026-12-09T08:27:01.950000	user:prvsiyan
 kernel	dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction	2026-12-09 23:56:40	Quantum Circuits 21.37712 | Fused DQI Reproduction	奶龙	2026-12-09T06:46:56.947000	comp-kernels
 kernel	emmanuelmirekumensah/quantum-invsqrt-single-task-public-inproc	2026-12-09 23:56:40	Quantum invsqrt single-task public inproc	Emmanuel Mireku Mensah	2026-12-09T02:27:34.403000	comp-kernels
 kernel	emmanuelmirekumensah/quantum-invsqrt-single-task-public-v3	2026-12-09 23:56:40	Quantum invsqrt single-task public v3	Emmanuel Mireku Mensah	2026-12-09T02:08:44.603000	comp-kernels
