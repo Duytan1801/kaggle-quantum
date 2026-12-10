@@ -39,7 +39,7 @@ assert cands, 'no dqi.kmb attached'
 dqi = max(cands, key=lambda p: os.path.getsize(p))
 sha = hashlib.sha256(open(dqi,'rb').read()).hexdigest()
 log('dqi sha', sha, 'bytes', os.path.getsize(dqi))
-assert sha == '3fb3bafb43fe78f55c2d9507e8f9c7e15d69e0e5a27c72b2a30e5eef6e3a92f7d', 'unexpected DQI bytes'
+assert sha == '3fb3bafb43fe78f55c2d3f8b8ca996dd20738f177992cef3fca227b481ffcc0f', 'unexpected DQI bytes'
 
 cmd = [sys.executable, VER+'/dqi/verify_submission_dqi.py', dqi]
 log('running', ' '.join(cmd))
