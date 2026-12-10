@@ -3847,3 +3847,17 @@ H200 | **Submit the v167 hybrid = new verified chemistry + 3fb3bafb DQI + our by
   scratch, work/trees, the GitHub mirror (sha tables/receipts only) and every
   public Kaggle source (all moved to d856de9b), so no new-chem+0af13d33 hybrid
   could be built. The 4b572141 DQI from v164 was the best available substitute.
+
+### 2026-12-10 02:2x — H199 family fully measured (all three buildable variants dominated)
+
+| variant | built sha | Q | static Toffoli | Q²T |
+|---|---|---:|---:|---:|
+| integration_v4 | 73d84b8d | 889 | 384,349 | 3.038e11 |
+| integration_v6 | e69fd546 | 889 | **383,992** | **3.026e11** (family best) |
+| integration_v7 | 7cbe8ecf | 889 | 384,003 | 3.035e11 |
+| v5 / v5b | — | — | fail: unpinned component gates (`NATIVE_COMPONENT_GATES.json`) | — |
+
+Our shipped v168: Q=900, static 318,972 → Q²T=2.581e11. The entire public
+generator family is **17.3–17.7% worse**. Family adoption is closed; the only
+remaining use is as a scheduler reference (helper lifetimes at 840/865/889 q).
+v4 was scored through the lab builder (`evo_eval --id 2305`, MEASURED).

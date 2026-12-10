@@ -1,11 +1,12 @@
+kernel	maoxin123/qcc-33-625-3-224-ccx-chemistry-loader	2026-12-10 02:07:14	QCC 33.625 | 3,224-CCX Chemistry Loader	maoxin123	2026-12-10T01:58:52.030000	comp-kernels
+kernel	manwithacat/the-real-150k-was-the-friends-we-made	2026-12-10 02:07:14	The Real $150K Was the Friends We Made	manwithacat	2026-12-10T01:54:51.253000	comp-kernels
+kernel	jakomina/kickmix-v1	2026-12-10 01:52:54	kickmix-v1	Jacobo Tlacaelel Mina Rodriguez (jako)	2026-12-10T01:43:07.193000	comp-kernels
+dataset	manwithacat/vqcc-apache-public-circuits	2026-12-10 01:55:32	VQCC public circuits (Apache-2.0)	manwithacat	2026-12-10T01:35:05.443000	user:manwithacat
 kernel	lestep/vqcc-hybrid-v36	2026-12-10 01:01:49	VQCC  Hybrid V36	Leonid Stepanov	2026-12-10T00:57:05.427000	comp-kernels
 kernel	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	2026-12-10 00:17:05	VQCC EDA, errors, ablation, explainability, etc	Ghazaros Barseghyan	2026-12-10T00:15:52.430000	comp-kernels
 kernel	leoprovorov/the-unbearable-lightness-of-quantum-circuits	2026-12-10 00:06:53	🪶 The Unbearable Lightness of Quantum Circuits	AlekseiProvorov	2026-12-10T00:00:37.583000	comp-kernels
-kernel	jakomina/kickmix-v1	2026-12-09 23:56:40	kickmix-v1	Jacobo Tlacaelel Mina Rodriguez (jako)	2026-12-09T22:50:52.137000	comp-kernels
 kernel	proamari/qcc-field-guide-inside-the-15-angle-loaders	2026-12-09 23:56:40	QCC Field Guide: Inside the 15 Angle Loaders	Marina Afanaseva	2026-12-09T22:49:04.647000	comp-kernels
 kernel	evgendvorkin/spectra-to-structures-deep-eda-molecular-clues	2026-12-10 00:49:15	🧬Spectra to Structures Deep EDA & Molecular Clues	evgendvorkin	2026-12-09T21:27:32.107000	user:evgendvorkin
-kernel	manwithacat/the-real-150k-was-the-friends-we-made	2026-12-09 23:56:40	The Real $150K Was the Friends We Made	manwithacat	2026-12-09T18:15:42.347000	comp-kernels
-dataset	manwithacat/vqcc-apache-public-circuits	2026-12-09 23:56:44	VQCC public circuits (Apache-2.0)	manwithacat	2026-12-09T17:56:35.403000	search:vqcc
 kernel	mzishran/google-quantum-ai-verified-loader-refit	2026-12-09 23:56:40	Google Quantum AI | Verified Loader Refit	Mirza Ishran	2026-12-09T17:49:24.373000	comp-kernels
 kernel	mizeroluckygall/quantum-circuits-33-62699-cost-surface-release	2026-12-09 23:56:40	Quantum Circuits | 33.62699 Cost Surface Release	Mizero Lucky Gall	2026-12-09T17:27:51.667000	comp-kernels
 kernel	ozertuu/google-quantum-ai-vqcc-33-62700-sota-apex	2026-12-09 23:56:40	Google Quantum AI VQCC 33.62700 SOTA Apex	Ertuğrul Özer	2026-12-09T16:32:36.697000	comp-kernels
@@ -13,18 +14,12 @@ kernel	ranjeet258/google-quantum-ai	2026-12-09 23:45:59	Google Quantum AI 	ranje
 kernel	dzung271828/vqcc-frontier-portfolio-verification	2026-12-09 23:56:40	VQCC frontier portfolio verification	tsukasa	2026-12-09T16:02:54.093000	comp-kernels
 kernel	atakanaldemir/qcc-cost-surface-and-phase-checks	2026-12-09 23:56:40	QCC: Cost Surface and Phase Checks	Atakan Aldemir	2026-12-09T15:43:59.113000	comp-kernels
 kernel	mos3santos/quantum-ai-vqcc-33-625	2026-12-09 23:56:40	 Quantum AI VQCC -33.625	Márcio Santos	2026-12-09T15:38:02.463000	comp-kernels
-kernel	zhurunda/vqcc-verified-sota-portfolio	2026-12-09 23:46:38	VQCC Verified SOTA Portfolio	zhurunda	2026-12-09T15:15:47.917000	user:zhurunda
-dataset	zhurunda/vqcc-sota-tracker	2026-12-09 23:46:37	VQCC SOTA & Private-Salt Tracker	zhurunda	2026-12-09T15:15:40.330000	user:zhurunda
 kernel	avazaku/gauge-prox-sign-copy-qrom	2026-12-09 23:56:40	Gauge-Prox + Sign-Copy QROM	Sargis Khachatryan	2026-12-09T15:15:31.890000	comp-kernels
-kernel	ramprasadatluri/vqcc-verifier-audited-sota-portfolio	2026-12-09 23:45:57	VQCC: Verifier-Audited SOTA Portfolio	ramprasadatluri	2026-12-09T14:21:03.070000	user:ramprasadatluri
 kernel	maoxin123/qcc-33-627-3-223-ccx-chemistry-loader	2026-12-09 23:56:40	QCC 33.627 | 3,223-CCX Chemistry Loader	maoxin123	2026-12-09T13:20:07.507000	comp-kernels
 kernel	mos3santos/google-quantum-ai-test2	2026-12-09 23:56:40	 Google Quantum AI - - TEST2	Márcio Santos	2026-12-09T13:04:17.080000	comp-kernels
 kernel	jinusun/vqcc-lb-33-62524-slack-step-kink-audit	2026-12-09 23:56:40	VQCC | LB 33.62524 | Slack Step + Kink Audit	jindata	2026-12-09T12:01:34.287000	comp-kernels
-kernel	danielvking/vqcc-xag-synthesizer-benchmark-table	2026-12-09 23:56:40	VQCC XAG Synthesizer Benchmark Table	Daniel Osinor Momoh	2026-12-09T11:57:59.710000	comp-kernels
 kernel	prvsiyan/quantum-circuit-compilation-visual-guide	2026-12-09 23:45:53	Quantum Circuit Compilation: Visual Guide	prvsiyan	2026-12-09T11:21:43.250000	user:prvsiyan
-kernel	yiyanghhh/vqcc-wider-scan	2026-12-09 23:56:40	VQCC Wider Scan	yiyanghhh	2026-12-09T10:42:59.513000	comp-kernels
 kernel	rdaccel/qcc-33-62524-reproduction-ozertuu	2026-12-09 23:46:05	QCC 33.62524 reproduction (ozertuu)	rdaccel	2026-12-09T10:15:45.327000	user:rdaccel
-kernel	yiyanghhh/vqcc-verifier-guided	2026-12-09 23:56:40	VQCC Verifier Guided	yiyanghhh	2026-12-09T09:04:45.590000	comp-kernels
 kernel	danielvking/vqcc-headroom-audit-where-the-headroom-really-is	2026-12-09 23:56:40	VQCC headroom audit — where the headroom really is	Daniel Osinor Momoh	2026-12-09T09:04:20.847000	comp-kernels
 kernel	prvsiyan/verifier-guided-quantum-circuit-optimization	2026-12-09 23:45:53	Verifier-Guided Quantum Circuit Optimization	prvsiyan	2026-12-09T08:27:01.950000	user:prvsiyan
 kernel	dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction	2026-12-09 23:56:40	Quantum Circuits 21.37712 | Fused DQI Reproduction	奶龙	2026-12-09T06:46:56.947000	comp-kernels
@@ -33,7 +28,6 @@ kernel	emmanuelmirekumensah/quantum-invsqrt-single-task-public-v3	2026-12-09 23:
 kernel	emmanuelmirekumensah/quantum-invsqrt-single-task-public-v2	2026-12-09 23:56:40	Quantum invsqrt single-task public v2	Emmanuel Mireku Mensah	2026-12-09T01:52:18.177000	comp-kernels
 kernel	manwithacat/vqcc-negative-results	2026-12-10 00:50:13	VQCC Negative Results	manwithacat	2026-12-09T01:50:54.093000	user:manwithacat
 kernel	emmanuelmirekumensah/quantum-invsqrt-single-task-public	2026-12-09 23:56:40	Quantum invsqrt single-task public	Emmanuel Mireku Mensah	2026-12-09T01:38:11.013000	comp-kernels
-dataset	prvsiyan/vqcc-frontier-components	2026-12-09 23:45:52	VQCC verified components, V60 and tables	prvsiyan	2026-12-08T23:28:29.287000	user:prvsiyan
 dataset	ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation	2026-12-09 23:56:42	VQCC 33.29009 portfolio and ablation parts	ghazarosbarseghyan91	2026-12-08T15:26:27.883000	search:qcc
 kernel	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-62524	2026-12-09 23:56:40	QCC | Past the One-Norm Kink | LB 33.62524	goodpjw2008	2026-12-08T13:12:35.397000	comp-kernels
 kernel	dionysuscamus/qcc-33-62524-apex-copy	2026-12-09 23:56:40	QCC 33.62524 Apex Copy	Dionysus Camus	2026-12-08T13:08:33.987000	comp-kernels

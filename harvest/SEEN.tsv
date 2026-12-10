@@ -596,6 +596,7 @@ dataset|manwithacat/vqcc-apache-public-circuits|2026-12-03T03:35:50.527000
 dataset|manwithacat/vqcc-apache-public-circuits|2026-12-03T07:37:20.877000
 dataset|manwithacat/vqcc-apache-public-circuits|2026-12-06T13:15:36.760000
 dataset|manwithacat/vqcc-apache-public-circuits|2026-12-09T17:56:35.403000
+dataset|manwithacat/vqcc-apache-public-circuits|2026-12-10T01:35:05.443000
 dataset|manwithacat/vqcc-bilinear-agent-evaluation|2026-10-31T23:15:32.900000
 dataset|manwithacat/vqcc-chemistry-negative-results|2026-11-18T18:09:14.117000
 dataset|manwithacat/vqcc-chemistry-negative-results|2026-11-20T17:26:20
@@ -1582,6 +1583,7 @@ kernel|iwanttorungemma9b/vqcc-df-thc-loaders-what-worked-and-what-didn-t|2026-11
 kernel|iwanttorungemma9b/vqcc-what-our-team-tried-and-the-evidence|2026-11-10T18:03:18.747000
 kernel|jakomina/extraction-molecular|2026-10-18T23:42:53.697000
 kernel|jakomina/kickmix-v1|2026-12-09T22:50:52.137000
+kernel|jakomina/kickmix-v1|2026-12-10T01:43:07.193000
 kernel|jazivxt/quantum-ready-payments|2026-12-05T20:23:50.893000
 kernel|jazivxt/quantum-ready-payments|2026-12-06T09:20:56.007000
 kernel|jazivxt/quantum-ready-payments|2026-12-06T09:36:28.793000
@@ -1860,6 +1862,7 @@ kernel|manwithacat/the-real-150k-was-the-friends-we-made|2026-12-03T03:55:38.220
 kernel|manwithacat/the-real-150k-was-the-friends-we-made|2026-12-03T07:51:04.620000
 kernel|manwithacat/the-real-150k-was-the-friends-we-made|2026-12-06T13:32:43.280000
 kernel|manwithacat/the-real-150k-was-the-friends-we-made|2026-12-09T18:15:42.347000
+kernel|manwithacat/the-real-150k-was-the-friends-we-made|2026-12-10T01:54:51.253000
 kernel|manwithacat/vqcc-agent-toolkit-tour|2026-11-15T19:03:15.273000
 kernel|manwithacat/vqcc-hedge-wizardry-notebook|2026-11-18T12:30:22.747000
 kernel|manwithacat/vqcc-hedge-wizardry-notebook|2026-11-19T20:25:07.780000
@@ -1900,6 +1903,7 @@ kernel|maoxin123/qcc-33-314-37-qubit-invsqrt-at-60-639|2026-11-29T13:35:32.95700
 kernel|maoxin123/qcc-33-328-36-qubit-invsqrt-at-60-566|2026-11-30T03:14:17.737000
 kernel|maoxin123/qcc-33-625-3-224-ccx-chemistry-loader|2026-12-06T09:00:09.267000
 kernel|maoxin123/qcc-33-625-3-224-ccx-chemistry-loader|2026-12-06T09:02:24.270000
+kernel|maoxin123/qcc-33-625-3-224-ccx-chemistry-loader|2026-12-10T01:58:52.030000
 kernel|maoxin123/qcc-33-627-3-223-ccx-chemistry-loader|2026-12-09T13:20:07.507000
 kernel|maoxin123/qcc-v25-coded-word-chemistry|2026-11-13T13:18:17.577000
 kernel|maoxin123/qcc-v27-4028-toffoli-coded-word-chemistry|2026-11-16T14:32:57.540000
