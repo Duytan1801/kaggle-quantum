@@ -208,6 +208,8 @@ ever re-derives what we already know. Read this BEFORE any literature search.
 
 | 82 | kaggle b05204047elias/vqcc-dqi-889q-source-tree (Apache-2.0 generator, built 2026-12-08) | BUILT LOCALLY + SOURCE | **CAPABILITY UNLOCKED — but the shipped point is NOT competitive.** Full DQI generator (574 files) BUILT from source in 149 s with our own kickmix: `dqi.kmb` sha **7cbe8ecf** (455,590,024 B), generator asserts **Q=889, 384,003 static Toffoli-like**. Compare our shipped 900q/318,972 static (official mean 316,115.87, cost 305.026e9): theirs Q^2T = 889^2 x 384,003 = 3.035e11 vs our 2.581e11 = **17.6% WORSE**. Its `WIDTH_COMPATIBILITY.md` states the selected model "keeps the complete maximum at Q889 ... No whole-circuit width gain is claimed by this composition"; the Q=840/865 values are INTERNAL sub-builders, not full-circuit widths. **This is the generator our ACTIVE_BUILD lane said did not exist**: an explicit helper-lifetime schedule (helpers 10/18/22/24/30 across variants) that can be re-composed, with per-phase T budgets documented (e.g. 62-T quotient phase). | `work/recon/lit_source_repos_2026-12-08.md` |
 
+| 83 | github.com/cotrum/BFWHT-DQI + github.com/BCG-X-Official/dqi (pulled 2026-12-10) | SOURCE REPOS | **OUT-OF-SCOPE.** A block-Walsh-Hadamard DQI prototype (tests + `instances/tiny.json`, no circuit bytes) and a synthetic-data DQI demo. Neither carries a Reed-Solomon decoder circuit or a gate/ancilla number for our instance. Targeted need-search for a Q=865 / 25-ancilla in-place decoder found only already-priced sources (2510.10967, andigu/uncompute, lfd/dqi-kit). | `work/recon/lit_source_repos_2026-12-08.md` |
+
 ## 2. Read queue — already downloaded by the MCP, never read
 
 Ordered by expected GM value of the idea, not by date.

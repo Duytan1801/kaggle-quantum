@@ -1040,6 +1040,7 @@ kernel|alexchilton/33-62-lb-which-circuits-survive-private-salt|2026-12-06T01:39
 kernel|alexchilton/33-63-lb-which-circuits-survive-private-salt|2026-12-06T20:22:25.100000
 kernel|alexchilton/33-63-lb-which-circuits-survive-private-salt|2026-12-08T07:24:38.600000
 kernel|alexchilton/33-63-lb-which-circuits-survive-private-salt|2026-12-09T19:47:30.447000
+kernel|alexchilton/33-63-lb-which-circuits-survive-private-salt|2026-12-10T01:28:07.023000
 kernel|almondlabs/almond-labs-qcc-31-69054-demonstrable-advantage|2026-11-20T19:50:34.373000
 kernel|almondlabs/almond-labs-qcc-31-69692-demonstrable-advantage|2026-11-20T23:19:16.277000
 kernel|almondlabs/almond-labs-qcc-31-70105-demonstrable-advantage|2026-11-20T23:57:45.767000
@@ -1299,6 +1300,8 @@ kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-12-08T10
 kernel|dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction|2026-12-09T06:46:56.947000
 kernel|dfenglei/vqcc-v6-28190-verified|2026-11-19T07:13:51.363000
 kernel|dionysuscamus/qcc-33-62524-apex-copy|2026-12-08T13:08:33.987000
+kernel|dionysuscamus/qcc-33-62699-kink-copy|2026-12-10T01:17:49.870000
+kernel|dionysuscamus/qcc-33-627-maoxin-copy|2026-12-10T01:17:53.213000
 kernel|divyanshurathore0008/qcc-36344-fork|2026-12-05T08:28:29.457000
 kernel|dmitriigluzdov/casmi-26-from-spectra-to-structures|2026-10-21T14:37:15.207000
 kernel|dmitriigluzdov/casmi-26-the-data-behind-spectra-to-structures|2026-10-28T06:23:11.877000

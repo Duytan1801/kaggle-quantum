@@ -1,11 +1,9 @@
-kernel	thomasgamet/quantum-attempt-reset	2026-12-10 01:01:49	Quantum Attempt - Reset	ThomasG	2026-12-10T00:58:07.963000	comp-kernels
 kernel	lestep/vqcc-hybrid-v36	2026-12-10 01:01:49	VQCC  Hybrid V36	Leonid Stepanov	2026-12-10T00:57:05.427000	comp-kernels
 kernel	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	2026-12-10 00:17:05	VQCC EDA, errors, ablation, explainability, etc	Ghazaros Barseghyan	2026-12-10T00:15:52.430000	comp-kernels
 kernel	leoprovorov/the-unbearable-lightness-of-quantum-circuits	2026-12-10 00:06:53	🪶 The Unbearable Lightness of Quantum Circuits	AlekseiProvorov	2026-12-10T00:00:37.583000	comp-kernels
 kernel	jakomina/kickmix-v1	2026-12-09 23:56:40	kickmix-v1	Jacobo Tlacaelel Mina Rodriguez (jako)	2026-12-09T22:50:52.137000	comp-kernels
 kernel	proamari/qcc-field-guide-inside-the-15-angle-loaders	2026-12-09 23:56:40	QCC Field Guide: Inside the 15 Angle Loaders	Marina Afanaseva	2026-12-09T22:49:04.647000	comp-kernels
 kernel	evgendvorkin/spectra-to-structures-deep-eda-molecular-clues	2026-12-10 00:49:15	🧬Spectra to Structures Deep EDA & Molecular Clues	evgendvorkin	2026-12-09T21:27:32.107000	user:evgendvorkin
-kernel	alexchilton/33-63-lb-which-circuits-survive-private-salt	2026-12-09 23:56:40	33.63 LB | Which Circuits Survive Private Salt?	alex chilton	2026-12-09T19:47:30.447000	comp-kernels
 kernel	manwithacat/the-real-150k-was-the-friends-we-made	2026-12-09 23:56:40	The Real $150K Was the Friends We Made	manwithacat	2026-12-09T18:15:42.347000	comp-kernels
 dataset	manwithacat/vqcc-apache-public-circuits	2026-12-09 23:56:44	VQCC public circuits (Apache-2.0)	manwithacat	2026-12-09T17:56:35.403000	search:vqcc
 kernel	mzishran/google-quantum-ai-verified-loader-refit	2026-12-09 23:56:40	Google Quantum AI | Verified Loader Refit	Mirza Ishran	2026-12-09T17:49:24.373000	comp-kernels
@@ -46,5 +44,3 @@ dataset	evgendvorkin/proba-2	2026-12-08 11:22:43	SOL | Quantum Circuit Atlas	evg
 kernel	ranjeet258/qcc-final-verified-v31	2026-12-08 10:38:35	QCC Final Verified V31	RanJeet Gupta	2026-12-08T10:36:10.210000	comp-kernels
 kernel	areebbb/qai-trim-the-loader-tune-the-circuit-33-62524	2026-12-08 10:38:35	QAI | Trim the Loader, Tune the Circuit | 33.62524	Areeb Ali	2026-12-08T10:24:08.300000	comp-kernels
 kernel	mos3santos/quantum-ai-vqcc-33-62524	2026-12-10 00:50:30	Quantum AI VQCC -33.62524	mos3santos	2026-12-06T12:16:43.873000	user:mos3santos
-kernel	leoprovorov/full-xor-chemistry-no-borrowed-bits	2026-12-10 00:49:56	⚛️ Full-XOR Chemistry | No Borrowed Bits	leoprovorov	2026-11-05T22:57:23.043000	user:leoprovorov
-kernel	jakomina/extraction-molecular	2026-12-10 00:49:34	extraction_molecular	jakomina	2026-10-18T23:42:53.697000	user:jakomina
