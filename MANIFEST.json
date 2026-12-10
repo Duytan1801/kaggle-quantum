@@ -21,12 +21,12 @@
    "size": 41717
   },
   "state/KERNEL_WATCH.md": {
-   "sha256": "b522df85c737e6c1724731e6e96e74aeb335cfa84c9061aaa6ab162fd0524bed",
-   "size": 240978
+   "sha256": "4aba5b6cb140ddca562328e5f1ded2c094fd0ea7afe4eddfa5c4046d4ce4c58b",
+   "size": 241469
   },
   "state/RESEARCH_STATE.md": {
-   "sha256": "492ed868361a49522b2fa0973518b3d8e1a2a2d1084845e415622715f5819a75",
-   "size": 292197
+   "sha256": "3f37a096de53b31d69963e808ea6ed40c8740b4b234ca86dfba8d0fc0a39d136",
+   "size": 293013
   },
   "state/CALIBRATION.md": {
    "sha256": "d5ddca1a061a61ac1c98a6cdc58796d77fa855376fb5f1b28885395f3acb1912",
@@ -41,16 +41,16 @@
    "size": 434310
   },
   "harvest/watch.log": {
-   "sha256": "d4a73a8ebd2b68f8d75e0169f3eda4a53c79773c51cb90e1661e8b476b3cc0fe",
-   "size": 1286713
+   "sha256": "dcfb715caa8351646600ca13d6dd1e1c43f792a33c2b3d5580879a683374053a",
+   "size": 1286775
   },
   "harvest/PENDING.tsv": {
-   "sha256": "fbeedfd43aee781720c269f01e35ed6d53ffcd19049328740cdbd5551bc89d66",
-   "size": 6809
+   "sha256": "c0261b64628660791c49d82e8884e9ef32eab79f29c0c28b98a307797c318bd2",
+   "size": 6967
   },
   "harvest/SEEN.tsv": {
-   "sha256": "c2375f2f19283b1ed362951c8901f4d015a0333c774fdccc119ea7e4e0f87a0b",
-   "size": 201902
+   "sha256": "8b4b316d273ab566bde5005b0bcf9c7673b973edb09979083558e8062089fcf2",
+   "size": 201981
   },
   "harvest/AUTHORS.txt": {
    "sha256": "60b48f364b99e89c400d44cb4e82ae8776fe4566720f2cd225a4590a6294e7f3",
@@ -573,8 +573,8 @@
    "size": 2736
   },
   "tools/dqi_gen_build.py": {
-   "sha256": "4f2693adb314c657c3afa35afe8fe2a7090ee7f748c0c09e6ce4f6a891489c73",
-   "size": 5976
+   "sha256": "d5e224d00e9a8107fe62439962c01aee7741ec5783bf15952c604d796770d94e",
+   "size": 6253
   },
   "tools/build_moat_v135.py": {
    "sha256": "cae1776332bd1af613143c032ac3aa50106cbfb867bcfc8609f59c82caf160d3",
@@ -2113,8 +2113,8 @@
    "size": 2354
   },
   "recon/active_research.md": {
-   "sha256": "3bc722359e6a842fdc7b896b801de7a53337709034751273e71d4356f1b79fb9",
-   "size": 944
+   "sha256": "ab682a521dfafaa2c6396ae49e9ad7bc5902f08907e1c0036c60ad6fd804de79",
+   "size": 968
   },
   "recon/lit_paper_sensor_fix_2026-12-02.md": {
    "sha256": "d5feab8f27dbf0dc2fe76761f162dea07eb94ce5c25b7f54ad9e4a82b5da6205",

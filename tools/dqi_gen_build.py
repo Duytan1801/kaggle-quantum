@@ -47,14 +47,16 @@ def sha256(path: pathlib.Path) -> str:
     return h.hexdigest()
 
 
-def build(variant: str, work: pathlib.Path, keep: bool = False) -> dict:
+def build(variant: str, work: pathlib.Path, keep: bool = False,
+          source: pathlib.Path | None = None) -> dict:
     if variant not in VARIANTS:
         return {'status': 'BAD_VARIANT', 'note': f'{variant} not in {VARIANTS}'}
+    src_root = source or SRC
     stage = work / variant
     stage.mkdir(parents=True, exist_ok=True)
     root = stage / 'root'
     if not root.is_dir():
-        shutil.copytree(SRC / 'src', root)
+        shutil.copytree(src_root / 'src', root)
         subprocess.run(['chmod', '-R', 'u+w', str(root)], check=False)
         official = root / 'pro1_controller_bundle/1_task/official'
         official.mkdir(parents=True, exist_ok=True)
@@ -125,12 +127,15 @@ def build(variant: str, work: pathlib.Path, keep: bool = False) -> dict:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument('--variant', default='integration_v7')
+    ap.add_argument('--source', default='',
+                    help='override the generator source root (for knob experiments)')
     ap.add_argument('--work', required=True)
     ap.add_argument('--keep', action='store_true',
                     help='keep the built multi-hundred-MB kmb (default: delete '
                          'after measuring, since /tmp has a 2 GB budget)')
     a = ap.parse_args()
-    res = build(a.variant, pathlib.Path(a.work), a.keep)
+    src = pathlib.Path(a.source) if a.source else None
+    res = build(a.variant, pathlib.Path(a.work), a.keep, source=src)
     out = pathlib.Path(a.work) / a.variant / 'gen_result.json'
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(res, indent=1))

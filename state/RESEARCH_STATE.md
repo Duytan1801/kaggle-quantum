@@ -3861,3 +3861,15 @@ Our shipped v168: Q=900, static 318,972 → Q²T=2.581e11. The entire public
 generator family is **17.3–17.7% worse**. Family adoption is closed; the only
 remaining use is as a scheduler reference (helper lifetimes at 840/865/889 q).
 v4 was scored through the lab builder (`evo_eval --id 2305`, MEASURED).
+
+### 2026-12-10 03:1x — H199 helper-knob probe KILLED analytically (no re-pinning needed)
+
+Tried the only documented generator knob: `joint_norm_phase_helpers 22 -> 18`
+(`v7_pipeline.py:140`), which switches the 62-T to the 63-T quotient phase. The
+build refuses edited sources: the generator self-verifies a pinned manifest chain
+(`verify_components` -> `verify_frozen_v4` -> hardcoded `V4_MANIFEST_SHA`), so a
+knob experiment requires re-pinning the whole provenance chain. Before doing that,
+the documented trade settles it: 18 helpers save 4*12=48 qubits but cost 69 T over
+69 rounds, giving (889-48)^2 * (384,003+69) = **2.717e11** vs our shipped
+900^2 * 318,972 = **2.581e11** — **5.3% worse**. Probe closed; no source tampering
+performed on the durable generator (experiment was on a /tmp copy, deleted).
