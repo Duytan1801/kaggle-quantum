@@ -1,8 +1,8 @@
 {
  "files": {
   "state/LIT_CACHE.md": {
-   "sha256": "eb694fcc38f5d5f00c0bd1e5d81c5e400432f6764eb07c1921c53b629776faae",
-   "size": 99195
+   "sha256": "b17419ef771e9fcb37f67c8b5e5d757caeea20f40fafd1af65edcfefb8de9aa5",
+   "size": 99903
   },
   "state/RESEARCH_DOCTRINE.md": {
    "sha256": "3c847a2466c47e1d4aa05e9714a3a6bffeefc5d8f68ec2657cdf171798d996c2",
@@ -29,8 +29,8 @@
    "size": 295766
   },
   "state/CALIBRATION.md": {
-   "sha256": "acce68c6b77921adb1643ef61377a90910e0ecbf48c3b304854a64e18992a3c1",
-   "size": 72526
+   "sha256": "bbf1d65809935574044fee548de6f9990ad14ab6038a8fda081cbea2c59d09ab",
+   "size": 72996
   },
   "state/GOALS.md": {
    "sha256": "d326cf7e4b50c697b5162fd6a71426c8dbd9a03d89a36a86f8da031f95a37f57",
@@ -41,16 +41,16 @@
    "size": 441056
   },
   "harvest/watch.log": {
-   "sha256": "0c30a3d9d822a3816046dceabf019d9bc7500aabe8600a33d9c79853946a7203",
-   "size": 1288574
+   "sha256": "48523eb4ed2990da08fb7c03ee1d2a798d43400d8940095f9b42b095063a5139",
+   "size": 1288698
   },
   "harvest/PENDING.tsv": {
-   "sha256": "22ca9189a3f5592747cad59dee5a3dab5b6d427e8ac8a467cc8d799ba6fe2edd",
+   "sha256": "82511c9bcfa062f88d65515c780a939e2e3ad941472f71fc12d2a04a4852f78d",
    "size": 10205
   },
   "harvest/SEEN.tsv": {
-   "sha256": "f1f004926155ab689485d3c60cb498a0a856be34922d6c9165a11cf3ae4b5d1e",
-   "size": 207415
+   "sha256": "92d98ebacb443307e42a2ec9bb53809c37d941b1181cf18e0c897000caa60165",
+   "size": 207559
   },
   "harvest/AUTHORS.txt": {
    "sha256": "58eef8e7c87cc339ddfdaaa5013409a8b48e92e5bbe50ad42756a0411575e96a",
@@ -2036,6 +2036,10 @@
    "sha256": "7a32de3408ac45f553a89312a56772f58b9d930c2434e65fe353838ccc3e478f",
    "size": 2354
   },
+  "recon/need_search_rank-submissions-by-measured-neutral-cost-not-th.md": {
+   "sha256": "18c986fa1447cc3a8f3af3a03070345e44ec14a360d92ed00a63977e71e5e62a",
+   "size": 8105
+  },
   "recon/dqi_salt_lottery_swap_2026-12-02.md": {
    "sha256": "5e1a771f0e7966ba46afa0cb97b715822209b2e20fbb6491f19191698040a6c0",
    "size": 5238
@@ -2133,7 +2137,7 @@
    "size": 2354
   },
   "recon/active_research.md": {
-   "sha256": "3c9f058c235f3a5f3b27600bfc24d49f3aebd6e76c23c4b4dcc70eba4990471d",
+   "sha256": "70faeffb8405f91a188cd03410e746a8679fdf8cf32d6a47af95f21159f34f37",
    "size": 931
   },
   "recon/lit_paper_sensor_fix_2026-12-02.md": {

@@ -1139,3 +1139,11 @@ which is higher than v170's 33.63132 and has zero value errors on the neutral dr
 (i.e. no draw dependence at all).  Submitted for the private-board ranking.
 Prediction: public lands near **33.6314** (below v171's lucky 33.63202 but above
 its own expectation); private expectation **33.63144** vs v171's **33.53729**.
+
+* Rigorous check: v171's observed 33.63202 implies a BOARD DQI cost of
+  ~3.0494e11, versus its own officially-measured default-salt cost of
+  3.0762e11 (2 value errors). So the public draw was worth +0.878% on the DQI
+  leg — the board, not the bytes, produced 33.63202. The private board will
+  revert toward the measured cost (expected 2 value errors ⇒ R=1.20139).
+  v172 carries a zero-error DQI, so its private expectation equals its neutral
+  value 33.63144.

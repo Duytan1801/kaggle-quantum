@@ -226,6 +226,8 @@ ever re-derives what we already know. Read this BEFORE any literature search.
 
 | 93 | invsqrt 1e3077c34b08 (Márcio Santos, mos3santos/quantum-ai-vqcc-33-62344) | OFFICIAL-VERIFIED, adopted-analysis | **NEGATIVE-LEVER, first officially verified better invsqrt.** Unmodified verifier: PASS **60,127.72656482887** @36q, worst err/tol 0.9988234. Our v171 invsqrt 19ac00a3 = 60,127.786384860774. Gain = 9.98e-7 relative ⇒ **+1.1e-5 GM** on the geometric mean. Best public chemistry (npz 7afadbb0d624 + maoxin123 8ab213a7a8ea loaders, Kaliden Aiarys v3) = 244,111,036.8858 ⇒ +1.5e-5 GM. Combined strict uplift ≈ **+2.6e-5 GM (33.63202 -> 33.63205)** — below the tie-break resolution of the 33.63202 group; not worth a submission slot. | `work/recon/recon_chemistry_2026-12-12.md`, `work/recon/recon_invsqrt_salt_2026-12-12.md` |
 
+| 94 | DQI 0af13d33 (goodpjw2008, neutral 305,026,837,208) | BYTE-AVAILABILITY CLOSED | **UNRECOVERABLE — do not re-search.** The 0af13d33 bytes (0.005% cheaper than 4b572141 at the neutral draw) are absent from every current carrier: `goodpjw2008/qcc-past-the-one-norm-kink-lb-33-62347` v7, `ozertuu/quantum-sim-linalg-cache`, `areebbb/qai-trim...`, and `manwithacat/vqcc-apache-public-circuits` all now ship `d856de9b`. The kali patch (0af13d33 -> d856de9b, 349 splices) is LOSSY (263 original bytes replaced by 2,063 new bytes), so the original is not reconstructible. v172 (4b572141 + best chemistry) at neutral 33.63144 is therefore the best available tree. | `work/recon/recon_public_releases.md` |
+
 ## 2. Read queue — already downloaded by the MCP, never read
 
 Ordered by expected GM value of the idea, not by date.
