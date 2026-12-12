@@ -1,3 +1,4 @@
+dataset	zhurunda/vqcc-sota-tracker	2026-12-12 05:16:17	VQCC SOTA & Private-Salt Tracker	zhurunda	2026-12-12T05:16:11.557000	global-updated
 kernel	kutomiy/vqcc-reproduce-verify-public-33-63202	2026-12-12 05:06:05	VQCC reproduce verify public 33.63202	Kutomiy	2026-12-12T04:57:56.947000	comp-kernels
 kernel	alexchilton/33-63-lb-which-circuits-survive-private-salt	2026-12-12 02:00:45	33.63 LB | Which Circuits Survive Private Salt?	alex chilton	2026-12-12T01:23:13.923000	comp-kernels
 kernel	manwithacat/the-real-150k-was-the-friends-we-made	2026-12-12 02:00:45	The Real $150K Was the Friends We Made	manwithacat	2026-12-11T21:25:41.853000	comp-kernels

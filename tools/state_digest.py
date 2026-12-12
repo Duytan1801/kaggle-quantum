@@ -78,6 +78,28 @@ def main() -> int:
             'No source in any accessible corpus — user-provided-input blocker in ACTIVE_BUILD.md.',
             '- Incremental: adopt any public tree above 33.63202 through submit_gate.sh.', '']
 
+    # 5. Recon freshness — tells the wake whether to fan out or resume the build.
+    asg = ROOT / 'work/recon/recon_assignments.json'
+    if asg.exists():
+        try:
+            d = json.loads(asg.read_text())
+            chosen = [c['id'] for c in d.get('assignments', [])]
+            out += ['## Recon fan-out (work/recon/recon_assignments.json)', '']
+            if chosen:
+                out.append(f'- STALE mandates to run as parallel subagents: '
+                           f"{', '.join(chosen)}")
+            else:
+                out.append('- **All 8 recon mandates are FRESH (run within the last '
+                           '12 h) — do NOT re-run them; resume the build lane in '
+                           'ACTIVE_BUILD.md or adopt a public tree.**')
+            fresh = d.get('freshness') or {}
+            if fresh:
+                out.append('- last run (h ago): ' + ', '.join(
+                    f'{k}={v}' for k, v in sorted(fresh.items())))
+            out.append('')
+        except Exception:                               # noqa: BLE001
+            pass
+
     # 5. Latest operational lines (dense, not narration).
     for name, n in (('KERNEL_WATCH.md', 3), ('work/recon/active_research.md', 3)):
         p = ROOT / name

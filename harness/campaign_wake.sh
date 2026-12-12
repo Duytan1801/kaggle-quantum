@@ -132,6 +132,26 @@ else
   log "need sweep skipped (harness/need_sweep.py missing)"
 fi
 
+# ---- Stage 0.75: DENSE STATE DIGEST + FRESHNESS-AWARE RECON FAN-OUT -----------
+# Pattern ported from Mirendil's Lor (https://mirendil.com/lor/): dozens of narrow
+# agents in parallel, while a dense operational context tells each one what the
+# lab already knows.  Two cheap steps, run EVERY wake before the model is chosen:
+#   work/tools/state_digest.py -> work/STATE_DIGEST.md  (best tree, gap, measured
+#       closures, open work — the "days of operational history" context)
+#   harness/recon_rotate.py    -> work/recon/recon_assignments.json  (the next 3-4
+#       STALE recon mandates of the 8-leg pool; fresh ones are skipped so a wake
+#       never re-runs logged work — an empty list means "resume the build lane")
+if [ -f "$PROJ/work/tools/state_digest.py" ]; then
+  timeout 120 python3 "$PROJ/work/tools/state_digest.py" >>"$LOG" 2>&1 \
+    || log "state digest FAILED (rc=$?)"
+fi
+if [ -f "$PROJ/harness/recon_rotate.py" ]; then
+  timeout 120 python3 "$PROJ/harness/recon_rotate.py" --n "${RECON_FANOUT:-4}" \
+    --stale-hours "${RECON_STALE_HOURS:-12}" >>"$LOG" 2>&1 \
+    || log "recon rotation FAILED (rc=$?)"
+  log "recon fan-out selected -> work/recon/recon_assignments.json"
+fi
+
 # ---- Stage 0.8: discovery -> build-lane adapter + persistent build worker ---
 # Architecture audit G1/G2 (work/recon/audit_pipeline_gaps_2026-12-03.md):
 # the verdict queues were terminal states and the restart-safe evo worker was

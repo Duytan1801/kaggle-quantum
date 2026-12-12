@@ -1,8 +1,8 @@
 {
  "files": {
   "state/LIT_CACHE.md": {
-   "sha256": "f3fdfbcc3cd1ccbcb09f1b13bdcc6064fe91060f57f10adae16c343ccb0a4161",
-   "size": 98441
+   "sha256": "eb694fcc38f5d5f00c0bd1e5d81c5e400432f6764eb07c1921c53b629776faae",
+   "size": 99195
   },
   "state/RESEARCH_DOCTRINE.md": {
    "sha256": "3c847a2466c47e1d4aa05e9714a3a6bffeefc5d8f68ec2657cdf171798d996c2",
@@ -21,8 +21,8 @@
    "size": 41717
   },
   "state/KERNEL_WATCH.md": {
-   "sha256": "0bd3611e597609acc7b6482cb51108cfed5005589ccd9a0e151d0c4ab5a09cbb",
-   "size": 249913
+   "sha256": "eb4ef03471d1addadc581004f91dd0bd5e70ff30afa17bb94399ab498b750139",
+   "size": 250846
   },
   "state/RESEARCH_STATE.md": {
    "sha256": "694a077e342ba04fa98a733953e7bba75e92055401d0982d84e0c8499947cd69",
@@ -41,20 +41,1820 @@
    "size": 441056
   },
   "harvest/watch.log": {
-   "sha256": "4955019bdb47667cfb2e1216b714e84a3b089760a86aced9c0a51d7938e98fd1",
-   "size": 1288326
+   "sha256": "752ef7873bfce14461e3866e60d9addc1dbfb7da3cf01bf0a7e4f1af9e1fd241",
+   "size": 1288450
   },
   "harvest/PENDING.tsv": {
-   "sha256": "c5fa9d6b339a385cc89ee0683f08248b923a20dcfb215e007db31c5511c3b147",
-   "size": 10066
+   "sha256": "c582600ea03250fcab7bdba55d597bb38e8674170247f50d23d6a74161a14516",
+   "size": 10205
   },
   "harvest/SEEN.tsv": {
-   "sha256": "3c63d3f0cbd8068802b6a657bdf8bb82f465428e664bce067e6a80de2822a1dc",
-   "size": 207133
+   "sha256": "39f8f8ec990b8cb8979ddab81a195e52769f1c928634cd9ce074b3c649f0f75a",
+   "size": 207195
   },
   "harvest/AUTHORS.txt": {
    "sha256": "58eef8e7c87cc339ddfdaaa5013409a8b48e92e5bbe50ad42756a0411575e96a",
    "size": 1285
+  },
+  "harness/harvest_kernels.sh": {
+   "sha256": "ff9d79fdbe96071916fd4b2eb214139178ee9b41bfd9782049fafc62a52e9a21",
+   "size": 3386
+  },
+  "harness/auto_harvest.py": {
+   "sha256": "3a714f9fac7d42a6ec4b1e747a8aa257bc27d017fb319208c699522184da4745",
+   "size": 28638
+  },
+  "harness/topics_search.py": {
+   "sha256": "2d60ca1bae5ba702ea2e41924a7c4ba7ae27cbfe4d867d2552bcb038e4e301b3",
+   "size": 8649
+  },
+  "harness/submit_gate.sh": {
+   "sha256": "5a880515dfdb950084f8ec15d9ab6602142c59f7ced79024bf3a5e26f9034a79",
+   "size": 4217
+  },
+  "harness/moat_daemon.sh": {
+   "sha256": "d037e32d81eb4121d68ce33561c2865b4652e178268ba9c2b088073d6230aeb2",
+   "size": 11157
+  },
+  "harness/research_daemon.py": {
+   "sha256": "f9cc5fc8ce651ac8e31888790467d32560664d504e0af29e3b11e5257ad5f647",
+   "size": 29217
+  },
+  "harness/mcp_pulse.py": {
+   "sha256": "ca266a14b19168599d1c02a7df9c84d4adb670e202d58c5efd06346fda43579d",
+   "size": 5494
+  },
+  "harness/test_wake_retry.sh": {
+   "sha256": "47e51c11196b749bb869b127adcbf7cac528c778be222a8e431402aa9fb353fc",
+   "size": 2971
+  },
+  "harness/adj_slices.sh": {
+   "sha256": "37f808b4884abee81650a7f60489f6330b17a03824a4a15c0c0f7cf1d74bae38",
+   "size": 852
+  },
+  "harness/need_sweep.py": {
+   "sha256": "2e9b892dfaf90d3258ef19d968ed75ec0946ddaab03582238208b0293b0fdb19",
+   "size": 12884
+  },
+  "harness/poll_score_58487983.sh": {
+   "sha256": "d3c334c0227dc98ed9f3371c26c43fcb7887961595080559bfb9485bf8b1d981",
+   "size": 656
+  },
+  "harness/mcp_queries.json": {
+   "sha256": "49a39eb968abbcbf0a72f42d6e6147a942c52bf537588260aa5b05a7ca872e8b",
+   "size": 14467
+  },
+  "harness/run_capped.sh": {
+   "sha256": "fc2ecbe3590ec43e36a56b8da86e09589a2a379eeddda03dbf77891c3f70f73c",
+   "size": 2188
+  },
+  "harness/CONTINUE_PROMPT.md": {
+   "sha256": "6df4e14b3438eacb731aadea254768178acbfd53a771b36381951161202315f9",
+   "size": 15066
+  },
+  "harness/watch_public.sh": {
+   "sha256": "3231755f4e78934c23bc7132c6a372f043c093d3b32f1dc58b883c920b275e94",
+   "size": 1889
+  },
+  "harness/gh_sync.sh": {
+   "sha256": "0837298ba94c5674c761e705060ce0ee49a912481ec3da5a31d482d53a6adc70",
+   "size": 8538
+  },
+  "harness/mcp_search.py": {
+   "sha256": "589981dc775b70b48e97e933d888a0f2678ea4fd73cd402d625108c11b1e2ee9",
+   "size": 16578
+  },
+  "harness/model_canary.sh": {
+   "sha256": "3d136e1fd6a80592be3f3c75463b1e8b2a0e8a60db3df7748a3ef80881f02588",
+   "size": 1540
+  },
+  "harness/poll_kernel.sh": {
+   "sha256": "ade341f75fcbf5cffdc371157c3b6ab2ae9184d1a8b88d106b1ac602a49ab184",
+   "size": 752
+  },
+  "harness/soft_oomd.py": {
+   "sha256": "407716691711908e770117384fe38c3f082b501c7b02fde7cce0f5ba43a09796",
+   "size": 10048
+  },
+  "harness/wake_agent.sh": {
+   "sha256": "c1fed923a0187ed509da2ce98ca30d94a0056852315eb577a5ce63df0bc8c5b2",
+   "size": 2058
+  },
+  "harness/disk_budget.sh": {
+   "sha256": "d2530d27349fd36451683dd69a0f81e2cf556201e85cbe71bdec87a9ae6dda26",
+   "size": 6298
+  },
+  "harness/invsqrt_salt_probe.sh": {
+   "sha256": "94ccb57d39ea47b1a258aa14a04434eb07d12214e9380653e66ae849941308ad",
+   "size": 3092
+  },
+  "harness/poll_submission.sh": {
+   "sha256": "6656cb3483e3d735560a59c06f8a7557c2ddd7837a25aef33e8f4f711445e800",
+   "size": 712
+  },
+  "harness/need_search.py": {
+   "sha256": "96578a4de0f0a1dbb9e076b29cee1db06cd661193effbd46947025b50f342e60",
+   "size": 35205
+  },
+  "harness/lit_sources.py": {
+   "sha256": "accee5ef1973ea2d50d30704654d5ced7016b3ea3200a2edc6fe37bc97e46bd7",
+   "size": 10752
+  },
+  "harness/watch_public.py": {
+   "sha256": "9b6750d2923e8a4ac7bd01c38d0c1dfb4a152d7829c24c4043c27cfd45aeda6d",
+   "size": 19324
+  },
+  "harness/campaign_wake.sh": {
+   "sha256": "984722f8fd830295f8f9221cd98eaf53b3a3d4c2cdb0588c07a14474931e5f8c",
+   "size": 19641
+  },
+  "harness/poll_moat46.sh": {
+   "sha256": "759dc3cda53f4b573e1f5da87dc32abde176f78d5c16013cad2afb69995db76f",
+   "size": 672
+  },
+  "harness/recon_rotate.py": {
+   "sha256": "e7164d28b91a9398649dbeefb4049eb5ce5de463f52454465047e34e2b81962c",
+   "size": 4236
+  },
+  "harness/mcp_auth_refresh.py": {
+   "sha256": "3904f661ff9064d566e66190ea8842fb6e30391305654f7d2680a8d3c55698fa",
+   "size": 6530
+  },
+  "tools/chem_h50.py": {
+   "sha256": "ff6680ac4cd2a37163f0c910ed70a16306def7e2a3e74256b0ced1f50dfb17c4",
+   "size": 18602
+  },
+  "tools/build_moat_v141.generated.py": {
+   "sha256": "113a129385e60c6a07ab0ab28a339a61e835adcf40eabb1c3dc8bde84051791c",
+   "size": 11467
+  },
+  "tools/h30_isr_caps.py": {
+   "sha256": "776b6df98083de32d4650b77ec49833fb653420c91554130b6a9e734de6076f4",
+   "size": 11185
+  },
+  "tools/build_moat_v145.py": {
+   "sha256": "46297ea41fa5173b89096cf21610de4ce1149ec92415c332808ab8f8575b8b71",
+   "size": 1280
+  },
+  "tools/quad_pair.py": {
+   "sha256": "95d097e2d36ab3c87c22c9bded935f91dac4182cd0fc197595267e46c09bd37b",
+   "size": 4823
+  },
+  "tools/h24_liveness.py": {
+   "sha256": "c8d52071301d666c994d8d0354478b2504e97b2e90fa551da82543547a6ec5e1",
+   "size": 6417
+  },
+  "tools/chem_lamtest.py": {
+   "sha256": "d533fd1d68b58ee4618723dcaba45244866855f7d5496e2430f68e188d0f2a55",
+   "size": 5087
+  },
+  "tools/invsqrt_dial_common.py": {
+   "sha256": "2f2ea0b0e60d0d664a4e2233ce114897e3fe342202e3dfbb8b769dbc134f4ddd",
+   "size": 2851
+  },
+  "tools/build_moat_v143.py": {
+   "sha256": "948e3ffa8703d1f29c1533966958a08a1e2e941354a57f4c7d97e4ca3ec7f9f5",
+   "size": 2401
+  },
+  "tools/nb_lint.py": {
+   "sha256": "4fbaba0078794bdc512a11e36ef0641a9a85c7b004f8962665ecd29411a9ce14",
+   "size": 2457
+  },
+  "tools/hard_loader_search.py": {
+   "sha256": "88b0ae14e5be4a0fb2b5879bb04cb314d366bfd5df0676da6baf975998409785",
+   "size": 7666
+  },
+  "tools/chem_wtriv.py": {
+   "sha256": "c168304fd51959b03220b3f62fc1f96ee7fa2c9ffe41fb234ee122791779f5e5",
+   "size": 3016
+  },
+  "tools/build_receipt_v145.py": {
+   "sha256": "07968977d8408a17ed1e542c45bb3c0ce8227ee3dcb3cc62eb3cd64461f502f4",
+   "size": 8952
+  },
+  "tools/radar_queue.py": {
+   "sha256": "21b4cdb19496963acc479226e079e27f6690d1068037bfbabf5230b9d551fe1f",
+   "size": 3409
+  },
+  "tools/invsqrt_dial_model.py": {
+   "sha256": "2d0370a7222d160e5af9c083f8939b5c6d7bbdf996c753d51f1a7ef9ea606611",
+   "size": 6205
+  },
+  "tools/chem_pstruct.py": {
+   "sha256": "660bd7f738280f129e4ec1e583c960c9f7d7c6449c9a743e010c58cfba68f813",
+   "size": 7780
+  },
+  "tools/ds_get_files.py": {
+   "sha256": "fe78dde29e2af373b63bdf6b3ad4150dd6bdf6e8f2dc5a19b24d7ccaf178f121",
+   "size": 1363
+  },
+  "tools/dump_invsqrt_profile.py": {
+   "sha256": "7f2c920a5e3080ac5009aa9badeb42f800eb5e349b6e069ab73228adf5e38c16",
+   "size": 7331
+  },
+  "tools/chem_dbg4.py": {
+   "sha256": "528dcc3387b7b84bf244c2187d55c54295130a9a91233a5adaeb18d5b285cc8f",
+   "size": 2916
+  },
+  "tools/needs_queue.py": {
+   "sha256": "2a8f26745c091cc0f6528c2520ba89df1a321211c99fcdc9f4772aac8dec804b",
+   "size": 4230
+  },
+  "tools/build_moat_v132.py": {
+   "sha256": "5bddf3ef95443d3a1161ed6f061164658d88b0dd6df8fa7a1bb45efc72ea2a2b",
+   "size": 11452
+  },
+  "tools/dqi_reference_circuit.py": {
+   "sha256": "2b8e1b80a806157c333a7e308eaf2499ee09de499efbc05875202c327959959e",
+   "size": 30450
+  },
+  "tools/chem_dbg2.py": {
+   "sha256": "1921c025bc8abe39f1ad5d03961908b60dd62f7a4ef22c747b13aa235c3e28df",
+   "size": 1896
+  },
+  "tools/build_moat_v157.py": {
+   "sha256": "a50a3d637032ca1eecbe2d10194cb725376e1a8facca18dfb099ecb6535cc8c3",
+   "size": 18022
+  },
+  "tools/chem_beta7_post.py": {
+   "sha256": "f25d42c3811adad80fa64cd81f1a6062a506028baf153c26926d04ae156ead37",
+   "size": 7632
+  },
+  "tools/chem_cross_sweep.py": {
+   "sha256": "cc8e5b25245b067ad2ba42824c643dcb2420dc0de1e4d400cda8ca878db80ab3",
+   "size": 2272
+  },
+  "tools/kmb_align.py": {
+   "sha256": "18b4159bc99d93257d4692c8dcd66721f5baf033a899c37106da370dad5e468d",
+   "size": 2409
+  },
+  "tools/build_moat_v147.generated.py": {
+   "sha256": "7d52e22efc8f36ff058fa303de4f60460d00f464d93293537a5b041ac439b0f0",
+   "size": 11813
+  },
+  "tools/scratch_s_map.py": {
+   "sha256": "bf11bac23f65ac2ecd38b0312640257239efc3626d226c47fa881a33c501d7c8",
+   "size": 2571
+  },
+  "tools/sweep_chem_sets.py": {
+   "sha256": "b0198c72570584ffbf0404747a8cffa82bca757ac836406e13675296b7f6a5d4",
+   "size": 4523
+  },
+  "tools/invq_live.py": {
+   "sha256": "bf0e231dabc006fa2bd41c7ffb388b9e6cbc8f40513e2c4c417c8d576af8a7eb",
+   "size": 3460
+  },
+  "tools/chem_shapes.py": {
+   "sha256": "d8c034bee30d6935cce986dabb0cc28ac49924e528de96bb2415b47a78d92b22",
+   "size": 5284
+  },
+  "tools/chem_reuse.py": {
+   "sha256": "1fff51e2ee757ebb77ef7037e951f2cecdfd94f79e3538eea894c6ffe0a48191",
+   "size": 5825
+  },
+  "tools/chem_emit.py": {
+   "sha256": "54796f30d973b29d32e33141e88467afd0c4805dc01eff292972187180c84ebc",
+   "size": 2876
+  },
+  "tools/assemble_v130.py": {
+   "sha256": "9d274b521ceb9580ae98f5943c3f9b3cdf1fb5ef9a8f5765d533cbc9a79c1f00",
+   "size": 8554
+  },
+  "tools/used_qubits.py": {
+   "sha256": "ceccf0e06519afd6b7f6d563e0017c592b6494e63fce625a2ad16d460cb20895",
+   "size": 3157
+  },
+  "tools/evo_seed.py": {
+   "sha256": "7fcf9404d5f4a9f5527a869c8cdf8d7768096a00ed8ed5cf13dc1a76447401d1",
+   "size": 19986
+  },
+  "tools/chem_shape_rank_opt.py": {
+   "sha256": "7621e176e9f4758b8ed2e1b968606dcf2e0c7db6ce22c30520995dec248b1ff4",
+   "size": 5608
+  },
+  "tools/dqi_equiv_check.py": {
+   "sha256": "d5c4f031e7ede83343ab3f98cca7caffbe426b86e869bc3b5ec2d4361054b0ef",
+   "size": 3917
+  },
+  "tools/chem_swap.py": {
+   "sha256": "063c29b33788b2c2ac09479e76dde3b622daf0da19b610d3c33ef3a201be3114",
+   "size": 2943
+  },
+  "tools/chem_loader_wspan.py": {
+   "sha256": "0c31dd081c17093c5ba2b6ee83e90637756f95e1cadea2add192a0a23481ff80",
+   "size": 10506
+  },
+  "tools/rebuild_chem_npz.py": {
+   "sha256": "43a85828dfb7199f889168b969e62a1e3d973e1cbf7458145d70f1f38bb1953f",
+   "size": 1367
+  },
+  "tools/evo_build.py": {
+   "sha256": "6bcbd894900123e26afa802b3195430182485c8900cf368810469a5278b8380c",
+   "size": 6745
+  },
+  "tools/chem_demote.py": {
+   "sha256": "7ca9fc7788fa4d0e131c873e90ed3a59d26bb7e85b4ebe9ae0e1018500c09b0b",
+   "size": 6629
+  },
+  "tools/build_moat_v140.py": {
+   "sha256": "488dde89011b7643f9dfde4f77cad8695a18cdc4f0e14c2e1e23d10459330822",
+   "size": 1712
+  },
+  "tools/build_moat_v140.generated.py": {
+   "sha256": "defe8b7a193ad0bc75a7512ce94e6626048f9e9e4a73e5c6049be32bb2a12d3d",
+   "size": 11455
+  },
+  "tools/build_moat_v146.py": {
+   "sha256": "254d0d377a2024a34edb4d6340ee92f69aa14166e14456fb7b384ee66b89cecb",
+   "size": 1358
+  },
+  "tools/merge_scan_kmx.py": {
+   "sha256": "6b4debfd30fda42a8b1197e53d490a8b34b7b134ea68de50a34defcc2089ce0c",
+   "size": 2781
+  },
+  "tools/chem_loader_algebra.py": {
+   "sha256": "bb7d4a8ab569d61c41751a759f9faf85803b1872459f7d442adde6d4c453f4ea",
+   "size": 8727
+  },
+  "tools/chem_h48.py": {
+   "sha256": "1176efd4c8439d92a6e7dd3d4749cbe63ceb17484a0af5ce039a5a5539eb6352",
+   "size": 6703
+  },
+  "tools/invsqrt_fit.py": {
+   "sha256": "cae40e245dce80a3912911bd185426349c17517f6dba47ede2282179456fc6a5",
+   "size": 9860
+  },
+  "tools/probe_langsearch.py": {
+   "sha256": "0cf377472ab271307080ad08c0b176e2777a42e1314db3bb31d03d4c084ea16f",
+   "size": 1562
+  },
+  "tools/build_moat_v133.py": {
+   "sha256": "a3f8665cb01567583796d2012068ac291a6cf452b76cb57fc011d520d02b2528",
+   "size": 7279
+  },
+  "tools/patch_dqi.py": {
+   "sha256": "5d497ee3025a4393256a7193e2ec0adf114c09040a2a0f6cfb1b5a8ff004a865",
+   "size": 10535
+  },
+  "tools/rot_angles.py": {
+   "sha256": "3a1f77c6bd6c2fb15a3d27d5bce9f1615e9f794c63698806d36c5e0cbd5787ba",
+   "size": 2572
+  },
+  "tools/build_receipt_v143.py": {
+   "sha256": "3ad434431c22c309ff79e3a884e17a603ee836aab66248c4aa40d84707d21d6f",
+   "size": 8379
+  },
+  "tools/chem_anf.py": {
+   "sha256": "40dea0a6e297fdcfc7b1705dc051876587448061465f02bec01e6da0a43f78a7",
+   "size": 5271
+  },
+  "tools/h80_code_search.py": {
+   "sha256": "6e5b6cf34729748e6124a7d6d56646bfa5a2241c54dcff3409d67f62571a784b",
+   "size": 5711
+  },
+  "tools/evo_eval.py": {
+   "sha256": "7bb50e2e5eb07b7f327fe06cd527f245ce1ae2482b808d781fae4824cb635c81",
+   "size": 26462
+  },
+  "tools/invq_dead.py": {
+   "sha256": "0437fcaf9cba5fb75ae96f7c541e8256400c2d68e9fbad26c74b89556f85e448",
+   "size": 3747
+  },
+  "tools/recalc_frontier.py": {
+   "sha256": "545635a1f0018693dcdef43a311a225872a4c9f18a1b35ae3784b24a0eb048f9",
+   "size": 2273
+  },
+  "tools/build_snapshot_v140.py": {
+   "sha256": "c429e7921ef1ee6701a94fc038e6de873688a0006e8766437fac29ecf7b9d965",
+   "size": 4548
+  },
+  "tools/chem_lamglob.py": {
+   "sha256": "4f672eb1005ce6e40446902da565dc106a6ec18395dcdd005d12aedac3c88da0",
+   "size": 6271
+  },
+  "tools/chem_lam2.py": {
+   "sha256": "78971d6d85da3bf8c7d9482098ac123d5df82fda4d95074b4d8b175008c28d07",
+   "size": 5140
+  },
+  "tools/invsqrt_dial_sens.py": {
+   "sha256": "ee36087556c7b2b85f8445c7e3d8c846daff9481ec9bc47889f984d9ed2267f1",
+   "size": 7178
+  },
+  "tools/bdd_loader_bound.py": {
+   "sha256": "f040cef49d6759cf4c8e84a6fa221040279ec47add6fdcf6bb52f7a44d0f0ba9",
+   "size": 7850
+  },
+  "tools/chem_zfree.py": {
+   "sha256": "b0de9424e9f1184444b8c8aa374e7d74d634ba0ed162218f81748b3c709b8840",
+   "size": 5592
+  },
+  "tools/build_moat_v123.py": {
+   "sha256": "2e4ddbe57739779569c0b4d0079f03932ddaa1fa9cdbb4298cbfd2000bf530ac",
+   "size": 7244
+  },
+  "tools/dqi_cmerge_scan.py": {
+   "sha256": "36005fc0250cf4fd0963898ebbae8366d6e3e3b3041ebb652776d60a8c443624",
+   "size": 8002
+  },
+  "tools/assemble_v122.py": {
+   "sha256": "7419382ea979cc19392cade0f1c50f28c4a3435a50661ef76eb2bcc2f31a7943",
+   "size": 3150
+  },
+  "tools/chem_new_tables.py": {
+   "sha256": "378aaa1a95007c443ae1a8b13062093c3c4b908124ff1b3e65c12cccfbddbeaf",
+   "size": 2609
+  },
+  "tools/build_moat_v151.py": {
+   "sha256": "53d0d511efbe84d07c0666f5a6617e3a3041e017eb10b8db121f048b184e7e67",
+   "size": 13321
+  },
+  "tools/chem_plan_stats.py": {
+   "sha256": "0fab4d1e79ebaf511539e3e76a5caf83e7a16df94a182b7cb718e91682d5fa80",
+   "size": 6135
+  },
+  "tools/chem_greedy.py": {
+   "sha256": "8673e19898b5829aa59b4963f97ccaf0ffcc36d573520a0c8cd31b39533d0b6b",
+   "size": 5287
+  },
+  "tools/chem_bankrank.py": {
+   "sha256": "e7b205b11e27e3c9bb02d9444ea147151647f6522e5f8044e372bf5d185309bf",
+   "size": 2640
+  },
+  "tools/harvest_moat_receipt.py": {
+   "sha256": "17e6c24e4e5aea8816c9be357d66f5a54cea7bbfe55eb07d7861b0ade9721f3b",
+   "size": 3975
+  },
+  "tools/build_moat_v158.py": {
+   "sha256": "e2938cae34b55900bf9e32e065f4faa8ff97cab2e449d24a6ac15795e5eb0ec0",
+   "size": 17589
+  },
+  "tools/build_receipt_v144.py": {
+   "sha256": "bc05d99179d3c3f0fca96d7a7cccb5b5be0c76c9c340f0caeb0e3e8b7ddf9453",
+   "size": 8870
+  },
+  "tools/chem_oldload.py": {
+   "sha256": "ee8f92281a629fe56579c2abdebf9e3bc8211b0e50112a43716f84be38c0ba4e",
+   "size": 3541
+  },
+  "tools/build_chem_swap_tree.py": {
+   "sha256": "2097be22533d10fd7c7679e0d74f2e0806d8d268ad582c525430530c380cc19b",
+   "size": 5745
+  },
+  "tools/assemble_v129.py": {
+   "sha256": "2170f2c46865fd52fa1d23fc62e78b6f1ccc56bd573965d919901fda8186ff55",
+   "size": 8026
+  },
+  "tools/chem_prune.py": {
+   "sha256": "ce5f33bc78602f7401adef4fc62b53c6b442b874c42690c7da118391ab88a622",
+   "size": 12970
+  },
+  "tools/chem_deg2.py": {
+   "sha256": "25c911b87596baef1e9bc1f889276f3cc4c4ee5a6a6235fdd1dd26a343bd2c74",
+   "size": 3987
+  },
+  "tools/build_salt_lab.py": {
+   "sha256": "efa1db52fe6783b2ba63f49b9eb3360f13142dee9fddc365cca891101dc3f207",
+   "size": 7212
+  },
+  "tools/score_poll.py": {
+   "sha256": "7db49818706dbfaa7ae0cdb28a6c0581366f752e87759dd9f9868a9a6cac551d",
+   "size": 2897
+  },
+  "tools/harvest_dqi_pool.sh": {
+   "sha256": "86868a0763579b6aa42a3664387403987b39809bb622001711180b0687202aba",
+   "size": 1419
+  },
+  "tools/chem_config_targets.py": {
+   "sha256": "9291c414d7dff8308b6e6f40f86918db269b497da669086e51973cfe808faf7e",
+   "size": 3569
+  },
+  "tools/build_moat_v127.py": {
+   "sha256": "c370ab02e43150dbf694631ac53760e4888f401a0605a0c44c33e311ae872c2c",
+   "size": 7922
+  },
+  "tools/scratch_funcs.py": {
+   "sha256": "d6df1048539d5ef50b8d3b62f93e0a7867ccef7f48b813a04a06be303bce1708",
+   "size": 3529
+  },
+  "tools/chem_zspan.py": {
+   "sha256": "dd81267e23a586db40de0a249aff9b3dad740b2303ca5d8394967a0370af8f6c",
+   "size": 7636
+  },
+  "tools/chem_metrics.py": {
+   "sha256": "f86d95634da1487972f48592981f089f8cdba164cecffa65ac967eb89643a72d",
+   "size": 4193
+  },
+  "tools/cmp_tree.py": {
+   "sha256": "bcfc8e025823cd0b0e8b639adfe992efa642d38bac0a16b0655aa6175bfee445",
+   "size": 1895
+  },
+  "tools/chem_rowgauge.py": {
+   "sha256": "042636e7b3cb66911ef8365cb3613e8d797be69210ccaa77dcb36287d3fd2e9f",
+   "size": 9236
+  },
+  "tools/build_moat_v142.generated.py": {
+   "sha256": "1ae38ffa5648b893694fd19f876aaa51e580faf1f405d203a8a90614bc418379",
+   "size": 11469
+  },
+  "tools/build_moat_v147.py": {
+   "sha256": "e7ac3fb958b3088a3db23e22779ad3fd54d06e277bb12853ada50630c7b6cb2a",
+   "size": 3133
+  },
+  "tools/chem_plan.py": {
+   "sha256": "296066dfeee999c31dbf6e4155a532fe1d9ac0e46ff121404d2a175b92a91994",
+   "size": 13667
+  },
+  "tools/chem_qspan.py": {
+   "sha256": "011dd479b88cd74916dcecb3fac4e220cedba0e860f3b3b4daee02a71314f5f4",
+   "size": 4547
+  },
+  "tools/h24_divider_affine.py": {
+   "sha256": "10e1d80ea37a82ac1294b6194f649e33af347a425cc5a95f927520464b593851",
+   "size": 4113
+  },
+  "tools/build_chem_refit_input.py": {
+   "sha256": "f3764e2967f6bc002ac957b32445055045e3ddcace347566ab53df2703380b9e",
+   "size": 2736
+  },
+  "tools/dqi_gen_build.py": {
+   "sha256": "d5e224d00e9a8107fe62439962c01aee7741ec5783bf15952c604d796770d94e",
+   "size": 6253
+  },
+  "tools/build_moat_v135.py": {
+   "sha256": "cae1776332bd1af613143c032ac3aa50106cbfb867bcfc8609f59c82caf160d3",
+   "size": 11477
+  },
+  "tools/lit_writeback_2026-12-02.py": {
+   "sha256": "3af410c88121b49ff3eb15dc71e3fbf49a83d06aaa84180df4bd9eb87d9c5382",
+   "size": 15384
+  },
+  "tools/dirty_width.py": {
+   "sha256": "c9c6d4bd89d5118a35abf3b81dcd271ea8b6ac0d978c7d43dec918737dbc3fc9",
+   "size": 4606
+  },
+  "tools/invsqrt_dead.py": {
+   "sha256": "4b09a61686362d99eceead623d2de47884bed4e94dd20c5ead89589e53fd4feb",
+   "size": 4352
+  },
+  "tools/deadwrite.py": {
+   "sha256": "c1101d9618e5e8e67bcd5753964412bb8d3b9147d70b235f6f178fc8d94e7d49",
+   "size": 5584
+  },
+  "tools/const_one_wires.py": {
+   "sha256": "ef83a7daf1caae50702dd67379526f9d7df59951afe42f2b30a693197149a01b",
+   "size": 3749
+  },
+  "tools/chem_shape.py": {
+   "sha256": "6a2060ecb97eb576f786db64969029ded95358008240ad54db958439f45a9f3f",
+   "size": 4060
+  },
+  "tools/chem_prof.py": {
+   "sha256": "80ac069cc01080cc784db4d6cd7b56ebf3e9cc4724b0c7f50157a20dd2170985",
+   "size": 6112
+  },
+  "tools/build_v145_tree.py": {
+   "sha256": "bc0b3cd8fa9aeed4268f21e0189dba82c4b248515d33a6de7713b72095f1589e",
+   "size": 5554
+  },
+  "tools/dqi_liveness.py": {
+   "sha256": "68ada047af821e32891a04c0e2fae45a3d73b971627818bb2d06912ebff16d0c",
+   "size": 3996
+  },
+  "tools/dqi_ops.py": {
+   "sha256": "05b219ffe18559109a8b3db4dbca491bd59fcb99a519a29b4fd5644e0570f449",
+   "size": 2928
+  },
+  "tools/extract_artifacts.py": {
+   "sha256": "589e834492195f03583e293a512279d5f4dcbaf1a63e567b9ba6ab28ad6a0164",
+   "size": 4235
+  },
+  "tools/build_moat_v120.py": {
+   "sha256": "8d93278b768500f162bac9872651d0e1e731370754c94322049aa6326754f8c0",
+   "size": 7698
+  },
+  "tools/kmb_qubit_pressure.py": {
+   "sha256": "41b28a15f480762256f9534efe9a1be6306e31c7d2f6a1f11d52d33e19385958",
+   "size": 8142
+  },
+  "tools/invsqrt_dial_probe.py": {
+   "sha256": "e8f6528228e869f8581904836b2fe9457ce3bfa894497bf8534845ab2bd5a449",
+   "size": 4763
+  },
+  "tools/build_snapshot_v136.py": {
+   "sha256": "0ad071a0244072a9f550b8b54d1f447778500b7c86a4db46dc2841f7a04359b9",
+   "size": 5059
+  },
+  "tools/chem_shape_grid.py": {
+   "sha256": "1510d7f03a67bcfdb69d87d35d32e8807323ffb50873387b5a1eb1786aa7cacb",
+   "size": 6885
+  },
+  "tools/build_codeevolve_chem_bundle.py": {
+   "sha256": "b86cf2a15cadcc91247a3454b67750e965a4e65bfd0585d29bed139c07f81381",
+   "size": 4435
+  },
+  "tools/chem_l1opt.py": {
+   "sha256": "0a6e5477feda6d9edff31908b9095478e808a839489e03475bda12ef3b67454b",
+   "size": 7100
+  },
+  "tools/chem_ands.py": {
+   "sha256": "a8179aaed405978542bf2a937ef21e81b79f2618a3bd327b92a445636bcd9780",
+   "size": 3577
+  },
+  "tools/build_snapshot_v148.py": {
+   "sha256": "addcd8b92e90d03cf0a27ad05318a322c8936365c0b65c2d42af499ae15af62b",
+   "size": 4461
+  },
+  "tools/chem_oldmerge.py": {
+   "sha256": "a786e1dcca447476fbe97088e56622888686f9a453d4633e32c4a7ca1ef425b4",
+   "size": 3986
+  },
+  "tools/chem_truncate.py": {
+   "sha256": "d292238586a0769eba3aa909d3a64d1d5042ee310520c50e79b96f292fe5101d",
+   "size": 5764
+  },
+  "tools/chem_gauge_probe.py": {
+   "sha256": "f18e2c45d8ab40a1a2a4588144c496a56415870eb4fe1c94904f431255f28b0d",
+   "size": 3476
+  },
+  "tools/gh_push.py": {
+   "sha256": "b7bb7353df82624f7bc5cedeb996189752d210a37b2131cdf65d4dc6dab4a9ae",
+   "size": 8729
+  },
+  "tools/chem_plant.py": {
+   "sha256": "9cbb39224c3475d6f9f239655706a25ed5bca70025172b3888004481f503930a",
+   "size": 8053
+  },
+  "tools/adjudicate_wake_2026-11-28.py": {
+   "sha256": "2e082383c1b074d0ccd32e91868df7bbcbef00c6ccc71115af9e7797ef2a7c62",
+   "size": 13038
+  },
+  "tools/build_moat_v141.py": {
+   "sha256": "c25ff3304a893f104daf5c0febe2e04c1b5ea0d7321e9aef9c70f1a1c670b723",
+   "size": 1754
+  },
+  "tools/chem_zero.py": {
+   "sha256": "f9aca5f32f3873964062dc204eda87fcc3407c87a5eddd2f6348cdb6de047c52",
+   "size": 2928
+  },
+  "tools/build_snapshot_v142.py": {
+   "sha256": "6daa8710d88ffffc3c72a2f76c4ff975b9740034242f3e321dbdd9ef38025751",
+   "size": 4003
+  },
+  "tools/evo_mutate.py": {
+   "sha256": "ea751741e432358b772756c42ad8ad75ce1bb853becf944f05e0037a2c57fe65",
+   "size": 8656
+  },
+  "tools/chem_words_probe.py": {
+   "sha256": "cdc2f181f5db310ef20cf9cc2b136258ae1aab7c63f5b628cd86b03451721f1b",
+   "size": 4257
+  },
+  "tools/chem_table_sweep.py": {
+   "sha256": "05d89e4378e790c48fa414f87a31fb421e7cd1f88c39803eb278dc3f1f52c69c",
+   "size": 2532
+  },
+  "tools/h32_root_split_screen.py": {
+   "sha256": "dad77b0a0927f90a900ddc044a1ff8bbcae967f1022e06d8386aa520a850499f",
+   "size": 4869
+  },
+  "tools/build_shape_fit_kernel.py": {
+   "sha256": "e21085f13501a86aecd223ce0c0bb1cb10e8b53327683222cbd6959bb13f9ec9",
+   "size": 10394
+  },
+  "tools/drift_check.py": {
+   "sha256": "ae2d826f82a2801b172b142544d00325e6a434f743928324f8f6b941d38439eb",
+   "size": 4196
+  },
+  "tools/nb_mine.py": {
+   "sha256": "0608555a6bb059c0a48af16dd09c749bf1e9a578c1a320dcb39fa7a8511462dc",
+   "size": 3654
+  },
+  "tools/nb_pull_file.py": {
+   "sha256": "8a5fde1152d43c55d1e1e1a118f4440405c9ac8d23e64dd5045fddbc2757bb83",
+   "size": 2664
+  },
+  "tools/chem_merge.py": {
+   "sha256": "380d9ac2d3f3c0574725bc8bbd4d5886b67c512796b007dcd18a3a2ee3992bc1",
+   "size": 4297
+  },
+  "tools/h24_carry_probe.py": {
+   "sha256": "5fe402d742e5a7a1b208c2fa34f2a863743608e2001318f0fd5231dd8291df17",
+   "size": 4000
+  },
+  "tools/chem_verify_plan.py": {
+   "sha256": "8e4f9494da04b894e8bddf63d803aa7ec11c5e04c338f1f1a20d6e00efac38b2",
+   "size": 3499
+  },
+  "tools/build_moat_v122.py": {
+   "sha256": "ff43af7ed1d26e3690e2c21ac47be6a787a232cbca92f88b2466064e07b95433",
+   "size": 8551
+  },
+  "tools/h32_m6_stage_screen.py": {
+   "sha256": "b0e27c6531711358bce851884b3052a586b7ebbf466680213b4d0405917ec5f0",
+   "size": 4382
+  },
+  "tools/build_moat_v167_dqi.py": {
+   "sha256": "f50328c142477fd5f3d20649f33805a6bcb143a0d5ec923437869bfc56d548a1",
+   "size": 3692
+  },
+  "tools/build_moat_v139.py": {
+   "sha256": "1dc376e6a2b140d412bd85c99ea3aefe68dc7380bbc43f3b04efa6a82f472e60",
+   "size": 11459
+  },
+  "tools/chem_rec.py": {
+   "sha256": "438e708350c2db8f7e1981f8421b87b2434146c8892f46fe1817a1db3c837309",
+   "size": 3593
+  },
+  "tools/chem_qhit.py": {
+   "sha256": "942c8f2c29683b5a2180bbe4f365751153d6124034b683942a0b7a1f5dfb29e9",
+   "size": 2904
+  },
+  "tools/chem_rank.py": {
+   "sha256": "279a212efd5ffa31364edb63a7459645fcbc23ab1f81754479f1fabe8337990a",
+   "size": 4388
+  },
+  "tools/build_snapshot_v147.py": {
+   "sha256": "f3fba77bc696f6a6e73c3408c056de0df11a013322ce1b8e9949fe1674b71b8a",
+   "size": 4755
+  },
+  "tools/chem_loader_synth.py": {
+   "sha256": "13d87e2d737cba4f50e255172b1aafd8e9196a7ca759ad4fa37e7be408951948",
+   "size": 8056
+  },
+  "tools/assemble_v123.py": {
+   "sha256": "fd875eecbc089852efcbedadaccc0363853e5840bb95a50e755cc94432b42d62",
+   "size": 2886
+  },
+  "tools/build_moat_v145.generated.py": {
+   "sha256": "8011eeda04f6fb34d53b7ac30b37cf2626f5f60dee03a1de241460aa132859cc",
+   "size": 11798
+  },
+  "tools/chem_zmatch.py": {
+   "sha256": "49d2d55659bbc600dcda561cd1c275ef023fadc7c58b5ac11875766af6b3e408",
+   "size": 8228
+  },
+  "tools/chem_cover2.py": {
+   "sha256": "a019cc819e2473bbf8eff0fe5fc8857d879873a2db665c47ebc49342d2d37d0c",
+   "size": 7822
+  },
+  "tools/h24_cswap_runs.py": {
+   "sha256": "c94f031c7a5f1f40fd01e1f0a316c56469e67a336f3651e73b723b7bd1d0c874",
+   "size": 2245
+  },
+  "tools/chem_feats.py": {
+   "sha256": "be47d980512d74619b9385a23bc309397cf24d68ca2781c428d292240d01cb2a",
+   "size": 4110
+  },
+  "tools/lab_heartbeat.py": {
+   "sha256": "b46dba79dd3e5cc3fe05d7a868338d6aecdcd9d96dfcf4f788c3d8fef320e7d1",
+   "size": 4185
+  },
+  "tools/chem_dbg5.py": {
+   "sha256": "89cf3a4b146d9983c169585a91f4586ebe3586b18d19239fa3a8f12dfa428b18",
+   "size": 2950
+  },
+  "tools/apply_verdicts.py": {
+   "sha256": "00475eb875377072aec05a6e107ef784cacfeb4619a6b03b4e5ec15849ec63d0",
+   "size": 1989
+  },
+  "tools/build_v144_tree.py": {
+   "sha256": "79102098b0604fa40bdf94aad27726241339ccb9493d25d5a9b9879317bdd9a5",
+   "size": 3929
+  },
+  "tools/chem_used.py": {
+   "sha256": "a438350c78e718d1b058d989b642606025466e5ee0638ab2f9aa546a868af550",
+   "size": 2738
+  },
+  "tools/build_salt_probe.py": {
+   "sha256": "f884f1c49be35fd72c37280bb112f92a961f91196994536ce084b710f86e2ee7",
+   "size": 6958
+  },
+  "tools/evo_invsqrt.py": {
+   "sha256": "6ffd511acdde10b0a58daffa2a5d4a20ee1f60db540ca114210f5f4e5ce18f35",
+   "size": 3024
+  },
+  "tools/build_moat_frontier_dqi.py": {
+   "sha256": "991ae9e82dca50270d40fddbbb0f73c683b47dc87d06f00cca5ae838cce59515",
+   "size": 3705
+  },
+  "tools/chem_dbg.py": {
+   "sha256": "7820808ad8402c8b7187f1afe3fe37e5d95494bbbed0be9fe8570072f9e38e74",
+   "size": 1275
+  },
+  "tools/build_v142_tree.py": {
+   "sha256": "214461b18c3bc5e69e85f01153d6b26f5f696b4d0e142884ccbfd40c529ea2bf",
+   "size": 3603
+  },
+  "tools/chem_window.py": {
+   "sha256": "ce2ba8df784e51e99ae5c48ba7dc535dc006e6bc06d8b989069cc048e24466f6",
+   "size": 4143
+  },
+  "tools/invsqrt_zpow_census.py": {
+   "sha256": "2514bf66cfe5e975ce66929a1f0a45d33b30228dc5a93637441b1a00653f6c51",
+   "size": 3951
+  },
+  "tools/close_scope.py": {
+   "sha256": "a8a134c003a394bd41a7e7ba53170f18735dcde97bb7dc6125dc6e6b611efc6e",
+   "size": 2719
+  },
+  "tools/chem_lamrank.py": {
+   "sha256": "59383c39d29c11e6d075fb9b511af3a776698837a59a471f05c37bdf45aa3e1f",
+   "size": 3984
+  },
+  "tools/chem_trees.py": {
+   "sha256": "d68cf098a823d960c05f273e5a3939709a10a9f8607e45dbd170c3222d26ba64",
+   "size": 9323
+  },
+  "tools/chem_oldplan.py": {
+   "sha256": "14b1feb07350dacf568a8d4f78e118b5588a7aa10651798db9ca7dfb72c3a349",
+   "size": 5992
+  },
+  "tools/evo_engine.py": {
+   "sha256": "d0c4346d61f0dbd0dd3ad7712cf2dea19a2ea1085bd385fc1a800efad2516483",
+   "size": 18510
+  },
+  "tools/adjudicate_topics_2026-12-02.py": {
+   "sha256": "e0c3eb1afcfdad282427af03db47795b6480b12cc3e2285036607ce27b4db440",
+   "size": 9508
+  },
+  "tools/build_receipt_v140.py": {
+   "sha256": "e15fb9fab08fcf4442fc7e31b9be7b7282a8d67ed95c2f80cb34f2326f7becac",
+   "size": 8354
+  },
+  "tools/assemble_v125.py": {
+   "sha256": "4fc4b68026f1b8c946097e5007face7ce62582588d47bffad16403f3555354fc",
+   "size": 6524
+  },
+  "tools/dqi_stage_map.py": {
+   "sha256": "50e5b5d0ea1a52f0cd6bc24f26e22780d24690af9fd60d1271cbdc5779932003",
+   "size": 3467
+  },
+  "tools/build_moat_v146.generated.py": {
+   "sha256": "59fb1ae863c1b3b4d05297e5c69bf68150e9674db15e5675876656d3b76c71ef",
+   "size": 11794
+  },
+  "tools/kmb_mix.py": {
+   "sha256": "c56ee11fc4884c5b4dab9e23e2a21ff097e8cab2d4b1695a34985e94559d60a1",
+   "size": 2715
+  },
+  "tools/invsqrt_lab.py": {
+   "sha256": "fc492a9e88ff4019e4b895f16664e662571d6577fc8be0a22b26fe08f6616327",
+   "size": 6503
+  },
+  "tools/build_snapshot_v139.py": {
+   "sha256": "d761200305a2baaab404af7a19c22aa1ed62634854f533324e2d35e4bb2bea6d",
+   "size": 4650
+  },
+  "tools/evo_worker.py": {
+   "sha256": "c5007836bba349b13ce15bd63e7f2c63455cfd7e41789b9d0e348bb90d2431f3",
+   "size": 6875
+  },
+  "tools/chem_words.py": {
+   "sha256": "f0581ef8eb1f57a85de5afc9c1bda4f946e1990ccc5af50ce9cb565bcaac9f27",
+   "size": 3035
+  },
+  "tools/build_moat_v126.py": {
+   "sha256": "20493466b394cdf36fd4dcbe22f384592ad68a8d4aa47f04633a23683bbbb816",
+   "size": 7898
+  },
+  "tools/build_moat_v153.py": {
+   "sha256": "c808bd22e09e117c4d4655fb50eefd969e5a9d934a88e4f0148e69c0bec787cb",
+   "size": 15810
+  },
+  "tools/build_moat_v147b.generated.py": {
+   "sha256": "6ab24c232e9f702b73f173b2a89250c6909539771441918249cd6cbce9351523",
+   "size": 13544
+  },
+  "tools/invsqrt_strip.py": {
+   "sha256": "4c7e7e6df7b7bc44f45cb4b9fbcf4b0b98d30decfe695083c01d49affc8bc814",
+   "size": 6225
+  },
+  "tools/chem_rank_bound.py": {
+   "sha256": "8709d569a29ef4f16406c1b852e42a8b6c955cc1ab975683c3ae85354b783717",
+   "size": 4797
+  },
+  "tools/dqi_stage_census.py": {
+   "sha256": "14866c498de62c7bd90b51070e1c3668e85308d2284aecbd15ec12e6a603e547",
+   "size": 3255
+  },
+  "tools/assemble_v128.py": {
+   "sha256": "0ce5638e32e44f09c5735830e1272ec2370c5ae3767f3208e4f823512981e950",
+   "size": 7535
+  },
+  "tools/chem_struct.py": {
+   "sha256": "647f181018c570b342e48fac1f08cd1910abc402de1356f54e38d025e668dacf",
+   "size": 9145
+  },
+  "tools/build_receipt_v136.py": {
+   "sha256": "76bc8e2193aaad96b1074696e57c32bf43db56670d8c99e196341f674b12c022",
+   "size": 6820
+  },
+  "tools/kmb_opt.py": {
+   "sha256": "b853e9dcd52980e5502b9bb304ca144168e88a02c35c39ff0be17525129fbb27",
+   "size": 19700
+  },
+  "tools/kmb_merge_rotations.py": {
+   "sha256": "ab493246838d5e2dd5e098a534f371446ac79904b0df1310748c454e624b1686",
+   "size": 7439
+  },
+  "tools/build_snapshot_v135.py": {
+   "sha256": "55bbf0be5eb59253c25ba2f9c7cf639fa3c2da524a27a179bec684cf65d7be39",
+   "size": 5060
+  },
+  "tools/list_ds_files.py": {
+   "sha256": "128e1cc885c4275d918bd490a70b406bd571dace06ba40e04ef975617d14377b",
+   "size": 1997
+  },
+  "tools/scan_loader_toffoli.py": {
+   "sha256": "7c78734f27f2a9316ee3892e0cc4d0e11fe99c66817e8dcf5a6d52b29baadb4b",
+   "size": 7393
+  },
+  "tools/liveness.py": {
+   "sha256": "8377583b598a75362b023f56dd641f2be9a30919e331e5cf682850dae8a8202b",
+   "size": 7502
+  },
+  "tools/invsqrt_rank.py": {
+   "sha256": "8e942e09199553b0ec4f436fdca0af4389b058d8e0cb1c7a88ac95d1e4231613",
+   "size": 3628
+  },
+  "tools/build_receipt.py": {
+   "sha256": "a8b45a9ca13f19248c365f04c74353215f15fc13d5533d461d7c97cabce3b749",
+   "size": 8992
+  },
+  "tools/build_moat_v121.py": {
+   "sha256": "d044a72fa91e84a0de5b62b3909fa07b95c24f13f1351c2d7faee214fd29263b",
+   "size": 8543
+  },
+  "tools/chem_q_lever.py": {
+   "sha256": "2c58dda5a42cbd7ad0e9e3ad11463d3f46d734c3d2d8b4e71d44c44f85d8c7b6",
+   "size": 7207
+  },
+  "tools/build_receipt_v135.py": {
+   "sha256": "211dc3432e0e8430058357a821c08526a50ab245a4fc06df311aadfcad806703",
+   "size": 6822
+  },
+  "tools/chem_solve.py": {
+   "sha256": "49eaff44a1df0d7755693629f3b46d35ae5031055eb2e2a26d86b25c85d2a42c",
+   "size": 9073
+  },
+  "tools/chem_dead.py": {
+   "sha256": "5b07c20cfd5099785ad3aa0a81e7993053606db936e992bbebc13cc2b180b310",
+   "size": 4753
+  },
+  "tools/chem_brot_cliff.py": {
+   "sha256": "4e84b1f46e54b9c6225dba0efeb0e3f800357ef4c0d431d50228d6d36af0bb3b",
+   "size": 5299
+  },
+  "tools/chem_pair.py": {
+   "sha256": "f25011a6c20f9689a3996a102e3154ed0650745ff116db17e227b89203546755",
+   "size": 6376
+  },
+  "tools/chem_reach.py": {
+   "sha256": "529f0b1d06ceb8b66d6e4810e9d453dfaeaa79e56e04d124b81f20df756d6ea8",
+   "size": 7309
+  },
+  "tools/build_receipt_v142.py": {
+   "sha256": "5254e5941df200d370f63445a375fc22824b55ca7ce1d0edab4e61b35baba063",
+   "size": 8740
+  },
+  "tools/chem_brot.py": {
+   "sha256": "2d5c704e2e235951211ec2a45334103a8eccb254faa634f85b445ea68d4a5536",
+   "size": 3368
+  },
+  "tools/build_gp334_chem.py": {
+   "sha256": "8f2a30451d5f2df0a6ac45816de4040423661bb28a3af4305dbbad78ebd914cb",
+   "size": 9363
+  },
+  "tools/chem_plant2.py": {
+   "sha256": "0d6ba812c3e29ca03eda5af99e0eaf12e5241fb152efa98a4cc9e8b3283b2383",
+   "size": 10510
+  },
+  "tools/publish_codeevolve_chem_bundle.py": {
+   "sha256": "3a000649fcbb18d543e4b87c6f030cccbf2a3ff88277371b16a5bc33b23e62fd",
+   "size": 3601
+  },
+  "tools/dqi_cmerge_fast.py": {
+   "sha256": "c98096ad15d9dbce990a1fc03127dd0101b87e5cba5d39f683ac1a43f64331e2",
+   "size": 13184
+  },
+  "tools/state_digest.py": {
+   "sha256": "b4d4e0b71fcaa190ff04d4e0f59142368e094ae93c278e5e8a26e79e498774fa",
+   "size": 5614
+  },
+  "tools/gline_build.py": {
+   "sha256": "c8409abc4ff0741d650a1fbac6168c39fdbe8603231ceea58cc016ea1bfabe4f",
+   "size": 6512
+  },
+  "tools/probe_chain.py": {
+   "sha256": "77f2c85df3131a442ea8fc3aa716d2147ef4de508d302d601b5f8023a457a150",
+   "size": 1436
+  },
+  "tools/invsqrt_errprofile.py": {
+   "sha256": "2075d6a7b698e0979bf499a18ec9f4a83b0a09a47f62270da241c3e6ab8f2857",
+   "size": 4906
+  },
+  "tools/chem_loader_prune.py": {
+   "sha256": "d20f1fe74a88d7387b4627256add49741c509d9120728f471a5e42ae2aa305bd",
+   "size": 8598
+  },
+  "tools/build_moat_v152.py": {
+   "sha256": "626ad93414f8ba767935afc5bc2e4bf12d12924b6698a8f0f76735b3b408f82e",
+   "size": 14691
+  },
+  "tools/qcc_cfg_patch.py": {
+   "sha256": "c27d19f3e48e6d3cbe93ff6dc83e1852d39f4db62b64bc74d3f3a69534684308",
+   "size": 2102
+  },
+  "tools/assemble_v124.py": {
+   "sha256": "c7866a2af39132a97e8009fd3cb86fdffa2dd14fdddd370ff7fddd52aa0258c9",
+   "size": 5377
+  },
+  "tools/mini_corpus.py": {
+   "sha256": "e5f1d9079884dcbc0138e262dfafc1e5774a940ef6e3400fd21596c38c557449",
+   "size": 3060
+  },
+  "tools/chem_fast.py": {
+   "sha256": "e5ad9a3f26494ee91c35fe4fd15e3de724882a85636fc9bc366fb27796d5fb72",
+   "size": 6545
+  },
+  "tools/receipt_from_tree.py": {
+   "sha256": "0e5891b551fce2e0a07abcde15fdd88cf5ba0b264d74fbeca86077d3412ad1f7",
+   "size": 6698
+  },
+  "tools/chem_lam3.py": {
+   "sha256": "f31afe0212948fa03e9d130a3fc828e36010eeef210532885fbdecb131895300",
+   "size": 3901
+  },
+  "tools/kmb_cols.py": {
+   "sha256": "c2e4860d03b2258f88de2af18cc15d8d267b98ca29f692108b9cfcf0d47cd98e",
+   "size": 3352
+  },
+  "tools/chem_rank_shape_scan.py": {
+   "sha256": "8f12c74db9f2617459ec81d488656352142d220d82920f8de0b7cf488ebdc907",
+   "size": 6274
+  },
+  "tools/h32_root_split_driver.py": {
+   "sha256": "3457e22a2f58ce8bf68eef20470a0bf6c4903d26bd98e8cead7de9c667dc78c3",
+   "size": 4264
+  },
+  "tools/dqi_build_variant.py": {
+   "sha256": "15f88bf5413120d68b9aa3736f8b09653f9680bcb82c5df0efad5736f93d3c18",
+   "size": 4415
+  },
+  "tools/chem_qdim.py": {
+   "sha256": "8d477d43d425fa30b38adb41c895f74eee1c4da2a14c8732c6a0589b4b1af979",
+   "size": 3069
+  },
+  "tools/nbtext.py": {
+   "sha256": "2b3bf6776e3af7a80ecc3314b4759d9ac6568c4a48cfc77d42699b4b995ff326",
+   "size": 1534
+  },
+  "tools/build_codeevolve_bundle.py": {
+   "sha256": "93bb6ba3e2e4260b516cb8313a7bf969d492011ff41c26fdcda0321dc83be2be",
+   "size": 4960
+  },
+  "tools/chem_j_sweep.py": {
+   "sha256": "ab877063001f04c81ae92732d7cdfe11aa2ab8863be6662c508a265d3a57bec8",
+   "size": 10270
+  },
+  "tools/snapshot_dataset.py": {
+   "sha256": "94ce748f075f65d1a07db54bfbf3c36d0b59a5e2f4d852d9ed6fa564f5259a45",
+   "size": 5999
+  },
+  "tools/invsqrt_basis_lp.py": {
+   "sha256": "761c9da1e51d2afcbeee81da4f1c9e309568be51f9ea238725365223ffc4ee9e",
+   "size": 5647
+  },
+  "tools/build_moat_v149.generated.py": {
+   "sha256": "0eda75a2c227c665722fa55f4343ee29e2dca4e2dd1ab1d5735b5cdd73f2c3c9",
+   "size": 13706
+  },
+  "tools/extract_acc1_kit.py": {
+   "sha256": "f67b661e379e7f6a99be2bda677a409785bafbf91d8f5288cad643273d19c38a",
+   "size": 3308
+  },
+  "tools/loader_anatomy.py": {
+   "sha256": "3877c622aff67874ab74ff0cf6f85e6d4be25fac88ea0f0ef686877c36244b0d",
+   "size": 6420
+  },
+  "tools/dqi_wire_liveness.py": {
+   "sha256": "030f92a715f587f9b39d37a0bc2a128b1fd55fe6bf1c683c1a5af8f2a34b81a2",
+   "size": 4893
+  },
+  "tools/build_v141_tree.py": {
+   "sha256": "040b91b49eba678f284dce52e752e5f29dbb45a369ccca4e5b89bab7eecb8fbf",
+   "size": 3866
+  },
+  "tools/dqi_cmerge_patch.py": {
+   "sha256": "363a7a2b05370d21e910850eec4f79873c6bc3f8e31db9a01780290a23663663",
+   "size": 7959
+  },
+  "tools/build_snapshot_v143.py": {
+   "sha256": "31ce3c4bd6c8166388397459af4bea623ccd758dbb89d9cbb8b5a4946bd939a3",
+   "size": 4503
+  },
+  "tools/chem_bank_truncation_probe.py": {
+   "sha256": "4abc0a68fb253ea051605d3c9f6afc40b2610e70ed89900ca00727c1e5960424",
+   "size": 4579
+  },
+  "tools/chem_fixed.py": {
+   "sha256": "6c227af6a65b86da65d73a8320c723080fa6822a1f2964fd2ece6408c49881ae",
+   "size": 5828
+  },
+  "tools/chem_prune2.py": {
+   "sha256": "68258eecc5dd21f679696ae25375b9644c6d3d990d5a8c4e7618af81275db1d6",
+   "size": 6573
+  },
+  "tools/evo_intake.py": {
+   "sha256": "15790ef38deca76c5f1438481811113f2e5d6f4edeb0c35034878f12428ddd9f",
+   "size": 8023
+  },
+  "tools/build_snapshot_v132.py": {
+   "sha256": "ff56d3ca60283da18de21951984201dad4889031a3831acfca6c406bc6ba4d32",
+   "size": 4050
+  },
+  "tools/chem_ens.py": {
+   "sha256": "cdeb63af83d05ef9246d47767449175f4e2e3b1d797daaafe20de6df05ae8ee9",
+   "size": 7884
+  },
+  "tools/build_snapshot_v134.py": {
+   "sha256": "fa2fd8f2d3c02318b009f4f77e7243cdb4e48179ad43299628e56ff52d4cd09e",
+   "size": 4779
+  },
+  "tools/chem_dim.py": {
+   "sha256": "e1317f46fef8551108834f7d108cec19c14e10677c9279c48e841c52798c42b8",
+   "size": 4973
+  },
+  "tools/chem_dct_init_probe.py": {
+   "sha256": "4145bd20d372181bb0d3a3200384174a6a8e40909ef9d06590ad2a920cb03bdb",
+   "size": 4636
+  },
+  "tools/chem_extract.py": {
+   "sha256": "e4d47ad101ba315908fad56eabf2b7c9f9451ace7b87e6655d6327f615cbbf63",
+   "size": 6746
+  },
+  "tools/dqi_classical_failure_hunt.py": {
+   "sha256": "ea40fc38fe28e89dc365c868741e671fd42e59bbb072d9f67b2f370fa1505c8d",
+   "size": 8254
+  },
+  "tools/dqi_tof_sites.py": {
+   "sha256": "9646ec0431cf476607390e0aa921647cbb55ce83d1a0dec6a78fe5ab700cbc1b",
+   "size": 10944
+  },
+  "tools/ds_scan.py": {
+   "sha256": "8ac382f426aab319bf195b5d2a98d9f29ca04033c7fc5d0a2cfefa824cde5262",
+   "size": 5287
+  },
+  "tools/invsqrt_probe.py": {
+   "sha256": "b624335fb9e766af74cedb64d3f9d71d399f381b75bfb7375f4b857614a919cd",
+   "size": 7114
+  },
+  "tools/build_moat_v148.generated.py": {
+   "sha256": "4a121ec7210950b7469c7f6743d44767578509e5895ec1829462c10107d4c19c",
+   "size": 13721
+  },
+  "tools/ds_headers.py": {
+   "sha256": "00568622e7fb44af021683419dfbc61b045a4c3afa3fa2fd08ae93a731a4a7ce",
+   "size": 3146
+  },
+  "tools/chem_reuse_probe.py": {
+   "sha256": "90da333bab5f0ac1b0524669a3d62e5f024165850eef3e799ed0a3d663b36523",
+   "size": 9102
+  },
+  "tools/chem_lamopt.py": {
+   "sha256": "9225654e50c922e60559e0bedf1ccb3996fddf872127ce1ba9cc1c71502dd386",
+   "size": 7505
+  },
+  "tools/build_moat_v136.py": {
+   "sha256": "4f6f742c0825edec004f6f89f142937d202e5d5dbeb9439eec2ce12f07ce4004",
+   "size": 11477
+  },
+  "tools/h24_peak_explain.py": {
+   "sha256": "8bae696c87c97b13f298400e0be25bee0b762c4590ab4e4e9222aa95dda58853",
+   "size": 2369
+  },
+  "tools/dqi_cmerge_pairs.py": {
+   "sha256": "849454687977391169c19f59dbbe51426358b304b55c941e7abd0d9c241599fa",
+   "size": 13047
+  },
+  "tools/invsqrt_bumpdiag.py": {
+   "sha256": "2934fae7e2499c28b1c6352b85777484a6176b64bf20372965cfd71cca3575cb",
+   "size": 3592
+  },
+  "tools/chem_shape_surface.py": {
+   "sha256": "d923b65975c7e51adc5de5bdef22dde4dde67f7198b2b40b8344a646b1fd5b31",
+   "size": 6242
+  },
+  "tools/chem_colrank.py": {
+   "sha256": "07837e8168299785ac470d1c782e72aa85b9fb1fb98720c569838312702e1d0e",
+   "size": 4159
+  },
+  "tools/chem_dbg3.py": {
+   "sha256": "a39897b72d0bd1ce0b2e52a903da868c503f555f5d46a14b88d559abb237371a",
+   "size": 1892
+  },
+  "tools/invsqrt_toffoli_scan.py": {
+   "sha256": "2fb6787c9880b552b448d660bd73ba07525e0b8a2cba9bb676e3116306fbedcc",
+   "size": 7213
+  },
+  "tools/dqi_cond_blocks.py": {
+   "sha256": "e482067e0e36f29bdd5f463d54b1fd29ab3c298633fa57daa0889504b7e29dc0",
+   "size": 6481
+  },
+  "tools/build_receipt_v138.py": {
+   "sha256": "c12ee32efb20f3a8361ea38a86c34265c9aebaac393a35b5361a8351a91ebda8",
+   "size": 5993
+  },
+  "tools/build_moat_v130.py": {
+   "sha256": "51f1568f96638e8f2675edc28fddcdeb8204bca62ba436a599f743f051f56244",
+   "size": 7970
+  },
+  "tools/chem_degree.py": {
+   "sha256": "c3c7d0006f9db51d0cee700c1712fe04e99dea952d6964c08fb283e0f4bb2004",
+   "size": 2928
+  },
+  "tools/build_moat_v154.py": {
+   "sha256": "7c83bbaf32ff911184b9ec147663fa494535c4a69e27088c946cdfa720262424",
+   "size": 16209
+  },
+  "tools/nested_unpack.py": {
+   "sha256": "a87b317a9e5e6928ec26af388d9ce21301eb7e8b6c0c16d6d1f08778087f3352",
+   "size": 4792
+  },
+  "tools/build_snapshot_v149.py": {
+   "sha256": "77c662abc059cd5f4fa5ed0a0455c28650b29a1d65c47e6d7a9e7ad232a8e5e0",
+   "size": 4497
+  },
+  "tools/sweep_invsqrt.py": {
+   "sha256": "dcb254d89e61a13731e8c45fee9c256e6b590367f16f964bfd3168008a8ae287",
+   "size": 3549
+  },
+  "tools/invsqrt_dial_collapse.py": {
+   "sha256": "400fa1b2209caf4074c91184e13031c1acd15efa23561015eb6f642965d873c2",
+   "size": 5340
+  },
+  "tools/evo_sweep.py": {
+   "sha256": "cde6edec987c39b605eb48856fde4e7023b745b870ca2e2ed16cce780127906b",
+   "size": 5718
+  },
+  "tools/harvest_queue.py": {
+   "sha256": "d3d7e85d99bec85a13650ab2129dd2a2229b8dbd9620f858bf2c1aadac4ea92e",
+   "size": 4385
+  },
+  "tools/compare_candidates.py": {
+   "sha256": "5381f1e330c659f93d9a363d85418b5f484626cf02d46921b6793c3ba07b92b1",
+   "size": 2230
+  },
+  "tools/chem_sim.py": {
+   "sha256": "7d2e52eea2a0adfff40cfbefbb95df213b0dc1d6ed8af0c78dcf21cd799c60ec",
+   "size": 6752
+  },
+  "tools/build_receipt_v141.py": {
+   "sha256": "7b8dfb172615ce3763594d78e88ebcc7ead8298b77149221cce698191b7b8359",
+   "size": 8745
+  },
+  "tools/build_sha_table.py": {
+   "sha256": "546ae99fb1f2f0dff583ae7a9e09a07f77d64811069c7cb04672d95051b275e1",
+   "size": 1521
+  },
+  "tools/invsqrt_affine.py": {
+   "sha256": "c642d4d1d6972f1ad23144cb97fd3bd2a0052d708b1ef648a160df2c3214aec4",
+   "size": 5268
+  },
+  "tools/invsqrt_structure.py": {
+   "sha256": "6e9916c14bdcbb691c8ce3011750494a6b24a0150a0648dc8bb32e748f1c9ea6",
+   "size": 2267
+  },
+  "tools/chem_shape_split_probe.py": {
+   "sha256": "f4b5c448c735af77f43daf15641e93bada9bac271bdb4b2a4632196ca00692ec",
+   "size": 4550
+  },
+  "tools/peak_runs.py": {
+   "sha256": "35a7680489bd422ff294e7c4b8623b5e2e6c8d627bde2d1febb3fff5f7735307",
+   "size": 1294
+  },
+  "tools/chem_lam.py": {
+   "sha256": "66216c13e4705595161303056fbc15f83505a1e425dbb339899252e42e88f223",
+   "size": 3994
+  },
+  "tools/chem_j_sizes.py": {
+   "sha256": "9684a2561c4f3e5e4bc4941a143322afd90b9052f5ce0779d802d934740f1a36",
+   "size": 5512
+  },
+  "tools/chem_loader_plan.py": {
+   "sha256": "45bf151fce7edf68de22d653eb5266a1430dff472b75e659245c21b7d5ab71e9",
+   "size": 6334
+  },
+  "tools/width_probe.py": {
+   "sha256": "195b5a3b962c6d72914d10241a0b344902aae0a133b8f2da50e553c65f317922",
+   "size": 4209
+  },
+  "tools/chem_brot_probe.py": {
+   "sha256": "a069c635373255a01184942bd394288c3463697a72abb266b18f4abfdadccc4c",
+   "size": 4539
+  },
+  "tools/chem_trivial.py": {
+   "sha256": "240d948cf39eb481665fb2ebeae9477e208d96e6098eb9e64cef195525ca0b88",
+   "size": 3983
+  },
+  "tools/chem_loader_span.py": {
+   "sha256": "646ef07f3599d42875fd3d17bf2dabbadf6fa90dcaccdad0e59df7aaeb0907d1",
+   "size": 6458
+  },
+  "tools/build_snapshot_v141.py": {
+   "sha256": "d010893328a0acbdfaaeab81f12a22ca7ea674d75eea1e3098df8ab8d60cd59e",
+   "size": 4016
+  },
+  "tools/invsqrt_shrink.py": {
+   "sha256": "82e48e3bd6bb8d2206b734decb6eaa0b4dec2aab8db9c97b571113ebf9774ee6",
+   "size": 7500
+  },
+  "tools/build_moat_v155.py": {
+   "sha256": "e70cc83b11c3ed2b2a4da7f94986ef34b2046b7eed2511c4e8a7b26dff33df18",
+   "size": 16407
+  },
+  "tools/build_moat_v144.py": {
+   "sha256": "792ca4188423a771d6155f86bc2bda894fc5fbb563381c029c3fe78005643e9d",
+   "size": 1326
+  },
+  "tools/chem_featuse.py": {
+   "sha256": "0f905f15ac413843d4c22998b972d43248b95889cf5b4d472db6d1ae1ba5e109",
+   "size": 4036
+  },
+  "tools/evo_pop.py": {
+   "sha256": "1a0c50eb3643988ff4360658364edc57f4b884b0ad7fb99fff1de0876f80b9a3",
+   "size": 5449
+  },
+  "tools/build_moat_v142.py": {
+   "sha256": "32a555bd44d3ad56896bc22111e4f9d35fdab7073ea19d6342b3b43416c54a85",
+   "size": 1767
+  },
+  "tools/scan_dqi_pool.py": {
+   "sha256": "7193cf2d567174239a6c978a698bbc5ef1b6e7b0931e819a2676d886e9a8c6ed",
+   "size": 3014
+  },
+  "tools/rotations.py": {
+   "sha256": "44c008faf9a9213d6df3a8a4f645e7520dd5ef4b35ec8382e1bf2034874ddaa6",
+   "size": 1352
+  },
+  "tools/ds_files.py": {
+   "sha256": "d3a84aa29f9bb02cc738e5e3855f769d1feb2a7e5548d6bf2da42284aef14818",
+   "size": 2035
+  },
+  "tools/apache_list.py": {
+   "sha256": "abf6aaa8fcb87a564d53fd12837a255e76fe202e674918a7c2e923d10034b640",
+   "size": 5037
+  },
+  "tools/h32_m6_stage_screen2.py": {
+   "sha256": "89ad3219145968ed40da159222acdb12ac779f419d77d90575e07d5ed9403fba",
+   "size": 3378
+  },
+  "tools/build_snapshot_v145.py": {
+   "sha256": "c03bd4ce94721a39ef2628a209b84d67ef338c31c3e5ab0be0472df8a37b18b9",
+   "size": 4167
+  },
+  "tools/topics_queue.py": {
+   "sha256": "e91bae537a9b04e59c5249a99f6ba36187cac88a7ce1ae37f7e930e4f5f43e9f",
+   "size": 3275
+  },
+  "tools/rot_merge.py": {
+   "sha256": "41cc2a74d728c8c02ef504e024cc644b60bec7f4a5be857734b74e84bb1c9e03",
+   "size": 2174
+  },
+  "tools/build_v143_tree.py": {
+   "sha256": "32862403c5f3d309382075b5fdef49187184aa6881b893b73698515b537750fb",
+   "size": 3475
+  },
+  "tools/chem_mitm.py": {
+   "sha256": "325e6ab4256a9e722704c2351d63561ff432731584e79c5089ec8b526f8b2889",
+   "size": 4914
+  },
+  "tools/score_h56_stage.py": {
+   "sha256": "d734f09032ba19792f4bdccc2ecc236fe9f8da3685e9360c216083879cf0e55c",
+   "size": 6222
+  },
+  "tools/chem_p_probe.py": {
+   "sha256": "89accd870c8c57a51051e9174c301c5b8a7b76056aeaa332edbf76f0d86867c6",
+   "size": 1916
+  },
+  "tools/scan_releases.py": {
+   "sha256": "ce43c71a9f0426dbf7e3fa794e7b3fee082b0d6f45edddf44c5e6b1e5605d58c",
+   "size": 3718
+  },
+  "tools/chem_quad.py": {
+   "sha256": "283eb8465eca8919e91f018cf2d0181e4ee93cea507a3ed80c17b48da1c5d608",
+   "size": 10362
+  },
+  "tools/build_dqi_probe.py": {
+   "sha256": "1b0886ccef7dd32d240d2c2cc1bea7c52849012e1c86d9be150eb59d94e05f28",
+   "size": 9927
+  },
+  "tools/chem_loader_rank_profile.py": {
+   "sha256": "b4387f8425042b9120708cdd9e6dbf54a0f739d41c6d1548dec612bcf2fca8f7",
+   "size": 5509
+  },
+  "tools/invsqrt_zpow.py": {
+   "sha256": "68c265a9c278a31c83f233cdccfbb528fab4f4c9301bf1949ccea11d54f39678",
+   "size": 2276
+  },
+  "tools/adjudicate_wake_2026-11-26.py": {
+   "sha256": "53884bb83aed93cfc26e3fd8f07a9ce82e2bf42c2a10194d1a753275bb3fa02c",
+   "size": 9326
+  },
+  "tools/invsqrt_phase_probe.py": {
+   "sha256": "899c9ee8f080c09a74636a82f6d7486dcc3b913466b2d046ebe94c3b83921d0f",
+   "size": 3486
+  },
+  "tools/radar_repair.py": {
+   "sha256": "4eb31717f76101da38d12ab057ebc998b2f61991d8616c3148b4366f7efa5e26",
+   "size": 3029
+  },
+  "tools/find_factoring.py": {
+   "sha256": "8ca827dee8f546f8d54e03ab1d2e78146648e21330ca887d106319a6576bdafa",
+   "size": 4296
+  },
+  "tools/build_moat_v144.generated.py": {
+   "sha256": "ab0025aedb014bd9bf9a032935b4463e5ae46bb554d967366fcc5cd80e9b73a1",
+   "size": 11835
+  },
+  "tools/chem_loader_rank_bound.py": {
+   "sha256": "8edf41b02a657015ccdafca8db42da0ddc93cdacea56fa023a7ad59d17a576fc",
+   "size": 7876
+  },
+  "tools/make_codeevolve_kernel.py": {
+   "sha256": "9d9513284402aefc6622309161cffb300c73d8fa20fec887892d201c67b94a3f",
+   "size": 16830
+  },
+  "tools/dqi_gen_probe.py": {
+   "sha256": "83ae23193032713f873476eec66374ed036512fb1b76e79c238cb7e3388eee0c",
+   "size": 3822
+  },
+  "tools/invsqrt_condstats.py": {
+   "sha256": "149f81a16f53d6fd274f0ec84066dde38521c1a3865322326ae598980c893f0b",
+   "size": 2149
+  },
+  "tools/_adjudicate_20261202.sh": {
+   "sha256": "3c4f0f2c5ab8a86cbf612ee98c233026a1f2925180b62879f53671be992107fb",
+   "size": 7966
+  },
+  "tools/minand_probe.py": {
+   "sha256": "28226ca81ee5a663ad0a4691fabaccdd7055c43db2cf99dbba90d57257ddf418",
+   "size": 3690
+  },
+  "tools/chem_wslack.py": {
+   "sha256": "dd335872541c489a23e6b2c5c26e1538263920877212bd875565c4192d4705b2",
+   "size": 6800
+  },
+  "tools/chem_factors.py": {
+   "sha256": "b2eeb462827214fb0089e7988e93cd69543779c3b302edb1798aabb61fca837d",
+   "size": 4723
+  },
+  "tools/build_moat_v143.generated.py": {
+   "sha256": "34cd462441a59e2dea677052129c67c148ca277bda0d965ad62e457f15b730b8",
+   "size": 11816
+  },
+  "tools/invsqrt_refit.py": {
+   "sha256": "fa1f4f445e4e0b538a7c43977619bc4d1698c97debdcecccebb8130de8a5fb71",
+   "size": 17923
+  },
+  "tools/make_codeevolve_chem_kernel.py": {
+   "sha256": "1f258b38666079146b1d04c37ec6e3cde75b4cae4f05e45be8b4b731f3f15333",
+   "size": 15539
+  },
+  "tools/build_receipt_v139.py": {
+   "sha256": "8b5eb64d1be2a3929d3d4bbe4449ffd9f201747970e56a2d0d3b1b1baa31c77e",
+   "size": 7278
+  },
+  "tools/dqi_static_scan.py": {
+   "sha256": "f2818cf9c50d3448b1083d37381f54d380035b0f8cfe6b4664ae31eb6b2f8bc2",
+   "size": 3388
+  },
+  "tools/build_receipt_v132.py": {
+   "sha256": "9592c1dbd5c02021a01a35c2b5805651c82822612a725dc9a51c9fa5860cbd53",
+   "size": 5406
+  },
+  "tools/chem_rbsweep.py": {
+   "sha256": "c731235a1605294fc1a6ca9968cfbfe85048468977a5dc17bce46c67a2b4d02f",
+   "size": 4730
+  },
+  "tools/build_moat_v131.py": {
+   "sha256": "2c9d45a97e9cfcd19dfd3102c2a1c700bad85d1b8abaf1d0d07968d6c13dfdbb",
+   "size": 8008
+  },
+  "tools/build_snapshot_v144.py": {
+   "sha256": "fce133788b4a6629744aa7409a5f19451f65860f930083671c2a21c50fecc19f",
+   "size": 4379
+  },
+  "tools/chem_rank2_probe.py": {
+   "sha256": "d18ab62bd74ee4d0889597491f65af183194fb20c3890a31f51cb666fe2f3a34",
+   "size": 3448
+  },
+  "tools/dqi_hmr_census.py": {
+   "sha256": "041135a5db07281ea0e2753cc9bca580e2013b3a8c5ee78accffe51a276a219b",
+   "size": 11045
+  },
+  "tools/invsqrt_zpow_merge.py": {
+   "sha256": "0d08e70aa086fd39455dc14fbf2117992327b61df63fc39a18c8c4c68f2cd680",
+   "size": 5218
+  },
+  "tools/build_somejoint_dqi.py": {
+   "sha256": "149c7ae2e96ba14f94dac00a281a834cbd0421c7a0787588c64143c6f57ba590",
+   "size": 3893
+  },
+  "tools/rot_merge_scan.py": {
+   "sha256": "91f7c68a26050b9f53084f83328f7af7a640a76ec157bb24924dfac24f35aef3",
+   "size": 7393
+  },
+  "tools/h24_pipeline_carry.py": {
+   "sha256": "8da8ecd13795a3256e765a454dc9431d5bce578006aad04d4b53c6cc8e4c0b90",
+   "size": 9489
+  },
+  "tools/analyze_dqi.py": {
+   "sha256": "f8ef1efc6f4b3262edf9ce8413a180c2c3da8f3d8f948179438a25de8be5c24d",
+   "size": 2972
+  },
+  "tools/build_v159_receipt.py": {
+   "sha256": "3677732d7eacd273315fa255213039d7a47e53c295d0bbaa58793a5d04b360ed",
+   "size": 8238
+  },
+  "tools/source_adapter.py": {
+   "sha256": "caf1c57eb7d5690be849c9f87ac09c7526279fbfd66d6651e3abb13159343e75",
+   "size": 7978
+  },
+  "tools/build_moat_v124.py": {
+   "sha256": "a5cafaed121f0e5024294c6e21e379d89f80197097fae3cc4112aa936c790e24",
+   "size": 8017
+  },
+  "tools/invsqrt_sens.py": {
+   "sha256": "dfd47ae4c10731816a9e8310d5d38d046f238aadd06a7469680d876d7f5775e4",
+   "size": 4799
+  },
+  "tools/chem_mix2.py": {
+   "sha256": "d55b6e711defe52341043910d9d172db39b709ef225c0f950494aaa83a275467",
+   "size": 4722
+  },
+  "tools/build_moat_v129.py": {
+   "sha256": "7397d1de28203fd1fae48a8eb1f2aff2745a1ef28e116e3fb896ff9baadcecec",
+   "size": 7954
+  },
+  "tools/assemble_v126.py": {
+   "sha256": "7e7cb5746d2c7ec37d9c25283f5c29ae6f8a51108559ef2c61cc441310d4596a",
+   "size": 6613
+  },
+  "tools/assemble_v127.py": {
+   "sha256": "9dc9cd3039b66e1d6e2837145ce51a902e995b6291f0ce9458e824f39f41631d",
+   "size": 7308
+  },
+  "tools/build_snapshot_v146.py": {
+   "sha256": "dd749c0b01451204782df7c93188f28b6213f32d1c1962fe98dcb732d79840b3",
+   "size": 4626
+  },
+  "tools/chem_peep.py": {
+   "sha256": "0168552d0a38d13a3f79d4131f9a5d5faab2e26f50cd868866ca3d97193dd013",
+   "size": 4714
+  },
+  "tools/chem_cover.py": {
+   "sha256": "8ec84b731ccd353b18c2ea7301a94a5e44e2f1ded58f440778fddfc6024c7af8",
+   "size": 8892
+  },
+  "tools/live_overlap.py": {
+   "sha256": "da7bcee292a7dc7b760738eb7dee0513992b49bc2fb6416475b9ec9c078596d8",
+   "size": 4446
+  },
+  "tools/build_receipt_v137.py": {
+   "sha256": "9e615515c0359ba740219bfecdc83aefb2d5b4bfe4e48ff44bf09c76faeb396f",
+   "size": 5779
+  },
+  "tools/loader_compat.py": {
+   "sha256": "5face9c2b5dd47fccb99ea874ffb5f2d655bbafb6de5811755acee9c216c6695",
+   "size": 5140
+  },
+  "tools/chem_rank2.py": {
+   "sha256": "114c9e193d450f2cef46703116b274072ee117857c880c15c99f9ff3ff0bd333",
+   "size": 9138
+  },
+  "tools/find_factoring2.py": {
+   "sha256": "4ede6bdf442708108a38028052f44da884783851c41ada5cf377c3b6b55b46d6",
+   "size": 4203
+  },
+  "tools/chem_npz_scan.py": {
+   "sha256": "354d38ae95e3539baa27be30c1d7fba7ecc9c325c3784f9b286778787da27357",
+   "size": 5758
+  },
+  "tools/hw27_scan.py": {
+   "sha256": "a2a48a9b79a793edb0193e56aa290b61eefeaefdc02662d4a129cd4d9530db8e",
+   "size": 8259
+  },
+  "tools/build_moat_v125.py": {
+   "sha256": "da924f8b8ca37ef5b484269859866a232d67370243d04d9900b3361ef23543c1",
+   "size": 7852
+  },
+  "tools/invsqrt_tightness.py": {
+   "sha256": "767395b39dca8c02749ab0f1395da9ce0cc1d5b8a25faa523e5ea7837b6844d9",
+   "size": 4576
+  },
+  "tools/build_v140_tree.py": {
+   "sha256": "29f72e134bd6840974c3c030af4b7d104432b09ff9599936747f53b8c316ed77",
+   "size": 3486
+  },
+  "tools/build_snapshot_v133.py": {
+   "sha256": "7bdd95c2f5de3b0ffb1d93c73e7130413c5343b582e1ac9bc8eec07addbe89d5",
+   "size": 4541
+  },
+  "tools/auto_adjudicate.py": {
+   "sha256": "68c9bf1a89a2910f1fdde559695820e65cb297eb4bfd60371d558bf7a52e33b7",
+   "size": 19152
+  },
+  "tools/chem_feature_dup.py": {
+   "sha256": "c466ff112c02ae374f336f42ad76840e6d8fb6dee948060bce666c63b048a73a",
+   "size": 6159
+  },
+  "tools/build_moat_v128.py": {
+   "sha256": "19ef17a848b351e46eb127992e6afaaf5101d4e00e53001a3a45a87e0f69e683",
+   "size": 7938
+  },
+  "tools/chem_check_plan.py": {
+   "sha256": "f853fff9d681ec2528e4a8b253923d1b240598c4f8b9a3bd530161cfd487d64d",
+   "size": 6381
+  },
+  "tools/invsqrt_basis_probe.py": {
+   "sha256": "03c228c190050629d9734eb59a50304e0e3b31b22b4f20fe6ca115aa1315047f",
+   "size": 4999
+  },
+  "tools/build_moat_v147b.py": {
+   "sha256": "6a9093ddce4bc9e8aede03726d626f37e7a7ca1eeecced525328cd4bdc2fb6b1",
+   "size": 5390
+  },
+  "tools/chem_dbg6.py": {
+   "sha256": "0742968c339bfd508ce2b1def0319b5a9418c057b832298884eace53688a3c70",
+   "size": 2600
+  },
+  "tools/build_v146_tree.py": {
+   "sha256": "3d1738c23518839a64a6768d97808a536ff9fed9b5760e855b31b588ba2bd899",
+   "size": 4434
+  },
+  "tools/chem_rank3.py": {
+   "sha256": "6f65e16fbce67e42dc2091c460812910a73daecb075ca9c5d56477ecac7155ca",
+   "size": 17511
+  },
+  "tools/queue_sweep.py": {
+   "sha256": "ba7316d1cb1fe9611311a47fd0675019b08a4d0a842c8be44b3e9e480eeae6e6",
+   "size": 12384
+  },
+  "tools/chem_gram.py": {
+   "sha256": "88a9f29cd200d2a5bb66feffc954562e6c98fd125cec5e1ecc243b72d5ed72a7",
+   "size": 5557
+  },
+  "tools/chem_wdump.py": {
+   "sha256": "ea34815c3e7811b597e533c0406d073afe37fb1ce05311d19ac047feb59f1a9f",
+   "size": 3406
+  },
+  "tools/sweep_invsqrt_fast.py": {
+   "sha256": "8e19d195917d34c3935131423a5204b1ede0418d81d563aa9fd30d6647d2885c",
+   "size": 12302
+  },
+  "tools/gap_attr.py": {
+   "sha256": "31701a7e7114eb940474b43c3cd3cefd79a31881fae2b65a76a55ae9c01c06f7",
+   "size": 8814
+  },
+  "tools/chem_pcount.py": {
+   "sha256": "9d5fafa49f0e7c5787db2d8ac37c39b8eff00547267d05b3a57283aa06da431f",
+   "size": 6106
+  },
+  "tools/chem_remix.py": {
+   "sha256": "c9cd15f241b11d38b5a9eae7ff8d897cb73a901b8183739d01060feb7f44bb67",
+   "size": 9100
+  },
+  "tools/build_receipt_v146.py": {
+   "sha256": "8da4a1beee958ee5d7910d83f6de7dcd25cb3f4846f39fa7df710bb726f26298",
+   "size": 9106
+  },
+  "tools/chem_share.py": {
+   "sha256": "ebbfc27f0293677d54431df075c1d54c7577fd01ac1312ad3e90de879793009c",
+   "size": 8000
+  },
+  "tools/chem_oldops.py": {
+   "sha256": "9394e72f84c9f01b4ce11019ffbcad27d8eede927a2bfb4153191a4af084fed1",
+   "size": 2572
+  },
+  "tools/kmxsim.py": {
+   "sha256": "2ee284839765dcbd33fa93d7b0c04456674c90c7fa04571bea5dffe7df3bf2a8",
+   "size": 12821
+  },
+  "tools/invsqrt_dial_lp.py": {
+   "sha256": "f2d2281b7e9d924a1ff8cca7da65032c9b362a57ba3273badef3f42b86e79f11",
+   "size": 7364
+  },
+  "tools/assemble_v121.py": {
+   "sha256": "a6e690ef50d56a8cae4220466fc7f9d1442b877dd418795d18c2b353d9ccbbce",
+   "size": 2726
+  },
+  "tools/chem_v33.py": {
+   "sha256": "4319fd3a2bc4b5fea01e658aac5145eb8058ece3b1b4616994a8b4fbd92879c0",
+   "size": 4187
+  },
+  "tools/build_chem_train_kernel.py": {
+   "sha256": "f645716ea470add76e945a6597ff234bf3e8ac310771a88755d3e9c400ccfebd",
+   "size": 16703
+  },
+  "tools/build_moat_kali_dqi.py": {
+   "sha256": "d998e2f7ea1cff01ca3d889968ccc33716fca6db5832c34ef4d532d3124ae3ff",
+   "size": 5566
+  },
+  "tools/wire_writes.py": {
+   "sha256": "46b1cd9733027ef2c0186c245ec58b5466141016b6167aafa891eea15bb5a83b",
+   "size": 2170
+  },
+  "tools/chem_fscan.py": {
+   "sha256": "6a0c843a47dfb42e854e9b4e567a3abb8ec75cff5533fe12b26de278a0677e08",
+   "size": 5521
+  },
+  "tools/test_loader_rewrite.py": {
+   "sha256": "3954b5afe22bc0334bdf76870a8183d53a1954f75363acaf9cba3a7fbf11a9bc",
+   "size": 4029
+  },
+  "tools/chem_zprod.py": {
+   "sha256": "4fbaa929f893103f772e99b2ca3971878bf9b3fd1dcfa4e11bcc51fdc7ac6213",
+   "size": 3739
+  },
+  "tools/chem_qstruct.py": {
+   "sha256": "b198528c709cbc21ce1df2c88ffeca3536f40a75441ec8b0fef819e21caa6255",
+   "size": 6466
+  },
+  "tools/auto_adjudicate_v154.py": {
+   "sha256": "d998dfc8256b2867abfd82cd215523ffa8781c4b7530f5bac78e91589dfe86bb",
+   "size": 22186
+  },
+  "tools/hold_spots.py": {
+   "sha256": "d606f5c90444e5fc1829885fe793c2ccec4b632b7ab9104f3931364cb75c262b",
+   "size": 6196
+  },
+  "tools/chem_dim2.py": {
+   "sha256": "fe48542909c5f56ad4eac0f13846ef9ceaeddb8f0af52ae0d86c265296392a9a",
+   "size": 6229
+  },
+  "tools/build_moat_v156.py": {
+   "sha256": "60f16f3b88010c36e024ece72d0dcca72bce09e4909f2fea0a37846fafabce0f",
+   "size": 16473
+  },
+  "tools/tail_probe.py": {
+   "sha256": "b746c03266dafd898b2eeb0d51502ef9e8469d138c7454827c980dbc0d79d9b1",
+   "size": 4406
+  },
+  "tools/build_receipt_v133.py": {
+   "sha256": "9452cd07f68c0e243e781be180f8596f8c5addffb48cbf7fdf9ce5658fbd3e14",
+   "size": 6646
+  },
+  "tools/chem_shape_landscape.py": {
+   "sha256": "85f90204676a715cf1b90fbe0bf550ad5b61b043e054acd3c04cde57fc96a007",
+   "size": 4879
+  },
+  "tools/build_dqi_build_kernel.py": {
+   "sha256": "e310629db53491ef837903fe6110e4ea850b93aa46bea8ac149b7a742f9cc62e",
+   "size": 8924
+  },
+  "tools/chem_prod.py": {
+   "sha256": "595571aaa2f549391f434aa5461dc0b49f3dea68b0182618be9bb85d5a61a95b",
+   "size": 4801
+  },
+  "tools/adjudicate_pending.py": {
+   "sha256": "fa3321ea682d9218d0cdc1e97bb95861d58393715f322eaa84e4c1f921dd1ef0",
+   "size": 5596
+  },
+  "tools/rot_hier_probe.py": {
+   "sha256": "7cf3baef3c9d3df7375b0d3f4bd88791cf4e4cf2a046e929794595bd78959d50",
+   "size": 2838
+  },
+  "tools/chem_span.py": {
+   "sha256": "fdac5e204770caaa19a75d4506f8a5770cfe82d3cdac43135f83090990230ccc",
+   "size": 4475
+  },
+  "tools/radar_check.py": {
+   "sha256": "7fbd3494c53bdeaf4c6259aaeb18329a09f192f15b88f4ca8ceb7c4031f9aeea",
+   "size": 2596
+  },
+  "tools/chem_pairing_sweep.py": {
+   "sha256": "c0da5fb3b194b4eb63634023ae150a4a652231b86e5261e6fa6b67ee44a68023",
+   "size": 4472
+  },
+  "tools/extract_gp334_loaders.py": {
+   "sha256": "c89a33598426bb34927012eeee9cb31c8ca22d8874e5bca6cdaae1d0304dc4f4",
+   "size": 16338
+  },
+  "tools/build_codeevolve_bundle2.py": {
+   "sha256": "e040490b23034c0e48c0e47700d1e6ba148943dd2b6cded624b1af1982addbab",
+   "size": 7074
+  },
+  "tools/chem_mix.py": {
+   "sha256": "13feb4e36a196750da1b3e9823f539935754f2689ce1b7e5c3fd02542532cca7",
+   "size": 13898
+  },
+  "tools/chem_transplant.py": {
+   "sha256": "aff83ac45a351d017f2f97432b1acec4a788c618f83dd5ddd3aeee9f6b78efdb",
+   "size": 4045
+  },
+  "tools/chem_wfeat.py": {
+   "sha256": "c94f6b3eff61b5b45285e7bb4e73920c3d17e23c924eee4ca806ca20e7d2534b",
+   "size": 7817
   },
   "tools/atlas_tools/atlas_family.py": {
    "sha256": "19fe95cfff405fe4e83203db73cbebd882503d4d8e28bb4eeccdc7d4d46551af",
@@ -333,8 +2133,8 @@
    "size": 2354
   },
   "recon/active_research.md": {
-   "sha256": "c5b4848922141ee099a1cbe548999150371a07b694398fe92b65ed1d20487603",
-   "size": 985
+   "sha256": "7c595c4cde14e2bb0614bb0404216b4d4584803b4af35a57773352ab26562cf9",
+   "size": 925
   },
   "recon/lit_paper_sensor_fix_2026-12-02.md": {
    "sha256": "d5feab8f27dbf0dc2fe76761f162dea07eb94ce5c25b7f54ad9e4a82b5da6205",
