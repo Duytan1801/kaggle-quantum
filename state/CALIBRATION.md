@@ -1115,4 +1115,14 @@ DQI and its title is a projection, not an observed LB score. Submission ref 5962
 * v169 ref 59633600: **MEASURED 33.63106** = prediction exactly (+0.00486 over v168 33.62620).
 * v170 ref 59634359: **MEASURED 33.63110** = prediction exactly (+0.00004 over v169).
 * v171 ref 59728874: exact public 33.63202 portfolio (observed by two independent teams),
-  submitted with its official receipts; awaits COMPLETE. Chemistry-only model error is now 0.
+  submitted with its official receipts; **MEASURED 33.63202 COMPLETE** — exact match to the independently observed public LB score. Chemistry-only model error is now 0.
+
+### 2026-12-12 — public component-pool saturation (measured)
+
+`manwithacat/vqcc-apache-public-picks` publishes a 926-row `structure/index.csv`
+with per-component verified costs. Best per leg:
+chemistry 7afadbb0d624 = 244,111,036.886 (ours acbd480e = 244,111,063.57, gap 26.7 = 1.1e-7);
+invsqrt 1e3077c34b08 = 60,127.7266 (ours 60,127.7864, gap 0.06 = 1.0e-6);
+DQI 5348a553dae0 = 305,022,187,165 (ours 0af13d33 = 305,026,837,208 at the same default salt).
+Best-case combined GM gain over our current best ≈ 7e-4, **below v171's observed 33.63202**.
+No public component can move us toward #4.

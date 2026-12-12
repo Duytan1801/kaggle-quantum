@@ -215,6 +215,8 @@ ever re-derives what we already know. Read this BEFORE any literature search.
 
 | 86 | 2612.{17014,16049,17296,15922,16733,15372,15363,15452} (2026-12-09/10, triaged 2026-12-12) | 8 ABS | **OUT-OF-SCOPE / NO TRANSFERABLE NUMBER.** Neural atom-loss decoders, CPU surface-code streaming, QLDPC shuttling, open-system benchmarks, qSHIFT+ density matrices, wave-propagation simulation and an Razborov-Smolensky advantage theorem — none gives a gate/ancilla number for our fixed three verifiers. Closest: 2612.15372 proves QC-optimal reversible circuits use at most one maximal Toffoli (parity bound, n>=4) — a structural exact-synthesis bound with no count for our loaders. | same |
 
+| 87 | manwithacat/vqcc-apache-public-picks (dataset, 2026-12-11) | 926-ROW COMPONENT INDEX | **RESEARCH-LEDGER / SATURATION MEASURED.** Best verified costs: chemistry 7afadbb0d624 = 244,111,036.886 (ours 244,111,063.57, +1.1e-7 relative), invsqrt 1e3077c34b08 = 60,127.7266 (ours 60,127.7864, +1.0e-6), DQI 5348a553dae0 = 305,022,187,165 @900q (ours 0af13d33 = 305,026,837,208). Best-case GM uplift ≈ 7e-4, below v171's observed 33.63202. The public component pool is saturated at our level. | `work/recon/lit_source_repos_2026-12-08.md` |
+
 ## 2. Read queue — already downloaded by the MCP, never read
 
 Ordered by expected GM value of the idea, not by date.
