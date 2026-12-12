@@ -1,8 +1,8 @@
 {
  "files": {
   "state/LIT_CACHE.md": {
-   "sha256": "9b3b0b191a786a667a74c8c391f5f267a5974f741a16c49c4faa7bdc5854c8c8",
-   "size": 101302
+   "sha256": "d15d4549e61c2b0c37761e370a854aaaa56865b3e5ac6d27ba9f799028b62669",
+   "size": 101991
   },
   "state/RESEARCH_DOCTRINE.md": {
    "sha256": "3c847a2466c47e1d4aa05e9714a3a6bffeefc5d8f68ec2657cdf171798d996c2",
@@ -21,32 +21,32 @@
    "size": 41717
   },
   "state/KERNEL_WATCH.md": {
-   "sha256": "9aee44776907b26a51a9943cb689c6808f3f050f5e1baeb5436292222e5589ba",
-   "size": 254861
+   "sha256": "c31bdff9147f86e18a186513b05464b4f434f663890e39063b5ebf61fee86daf",
+   "size": 255785
   },
   "state/RESEARCH_STATE.md": {
    "sha256": "d09dd82b93307a7b6f6f44a70dd046a3c085f2ca04ca779fb4b6068d6a4648d0",
    "size": 296857
   },
   "state/CALIBRATION.md": {
-   "sha256": "51f9c049eeee1257ecbc3bd1c8289d71616960e514e7a0b15e2be5a970c5b16c",
-   "size": 73796
+   "sha256": "b28d86c9c5517f93ee7863bec16c4ceb4e23b6b8d8fc8eadf68ff8c234e1438e",
+   "size": 74006
   },
   "state/GOALS.md": {
    "sha256": "d326cf7e4b50c697b5162fd6a71426c8dbd9a03d89a36a86f8da031f95a37f57",
    "size": 7025
   },
   "harvest/ADOPTED.tsv": {
-   "sha256": "025666216693112dfe3513efbcff7be2608e2ae0cc24321ab7fff4897bd55584",
-   "size": 443570
+   "sha256": "8026dc1961f3c2a495697f29edb4baff937fad90bad340cd4968d6fd0f9bdc14",
+   "size": 443726
   },
   "harvest/watch.log": {
-   "sha256": "b100e463529bc271fdd3ac3cc6181d680314bf1886b9d8a0cd2bf71921741423",
-   "size": 1289566
+   "sha256": "5b55aed8d89a3cbafd1af0dd6b4a037af113f3e8340976adafd25bf32f2bf276",
+   "size": 1289814
   },
   "harvest/PENDING.tsv": {
-   "sha256": "e7d06123184d7ec50291e5d66afb06b6ef1a44811ca69c5c1fb872f5a6ea67d2",
-   "size": 9747
+   "sha256": "00a3a7518292973b3b937e95d5790ad906d4a585168c278faa07b235b7584bfc",
+   "size": 9559
   },
   "harvest/SEEN.tsv": {
    "sha256": "530e714becae906858ffb1e538e491b1ff6fd8745d23d40e75dae5204106ff80",
@@ -2137,8 +2137,8 @@
    "size": 2354
   },
   "recon/active_research.md": {
-   "sha256": "b503199a534f5e4feae0405711dde2010568245b0a87ac4332bd763df2ac2613",
-   "size": 971
+   "sha256": "23d9934e9c5add5e0d6f62f1c18ae7589aec157c81045525b20c8f27f768ebc9",
+   "size": 985
   },
   "recon/lit_paper_sensor_fix_2026-12-02.md": {
    "sha256": "d5feab8f27dbf0dc2fe76761f162dea07eb94ce5c25b7f54ad9e4a82b5da6205",

@@ -1,4 +1,3 @@
-kernel	sabreenelkamash/vqcc-slack-step-kink-audit-upstream-ops	2026-12-12 08:45:20	VQCC | Slack Step + Kink Audit (Upstream + Ops)	Sabreen Elkamash	2026-12-12T08:39:23.250000	comp-kernels
 dataset	manwithacat/vqcc-apache-public-circuits	2026-12-12 08:11:13	VQCC public circuits (Apache-2.0)	manwithacat	2026-12-12T07:46:20.443000	search:vqcc
 dataset	pablodiegoo/google-quantum-compilation-verified-circuits-atlas	2026-12-12 06:45:46	Google Quantum Verified Circuits Atlas	pablodiegoo	2026-12-12T06:42:43.637000	global-updated
 dataset	kami1976/qcc-compiler-v2-projectsub	2026-12-12 06:35:35	qcc_compiler_v2_projectsub	kami1976	2026-12-12T06:27:56.327000	global-updated

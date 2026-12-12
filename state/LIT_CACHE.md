@@ -232,6 +232,8 @@ ever re-derives what we already know. Read this BEFORE any literature search.
 
 | 96 | mzishran/google-quantum-ai-chemistry-boundary-search (2026-12-12 08:11) | KERNEL + NO ARTIFACT | **NOT ADOPTABLE — projection only.** Its own table states "V24 measured: Pending — Requires the scored parent archive and Kaggle verifier"; target 33.63204 is a goal, no bytes published (kernel output empty). It also confirms the public plateau: V22/V23 = 33.63202 from a community screenshot. Forum topic 767137 confirms teams at 34.1-34.3 keep their gains PRIVATE (no public components above 33.63202). | `work/recon/recon_chemistry_2026-12-12.md` |
 
+| 97 | component ceiling vs score resolution (measured 2026-12-12) | MEASURED BOUND | **The public component ceiling is UNOBSERVABLE in the score.** v173 (best public chemistry 244,111,036.886 + best public invsqrt 60,127.7266 + zero-error DQI) scored **33.63122**, identical to v172 (33.63122) whose chemistry was 26.7 units worse and invsqrt 0.0598 worse. Correct decomposition: chemistry +1.2e-6 GM, invsqrt +1.1e-5 GM, total +1.2e-5 GM -> 33.63123, below the board's 5-decimal reporting resolution. **Consequence: no adoption of any public component or combination can change the board score at all. Only a DQI-level improvement (>=0.05 GM) is observable.** | `work/CALIBRATION.md` |
+
 ## 2. Read queue — already downloaded by the MCP, never read
 
 Ordered by expected GM value of the idea, not by date.

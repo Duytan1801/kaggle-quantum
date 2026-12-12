@@ -1156,7 +1156,9 @@ was a +0.0947 GM lucky public draw whose neutral value is 33.53729.
 * invsqrt 1e3077c34b08 (Márcio Santos): official PASS 60,127.72656482887
   (v172 invsqrt 60,127.786385) = +1.1e-5 GM.
 * DQI 4b572141: official zero-error receipt carried over (v172's neutral tree).
-* **Prediction 33.63125** (v172 measured 33.63122 + 2.6e-5, minus the -0.00022 board-draw
-  offset already observed on v172). This is the maximum available from public parts:
-  every leg is the best component in the 926-row public index, with a draw-independent
-  DQI. Awaiting COMPLETE.
+* **Prediction 33.63125 / MEASURED 33.63122 (ref 59743383) — the swap is BELOW the board's
+  5-decimal resolution.** Recomputed correctly: chemistry gain = +1.2e-6 GM, invsqrt
+  gain = +1.1e-5 GM, total **+1.2e-5 GM** = 33.63123, which the board reports as
+  33.63122. So the published component ceiling is *unobservable* in the score: no
+  combination of the 926 best public components can move the board score at all.
+  My receipt predicted 33.63125 (over-estimate by 4e-5) — corrected here.
