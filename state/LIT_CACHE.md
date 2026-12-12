@@ -213,6 +213,8 @@ ever re-derives what we already know. Read this BEFORE any literature search.
 | 84 | 2612.14542 | The Cost of Nonlinearity in Fault-Tolerant Quantum Neural Networks | ABS | **OUT-OF-SCOPE.** Precision-adaptive reversible activation compiler (sigmoid 19-113 Toffoli at 16-bit); our three legs use fixed angle loaders / RS decoding / amplitude phasing, no nonlinear activation. No number applies. | same |
 | 85 | 2612.14103 | Logical Compiler for Pauli-based Computation with QLDPC Codes | ABS | **OUT-OF-SCOPE.** Fault-tolerant QLDPC ISA scheduling (magic-state factories, PPM parallelism); no gate/ancilla count for our fixed verifiers. | same |
 
+| 86 | 2612.{17014,16049,17296,15922,16733,15372,15363,15452} (2026-12-09/10, triaged 2026-12-12) | 8 ABS | **OUT-OF-SCOPE / NO TRANSFERABLE NUMBER.** Neural atom-loss decoders, CPU surface-code streaming, QLDPC shuttling, open-system benchmarks, qSHIFT+ density matrices, wave-propagation simulation and an Razborov-Smolensky advantage theorem — none gives a gate/ancilla number for our fixed three verifiers. Closest: 2612.15372 proves QC-optimal reversible circuits use at most one maximal Toffoli (parity bound, n>=4) — a structural exact-synthesis bound with no count for our loaders. | same |
+
 ## 2. Read queue — already downloaded by the MCP, never read
 
 Ordered by expected GM value of the idea, not by date.

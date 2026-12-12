@@ -137,3 +137,14 @@ Two independent measurements dominate the family.
 
 Both buildable points are dominated by our 900 q / 318,972 circuit. The value is
 the BUILD PATH: `worker` → `dqi_gen` builder → measured (Q, static T) in ~130 s.
+
+## v171 durability note (2026-12-12)
+
+The GitHub mirror skips release assets >100 MB; v171's submission.zip is 151 MB
+(Kaggle source zip sha dc2aeb33bdeb90e37658e29a0069c19e721b02b5f79db88277739e2d88d30487,
+gate zip sha 9cb33950771a48a8). The mirror instead keeps
+`work/sha_tables/sha_table_v171.txt` + `work/receipts/V171_RECEIPT.json`, and the
+bytes are reproducible: `kaggle kernels output mizeroluckygall/quantum-circuits-33-63202-cost-surface-3-220`
+yields the exact 160 MB source zip (sha dc2aeb33...), whose 18 members hash to the
+recorded table. The source tree is public (Atakan Aldemir / cosmorin), so no
+private bytes were lost.
