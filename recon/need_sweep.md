@@ -1,4 +1,4 @@
-# Need-driven search sweep — 2026-12-12 03:11 UTC
+# Need-driven search sweep — 2026-12-12 03:32 UTC
 
 `harness/need_sweep.py` · **3 needs** (0 duplicates dropped)
 
@@ -28,9 +28,9 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 * [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [MaricelPS/verifiable-quantum-compilation](https://github.com/MaricelPS/verifiable-quantum-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [egorman44/Reed-Solomon](https://github.com/egorman44/Reed-Solomon) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* `aslanahmedov/self-driving-carbehavioural-cloning` (, 18420532 B, 2026-12-12T03:22:32.800000)
 * `swiftbotlabs/done-check-adapted` (, 1193166 B, 2026-12-12T00:34:09.560000)
 * `devanxhh/claimsense-health-claims` (, 2524736 B, 2026-12-11T20:10:49.687000)
-* `rashedrana/germany-energy-transition-2000-2024` (, 282890 B, 2026-12-11T19:34:13.103000)
 
 ## 3. [NEEDS.tsv] github generator evaluator publish Pareto family of DQI decoder circuits trading qubits for Toffolis
 *why:* GAP +0.55906 GM: need a Q<=865 / T<=345100 point; the published family has the shape, only the competition-contract adap

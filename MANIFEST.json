@@ -21,8 +21,8 @@
    "size": 41717
   },
   "state/KERNEL_WATCH.md": {
-   "sha256": "c9a1f6b1604a68a48f604d5e8d157a4e0cdb7c9a3812f6d63a1929fd1d3f59a1",
-   "size": 246782
+   "sha256": "73cd6dd7d656d8f12e86fe17a9d719a964132f59ef247e758e05c389b2502534",
+   "size": 247406
   },
   "state/RESEARCH_STATE.md": {
    "sha256": "3f37a096de53b31d69963e808ea6ed40c8740b4b234ca86dfba8d0fc0a39d136",
@@ -37,16 +37,16 @@
    "size": 4803
   },
   "harvest/ADOPTED.tsv": {
-   "sha256": "bf38cc9023f1bd04fd271f7457ea84fc3d82e96107a7d7a00564c77a64a0e6ae",
-   "size": 437907
+   "sha256": "6a3c3928a4c9859588da005fa754f2fdba0c32a9f87f32edac44628211113db1",
+   "size": 441056
   },
   "harvest/watch.log": {
-   "sha256": "bc486bafec2de58b05b6a3af4e40343f8078162ceb4c8fd51e48419931ad6c33",
-   "size": 1287644
+   "sha256": "c40ac08069650aec4d9970341b9b991c6bbb347297a87d2ab32c5109d7a7c9b7",
+   "size": 1287768
   },
   "harvest/PENDING.tsv": {
-   "sha256": "8499dc0ac6dd643b1653a37d762f2c7a2ac03aa18c5dcfc7566bc566fab11c25",
-   "size": 11794
+   "sha256": "23827064834e287e0597179522d527fb0e2e8743dc1f7a449cec41ec3e2ad2b6",
+   "size": 9907
   },
   "harvest/SEEN.tsv": {
    "sha256": "742493e91961b1deba8d15f7498b28252b098abea085dd37e7379552bfd09db6",
@@ -2049,7 +2049,7 @@
    "size": 2354
   },
   "recon/need_search_github-generator-evaluator-publish-pareto-family.md": {
-   "sha256": "431cc54cb5e4c7b5310e7a4c909335bccb22536cd1ba8e36aff4500744d3a12c",
+   "sha256": "4315e139bb46ee949e1636de2f009c7bf4f16307431daf19c5867e5a919efdf7",
    "size": 5870
   },
   "recon/mcp_search_2026-12-06T0303.md": {
@@ -2121,7 +2121,7 @@
    "size": 2354
   },
   "recon/active_research.md": {
-   "sha256": "418c79c8a2a38b59df21dfcd0b0cac2ac8d7422c087d1a565cce291445e339e7",
+   "sha256": "60b6e027c7a59bfdf058eedeab40c35336249a5614d1ad424b8eec1d778916a7",
    "size": 961
   },
   "recon/lit_paper_sensor_fix_2026-12-02.md": {
@@ -2129,7 +2129,7 @@
    "size": 9306
   },
   "recon/need_search_source-code-repo-with-a-reversible-reed-solomon-.md": {
-   "sha256": "2fd242d27df39636d947d7606994bce2fdd3b092d3547a9c2b1ba4971dfd7a12",
+   "sha256": "d821159a1c467c6bb552224b7d9ead9fdcccba8e454bd8e0007aeccb3db28556",
    "size": 5776
   },
   "recon/mcp_search_2026-12-07T0933.md": {
@@ -2137,7 +2137,7 @@
    "size": 83951
   },
   "recon/need_search_the-private-mechanism-behind-competition-scores-.md": {
-   "sha256": "0dc99de69f196cf13b47b17a48f8d184f5cdf1245a0538634ef342790473cb06",
+   "sha256": "399944f03945d831464628839faa39034ef42c56863700dc1cfe2721378541d7",
    "size": 6458
   },
   "recon/chem_shape_landscape_2026-11-30.md": {
@@ -2240,6 +2240,10 @@
    "sha256": "d9ee3a1caebe9e8265eaa2f7b332555194581d8719022a067e531061e2751ffe",
    "size": 346
   },
+  "recon/mcp_alerts_2026-12-12T0336.md": {
+   "sha256": "43c9668af21901229970610a8a56317b7a8237350cc9be5ff1fac3d8ab1ff8d5",
+   "size": 346
+  },
   "recon/need_search_the-e330-parent-tape-and-the-21-chart-reference-.md": {
    "sha256": "dc0a9cb6947d981d81fbf0d99ff97c1ae2bd4a32496d5f54e573fe26dabcc109",
    "size": 314
@@ -2277,8 +2281,8 @@
    "size": 2354
   },
   "recon/need_sweep.md": {
-   "sha256": "0590b17a983e6f0694f3214584f16e745627c9550ceba5a9c4f30400964d1077",
-   "size": 4679
+   "sha256": "b83c9aa7558bc0cfb0083d8564cca5d06eb3f0c9f581ded0137704571e62a155",
+   "size": 4683
   },
   "recon/mcp_search_2026-12-06T0204.md": {
    "sha256": "5e0c4bb18606adb36cb61662e0153bbac9d54cff8f1ef9d0d128a0fe91467561",
@@ -2293,7 +2297,7 @@
    "size": 2007
   },
   "recon/mcp_alerts.md": {
-   "sha256": "c217f6dd9f5325105fa296c63535bc562697c9c41ba26a284cbe71c6de178191",
+   "sha256": "43c9668af21901229970610a8a56317b7a8237350cc9be5ff1fac3d8ab1ff8d5",
    "size": 346
   },
   "recon/h64b_conditional_routing_2026-12-06.md": {
@@ -2525,7 +2529,7 @@
    "size": 92360
   },
   "recon/mcp_topics.md": {
-   "sha256": "eff6b81d9a3268659ee11605c642f10ae1d47a760dd9bc41048138d036ea2c29",
+   "sha256": "bf7fdab05000ff1fc02b741559540b685b5c11ef8ace91a431cbb2a23aedf351",
    "size": 288
   },
   "recon/mcp_alerts_2026-12-06T0404.md": {
@@ -2561,7 +2565,7 @@
    "size": 346
   },
   "recon/mcp_paper_cache.md": {
-   "sha256": "d5af8b23f6375492fe6f0aa2655c17199e6f3087a29f0880602055e754fd5fa3",
+   "sha256": "76a318cf43bcaedf5773e554bf5cbab427bcdaa7393d5a6715b377ff44b585d6",
    "size": 284
   },
   "recon/mcp_alerts_2026-12-05T0026.md": {
@@ -2737,8 +2741,8 @@
    "size": 6203
   },
   "recon/mcp_search.md": {
-   "sha256": "2cadf260096f5f0b96e6540747d9a232a1107dd1abd48dd5cde0794410dbd6d7",
-   "size": 93365
+   "sha256": "fbbe11454b6c8015de4abdd4ab30ad2c9afec083f4cb7d3b9e9c5b56e62125f9",
+   "size": 91930
   },
   "recon/h2_q45_cap18_second_loader.md": {
    "sha256": "3552fcbde37f3cff36dbae624161f03a6ee2643034940b0a821ff14ee05c483c",
@@ -2907,6 +2911,10 @@
   "recon/need_search_berlekamp-massey-reversible-circuit-toffoli-gate.md": {
    "sha256": "d88caad3109474654e587b2c808a7e1177bda3745699b4096d09586e9bb39685",
    "size": 2057
+  },
+  "recon/mcp_search_2026-12-12T0336.md": {
+   "sha256": "fbbe11454b6c8015de4abdd4ab30ad2c9afec083f4cb7d3b9e9c5b56e62125f9",
+   "size": 91930
   },
   "recon/mcp_search_2026-12-02T0542.md": {
    "sha256": "7647f18a49318fd613da745d40680a61ae4ec245d0083c0e184f82332703d9da",

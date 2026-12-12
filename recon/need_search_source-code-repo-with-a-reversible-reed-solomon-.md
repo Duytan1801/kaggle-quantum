@@ -1,6 +1,6 @@
 # Model-driven search: source-code repo with a reversible Reed-Solomon decoder generator and exact evaluator to turn into a DQI circuit candidate
 
-run 2026-12-12 03:11:23 (UTC) — `harness/need_search.py`
+run 2026-12-12 03:32:11 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -31,6 +31,8 @@ run 2026-12-12 03:11:23 (UTC) — `harness/need_search.py`
 
 ### datasets (20)
 
+* `aslanahmedov/self-driving-carbehavioural-cloning` (, 18420532 B, 2026-12-12T03:22:32.800000)
+  Self Driving Car
 * `swiftbotlabs/done-check-adapted` (, 1193166 B, 2026-12-12T00:34:09.560000)
   Done Check adapted dataset
 * `devanxhh/claimsense-health-claims` (, 2524736 B, 2026-12-11T20:10:49.687000)
@@ -39,8 +41,6 @@ run 2026-12-12 03:11:23 (UTC) — `harness/need_search.py`
   Germany Energy Transition, 2000-2024
 * `macxenixoblimar/kable-arduino-sketch-to-wiring` (, 69146485 B, 2026-12-11T13:26:42.613000)
   Kable Arduino Sketch-to-Wiring (Adaptive Data)
-* `aslanahmedov/self-driving-carbehavioural-cloning` (, 18420532 B, 2026-12-11T03:21:39.247000)
-  Self Driving Car
 * `letrongnhan/trunglam-rq3-evidence` (, 232808 B, 2026-12-10T18:16:55.513000)
   trunglam rq3 evidence
 * `haileycheng/hugging-face-hub-datasets` (, 57142830 B, 2026-12-10T02:14:00.610000)
