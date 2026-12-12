@@ -61,3 +61,39 @@ recorded so no future wake mistakes "no goal" for "no research".
 - NO-SILENT-DAY: reason (c) is recorded in `KERNEL_WATCH.md` — no submission can
   close the gap today because every measurable mechanism is closed; v163 is the
   best gated tree submitted.
+
+## Strategy pass — 2026-12-12 (leverage map refreshed)
+
+**Current state:** best gated tree **v171** (ref 59728874, COMPLETE **33.63202**);
+board #4 Md Boktiar Mahbub Murad **34.62051**; gap **+0.98849 GM**. Top Entangled
+Team 35.78722. Note: the "v163 is best" line in the previous Discipline section is
+historical — v163 has been superseded by v168/v169/v170/v171, all gated and scored.
+
+**Measured score sensitivity (from v165-v171 receipts):**
+- 1% off ANY one leg ⇒ +0.33% GM ≈ +0.11 GM; closing the +0.99 gap needs ~3% off
+  one leg or ~1% off all three.
+- chemistry-only changes are predictable to 0.00000 GM (v169 and v170 both exact):
+  cost = λ_eff × T × Q, all three components locally verifiable in ~1 min.
+- DQI cost = R(ε+) × Q² × meanT, with R a fixed function of the Clopper-Pearson
+  bound (0 errors at default shots ⇒ R = 1.19126). No R lever.
+
+**Measured #4 target:** DQI cost ≤ ~281e9 (mean T ≈ 289k at Q=900, R=1.19126),
+or on the width surface Q=940 → T ≤ 289,785; Q=960 → T ≤ 277,836. Our shipped
+DQI is 305.0e9 at Q=900 / 316,116 mean T.
+
+**Ranked goals after this pass:**
+1. **(only gap-spanning) low-workspace RS decoder** — sub-865 qubits at ≤ ~317k
+   mean Toffoli. No public source: published Google BM decoder 1837q/442k T;
+   Apache-2.0 generator family 889q/384k T (all 3 buildable variants measured
+   17.3-17.7% worse in Q²T); its only helper knob analytically 5.1% worse;
+   guarded-uncompute and BM-reconstruct mechanisms killed by official receipts.
+   Needs a NEW in-place decoder source — the user-provided-input blocker.
+2. **(incremental only) public component refits** — measured saturated: best
+   public chemistry/invsqrt/DQI components are within 1e-5–1e-7 of ours
+   (926-row `vqcc-apache-public-picks` index). Can add ~1e-4 GM per submission,
+   not the ~1 GM needed. Keep adopting; do not promote to a build lane.
+3. **Everything else closed** — invsqrt 36q floor, loader 128q verifier cap,
+   chemistry λ_eff converged, salt/draw deterministic, gate censuses 0 removable.
+
+**Binding lesson:** do not mistake "another +0.0001 adoption" for progress on
+the objective. Only a measured (Q, T) point under the break-even curve counts.

@@ -1,4 +1,4 @@
-# Need-driven search sweep — 2026-12-12 03:32 UTC
+# Need-driven search sweep — 2026-12-12 03:56 UTC
 
 `harness/need_sweep.py` · **3 needs** (0 duplicates dropped)
 

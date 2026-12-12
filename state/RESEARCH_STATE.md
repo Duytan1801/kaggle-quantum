@@ -3873,3 +3873,29 @@ the documented trade settles it: 18 helpers save 4*12=48 qubits but cost 69 T ov
 69 rounds, giving (889-48)^2 * (384,003+69) = **2.717e11** vs our shipped
 900^2 * 318,972 = **2.581e11** — **5.3% worse**. Probe closed; no source tampering
 performed on the durable generator (experiment was on a /tmp copy, deleted).
+
+### 2026-12-12 04:1x — Strategy-pass breadth-first recon: 3 mandates, all NEGATIVE with numbers
+
+Doctrine-aligned parallel recon (non-overlapping mandates); files:
+`work/recon/recon_{chemistry,dqi,invsqrt_salt}_2026-12-12.md`.
+
+* **Chemistry** — re-verified our baseline (244,111,063.569) and checked 585 public
+  components + the two newest refit kernels. Best public point is 244,111,036.886
+  (npz 45604eb2 / index 7afadbb0): **26.7 units better, 1.1e-7 relative — ~900x too
+  small** to matter. No >0.01% chemistry lever exists.
+* **DQI** — four narrowest full decoders all dominated: 877q/482,543 mean T (1.436x our
+  Q²T), 889q/383,530 (1.17x), 889q/383,992 (1.175x), 892q/392,346 (1.21x). New
+  generator sources measured as kills: rescaled one-update BM 1,386q/684,665T and
+  Christoffel-K scan 1,774q/633,711T; `qarena-ai/rslocator` is now live but is a
+  locator-only kernel (488/941/1,622 T at 60/95/144 q). In-place omega saves 420q
+  but costs 19q history + 92,552 T; absorbed. No Q<=865 source exists.
+* **invsqrt + R** — best public invsqrt 60,127.72656 (gap 0.0598 = 1e-6); 0 of 166
+  circuits beat the 0.01% bar. R is **proven pinned**: R = ln2/-ln(0.5+2*sqrt(eps_plus)),
+  eps_plus(k=0) = 0.00086605873016579 at 102,400 shots/log2_delta=-128 ⇒
+  R = 1.1912604648115832 exactly. Seed, salt, batch size and circuit bytes cannot
+  move it; any error only raises it (k=1 ⇒ 1.19673). Scorer fixes shots/delta.
+
+**Consequence:** all three legs are closed by measurement in the same wake. The
++0.98849 GM gap to #4 has no available construction. Only a NEW in-place decoder
+source — which no accessible corpus contains — can span it. This is a definitive,
+three-mandate confirmation of the user-provided-input blocker.
