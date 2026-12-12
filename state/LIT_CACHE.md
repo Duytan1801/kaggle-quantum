@@ -228,6 +228,8 @@ ever re-derives what we already know. Read this BEFORE any literature search.
 
 | 94 | DQI 0af13d33 (goodpjw2008, neutral 305,026,837,208) | BYTE-AVAILABILITY CLOSED | **UNRECOVERABLE — do not re-search.** The 0af13d33 bytes (0.005% cheaper than 4b572141 at the neutral draw) are absent from every current carrier: `goodpjw2008/qcc-past-the-one-norm-kink-lb-33-62347` v7, `ozertuu/quantum-sim-linalg-cache`, `areebbb/qai-trim...`, and `manwithacat/vqcc-apache-public-circuits` all now ship `d856de9b`. The kali patch (0af13d33 -> d856de9b, 349 splices) is LOSSY (263 original bytes replaced by 2,063 new bytes), so the original is not reconstructible. v172 (4b572141 + best chemistry) at neutral 33.63144 is therefore the best available tree. | `work/recon/recon_public_releases.md` |
 
+| 95 | DQI 4b572141 (our v172 choice, neutral 305,041,647,011, 0/0 errors) | CARRIER + LOCAL-AUDIT STATUS | **AUDIT BLOCKED — carriers.** This DQI is not public in any dataset we can list: `ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation` holds only 6f78ecdd at the same 617,641,568-byte size (a different byte variant of the same Loose Goose family), 5 larger ones are 779 MB / 1.01 GB, and `manwithacat/vqcc-own-circuit-generators` has only ob-d9-r3 (859 MB). Our own copy is local-only (work/trees/v164_maox_k11). Local multi-salt runs are blocked by the cage (DQI verifier needs >3 GB; run_capped SIGTERMs it). The campaign already prices family salt noise at 0.00004 GM (byte choice) vs 0.051 GM (draw) from the 48-salt audit, so the v172 zero-error choice stays the robust one. | `work/recon/recon_dqi_2026-12-12.md` |
+
 ## 2. Read queue — already downloaded by the MCP, never read
 
 Ordered by expected GM value of the idea, not by date.

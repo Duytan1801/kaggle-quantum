@@ -1,6 +1,6 @@
 # Model-driven search: github generator evaluator publish Pareto family of DQI decoder circuits trading qubits for Toffolis
 
-run 2026-12-12 05:47:03 (UTC) — `harness/need_search.py`
+run 2026-12-12 06:50:45 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -8,31 +8,83 @@ run 2026-12-12 05:47:03 (UTC) — `harness/need_search.py`
 
 ## Source repos (github) — generator + evaluator leads
 
-* [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  Belief Propagation Quantum Matching (BPQM) - Advanced probabilistic decoding with configurable parameters
-Gauss-Jordan Elimination (GJE) - Deterministic algebraic decoding method
-Unambiguous State Discrimination (USD) - Quantum state discrimination approach
-Automated circuit generation for different
+* [OpenCircuits/OpenCircuits](https://github.com/OpenCircuits/OpenCircuits) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  Found at OpenCircuits.io.
 
-* [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  The cost of a circuit is its TQ-cost: the executed Toffoli count times the peak number of live qubits. A gate controlled on a classical bit counts at its promoted arity. Clifford gates are free. The evaluator measures both numbers from the op stream. results.jsonl holds the certified values.
+Instructions and tutorials located in the wiki.
 
-|
+OpenCircuits is an open source circuit designer created by Leon Montealegre, originally for an independent study for Professor Paul Wilkinson of Pasadena City College. OpenCircuits is hosted on GitHub.
 
-* [cotrum/BFWHT-DQI](https://github.com/cotrum/BFWHT-DQI) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  The repository contains the complete seven-stage DQI circuit, backend-free exact state calculations, gate-level Qiskit construction, decoder resource accounting, one deterministic example, and focused tests. ... As a representative operation-count estimate, for $n=64$ $n=64$, $m=2^{21}$ $m=2^ {21}$,
+Create and design sim
 
-* [BCG-X-Official/dqi](https://github.com/BCG-X-Official/dqi) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  Develop a detailed **quantum circuit implementation** of the Decoded Quantum Interferometry (DQI) algorithm using a **quantum version of belief propagation**, a heuristic algorithm for decoding LDPC codes.
+* [diku-dk/atpl-sml-quantum](https://github.com/diku-dk/atpl-sml-quantum) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  This repository demonstrates the design and development of a simple quantum circuit simulation framework in Standard ML. The source code is structured to separate the concerns of specifying and drawing circuits from providing a semantics and an evaluation framework for the circuits.
 
-- Implements a **full quantum-circuit realization of DQI**, including a **quantum binary beli
+The framework b
 
-* [lfd/qce2026-dqi-tutorial](https://github.com/lfd/qce2026-dqi-tutorial) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  DQI performance estimation in both the perfect and imperfect decoding regimes
- ... # Estimate DQI solution quality for degree ℓ = 3
-dqi = Dqi(prob)
-print("DQI:", dqi.estimate_solution_quality(l = 3))
- ... If left empty, l defaults to d // 2 - 1 (capped by the decoder's decoding\_radius ()), the larg
+* [shivamkapasia0/Github-Badge-Generator](https://github.com/shivamkapasia0/Github-Badge-Generator) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  shivamkapasia0
+
+/
+
+Github-Badge-Generator
+
+Public
+
+Branches
+
+Tags
+
+Go to file
+
+Code
+
+Name
+
+Name
+
+Last commit message
+
+Last commit date
+
+18 Commits
+
+lwc/
+
+badges4Me
+
+lwc/
+
+badges4Me
+
+LICENSE
+
+LICENSE
+
+README.md
+
+README.md
+
+index.html
+
+index.html
+
+ss1.png
+
+ss1.png
+
+View all files
+
+Generate badges for 
+
+* [dart-lang/source_gen](https://github.com/dart-lang/source_gen) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  source_gen provides utilities for automated source code generation for Dart:
+
+A framework for writing Builders that consume and produce Dart code.
+A convention for human and tool generated Dart code to coexist with clean separation, and for multiple code generators to integrate in the same project.
+
+
+*dropped 1 stale/dead repo hit(s) (verified against the live GitHub API): `articles/github-enterprise-cloud-evaluation-agreement` — do NOT enqueue these.*
 
 ## Kaggle
 

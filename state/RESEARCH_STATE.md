@@ -3911,3 +3911,20 @@ Measured from our own official receipts (not estimated):
   draw dependence** > v170's 33.63132 > v171's 33.53729.
 
 H201 | **Rank submissions by measured neutral cost, not the observed public draw** | CONFIRMED — the campaign's own receipts now show the public board score contains up to +0.09 GM of draw luck. Submission decisions (and the final private ranking) must use the officially-measured neutral cost: v172 dominates every tree we hold in expectation and is the only draw-independent one.
+
+### 2026-12-12 07:4x — H202: multi-salt audit of our chosen DQI is blocked (carrier + cage)
+
+Attempted the direct private-expectation measurement for the tree we just submitted
+(v172, DQI 4b572141): run `verify_submission_dqi.py --num-shots 25600 --salt <x>` at
+several salts. Two measured blockers:
+1. **Cage**: the local run produces no output under the 3 GB cap (the DQI verifier
+   needs more), consistent with the ledger's "DQI cannot be verified locally" closure.
+2. **Carrier**: `4b572141` has no public dataset we can list — the
+   `ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation` dataset carries only
+   `6f78ecdd` at the same 617,641,568-byte size (a different byte variant) plus 779 MB
+   and 1.01 GB lanes; `manwithacat/vqcc-own-circuit-generators` carries only ob-d9-r3.
+   Our own copy lives under work/trees/v164_maox_k11.
+
+Consequence: v172's expectation remains the neutral value 33.63144, which is
+already the best available. The prior 48-salt audit of this family (0.00004 GM byte
+choice vs 0.051 GM draw noise) is the priced substitute. LIT_CACHE row 95.

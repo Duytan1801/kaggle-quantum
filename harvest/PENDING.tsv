@@ -1,10 +1,13 @@
+kernel	manwithacat/the-real-150k-was-the-friends-we-made	2026-12-12 07:06:08	The Real $150K Was the Friends We Made	manwithacat	2026-12-12T06:56:52.553000	comp-kernels
+dataset	manwithacat/vqcc-apache-public-picks	2026-12-12 07:06:12	VQCC Apache Public Circuits: Current Picks	manwithacat	2026-12-12T06:56:10.443000	search:vqcc
+kernel	pablodiegoo/google-quantum-salt-survival-toffoli-audit	2026-12-12 06:55:56	Google Quantum Salt Survival Toffoli Audit	Pablo Diego Pereira	2026-12-12T06:47:13.507000	comp-kernels
+dataset	pablodiegoo/google-quantum-compilation-verified-circuits-atlas	2026-12-12 06:45:46	Google Quantum Verified Circuits Atlas	pablodiegoo	2026-12-12T06:42:43.637000	global-updated
 kernel	thomasgamet/quantum-attempt-reset	2026-12-12 06:35:34	Quantum Attempt - Reset	ThomasG	2026-12-12T06:34:32.557000	comp-kernels
 dataset	kami1976/qcc-compiler-v2-projectsub	2026-12-12 06:35:35	qcc_compiler_v2_projectsub	kami1976	2026-12-12T06:27:56.327000	global-updated
 kernel	dennis6886/qcc-verified-circuit-refit-lab	2026-12-12 06:01:06	QCC | Verified Circuit Refit Lab	奶龙	2026-12-12T05:57:41.483000	comp-kernels
 dataset	zhurunda/vqcc-sota-tracker	2026-12-12 05:16:17	VQCC SOTA & Private-Salt Tracker	zhurunda	2026-12-12T05:16:11.557000	global-updated
 kernel	kutomiy/vqcc-reproduce-verify-public-33-63202	2026-12-12 05:06:05	VQCC reproduce verify public 33.63202	Kutomiy	2026-12-12T04:57:56.947000	comp-kernels
 kernel	alexchilton/33-63-lb-which-circuits-survive-private-salt	2026-12-12 02:00:45	33.63 LB | Which Circuits Survive Private Salt?	alex chilton	2026-12-12T01:23:13.923000	comp-kernels
-kernel	manwithacat/the-real-150k-was-the-friends-we-made	2026-12-12 02:00:45	The Real $150K Was the Friends We Made	manwithacat	2026-12-11T21:25:41.853000	comp-kernels
 dataset	manwithacat/vqcc-chemistry-negative-results	2026-12-12 02:00:51	VQCC Negative Results	manwithacat	2026-12-11T20:56:26.870000	search:vqcc
 dataset	alexchilton/qcc-llm-gauge	2026-12-12 02:00:48	qcc-llm-gauge	alexchilton	2026-12-11T18:00:28.697000	search:qcc
 kernel	mos3santos/quantum-ai-vqcc-33-625	2026-12-12 02:00:45	 Quantum AI VQCC -33.625	Márcio Santos	2026-12-11T17:33:24.947000	comp-kernels
@@ -18,7 +21,6 @@ kernel	kalidenaiarys/vqcc-apex-chemistry-offset-refit	2026-12-12 02:00:45	VQCC |
 kernel	franciscoangulo/fran-quantum-lab-femoco-and-dqi	2026-12-12 02:00:45	Fran Quantum Lab - FeMoCo and DQI	Francisco Angulo de Lafuente	2026-12-11T12:52:41.673000	comp-kernels
 dataset	franciscoangulo/fran-quantum-lab-blender-and-slides	2026-12-12 02:00:54	Fran Quantum Lab - Blender and Slides	franciscoangulo	2026-12-11T12:51:58.860000	search:dqi
 dataset	ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation	2026-12-12 02:00:48	VQCC 33.29009 portfolio and ablation parts	ghazarosbarseghyan91	2026-12-11T10:38:54.200000	search:qcc
-dataset	pablodiegoo/google-quantum-compilation-verified-circuits-atlas	2026-12-12 02:00:51	Google Quantum Verified Circuits Atlas	pablodiegoo	2026-12-11T06:28:59.177000	search:quantum circuit
 kernel	proamari/qcc-field-guide-inside-the-15-angle-loaders	2026-12-12 02:00:45	QCC Field Guide: Inside the 15 Angle Loaders	Marina Afanaseva	2026-12-10T23:04:19.637000	comp-kernels
 kernel	leoprovorov/the-unbearable-lightness-of-quantum-circuits	2026-12-12 02:00:45	🪶 The Unbearable Lightness of Quantum Circuits	AlekseiProvorov	2026-12-10T22:59:18.333000	comp-kernels
 dataset	cosmorin/qcc-31-67947-frontier-set	2026-12-12 02:00:48	QCC 31.67947 Frontier Portfolio Archive	cosmorin	2026-12-10T22:20:42.773000	search:qcc

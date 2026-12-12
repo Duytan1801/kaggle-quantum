@@ -609,6 +609,7 @@ dataset|manwithacat/vqcc-apache-public-circuits|2026-12-10T01:35:05.443000
 dataset|manwithacat/vqcc-apache-public-circuits|2026-12-10T03:41:34.090000
 dataset|manwithacat/vqcc-apache-public-circuits|2026-12-11T22:14:01.667000
 dataset|manwithacat/vqcc-apache-public-picks|2026-12-11T21:24:30.953000
+dataset|manwithacat/vqcc-apache-public-picks|2026-12-12T06:56:10.443000
 dataset|manwithacat/vqcc-bilinear-agent-evaluation|2026-10-31T23:15:32.900000
 dataset|manwithacat/vqcc-chemistry-negative-results|2026-11-18T18:09:14.117000
 dataset|manwithacat/vqcc-chemistry-negative-results|2026-11-20T17:26:20
@@ -726,6 +727,7 @@ dataset|pablodiegoo/google-quantum-compilation-verified-circuits-atlas|2026-12-0
 dataset|pablodiegoo/google-quantum-compilation-verified-circuits-atlas|2026-12-08T06:37:04.533000
 dataset|pablodiegoo/google-quantum-compilation-verified-circuits-atlas|2026-12-09T19:28:34.087000
 dataset|pablodiegoo/google-quantum-compilation-verified-circuits-atlas|2026-12-11T06:28:59.177000
+dataset|pablodiegoo/google-quantum-compilation-verified-circuits-atlas|2026-12-12T06:42:43.637000
 dataset|pablodiegoo/nfl-bdb-2027-kinematic-valuation-atlas|2026-11-07T17:54:57.730000
 dataset|pablodiegoo/nfl-bdb-2027-kinematic-valuation-atlas|2026-11-28T15:15:39.710000
 dataset|pablodiegoo/ple-physical-engineering-verifier-benchmark-atlas|2026-11-28T15:03:26.777000
@@ -1917,6 +1919,7 @@ kernel|manwithacat/the-real-150k-was-the-friends-we-made|2026-12-09T18:15:42.347
 kernel|manwithacat/the-real-150k-was-the-friends-we-made|2026-12-10T01:54:51.253000
 kernel|manwithacat/the-real-150k-was-the-friends-we-made|2026-12-10T04:02:39.407000
 kernel|manwithacat/the-real-150k-was-the-friends-we-made|2026-12-11T21:25:41.853000
+kernel|manwithacat/the-real-150k-was-the-friends-we-made|2026-12-12T06:56:52.553000
 kernel|manwithacat/vqcc-agent-toolkit-tour|2026-11-15T19:03:15.273000
 kernel|manwithacat/vqcc-hedge-wizardry-notebook|2026-11-18T12:30:22.747000
 kernel|manwithacat/vqcc-hedge-wizardry-notebook|2026-11-19T20:25:07.780000
@@ -2240,6 +2243,7 @@ kernel|pablodiegoo/google-quantum-salt-survival-toffoli-audit|2026-11-28T15:23:5
 kernel|pablodiegoo/google-quantum-salt-survival-toffoli-audit|2026-12-01T06:50:38.280000
 kernel|pablodiegoo/google-quantum-salt-survival-toffoli-audit|2026-12-05T07:17:32.080000
 kernel|pablodiegoo/google-quantum-salt-survival-toffoli-audit|2026-12-08T06:41:57.573000
+kernel|pablodiegoo/google-quantum-salt-survival-toffoli-audit|2026-12-12T06:47:13.507000
 kernel|pablodiegoo/santa-2026-clean-frontier-family-audit|2026-11-28T15:31:51.420000
 kernel|pablodiegoo/santa-2026-deterministic-atlas-solver|2026-11-18T23:57:22.953000
 kernel|pablodiegoo/santa-2026-deterministic-atlas-solver|2026-11-19T05:42:20.367000
