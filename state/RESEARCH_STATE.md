@@ -3899,3 +3899,15 @@ Doctrine-aligned parallel recon (non-overlapping mandates); files:
 +0.98849 GM gap to #4 has no available construction. Only a NEW in-place decoder
 source — which no accessible corpus contains — can span it. This is a definitive,
 three-mandate confirmation of the user-provided-input blocker.
+
+### 2026-12-12 06:0x — H201: neutral-score (private-board) ranking, not the lucky public draw
+
+Measured from our own official receipts (not estimated):
+- DQI `d856de9b`: 307,617,949,593.156, **2 value errors**, R = 1.2013880603.
+- DQI `4b572141`: 305,041,647,011.398, **0 value / 0 phase errors**, R = 1.1912604648.
+- Therefore the tree v171 (d856de9b + best chemistry) is worth **33.53729** on the
+  neutral draw; its observed public 33.63202 is a **+0.0947 GM lucky draw**.
+- v172 (4b572141 + best chemistry acbd480e + 19ac00a3) = **33.63144 neutral, zero
+  draw dependence** > v170's 33.63132 > v171's 33.53729.
+
+H201 | **Rank submissions by measured neutral cost, not the observed public draw** | CONFIRMED — the campaign's own receipts now show the public board score contains up to +0.09 GM of draw luck. Submission decisions (and the final private ranking) must use the officially-measured neutral cost: v172 dominates every tree we hold in expectation and is the only draw-independent one.

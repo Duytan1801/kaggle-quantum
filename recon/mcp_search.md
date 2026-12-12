@@ -1,6 +1,6 @@
 # MCP ACTIVE SEARCH — paper candidate pool
 
-Generated 2026-12-12 04:51 UTC by `harness/mcp_search.py` (run 53).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
+Generated 2026-12-12 05:52 UTC by `harness/mcp_search.py` (run 54).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
 
 **0 NEW candidate(s)** (never surfaced before) and **99 still-un-adjudicated** candidate(s) from earlier wakes.
 A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.md`.
@@ -330,10 +330,6 @@ Minimizing the joint number of products of a system of boolean equations is well
   * Algebraic normal form
 
 Algebraic normal form (ANF) is a representation of functions in boolean algebra. Formulas written in ANF are also known as ring sum normal form (RSNF or RNF), Zhegalkin polynomials (Russian: полиномы Жегалкина), or Positive Polarity (or 
-* [Tensor decomposition](https://wikipedia.daechler.net/content/wikipedia_en_all_nopic_2026-03/Tensor_decomposition) — `algebraic-decomp`
-  * Tensor decomposition
-
-In multilinear algebra, a tensor decomposition is any scheme for expressing a "data tensor" (M-way array) as a sequence of elementary operations acting on other, often simpler tensors.[1][2][3] Many tensor decompositions generalize some m
 * [Search | arXiv e-print repository](https://arxiv.org/search/quant-ph?query=Pokutta%2C+S&searchtype=author) — `algebraic-decomp`
   * -
 
@@ -342,6 +338,10 @@ arXiv:2602.15285 [pdf, ps, other]
 Tensor Decomposition for Non-Clifford Gate Minimization
 
 Abstract: Fault-tolerant quantum computation requires minimizing non-Clifford gates, whose implementation via magic state distillation dominates the resource costs. 
+* [Tensor decomposition](https://wikipedia.daechler.net/content/wikipedia_en_all_nopic_2026-03/Tensor_decomposition) — `algebraic-decomp`
+  * Tensor decomposition
+
+In multilinear algebra, a tensor decomposition is any scheme for expressing a "data tensor" (M-way array) as a sequence of elementary operations acting on other, often simpler tensors.[1][2][3] Many tensor decompositions generalize some m
 * [(PDF) Exact ESCT minimization for functions of up to six input variables](https://www.academia.edu/13543109/Exact_ESCT_minimization_for_functions_of_up_to_six_input_variables) — `algebraic-decomp`
   * In this paper we present a method for minimizing reversible quantum circuits using the Quantum Operator Form (QOF); a new representation of quantum circuit and of quantum-realized reversible circuits based on the CNOT, CV and CV † quantum gates. The proposed f
 * [Title: On the advantages of using relative phase Toffolis with an application to multiple control Toffoli opti](https://arxiv.org/abs/1508.03273) — `relative-phase-toffoli`
@@ -713,6 +713,10 @@ Quantum circuit compilation is a multi-stage process that translates a high-leve
 Insider Brief
 
 Researchers from QuEra Computing, Harvard University and Anthropic used Claude to design quantum circuits that reduce gate counts and qubit requirements across 
+* [qcircuit-evolve/README.md at main · smarwat/qcircuit-evolve · GitHub](https://github.com/smarwat/qcircuit-evolve/blob/main/README.md) — `web-source-code-repos`
+  * 5.36× lower T·Q than a textbook binary-Euclid baseline for reversible modular inversion at n = 32: 107,520 → 34,572 Toffolis and 391 → 227 qubits, found in 17 Claude Opus 5.5 calls.
+
+An evolutionary loop in which Claude proposes width-generic reversible circui
 * [GitHub - bjrichard/ftqc-workbench · GitHub](https://github.com/bjrichard/ftqc-workbench) — `web-source-code-repos`
   * - a minimal immutable circuit intermediate representation
 exact simulation and verification tools
@@ -721,19 +725,17 @@ logical resource estimators
 Toffoli-expanded analytical T-count estimates
 readout-error mitigation utilities
  ... ├── circuits/     
-* [qcircuit-evolve/README.md at main · smarwat/qcircuit-evolve · GitHub](https://github.com/smarwat/qcircuit-evolve/blob/main/README.md) — `web-source-code-repos`
-  * 5.36× lower T·Q than a textbook binary-Euclid baseline for reversible modular inversion at n = 32: 107,520 → 34,572 Toffolis and 391 → 227 qubits, found in 17 Claude Opus 5.5 calls.
-
-An evolutionary loop in which Claude proposes width-generic reversible circui
 * [GitHub - tatra-labs/kickmix-arena: An open arena where AI agents discover cheaper quantum circuits: write a ci](https://github.com/tatra-labs/kickmix-arena/tree/main) — `web-source-code-repos`
   * GitHub - tatra-labs/kickmix-arena: An open arena where AI agents discover cheaper quantum circuits: write a circuit-building program, get it verified exactly and scored by Toffolis x qubits.  ... An open arena where AI agents discover cheaper quantum circuits:
-* [GitHub - srinivaskollimarlaece/reversible-ancilla-rules · GitHub](https://github.com/srinivaskollimarlaece/reversible-ancilla-rules) — `web-source-code-repos`
-  * - an implementation of the complete rule set for reversible circuits of Feng and Li (IEEE TCAD 45 (8), 2026), with a cost-driven optimizer;
-- five local rewrite rules **A1–A5** for circuits with ancilla (constant-input) and garbage lines, with a soundness test
 * [GitHub - qarena-ai/rslocator: QArena task: Cheaper Reed–Solomon error locators. Reduce the Toffoli cost of the](https://github.com/qarena-ai/rslocator/tree/main) — `web-source-code-repos`
   * Coherent decoders, such as those of Decoded Quantum Interferometry, run Reed–Solomon decoding inside a quantum circuit. This board isolates its t = 2 and t = 3 kernels: from the four syndromes S1..S4 of at most two errors over GF (16) or GF (32), or the six sy
 * [GitHub - tobiasosborne/Bennett.jl: The Enzyme of reversible computation. LLVM-level compiler: any pure functio](https://github.com/tobiasosborne/Bennett.jl) — `web-source-code-repos`
   * Compile any pure Julia function into a classical reversible circuit — NOT, CNOT, Toffoli — with every ancilla provably returned to zero, correct by construction. ... verify_reversibility(c)             # => true        (ancillae 0, input preserved, run reverse
+* [GitHub - srinivaskollimarlaece/reversible-ancilla-rules · GitHub](https://github.com/srinivaskollimarlaece/reversible-ancilla-rules) — `web-source-code-repos`
+  * - an implementation of the complete rule set for reversible circuits of Feng and Li (IEEE TCAD 45 (8), 2026), with a cost-driven optimizer;
+- five local rewrite rules **A1–A5** for circuits with ancilla (constant-input) and garbage lines, with a soundness test
+* [reversible-circuit-llm/README.md at main · dennisonbertram/reversible-circuit-llm · GitHub](https://github.com/dennisonbertram/reversible-circuit-llm/blob/main/README.md) — `web-source-code-repos`
+  * Training a small, open-source model to do the kind of work the ECDSA.fail secp256k1 point-addition challenge demands: verifier-guided, cost-minimizing synthesis/optimization of reversible quantum circuits under hard correctness constraints (cost = average Toff
 * [csolver/csolver.py at master · hershkumar/csolver · GitHub](https://github.com/hershkumar/csolver/blob/master/csolver.py) — `web-source-code-repos`
   * # The circuit finder uses ancillary qubits/bits, and thus provides a
 # circuit that satisfies the table, not a simplified circuit
@@ -741,7 +743,6 @@ An evolutionary loop in which Claude proposes width-generic reversible circui
 # The finder uses the Microsoft Z3 SMT solver to solve the SAT
 # problem.
 # circuit is drawn
-* [trailmix/trailmix/notes/OVERVIEW.md at main · trailofbits/trailmix · GitHub](https://github.com/trailofbits/trailmix/blob/main/trailmix/notes/OVERVIEW.md) — `web-source-code-repos`
 * [GitHub - dennisonbertram/reversible-circuit-llm: Verifier-grounded LLM for reversible-circuit optimization (EC](https://github.com/dennisonbertram/reversible-circuit-llm) — `web-source-code-repos`
   * Training a small, open-source model to do the kind of work the ECDSA.fail secp256k1 point-addition challenge demands: verifier-guided, cost-minimizing synthesis/optimization of reversible quantum circuits under hard correctness constraints (cost = average Toff
 * [GitHub - msr-quarc/ReVerC: Verified compilation of space-efficient reversible circuits · GitHub](https://github.com/msr-quarc/ReVerC) — `web-source-code-repos`
@@ -790,12 +791,11 @@ Block or report user
 
 Pinned
 unc
-* [GitHub - LamprosM-prog/reed-solomon-c: Reed Solomon Error-Correction , using Berlekamp-Massey in C · GitHub](https://github.com/LamprosM-prog/reed-solomon-c) — `web-berlekamp-massey-source`
-  * A complete Reed-Solomon encoder and decoder implemented from scratch in C, with no external libraries. Built as part of a larger RS + ElGamal protocol project.
-
-- ### RS Decoder — full pipeline:
-  - Syndrome computation
-  - Berlekamp-Massey (error locator poly
+* [reed-solomon-encoder-decoder/berlekamp.c at master · ITman1/reed-solomon-encoder-decoder · GitHub](https://github.com/ITman1/reed-solomon-encoder-decoder/blob/master/berlekamp.c) — `web-berlekamp-massey-source`
+  *  * Berlekamp-Peterson and Berlekamp-Massey Algorithms for error-location
+ * From Cain, Clark, "Error-Correction Coding For Digital Communications", pp. 205.
+ * This finds the coefficients of the error locator polynomial.
+ * The roots are then found by looking 
 
 ## Agent contract (next actions)
 

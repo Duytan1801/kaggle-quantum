@@ -1,0 +1,86 @@
+{
+ "verdict": "V172-RECEIPT-PASS (DQI 4b572141 with the official zero-error receipt 305041647011.398 0/0 errors @102400 shots; chemistry acbd480e from v171 official PASS 244111063.569; invsqrt 19ac00a3 byte-identical receipt carried over). EXPECTED neutral-score 33.63144 -- strictly the best expected value available: v171 d856de9b has 2 value errors and costs 307.62e9, so its observed 33.63202 was a +0.0947 GM lucky board draw and its neutral expectation is only 33.53729.",
+ "shas_ok": true,
+ "measured_utc": "2026-12-12T05:55:00Z",
+ "portfolio": {
+  "dqi.kmb": "4b5721411adc239f61fc11c773a2358b75dfe7cb15586efae4f0459c77d77e52",
+  "invsqrt.kmb": "19ac00a3612d1d20489b842bd9b4796d2a7f8e174d67fe924612db7b58aca7e1",
+  "dfthcsos/submission.npz": "acbd480e57bab0fcf06b037e78e20b2447b5781193b0ffa9d17a14326640f11c"
+ },
+ "verifies": {
+  "dfthcsos": {
+   "status": "PASS",
+   "score": 244111063.5691387,
+   "lambda_eff": 46.86233609371634,
+   "toffoli_count": 12862.0,
+   "num_qubits": 405,
+   "brot": 7,
+   "batch_size": 5,
+   "num_circuits": 15,
+   "reaction_depth": 1172,
+   "num_ops": 610470,
+   "verified_shots": 78016,
+   "submission_sha256": "8605c4b9c8a9ae6564ad5285f42e4babf68f709a0c1dffd92f90e863058bab11",
+   "resources": {
+    "brot": 7,
+    "keep_bits": 10,
+    "angles_toffoli_per_pass": 3220.0,
+    "angles_toffoli": 6440.0,
+    "angles_qubits": 128,
+    "angles_selection_qubits": 11,
+    "angles_persistent_qubits": 35,
+    "angles_temporary_qubits": 82,
+    "outer_state_prep_toffoli": 335,
+    "inner_state_prep_toffoli": 4137,
+    "givens_rotations_toffoli": 1950,
+    "outer_state_prep_persistent_qubits": 40,
+    "outer_state_prep_temporary_qubits": 90,
+    "outer_state_prep_qubits": 130,
+    "inner_state_prep_persistent_qubits": 43,
+    "inner_state_prep_temporary_qubits": 287,
+    "inner_state_prep_qubits": 330,
+    "heuristic_persistent_qubits": 83,
+    "heuristic_temporary_qubits": 287,
+    "heuristic_toffoli": 6422,
+    "heuristic_qubits": 370,
+    "persistent_qubits": 118,
+    "temporary_qubits": 287,
+    "toffoli": 12862.0,
+    "qubits": 405,
+    "angles_within_cap": true
+   },
+   "metrics": {
+    "error_1": 0.019999999864597502,
+    "error_2": 0.0199999998500058,
+    "Lambda": 282.43455773639954,
+    "E_SOS": -22144.18824800015,
+    "E_gap": 3.9148980001518794,
+    "lambda_eff": 46.86233609371634,
+    "gap_in_domain": true
+   }
+  },
+  "dqi": {
+   "circuit_sha256": "4b5721411adc239f",
+   "effective_error_rate": 0.0008660587301657926,
+   "note": "byte-identical to v163 (V163_RECEIPT)",
+   "num_qubits": 900,
+   "phase_errors": 0,
+   "repetition_factor": 1.1912604648115832,
+   "score": 305041647011.3978,
+   "status": "PASS",
+   "toffoli_count": 316131.2216,
+   "value_errors": 0,
+   "verified_shots": 102400
+  },
+  "invsqrt": {
+   "circuit_sha256": "19ac00a3612d1d20489b842bd9b4796d2a7f8e174d67fe924612db7b58aca7e1",
+   "note": "byte-identical to v164 (V164_RECEIPT)",
+   "num_qubits": 36,
+   "score": 60127.786384860774,
+   "status": "PASS",
+   "verified_shots": 200540928
+  }
+ },
+ "predicted_gm": 33.63144,
+ "provenance": "v168 DQI (official zero-error) + v171 best chemistry + byte-identical invsqrt. Removes the salt luck dependence of v171."
+}

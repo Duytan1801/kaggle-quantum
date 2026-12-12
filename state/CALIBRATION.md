@@ -1126,3 +1126,16 @@ invsqrt 1e3077c34b08 = 60,127.7266 (ours 60,127.7864, gap 0.06 = 1.0e-6);
 DQI 5348a553dae0 = 305,022,187,165 (ours 0af13d33 = 305,026,837,208 at the same default salt).
 Best-case combined GM gain over our current best ≈ 7e-4, **below v171's observed 33.63202**.
 No public component can move us toward #4.
+
+### 2026-12-12 — salt-luck de-risking decision (v172, ref 59735692)
+
+Our own official receipts give a neutral (default-salt) score for every tree we
+hold.  Measured: v171's DQI `d856de9b` costs **307.62e9 with 2 value errors**
+(R=1.20139) while the zero-error `4b572141` costs **305.04e9** (R=1.19126).  On
+the neutral draw v171's tree is worth only **33.53729**, so its observed public
+**33.63202 was a +0.0947 GM lucky board draw**, not a property of the bytes.
+v172 = 4b572141 + best chemistry acbd480e + invsqrt 19ac00a3 -> **neutral 33.63144**,
+which is higher than v170's 33.63132 and has zero value errors on the neutral draw
+(i.e. no draw dependence at all).  Submitted for the private-board ranking.
+Prediction: public lands near **33.6314** (below v171's lucky 33.63202 but above
+its own expectation); private expectation **33.63144** vs v171's **33.53729**.
