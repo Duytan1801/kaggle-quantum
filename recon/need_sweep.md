@@ -1,4 +1,4 @@
-# Need-driven search sweep — 2026-12-12 03:56 UTC
+# Need-driven search sweep — 2026-12-12 04:29 UTC
 
 `harness/need_sweep.py` · **3 needs** (0 duplicates dropped)
 
@@ -9,11 +9,11 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 
 **FOUND — 8 fresh hits (`/home/bandoc/Downloads/opencode/work/recon/need_search_the-private-mechanism-behind-competition-scores-.md`):**
 
-* [zikuanqi/google-verifiable-quantum-circuit-compilation](https://github.com/zikuanqi/google-verifiable-quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [any-context/kaggle-google-quantum-ai](https://github.com/any-context/kaggle-google-quantum-ai) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [zjukop3/google-quantum-circuit-compilation-2026-support](https://github.com/zjukop3/google-quantum-circuit-compilation-2026-support) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [zikuanqi/google-verifiable-quantum-circuit-compilation](https://github.com/zikuanqi/google-verifiable-quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [Inzainos/quantum-circuit-compilation](https://github.com/Inzainos/quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [manas-vamsi/quantum-circuit-compilation](https://github.com/manas-vamsi/quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [zjukop3/google-quantum-circuit-compilation-2026-support](https://github.com/zjukop3/google-quantum-circuit-compilation-2026-support) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [allu0786ansari/Google-Quantum-AI---Verifiable-Quantum-Circuit-Compilation](https://github.com/allu0786ansari/Google-Quantum-AI---Verifiable-Quantum-Circuit-Compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDA
 * `compbond/us-surety-insurance-switching-rdd-panel` (, 2135796 B, 2026-12-11T05:47:44.513000)
 * `openlandscape/obesity-and-lung-cancer-drug-pipeline-lists` (, 30972 B, 2026-12-05T19:15:57.103000)
 * `atoosabiglari/sibuild-hvac-preliminary-research-report` (, 204822 B, 2026-11-13T20:37:34.703000)
@@ -38,8 +38,8 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 **FOUND — 8 fresh hits (`/home/bandoc/Downloads/opencode/work/recon/need_search_github-generator-evaluator-publish-pareto-family.md`):**
 
 * [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [BCG-X-Official/dqi](https://github.com/BCG-X-Official/dqi) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [cotrum/BFWHT-DQI](https://github.com/cotrum/BFWHT-DQI) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [BCG-X-Official/dqi](https://github.com/BCG-X-Official/dqi) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [lfd/qce2026-dqi-tutorial](https://github.com/lfd/qce2026-dqi-tutorial) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * `macxenixoblimar/kable-arduino-sketch-to-wiring` (, 69146485 B, 2026-12-11T13:26:42.613000)

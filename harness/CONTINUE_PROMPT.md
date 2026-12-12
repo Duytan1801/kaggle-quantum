@@ -8,6 +8,7 @@ files, it does not restate them.
 ## Re-orient (bounded reads only — never dump whole files)
 ```bash
 cd /home/bandoc/Downloads/opencode
+cat work/STATE_DIGEST.md              # DENSE operational history: best tree, gap, measured closures
 cat work/ACTIVE_BUILD.md             # THE lane you are building — resume this BEFORE any queue
 cat work/recon/active_research.md    # autonomous daemon's findings (runs every 2 min, without you)
 cat work/recon/mcp_search.md        # ACTIVE search results — FRESH paper candidates
@@ -203,7 +204,15 @@ PROBE ≤30 min · BUILD ≤1 day · SPRINT only for CONFIRMED ≥+0.05 GM · ar
 narration · subagents write to `work/recon/*.md` and return pointers only · pre-register criteria
 before testing · every prediction vs actual score goes in `work/CALIBRATION.md`.
 Strategy pass (every ~6 wakes or on a hypothesis resolution/frontier jump >0.05 GM): refresh the
-leverage map in `work/GOALS.md`, run breadth-first recon (2–4 parallel subagents, non-overlapping
-mandates), re-rank by tournament.
+leverage map in `work/GOALS.md`, run breadth-first recon (3–4 parallel subagents, non-overlapping
+mandates), re-rank by tournament. **Fan-out protocol** (ported from Mirendil Lor's
+https://mirendil.com/lor/ — dozens of narrow agents, researcher decides what to trust):
+run `python3 harness/recon_rotate.py --n 4`, then launch the assignments in
+`work/recon/recon_assignments.json` as PARALLEL subagents in one tool block. Each
+mandate is durable in `work/harvest/RECON_MANDATES.tsv` (8 legs; round-robin counter
+means successive wakes cover different work). Each subagent reads `work/STATE_DIGEST.md`
+first, writes only its `output_file`, and returns a pointer + its best number — never
+narration, never tree/gate/tool edits. A negative result with numbers IS a result.
+Regenerate the digest with `python3 work/tools/state_digest.py` before fan-out.
 
 **NEVER END THE TURN EARLY. NEVER IDLE. The loop is continuous — keep working.** If the user is present, defer to them.
