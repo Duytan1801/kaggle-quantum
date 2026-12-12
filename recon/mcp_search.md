@@ -1,6 +1,6 @@
 # MCP ACTIVE SEARCH — paper candidate pool
 
-Generated 2026-12-12 07:28 UTC by `harness/mcp_search.py` (run 55).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
+Generated 2026-12-12 08:07 UTC by `harness/mcp_search.py` (run 56).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
 
 **0 NEW candidate(s)** (never surfaced before) and **99 still-un-adjudicated** candidate(s) from earlier wakes.
 A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.md`.
@@ -701,18 +701,14 @@ The Kaggle 1519 benchmark serves as the community’s shared arena for testing c
   * Deliverables and instructions: Part of the competition is on Kaggle so do sign up and compete. This time however we are planning to make the leader board private. So you will get to know your accuracy but not your rank. We will release statistics from leaderbo
 * [MCR Compiler Benchmarks Show T-Count Gains On Unoptimized Circuits](https://quantumzeitgeist.com/t-count-gains-mcr-compiler-benchmarks) — `web-loader-news`
   * Researchers have developed a new compiler that achieves reductions in T-count, a key metric for quantum computing efficiency, by leveraging a transformation rule beyond conventional methods. The MCR Compiler utilizes the “multiproduct commutation relation (MCR
+* [Innovative Quantum Circuit Breakthrough Paves Way for Practical Quantum Computers](https://thesciencearchive.org/2501-07060v1/) — `web-loader-news`
+  * The researchers used a combination of logical AND gates, Toffoli gates, and controlled X gates to build the new circuit. They also implemented a novel optimization technique that eliminates adjacent classically controlled X gates, reduces the number of Toffoli
 * [RE.PUBLIC@POLIMI pubblicazioni di ricerca del Politecnico di Milano](https://re.public.polimi.it/handle/11311/1309201) — `web-loader-news`
   * RE.PUBLIC@POLIMI pubblicazioni di ricerca del Politecnico di Milano
 
 Quantum circuit compilation is a multi-stage process that translates a high-level quantum circuit representation into a sequence of quantum gates that can be directly executed by a quantum ma
-* [Innovative Quantum Circuit Breakthrough Paves Way for Practical Quantum Computers](https://thesciencearchive.org/2501-07060v1/) — `web-loader-news`
-  * The researchers used a combination of logical AND gates, Toffoli gates, and controlled X gates to build the new circuit. They also implemented a novel optimization technique that eliminates adjacent classically controlled X gates, reduces the number of Toffoli
-* [QuEra, Harvard and Anthropic Use AI to Reduce Quantum Circuit Resource Requirements](https://thequantuminsider.com/2026/11/10/quera-harvard-anthropic-ai-quantum-circuit-resource-requirements/) — `web-loader-news`
-  * QuEra, Harvard and Anthropic Use AI to Reduce Quantum Circuit Resource Requirements
-
-Insider Brief
-
-Researchers from QuEra Computing, Harvard University and Anthropic used Claude to design quantum circuits that reduce gate counts and qubit requirements across 
+* [(PDF) Optimization of Circuits for IBM's Five-Qubit Quantum Computers](https://www.academia.edu/69194951/Optimization_of_Circuits_for_IBMs_Five_Qubit_Quantum_Computers) — `web-loader-news`
+  * every quantum algorithm is represented by set of quantum circuits. Any optimization scheme for a quantum algorithm and quantum computation is very important especially in the arena of quantum computation with limited number of qubit resources. Major obstacle t
 * [GitHub - bjrichard/ftqc-workbench · GitHub](https://github.com/bjrichard/ftqc-workbench) — `web-source-code-repos`
   * - a minimal immutable circuit intermediate representation
 exact simulation and verification tools
@@ -730,10 +726,12 @@ An evolutionary loop in which Claude proposes width-generic reversible circui
 * [GitHub - srinivaskollimarlaece/reversible-ancilla-rules · GitHub](https://github.com/srinivaskollimarlaece/reversible-ancilla-rules) — `web-source-code-repos`
   * - an implementation of the complete rule set for reversible circuits of Feng and Li (IEEE TCAD 45 (8), 2026), with a cost-driven optimizer;
 - five local rewrite rules **A1–A5** for circuits with ancilla (constant-input) and garbage lines, with a soundness test
-* [GitHub - tobiasosborne/Bennett.jl: The Enzyme of reversible computation. LLVM-level compiler: any pure functio](https://github.com/tobiasosborne/Bennett.jl) — `web-source-code-repos`
-  * Compile any pure Julia function into a classical reversible circuit — NOT, CNOT, Toffoli — with every ancilla provably returned to zero, correct by construction. ... verify_reversibility(c)             # => true        (ancillae 0, input preserved, run reverse
 * [GitHub - qarena-ai/rslocator: QArena task: Cheaper Reed–Solomon error locators. Reduce the Toffoli cost of the](https://github.com/qarena-ai/rslocator/tree/main) — `web-source-code-repos`
   * Coherent decoders, such as those of Decoded Quantum Interferometry, run Reed–Solomon decoding inside a quantum circuit. This board isolates its t = 2 and t = 3 kernels: from the four syndromes S1..S4 of at most two errors over GF (16) or GF (32), or the six sy
+* [GitHub - tobiasosborne/Bennett.jl: The Enzyme of reversible computation. LLVM-level compiler: any pure functio](https://github.com/tobiasosborne/Bennett.jl) — `web-source-code-repos`
+  * Compile any pure Julia function into a classical reversible circuit — NOT, CNOT, Toffoli — with every ancilla provably returned to zero, correct by construction. ... verify_reversibility(c)             # => true        (ancillae 0, input preserved, run reverse
+* [reversible-circuit-llm/README.md at main · dennisonbertram/reversible-circuit-llm · GitHub](https://github.com/dennisonbertram/reversible-circuit-llm/blob/main/README.md) — `web-source-code-repos`
+  * Training a small, open-source model to do the kind of work the ECDSA.fail secp256k1 point-addition challenge demands: verifier-guided, cost-minimizing synthesis/optimization of reversible quantum circuits under hard correctness constraints (cost = average Toff
 * [csolver/csolver.py at master · hershkumar/csolver · GitHub](https://github.com/hershkumar/csolver/blob/master/csolver.py) — `web-source-code-repos`
   * # The circuit finder uses ancillary qubits/bits, and thus provides a
 # circuit that satisfies the table, not a simplified circuit
@@ -741,8 +739,6 @@ An evolutionary loop in which Claude proposes width-generic reversible circui
 # The finder uses the Microsoft Z3 SMT solver to solve the SAT
 # problem.
 # circuit is drawn
-* [reversible-circuit-llm/README.md at main · dennisonbertram/reversible-circuit-llm · GitHub](https://github.com/dennisonbertram/reversible-circuit-llm/blob/main/README.md) — `web-source-code-repos`
-  * Training a small, open-source model to do the kind of work the ECDSA.fail secp256k1 point-addition challenge demands: verifier-guided, cost-minimizing synthesis/optimization of reversible quantum circuits under hard correctness constraints (cost = average Toff
 * [GitHub - dennisonbertram/reversible-circuit-llm: Verifier-grounded LLM for reversible-circuit optimization (EC](https://github.com/dennisonbertram/reversible-circuit-llm) — `web-source-code-repos`
   * Training a small, open-source model to do the kind of work the ECDSA.fail secp256k1 point-addition challenge demands: verifier-guided, cost-minimizing synthesis/optimization of reversible quantum circuits under hard correctness constraints (cost = average Toff
 * [GitHub - msr-quarc/ReVerC: Verified compilation of space-efficient reversible circuits · GitHub](https://github.com/msr-quarc/ReVerC) — `web-source-code-repos`

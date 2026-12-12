@@ -230,6 +230,8 @@ ever re-derives what we already know. Read this BEFORE any literature search.
 
 | 95 | DQI 4b572141 (our v172 choice, neutral 305,041,647,011, 0/0 errors) | CARRIER + LOCAL-AUDIT STATUS | **AUDIT BLOCKED — carriers.** This DQI is not public in any dataset we can list: `ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation` holds only 6f78ecdd at the same 617,641,568-byte size (a different byte variant of the same Loose Goose family), 5 larger ones are 779 MB / 1.01 GB, and `manwithacat/vqcc-own-circuit-generators` has only ob-d9-r3 (859 MB). Our own copy is local-only (work/trees/v164_maox_k11). Local multi-salt runs are blocked by the cage (DQI verifier needs >3 GB; run_capped SIGTERMs it). The campaign already prices family salt noise at 0.00004 GM (byte choice) vs 0.051 GM (draw) from the 48-salt audit, so the v172 zero-error choice stays the robust one. | `work/recon/recon_dqi_2026-12-12.md` |
 
+| 96 | mzishran/google-quantum-ai-chemistry-boundary-search (2026-12-12 08:11) | KERNEL + NO ARTIFACT | **NOT ADOPTABLE — projection only.** Its own table states "V24 measured: Pending — Requires the scored parent archive and Kaggle verifier"; target 33.63204 is a goal, no bytes published (kernel output empty). It also confirms the public plateau: V22/V23 = 33.63202 from a community screenshot. Forum topic 767137 confirms teams at 34.1-34.3 keep their gains PRIVATE (no public components above 33.63202). | `work/recon/recon_chemistry_2026-12-12.md` |
+
 ## 2. Read queue — already downloaded by the MCP, never read
 
 Ordered by expected GM value of the idea, not by date.

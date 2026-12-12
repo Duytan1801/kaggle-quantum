@@ -608,6 +608,7 @@ dataset|manwithacat/vqcc-apache-public-circuits|2026-12-09T17:56:35.403000
 dataset|manwithacat/vqcc-apache-public-circuits|2026-12-10T01:35:05.443000
 dataset|manwithacat/vqcc-apache-public-circuits|2026-12-10T03:41:34.090000
 dataset|manwithacat/vqcc-apache-public-circuits|2026-12-11T22:14:01.667000
+dataset|manwithacat/vqcc-apache-public-circuits|2026-12-12T07:46:20.443000
 dataset|manwithacat/vqcc-apache-public-picks|2026-12-11T21:24:30.953000
 dataset|manwithacat/vqcc-apache-public-picks|2026-12-12T06:56:10.443000
 dataset|manwithacat/vqcc-bilinear-agent-evaluation|2026-10-31T23:15:32.900000
@@ -1069,6 +1070,7 @@ kernel|alexchilton/33-63-lb-which-circuits-survive-private-salt|2026-12-08T07:24
 kernel|alexchilton/33-63-lb-which-circuits-survive-private-salt|2026-12-09T19:47:30.447000
 kernel|alexchilton/33-63-lb-which-circuits-survive-private-salt|2026-12-10T01:28:07.023000
 kernel|alexchilton/33-63-lb-which-circuits-survive-private-salt|2026-12-12T01:23:13.923000
+kernel|alexchilton/33-63-lb-which-circuits-survive-private-salt|2026-12-12T07:40:23.920000
 kernel|almondlabs/almond-labs-qcc-31-69054-demonstrable-advantage|2026-11-20T19:50:34.373000
 kernel|almondlabs/almond-labs-qcc-31-69692-demonstrable-advantage|2026-11-20T23:19:16.277000
 kernel|almondlabs/almond-labs-qcc-31-70105-demonstrable-advantage|2026-11-20T23:57:45.767000
@@ -2074,6 +2076,7 @@ kernel|mrmeows/21-0-circuits-let-s-all-reach-the-plateau|2026-10-27T02:15:06.830
 kernel|mrmeows/qcc-14-50-everything-i-learned-open-circuits|2026-10-26T06:53:17.023000
 kernel|muhakabartay/vqcc-salt-lottery-unit-prices-width-maps|2026-11-26T14:53:08.573000
 kernel|muhakabartay/vqcc-salt-lottery-unit-prices-width-maps|2026-12-06T20:38:39.817000
+kernel|mzishran/google-quantum-ai-chemistry-boundary-search|2026-12-12T08:05:36.080000
 kernel|mzishran/google-quantum-ai-chemistry-cost-channel-search|2026-11-21T07:47:10.247000
 kernel|mzishran/google-quantum-ai-chemistry-cost-search|2026-11-29T17:55:12.917000
 kernel|mzishran/google-quantum-ai-chemistry-refit-frontier|2026-12-04T18:34:11.280000

@@ -1,4 +1,4 @@
-# Need-driven search sweep — 2026-12-12 06:50 UTC
+# Need-driven search sweep — 2026-12-12 07:52 UTC
 
 `harness/need_sweep.py` · **3 needs** (0 duplicates dropped)
 
@@ -13,7 +13,7 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 * [any-context/kaggle-google-quantum-ai](https://github.com/any-context/kaggle-google-quantum-ai) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [zjukop3/google-quantum-circuit-compilation-2026-support](https://github.com/zjukop3/google-quantum-circuit-compilation-2026-support) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [Inzainos/quantum-circuit-compilation](https://github.com/Inzainos/quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [allu0786ansari/Google-Quantum-AI---Verifiable-Quantum-Circuit-Compilation](https://github.com/allu0786ansari/Google-Quantum-AI---Verifiable-Quantum-Circuit-Compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDA
+* [manas-vamsi/quantum-circuit-compilation](https://github.com/manas-vamsi/quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * `compbond/us-surety-insurance-switching-rdd-panel` (, 2135796 B, 2026-12-11T05:47:44.513000)
 * `openlandscape/obesity-and-lung-cancer-drug-pipeline-lists` (, 30972 B, 2026-12-05T19:15:57.103000)
 * `atoosabiglari/sibuild-hvac-preliminary-research-report` (, 204822 B, 2026-11-13T20:37:34.703000)
@@ -37,14 +37,14 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 
 **FOUND — 8 fresh hits (`/home/bandoc/Downloads/opencode/work/recon/need_search_github-generator-evaluator-publish-pareto-family.md`):**
 
-* [OpenCircuits/OpenCircuits](https://github.com/OpenCircuits/OpenCircuits) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [diku-dk/atpl-sml-quantum](https://github.com/diku-dk/atpl-sml-quantum) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [shivamkapasia0/Github-Badge-Generator](https://github.com/shivamkapasia0/Github-Badge-Generator) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [dart-lang/source_gen](https://github.com/dart-lang/source_gen) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [cotrum/BFWHT-DQI](https://github.com/cotrum/BFWHT-DQI) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [BCG-X-Official/dqi](https://github.com/BCG-X-Official/dqi) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [lfd/qce2026-dqi-tutorial](https://github.com/lfd/qce2026-dqi-tutorial) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * `macxenixoblimar/kable-arduino-sketch-to-wiring` (, 69146485 B, 2026-12-11T13:26:42.613000)
 * `nicholasnassim/california-crash-data` (, 1023174 B, 2026-12-11T03:40:23.433000)
 * `createphotos/bws-mstr-archive-500k-hip-human-subject-assets` (, 3143998 B, 2026-12-10T21:59:59.523000)
-* `kurtvalcorza/insect-3d-reconstruction` (, 6947026677 B, 2026-12-10T01:23:02.357000)
 
 ---
 
