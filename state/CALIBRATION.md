@@ -1148,3 +1148,15 @@ was a +0.0947 GM lucky public draw whose neutral value is 33.53729.
   revert toward the measured cost (expected 2 value errors ⇒ R=1.20139).
   v172 carries a zero-error DQI, so its private expectation equals its neutral
   value 33.63144.
+
+### 2026-12-12 — v173 (ref 59743383): first all-best-components tree
+
+* chemistry npz 45604eb2 (Kaliden Aiarys v3) + maoxin123 v5 loaders (afe2d900):
+  official PASS 244,111,036.885797 (v172 chem 244,111,063.569) = +1.5e-5 GM.
+* invsqrt 1e3077c34b08 (Márcio Santos): official PASS 60,127.72656482887
+  (v172 invsqrt 60,127.786385) = +1.1e-5 GM.
+* DQI 4b572141: official zero-error receipt carried over (v172's neutral tree).
+* **Prediction 33.63125** (v172 measured 33.63122 + 2.6e-5, minus the -0.00022 board-draw
+  offset already observed on v172). This is the maximum available from public parts:
+  every leg is the best component in the 926-row public index, with a draw-independent
+  DQI. Awaiting COMPLETE.

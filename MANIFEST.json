@@ -21,16 +21,16 @@
    "size": 41717
   },
   "state/KERNEL_WATCH.md": {
-   "sha256": "c069f8dc3c6790affec6aa885382f8b399b7f90cfb071088ee0d21bc535d80af",
-   "size": 254201
+   "sha256": "9aee44776907b26a51a9943cb689c6808f3f050f5e1baeb5436292222e5589ba",
+   "size": 254861
   },
   "state/RESEARCH_STATE.md": {
    "sha256": "d09dd82b93307a7b6f6f44a70dd046a3c085f2ca04ca779fb4b6068d6a4648d0",
    "size": 296857
   },
   "state/CALIBRATION.md": {
-   "sha256": "7eff50ca802a3ce98d8a3532737b55b4fa2098d58aec9d44985647bbb579df90",
-   "size": 73079
+   "sha256": "51f9c049eeee1257ecbc3bd1c8289d71616960e514e7a0b15e2be5a970c5b16c",
+   "size": 73796
   },
   "state/GOALS.md": {
    "sha256": "d326cf7e4b50c697b5162fd6a71426c8dbd9a03d89a36a86f8da031f95a37f57",
@@ -41,20 +41,20 @@
    "size": 443570
   },
   "harvest/watch.log": {
-   "sha256": "409e86e781e81ac48ded371b478ea66594df84bc0cc23d81fdf419236ad0c570",
-   "size": 1289380
+   "sha256": "b100e463529bc271fdd3ac3cc6181d680314bf1886b9d8a0cd2bf71921741423",
+   "size": 1289566
   },
   "harvest/PENDING.tsv": {
-   "sha256": "00a3a7518292973b3b937e95d5790ad906d4a585168c278faa07b235b7584bfc",
-   "size": 9559
+   "sha256": "e7d06123184d7ec50291e5d66afb06b6ef1a44811ca69c5c1fb872f5a6ea67d2",
+   "size": 9747
   },
   "harvest/SEEN.tsv": {
-   "sha256": "a6e83ef9688f4b5bb8431ad9b5ab951515cd9b7aa4e9aa68a111aacf7f051934",
-   "size": 208362
+   "sha256": "530e714becae906858ffb1e538e491b1ff6fd8745d23d40e75dae5204106ff80",
+   "size": 208542
   },
   "harvest/AUTHORS.txt": {
-   "sha256": "58eef8e7c87cc339ddfdaaa5013409a8b48e92e5bbe50ad42756a0411575e96a",
-   "size": 1285
+   "sha256": "6ffeef366fb5f22d2be71df611236dcebb39f6869b6d4c03a81a7a60b1ef76f2",
+   "size": 1301
   },
   "harness/harvest_kernels.sh": {
    "sha256": "ff9d79fdbe96071916fd4b2eb214139178ee9b41bfd9782049fafc62a52e9a21",
@@ -2061,7 +2061,7 @@
    "size": 2354
   },
   "recon/need_search_github-generator-evaluator-publish-pareto-family.md": {
-   "sha256": "99bd5674aa3ce2f6cc4b8d40e9713565dfda5b64272cfa864945d7086296a4e5",
+   "sha256": "bc31fee14b05e4ac17af0825d726ba5e4367c21e634f5338629f32e755f21b34",
    "size": 5870
   },
   "recon/mcp_search_2026-12-06T0303.md": {
@@ -2137,15 +2137,15 @@
    "size": 2354
   },
   "recon/active_research.md": {
-   "sha256": "941e99d1c0513bc6368583a5ae9daeb339f1f7e78e2ba910e35738a2327bbb61",
-   "size": 965
+   "sha256": "b503199a534f5e4feae0405711dde2010568245b0a87ac4332bd763df2ac2613",
+   "size": 971
   },
   "recon/lit_paper_sensor_fix_2026-12-02.md": {
    "sha256": "d5feab8f27dbf0dc2fe76761f162dea07eb94ce5c25b7f54ad9e4a82b5da6205",
    "size": 9306
   },
   "recon/need_search_source-code-repo-with-a-reversible-reed-solomon-.md": {
-   "sha256": "43ec5277188c7db455d5f03ee9fe01edafa0ca8c90f01edc8d8b7176b2e74c01",
+   "sha256": "09fdf7de77b60df3dbd3150494f857badc985230cedc7b772c4a87b058927f03",
    "size": 5776
   },
   "recon/mcp_search_2026-12-07T0933.md": {
@@ -2153,8 +2153,8 @@
    "size": 83951
   },
   "recon/need_search_the-private-mechanism-behind-competition-scores-.md": {
-   "sha256": "7f7c8217d45d575a9e6122aaa2d7d200843b82a5e88637e8b3652d43127cb1ac",
-   "size": 6458
+   "sha256": "f2c9e0b7591ee494fec4767bec325bdbc9e15a45713cb59994fdeb22fffaca3e",
+   "size": 6517
   },
   "recon/chem_shape_landscape_2026-11-30.md": {
    "sha256": "05331c2638f5471120e41e08f5b82585ec2e94b5a52c97540f074141d2af7886",
@@ -2276,6 +2276,10 @@
    "sha256": "ec233b39db685c18e8f47d22e0a31534174c3ec60b810f1fb53d24d1bee30b99",
    "size": 2354
   },
+  "recon/mcp_search_2026-12-12T0843.md": {
+   "sha256": "81c76f69400fe4317de09fc64fda2a0844842de7e7400d05b3cf35cf22742ad1",
+   "size": 93622
+  },
   "recon/lit_rotation_tcount_2026-11-29.md": {
    "sha256": "edf0409cdd2a9fedaed2f413d0b40082ce22b6bf3d33b2f687bac6df82b81d57",
    "size": 39530
@@ -2305,8 +2309,8 @@
    "size": 2354
   },
   "recon/need_sweep.md": {
-   "sha256": "3c0aff102a8689487d28417d93722d6c781c03b47efd6648487cd7f469de3df9",
-   "size": 4683
+   "sha256": "c171fb671ab258ef40cf495ed040d37afad749ad2bb16da8f34a07670c60d417",
+   "size": 4733
   },
   "recon/mcp_search_2026-12-06T0204.md": {
    "sha256": "5e0c4bb18606adb36cb61662e0153bbac9d54cff8f1ef9d0d128a0fe91467561",
@@ -2321,7 +2325,7 @@
    "size": 2007
   },
   "recon/mcp_alerts.md": {
-   "sha256": "d3f11d61aba6fc52d1145dfe200bf5e65544dc959f94000420faebb681f406a9",
+   "sha256": "bfe934bef37c5030bc9ed33964402da4d2a57c105e5d7d323f4580acfe1f4e5d",
    "size": 346
   },
   "recon/h64b_conditional_routing_2026-12-06.md": {
@@ -2580,6 +2584,10 @@
    "sha256": "aa17b437dd16f0e8755dae247d8ed9c9fa818ae87707c351b63b984534327bbb",
    "size": 85203
   },
+  "recon/mcp_alerts_2026-12-12T0843.md": {
+   "sha256": "bfe934bef37c5030bc9ed33964402da4d2a57c105e5d7d323f4580acfe1f4e5d",
+   "size": 346
+  },
   "recon/dqi_ledger_141_2026-12-02.md": {
    "sha256": "71c33840f028567b51e1ebcac40669f83ef61e96188c8482d947a881e1d4a7e2",
    "size": 5251
@@ -2589,7 +2597,7 @@
    "size": 92360
   },
   "recon/mcp_topics.md": {
-   "sha256": "f25bc8808cc36c1ee2c3022e9a5ab96787e49f61d110e7c98d34e46e2306623c",
+   "sha256": "adff0f85aa78b98a5bbecac281537cad53a9bc819bbe1a18f2833765ab9d35e6",
    "size": 288
   },
   "recon/mcp_search_2026-12-12T0552.md": {
@@ -2641,7 +2649,7 @@
    "size": 346
   },
   "recon/mcp_paper_cache.md": {
-   "sha256": "e3bfe7bd3519bf5be45a6f9a9cf929b5c4b0ec424e4fef80bcb638b91acfbf1f",
+   "sha256": "40fa1a0cf6e9acc0ab80829bee192cbad113bc622755697df0f1b26052054e9d",
    "size": 284
   },
   "recon/mcp_alerts_2026-12-05T0026.md": {
@@ -2837,8 +2845,8 @@
    "size": 6203
   },
   "recon/mcp_search.md": {
-   "sha256": "ce26167f9413b46e446e533196275e81c86715d6cde9eabf960ddda8f2eae1be",
-   "size": 92187
+   "sha256": "81c76f69400fe4317de09fc64fda2a0844842de7e7400d05b3cf35cf22742ad1",
+   "size": 93622
   },
   "recon/h2_q45_cap18_second_loader.md": {
    "sha256": "3552fcbde37f3cff36dbae624161f03a6ee2643034940b0a821ff14ee05c483c",
@@ -3112,15 +3120,19 @@
    "sha256": "15a65f8ebcb7053c0dea85e5023d77805ba88359e0ce78ad40f5a80f8798c522",
    "size": 2826
   },
-  "trees/v172/SHA_TABLE.json": {
-   "sha256": "9daa4f4239c693058eddc17976434fc84abaa3dda3818379e32bf76518f86034",
+  "trees/v173/SHA_TABLE.json": {
+   "sha256": "ab7858339a5a48f79d4c74b53d0326e1d45e28a38df18a5e6392735fbb2e9fdf",
    "size": 2089
   },
-  "trees/v172/submission.zip": {
-   "sha256": "28475440d67577ff00ff76dc04d59361cb6c81eda6291450d4685f2ea7a7d236",
-   "size": 78083693
+  "trees/v173/RECEIPT.json": {
+   "sha256": "26c9e8434dc2bd10c51128a6b299a9e5941eb3dd8dc3c8c7ea0e127c691a1f54",
+   "size": 3429
   },
-  "trees/v172/README.txt": {
+  "trees/v173/submission.zip": {
+   "sha256": "d1fc78624197dafb7b28d9ec99b73d91df19f5afa185dd060710af97c00ec827",
+   "size": 78079251
+  },
+  "trees/v173/README.txt": {
    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
    "size": 1
   }
