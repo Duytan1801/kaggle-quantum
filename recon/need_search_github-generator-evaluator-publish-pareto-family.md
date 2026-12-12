@@ -1,6 +1,6 @@
 # Model-driven search: github generator evaluator publish Pareto family of DQI decoder circuits trading qubits for Toffolis
 
-run 2026-12-10 03:20:41 (UTC) — `harness/need_search.py`
+run 2026-12-12 02:01:17 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -9,27 +9,43 @@ run 2026-12-10 03:20:41 (UTC) — `harness/need_search.py`
 ## Source repos (github) — generator + evaluator leads
 
 * [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  This repository provides an implementation of the Decoded Quantum Interferometry (DQI) algorithm originally introduced in arXiv:2408.08292. Detailed implementation choices, performance benchmarks, and extensions are described in our paper "Quantum Circuit Design for Decoded Quantum Interferometry" (
-
-* [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  The cost of a circuit is its TQ-cost: the executed Toffoli count times the peak number of live qubits. A gate controlled on a classical bit counts at its promoted arity. Clifford gates are free. The evaluator measures both numbers from the op stream. results.jsonl holds the certified values.
-
-|
-
-* [cotrum/BFWHT-DQI](https://github.com/cotrum/BFWHT-DQI) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  The repository contains the complete seven-stage DQI circuit, backend-free exact state calculations, gate-level Qiskit construction, decoder resource accounting, one deterministic example, and focused tests. ... As a representative operation-count estimate, for $n=64$ $n=64$, $m=2^{21}$ $m=2^ {21}$,
+  Belief Propagation Quantum Matching (BPQM) - Advanced probabilistic decoding with configurable parameters
+Gauss-Jordan Elimination (GJE) - Deterministic algebraic decoding method
+Unambiguous State Discrimination (USD) - Quantum state discrimination approach
+Automated circuit generation for different
 
 * [BCG-X-Official/dqi](https://github.com/BCG-X-Official/dqi) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   Develop a detailed **quantum circuit implementation** of the Decoded Quantum Interferometry (DQI) algorithm using a **quantum version of belief propagation**, a heuristic algorithm for decoding LDPC codes.
 
 - Implements a **full quantum-circuit realization of DQI**, including a **quantum binary beli
 
+* [cotrum/BFWHT-DQI](https://github.com/cotrum/BFWHT-DQI) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  The repository contains the complete seven-stage DQI circuit, backend-free exact state calculations, gate-level Qiskit construction, decoder resource accounting, one deterministic example, and focused tests. ... As a representative operation-count estimate, for $n=64$ $n=64$, $m=2^{21}$ $m=2^ {21}$,
+
+* [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  The cost of a circuit is its TQ-cost: the executed Toffoli count times the peak number of live qubits. A gate controlled on a classical bit counts at its promoted arity. Clifford gates are free. The evaluator measures both numbers from the op stream. results.jsonl holds the certified values.
+
+|
+
+* [lfd/qce2026-dqi-tutorial](https://github.com/lfd/qce2026-dqi-tutorial) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  DQI performance estimation in both the perfect and imperfect decoding regimes
+ ... # Estimate DQI solution quality for degree ℓ = 3
+dqi = Dqi(prob)
+print("DQI:", dqi.estimate_solution_quality(l = 3))
+ ... If left empty, l defaults to d // 2 - 1 (capped by the decoder's decoding\_radius ()), the larg
+
 ## Kaggle
 
 ### datasets (20)
 
+* `macxenixoblimar/kable-arduino-sketch-to-wiring` (, 69146485 B, 2026-12-11T13:26:42.613000)
+  Kable Arduino Sketch-to-Wiring (Adaptive Data)
+* `nicholasnassim/california-crash-data` (, 1023174 B, 2026-12-11T03:40:23.433000)
+  California Intersection Crashes: The Accident Line
+* `createphotos/bws-mstr-archive-500k-hip-human-subject-assets` (, 3143998 B, 2026-12-10T21:59:59.523000)
+  BWS MstR Archive: 500k+ Hip Human-Subject Assets
 * `kurtvalcorza/insect-3d-reconstruction` (, 6947026677 B, 2026-12-10T01:23:02.357000)
-  Turntable 3D references: dragonfly, toy, beetle
+  Turntable 3D references: insects and objects
 * `rcbarke/wheatley-csi-v1-cd0bf4a889c0` (, 727516432 B, 2026-12-08T19:30:56.573000)
   wheatley_csi_v1__cd0bf4a889c0
 * `theflatratemovers/ai-authority-estate` (, 26660756 B, 2026-12-08T12:03:08.060000)
@@ -62,12 +78,6 @@ run 2026-12-10 03:20:41 (UTC) — `harness/need_search.py`
   Food Delivery NoSQL Database (MongoDB)
 * `moindedroper/isaac-sim-warehouse-synthetic-detection` (, 993435000 B, 2026-11-17T17:11:39.980000)
   Isaac Sim Warehouse Synthetic Detection
-* `photointelligencelab/photographer-deserts` (, 196980 B, 2026-11-17T07:07:32.957000)
-  Photographer Deserts: US Photographers per Capita
-* `photointelligencelab/headshot-prices-by-city` (, 31428 B, 2026-11-17T07:07:19.547000)
-  Headshot Prices by City (US, 2026)
-* `kaioguilherme/dns-nxdomain-flood-benign-48h` (, 6711713739 B, 2026-11-17T03:45:00.333000)
-  DNS NXDOMAIN Flood & Benign Traffic Dataset (48h)
 ### kernels (5)
 
 * `malachiwmoody/vqcc-open-notes` (malachi w moody,  B, 2026-11-04T09:07:10.267000)

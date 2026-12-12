@@ -1103,9 +1103,16 @@ DQI and its title is a projection, not an observed LB score. Submission ref 5962
 
 * v169 (submitted ref 59633600): NEW verified chemistry table b324f7ea (official
   244,114,635.975 vs v168's 244,220,532.916) + official-zero-error DQI 4b572141 +
-  invsqrt 19ac00a3. **Predicted 33.63106** (+0.00486 over v168's measured 33.62620).
+  invsqrt 19ac00a3. **Predicted 33.63106 / MEASURED 33.63106 — exact** (+0.00486 over v168's measured 33.62620).
 * v170 (submitted ref 59634359): Apex offset-refit table 39e4f582 (official
   244,113,710.947, 925 better than v169's chemistry) + identical DQI/invsqrt.
   **Predicted 33.63110** (+0.00004 over v169). Both await COMPLETE.
 * The public 33.63185 kernels bundle the KILLED d856de9b DQI; only their verified
   chemistry was adopted, never their DQI bytes.
+
+### 2026-12-12 — v169/v170 measured, v171 submitted
+
+* v169 ref 59633600: **MEASURED 33.63106** = prediction exactly (+0.00486 over v168 33.62620).
+* v170 ref 59634359: **MEASURED 33.63110** = prediction exactly (+0.00004 over v169).
+* v171 ref 59728874: exact public 33.63202 portfolio (observed by two independent teams),
+  submitted with its official receipts; awaits COMPLETE. Chemistry-only model error is now 0.

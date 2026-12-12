@@ -1,6 +1,6 @@
 # Model-driven search: source-code repo with a reversible Reed-Solomon decoder generator and exact evaluator to turn into a DQI circuit candidate
 
-run 2026-12-10 03:20:32 (UTC) — `harness/need_search.py`
+run 2026-12-12 02:00:55 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -31,8 +31,18 @@ run 2026-12-10 03:20:32 (UTC) — `harness/need_search.py`
 
 ### datasets (20)
 
-* `aslanahmedov/self-driving-carbehavioural-cloning` (, 18420532 B, 2026-12-10T03:16:54.953000)
+* `swiftbotlabs/done-check-adapted` (, 1193166 B, 2026-12-12T00:34:09.560000)
+  Done Check adapted dataset
+* `devanxhh/claimsense-health-claims` (, 2524736 B, 2026-12-11T20:10:49.687000)
+  ClaimSense: Indian Health Claim Docs to JSON
+* `rashedrana/germany-energy-transition-2000-2024` (, 282890 B, 2026-12-11T19:34:13.103000)
+  Germany Energy Transition, 2000-2024
+* `macxenixoblimar/kable-arduino-sketch-to-wiring` (, 69146485 B, 2026-12-11T13:26:42.613000)
+  Kable Arduino Sketch-to-Wiring (Adaptive Data)
+* `aslanahmedov/self-driving-carbehavioural-cloning` (, 18420532 B, 2026-12-11T03:21:39.247000)
   Self Driving Car
+* `letrongnhan/trunglam-rq3-evidence` (, 232808 B, 2026-12-10T18:16:55.513000)
+  trunglam rq3 evidence
 * `haileycheng/hugging-face-hub-datasets` (, 57142830 B, 2026-12-10T02:14:00.610000)
   Hugging Face Hub Datasets: Downloads and Licenses
 * `removezero/2026-background-removal-api-and-batch-benchmark` (, 289191 B, 2026-12-09T17:00:50.907000)
@@ -61,16 +71,6 @@ run 2026-12-10 03:20:32 (UTC) — `harness/need_search.py`
   Norway Companies Register 2026 (5,000 Sample)
 * `specstream/fda-gudid-medical-devices-2026` (, 726554 B, 2026-12-06T01:25:50.143000)
   FDA GUDID Medical Devices 2026 (5,000 Sample)
-* `receiptmakercompany/state-tax-data` (, 24444 B, 2026-12-06T00:44:06.093000)
-  Phone Bill, Essentials and Alcohol Taxes by State
-* `specstream/us-retail-chain-store-locations-2026` (, 393697 B, 2026-12-06T00:33:56.983000)
-  US Retail Chain Store Locations 2026
-* `specstream/uk-company-websites-2026` (, 1282661 B, 2026-12-06T00:32:38.227000)
-  UK Company Websites 2026 (Companies House)
-* `anishbochare/moe-llm-gguf-collection` (, 159154600106 B, 2026-12-05T15:51:05.320000)
-  MoE LLM GGUF collection for Kaggle T4
-* `ipinfo/ipinfo-country-asn` (, 41717241 B, 2026-12-05T11:12:47.457000)
-  IPinfo - IP to Country and ASN Data
 ### kernels (5)
 
 * `alexchilton/24-94-lb-verified-three-task-portfolio` (alex chilton,  B, 2026-11-15T05:03:20.680000)
