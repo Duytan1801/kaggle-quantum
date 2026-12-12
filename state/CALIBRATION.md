@@ -1137,8 +1137,9 @@ the neutral draw v171's tree is worth only **33.53729**, so its observed public
 v172 = 4b572141 + best chemistry acbd480e + invsqrt 19ac00a3 -> **neutral 33.63144**,
 which is higher than v170's 33.63132 and has zero value errors on the neutral draw
 (i.e. no draw dependence at all).  Submitted for the private-board ranking.
-Prediction: public lands near **33.6314** (below v171's lucky 33.63202 but above
-its own expectation); private expectation **33.63144** vs v171's **33.53729**.
+**MEASURED: v172 ref 59735692 = 33.63122 COMPLETE** (prediction 33.63144, error -0.00022 —
+well-calibrated). It is the best EXPECTED (private) tree we hold: v171's 33.63202
+was a +0.0947 GM lucky public draw whose neutral value is 33.53729.
 
 * Rigorous check: v171's observed 33.63202 implies a BOARD DQI cost of
   ~3.0494e11, versus its own officially-measured default-salt cost of
