@@ -1176,3 +1176,15 @@ Adopted from the re-verified public frontier (RezOps briefing 767390 + local run
 **Prediction 33.63232** (v173 measured 33.63122 × (305.0416/305.0122 × 244111036.9/244110648.1)^(1/3)).
 That is +0.0011 GM and sits at the new silver line (33.63239 per the 12 Dec briefing).
 Awaiting COMPLETE; 4 slots left.
+
+### 2026-12-13 — v175 (ref 59792649): adaptive invsqrt + refit chemistry
+
+Adopted from `kalidenaiarys/vqcc-33-63281-lb-apex-adaptive-invsqrt-dqi`, all three
+members re-verified locally with the unmodified official verifiers:
+* invsqrt 316ef8cfe66: **60,125.5113** (v174: 60,127.7266) ⇒ -2.215 cost = +0.00041 GM.
+* chemistry npz 72da60cf + maoxin123 loaders: **244,110,494.525** (v174: 244,110,648.061)
+  ⇒ -153.5 = +0.000007 GM.
+* DQI 7bfa5695b582: identical to v174, official moat-lab zero-error receipt carried over.
+
+**Prediction 33.63280** (v174 measured 33.63238 × (60127.7266/60125.5113 × 244110648.1/244110494.5)^(1/3)).
+Awaiting COMPLETE; 3 slots left.
