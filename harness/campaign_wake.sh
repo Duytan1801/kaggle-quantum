@@ -3,10 +3,14 @@
 #
 # MODEL CHAIN (handpicked by the user — exactly two models, quality order):
 #   A = opencode/hy4-flash-free#high              (primary)
-#   B = nvidia/stepfun-ai/step-5-preview#max       (on A's quota)
+#   B = nvidia/z-ai/glm-5.3-flash#thinking        (on A's quota)
 #   B is retried FOREVER on 429/quota until it answers — the campaign must never
 #   die because a provider throttled us.
 #
+#   2026-12-13 B-CHANGE (user request): B was nvidia/stepfun-ai/step-5-preview#max;
+#   switched to nvidia/z-ai/glm-5.3-flash#thinking.  The model id itself is
+#   "nvidia/z-ai/glm-5.3-flash" (the GLM-5.3-Flash model served by the nvidia
+#   provider); "#thinking" is the OpenCode reasoning-effort dial suffix.
 #   2026-12-02 B-CHANGE: B was nvidia/minimaxai/minimax-m3.1-flash#thinking until
 #   04:58 UTC, then it refused every request (the log's "retry in 120s (forever)"
 #   line is that) — minimax-m3.1 is at end-of-life, so the chain had NO live
@@ -35,7 +39,7 @@ STOPFILE=${STOPFILE:-$PROJ/harness/STOP_WAKE}
 OC=${OC:-/home/bandoc/.opencode/bin/opencode}
 
 MODEL_A=${MODEL_A:-opencode/hy4-flash-free#high}
-MODEL_B=${MODEL_B:-nvidia/stepfun-ai/step-5-preview#max}
+MODEL_B=${MODEL_B:-nvidia/z-ai/glm-5.3-flash#thinking}
 # quota = the provider/account is spent (switch model); 429 = throttled (retry)
 QUOTA_RE='usage limit|daily limit|insufficient_quota|quota exceeded|monthly limit|subscription required|end of life|reached its end'
 SOFT_RE='HTTP 429|Too Many Requests|429:|rate limit|rate_limit'

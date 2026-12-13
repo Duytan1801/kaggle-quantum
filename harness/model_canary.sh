@@ -19,7 +19,7 @@ MODELS=(
   "opencode/nemotron-3.5-super-vl-free"
   "opencode/big-pickle"
   "nvidia/z-ai/glm-5.3-flash"
-  "nvidia/stepfun-ai/step-5-preview"
+  "nvidia/z-ai/glm-5.3-flash#thinking"
 )
 probe() {
   local m="$1"; local f="/tmp/opencode/canary/$(echo "$m" | tr '/#' '__')"

@@ -21,8 +21,8 @@
    "size": 41717
   },
   "state/KERNEL_WATCH.md": {
-   "sha256": "7f9ab483ff1a93fafa9ddbd4074fa5a0060797b10aca54968fd096fc7c5f055f",
-   "size": 257767
+   "sha256": "f6e28d71aa793aab280a5bbdf43db8fafd6073d1caa69e867f0ddbefb855e5bc",
+   "size": 258518
   },
   "state/RESEARCH_STATE.md": {
    "sha256": "d09dd82b93307a7b6f6f44a70dd046a3c085f2ca04ca779fb4b6068d6a4648d0",
@@ -41,20 +41,20 @@
    "size": 443726
   },
   "harvest/watch.log": {
-   "sha256": "9d66711a1d13f584683d8766f5f1f89776140bb36d631356578e3e282174ef94",
-   "size": 1290187
+   "sha256": "b3fc7f010fa8268a75e0b5cf1f5dd9625e7b7379e1707c0665cfe1119360d1aa",
+   "size": 1291737
   },
   "harvest/PENDING.tsv": {
-   "sha256": "ec23df95be7556658d658f2d5f278d225ed03af39d827239632a46692489a166",
-   "size": 13432
+   "sha256": "134fe0e5a71497d57ceba98ab48e623a065d03708c2fedd68c454b04117bca73",
+   "size": 14490
   },
   "harvest/SEEN.tsv": {
-   "sha256": "21bf48ad05362c5ee5dbc5371db7a4a40553ca53eb0becc58261678afd211270",
-   "size": 210860
+   "sha256": "2a9c93b4e0811c40a643d2cba14d8cf53b7355e58d5dc7d8b763ffeddab4ef8f",
+   "size": 212207
   },
   "harvest/AUTHORS.txt": {
-   "sha256": "d27ff6d930dd4488c79c9129056c7be14e6c5e1c05e04538596400e3270677d2",
-   "size": 1355
+   "sha256": "fefd173375773b97e7580c3d17624425b7cfd5019ea8ba9519e0a6bdbd769d45",
+   "size": 1365
   },
   "harness/harvest_kernels.sh": {
    "sha256": "ff9d79fdbe96071916fd4b2eb214139178ee9b41bfd9782049fafc62a52e9a21",
@@ -85,8 +85,8 @@
    "size": 5494
   },
   "harness/test_wake_retry.sh": {
-   "sha256": "47e51c11196b749bb869b127adcbf7cac528c778be222a8e431402aa9fb353fc",
-   "size": 2971
+   "sha256": "7eb7f4b90cc794871b16be572c01853dcf66d655b11ccc8623d9657e1a22bbcb",
+   "size": 3001
   },
   "harness/adj_slices.sh": {
    "sha256": "37f808b4884abee81650a7f60489f6330b17a03824a4a15c0c0f7cf1d74bae38",
@@ -125,8 +125,8 @@
    "size": 16578
   },
   "harness/model_canary.sh": {
-   "sha256": "3d136e1fd6a80592be3f3c75463b1e8b2a0e8a60db3df7748a3ef80881f02588",
-   "size": 1540
+   "sha256": "9482e62b84ce92ebf0b13cc7b6b5a9a1596fce40d7bd6c126c339c0948aa6a4b",
+   "size": 1542
   },
   "harness/poll_kernel.sh": {
    "sha256": "ade341f75fcbf5cffdc371157c3b6ab2ae9184d1a8b88d106b1ac602a49ab184",
@@ -165,8 +165,8 @@
    "size": 19324
   },
   "harness/campaign_wake.sh": {
-   "sha256": "984722f8fd830295f8f9221cd98eaf53b3a3d4c2cdb0588c07a14474931e5f8c",
-   "size": 19641
+   "sha256": "dab447defdc6b50ba60da11fb234fe137398a78bcfb9a3ecb2f757781827cba4",
+   "size": 19949
   },
   "harness/poll_moat46.sh": {
    "sha256": "759dc3cda53f4b573e1f5da87dc32abde176f78d5c16013cad2afb69995db76f",
@@ -2141,8 +2141,8 @@
    "size": 2354
   },
   "recon/active_research.md": {
-   "sha256": "c97a9f493d6f7fcfca9effef2f7e44778ae3fb93b89679eb3dce515a4f8fd35b",
-   "size": 921
+   "sha256": "7f2071db874038bee1b3b2cbd14a64826ac1017cdad1fededfbbb2bbab57cc99",
+   "size": 979
   },
   "recon/lit_paper_sensor_fix_2026-12-02.md": {
    "sha256": "d5feab8f27dbf0dc2fe76761f162dea07eb94ce5c25b7f54ad9e4a82b5da6205",

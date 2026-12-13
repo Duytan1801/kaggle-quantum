@@ -1,3 +1,14 @@
+kernel	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-6324	2026-12-13 05:22:47	QCC | Past the One-Norm Kink | LB 33.6324	goodpjw2008	2026-12-13T05:20:11.873000	comp-kernels
+kernel	ozertuu/google-quantum-ai-vqcc-33-63240-sota-apex	2026-12-13 04:41:58	Google Quantum AI VQCC 33.63240 SOTA Apex	Ertuğrul Özer	2026-12-13T04:41:50.463000	comp-kernels
+dataset	ozertuu/quantum-sim-linalg-cache	2026-12-13 04:42:00	Quantum Sim Linalg Cache	ozertuu	2026-12-13T04:40:25.197000	global-updated
+kernel	lightningv08/33-63237-dqi-early-measurement-qubit-reuse	2026-12-13 04:30:05	33.63237 | DQI Early Measurement & Qubit Reuse	lightningv08	2026-12-13T04:27:30.050000	user:lightningv08
+kernel	ozertuu/google-quantum-ai-vqcc-33-63386-sota-apex	2026-12-13 03:56:22	Google Quantum AI VQCC 33.63386 SOTA Apex	Ertuğrul Özer	2026-12-13T03:55:01.297000	comp-kernels
+kernel	adilshamim8/google-quantum-ai-101	2026-12-13 03:56:22	Google Quantum AI 101	Adil Shamim	2026-12-13T03:50:19.230000	comp-kernels
+kernel	prvsiyan/quantum-circuit-compilation-visual-guide	2026-12-13 03:25:01	Quantum Circuit Compilation: Visual Guide	prvsiyan	2026-12-13T03:23:34.863000	user:prvsiyan
+kernel	alexchilton/33-63-lb-which-circuits-survive-private-salt	2026-12-13 01:45:24	33.63 LB | Which Circuits Survive Private Salt?	alex chilton	2026-12-13T01:36:56.177000	comp-kernels
+kernel	chenshiyo/vqcc-3363239-sota-apex-fork	2026-12-13 01:35:11	vqcc 3363239 sota apex fork	chenshiyo	2026-12-13T01:30:52.857000	comp-kernels
+kernel	chenshiyo/k10-write-test-kernel	2026-12-13 01:35:11	k10 write test kernel	chenshiyo	2026-12-13T01:30:37.507000	comp-kernels
+kernel	dionysuscamus/qcc-kink-v14-copy	2026-12-13 01:11:51	QCC Kink V14 Copy	dionysuscamus	2026-12-13T01:10:50.673000	user:dionysuscamus
 kernel	lestep/vqcc-hybrid-v36	2026-12-13 00:50:03	VQCC  Hybrid V36	Leonid Stepanov	2026-12-13T00:49:16.517000	comp-kernels
 kernel	kutomiy/vqcc-parent-dqi-apex-chemistry-33-63204	2026-12-13 00:50:03	VQCC parent DQI + Apex chemistry 33.63204	Kutomiy	2026-12-13T00:46:30.007000	comp-kernels
 kernel	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-63240	2026-12-13 00:50:03	QCC | Past the One-Norm Kink | LB 33.63240	goodpjw2008	2026-12-13T00:46:06.860000	comp-kernels
@@ -7,22 +18,18 @@ dataset	manwithacat/vqcc-apache-public-circuits	2026-12-13 00:05:04	VQCC public 
 kernel	manwithacat/the-real-150k-was-the-friends-we-made	2026-12-13 00:05:00	The Real $150K Was the Friends We Made	manwithacat	2026-12-12T22:45:24.507000	comp-kernels
 dataset	manwithacat/vqcc-apache-public-picks	2026-12-13 00:05:04	VQCC Apache Public Circuits: Current Picks	manwithacat	2026-12-12T22:44:45.757000	search:vqcc
 kernel	kirilltym/quantum-circuits-exact-gauge-5-word-qrom	2026-12-13 00:05:00	Quantum Circuits | Exact Gauge + 5-Word QROM	Kirill Tymchishin	2026-12-12T22:19:22.980000	comp-kernels
-kernel	alexchilton/33-63-lb-which-circuits-survive-private-salt	2026-12-13 00:05:00	33.63 LB | Which Circuits Survive Private Salt?	alex chilton	2026-12-12T21:02:33.627000	comp-kernels
 kernel	areebbb/qai-trim-the-loader-tune-the-circuit-33-63239	2026-12-13 00:05:00	QAI | Trim the Loader, Tune the Circuit | 33.63239	Areeb Ali	2026-12-12T20:57:14.620000	comp-kernels
 kernel	omralinovtllama/vqcc-chemistry-refit-assignment-guard-c-u	2026-12-13 00:05:00	VQCC chemistry refit assignment guard (C&U)	Omralinov Tamerlan	2026-12-12T20:17:06.340000	comp-kernels
 kernel	mos3santos/quantum-ai-vqcc-33-625	2026-12-13 00:05:00	 Quantum AI VQCC -33.625	Márcio Santos	2026-12-12T20:10:00.977000	comp-kernels
 kernel	mizeroluckygall/quantum-circuits-33-63239-early-measure-dqi	2026-12-13 00:05:00	Quantum Circuits | 33.63239 Early-Measure DQI	Mizero Lucky Gall	2026-12-12T19:52:05.257000	comp-kernels
 kernel	avazaku/gauge-prox-sign-copy-qrom	2026-12-13 00:05:00	Gauge-Prox + Sign-Copy QROM	Sargis Khachatryan	2026-12-12T19:15:28.593000	comp-kernels
 kernel	ozertuu/google-quantum-ai-vqcc-33-63239-sota-apex	2026-12-13 00:05:00	Google Quantum AI VQCC 33.63239 SOTA Apex	Ertuğrul Özer	2026-12-12T17:08:51.907000	comp-kernels
-dataset	ozertuu/quantum-sim-linalg-cache	2026-12-13 00:05:05	Quantum Sim Linalg Cache	ozertuu	2026-12-12T17:07:33.693000	search:quantum circuit
-kernel	prvsiyan/quantum-circuit-compilation-visual-guide	2026-12-13 00:05:00	Quantum Circuit Compilation: Visual Guide	prvsiyan	2026-12-12T16:50:06.013000	comp-kernels
 kernel	robertwalkup/vqcc-33-62172-adopt-channel-gauge-refit	2026-12-13 00:05:00	VQCC 33.62172: adopt + channel-gauge refit	Robert Walkup	2026-12-12T16:23:30.270000	comp-kernels
 kernel	thomasgamet/quantum-attempt-reset	2026-12-13 00:05:00	Quantum Attempt - Reset	ThomasG	2026-12-12T13:52:06.807000	comp-kernels
 kernel	kalidenaiarys/vqcc-33-63239-lb-apex-dqi-chemistry-refit	2026-12-13 00:05:00	VQCC | 33.63239 LB | Apex DQI + Chemistry Refit	Kaliden Aiarys	2026-12-12T13:34:10.527000	comp-kernels
 kernel	ghazarosbarseghyan91/vqcc-28-24398-leaf-port	2026-12-13 00:05:00	VQCC 28.24398 leaf-port	Ghazaros Barseghyan	2026-12-12T13:31:25.963000	comp-kernels
 kernel	dionysuscamus/qcc-33-63237-dqi-reuse-clean	2026-12-13 00:05:00	QCC 33.63237 DQI Reuse Clean	Dionysus Camus	2026-12-12T13:14:43.687000	comp-kernels
 kernel	ghazarosbarseghyan91/vqcc-leaf-port-chemistry-swap	2026-12-13 00:05:00	VQCC leaf-port chemistry swap	Ghazaros Barseghyan	2026-12-12T12:38:31.567000	comp-kernels
-kernel	lightningv08/33-63237-dqi-early-measurement-qubit-reuse	2026-12-13 00:05:00	33.63237 | DQI Early Measurement & Qubit Reuse	Vladislav Lavrentev	2026-12-12T12:00:29.167000	comp-kernels
 kernel	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-63202	2026-12-13 00:05:00	QCC | Past the One-Norm Kink | LB 33.63202	goodpjw2008	2026-12-12T11:47:46.690000	comp-kernels
 kernel	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	2026-12-13 00:05:00	VQCC EDA, errors, ablation, explainability, etc	Ghazaros Barseghyan	2026-12-12T10:49:59.333000	comp-kernels
 kernel	damndeepesh/vqcc-portfolio	2026-12-13 00:05:00	VQCC Portfolio	Deepesh Gupta	2026-12-12T09:14:22.140000	comp-kernels
