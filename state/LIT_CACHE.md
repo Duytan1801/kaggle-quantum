@@ -234,6 +234,10 @@ ever re-derives what we already know. Read this BEFORE any literature search.
 
 | 97 | component ceiling vs score resolution (measured 2026-12-12) | MEASURED BOUND | **The public component ceiling is UNOBSERVABLE in the score.** v173 (best public chemistry 244,111,036.886 + best public invsqrt 60,127.7266 + zero-error DQI) scored **33.63122**, identical to v172 (33.63122) whose chemistry was 26.7 units worse and invsqrt 0.0598 worse. Correct decomposition: chemistry +1.2e-6 GM, invsqrt +1.1e-5 GM, total +1.2e-5 GM -> 33.63123, below the board's 5-decimal reporting resolution. **Consequence: no adoption of any public component or combination can change the board score at all. Only a DQI-level improvement (>=0.05 GM) is observable.** | `work/CALIBRATION.md` |
 
+| 98 | areebbb/qai-trim-the-loader-tune-the-circuit-33-63239 + lightningv08/33-63281-inverse-sqrt-9-masks-phase-reuse (2026-12-13) | OFFICIAL-VERIFIED KILL | **Both ship the identical zip sha 3bda804a (DQI 7bfa5695b582, same as v175) but worse members:** invsqrt 0dee92911 = 60,125.5324 (v175 316ef8cfe66 = 60,125.5113); chemistry 17ab64d3 = 244,110,511.432 (v175 72da60cf = 244,110,494.525). Score 33.63239 < v175 33.63281. No adoption. | `work/CALIBRATION.md` |
+
+| 99 | 2026-12-13 four-mandate recon (invsqrt/generator/chemistry/DQI) | 4 NEGATIVE WITH NUMBERS | **No adoptable component above v175 (33.63281).** invsqrt: best official 60,125.5113 = our 316ef8cfe66; closest 60,125.5324 / 60,127.7266. chemistry: best official 244,110,470.213 (npz 2d300a67, -24.31 = 1e-7 relative, below score resolution), ours 244,110,494.525. DQI: best public (Q,T) 900/318,933 = ours; variants of the renamed lightningv08 kernel reached 318,846-318,905 static T but bytes are unavailable (404, not in the picks bundle; successor V21 reverted to our 7bfa5695b582) and 3/4 had >=1 failed shot. Sub-900 points are 1.17-1.44x over break-even. | `work/recon/recon_{invsqrt,generator,chemistry,dqi}_2026-12-13.md` |
+
 ## 2. Read queue — already downloaded by the MCP, never read
 
 Ordered by expected GM value of the idea, not by date.

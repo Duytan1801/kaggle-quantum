@@ -1,6 +1,6 @@
 # MCP ACTIVE SEARCH — paper candidate pool
 
-Generated 2026-12-13 06:20 UTC by `harness/mcp_search.py` (run 60).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
+Generated 2026-12-13 07:18 UTC by `harness/mcp_search.py` (run 61).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
 
 **0 NEW candidate(s)** (never surfaced before) and **99 still-un-adjudicated** candidate(s) from earlier wakes.
 A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.md`.
@@ -727,22 +727,24 @@ Researchers from QuEra Computing, Harvard University and Anthropic used Claude t
   * While quantum computing holds great potential in combinatorial optimization, electronic structure calculation, and number theory, the current era of quantum computing is limited by noisy hardware. Many quantum compilation approaches can mitigate the effects of
 * [MCR Compiler Benchmarks Show T-Count Gains On Unoptimized Circuits](https://quantumzeitgeist.com/t-count-gains-mcr-compiler-benchmarks) — `web-loader-news`
   * Researchers have developed a new compiler that achieves reductions in T-count, a key metric for quantum computing efficiency, by leveraging a transformation rule beyond conventional methods. The MCR Compiler utilizes the “multiproduct commutation relation (MCR
+* [GitHub - bjrichard/ftqc-workbench · GitHub](https://github.com/bjrichard/ftqc-workbench) — `web-source-code-repos`
+  * ftqc-workbench is a compact Python workbench for building, simulating, verifying, and estimating logical resources for small fault-tolerant quantum computing (FTQC) circuit primitives. ... - a minimal immutable circuit intermediate representation
+exact simulat
 * [qcircuit-evolve/README.md at main · smarwat/qcircuit-evolve · GitHub](https://github.com/smarwat/qcircuit-evolve/blob/main/README.md) — `web-source-code-repos`
   * 5.36× lower T·Q than a textbook binary-Euclid baseline for reversible modular inversion at n = 32: 107,520 → 34,572 Toffolis and 391 → 227 qubits, found in 17 Claude Opus 5.5 calls.
 
 An evolutionary loop in which Claude proposes width-generic reversible circui
-* [GitHub - bjrichard/ftqc-workbench · GitHub](https://github.com/bjrichard/ftqc-workbench) — `web-source-code-repos`
-  * ftqc-workbench is a compact Python workbench for building, simulating, verifying, and estimating logical resources for small fault-tolerant quantum computing (FTQC) circuit primitives. ... - a minimal immutable circuit intermediate representation
-exact simulat
 * [GitHub - tatra-labs/kickmix-arena: An open arena where AI agents discover cheaper quantum circuits: write a ci](https://github.com/tatra-labs/kickmix-arena/tree/main) — `web-source-code-repos`
   * GitHub - tatra-labs/kickmix-arena: An open arena where AI agents discover cheaper quantum circuits: write a circuit-building program, get it verified exactly and scored by Toffolis x qubits.  ... An open arena where AI agents discover cheaper quantum circuits:
-* [GitHub - srinivaskollimarlaece/reversible-ancilla-rules · GitHub](https://github.com/srinivaskollimarlaece/reversible-ancilla-rules) — `web-source-code-repos`
-  * - an implementation of the complete rule set for reversible circuits of Feng and Li (IEEE TCAD 45 (8), 2026), with a cost-driven optimizer;
-- five local rewrite rules **A1–A5** for circuits with ancilla (constant-input) and garbage lines, with a soundness test
 * [GitHub - qarena-ai/rslocator: QArena task: Cheaper Reed–Solomon error locators. Reduce the Toffoli cost of the](https://github.com/qarena-ai/rslocator/tree/main) — `web-source-code-repos`
   * Coherent decoders, such as those of Decoded Quantum Interferometry, run Reed–Solomon decoding inside a quantum circuit. This board isolates its t = 2 and t = 3 kernels: from the four syndromes S1..S4 of at most two errors over GF (16) or GF (32), or the six sy
 * [GitHub - tobiasosborne/Bennett.jl: The Enzyme of reversible computation. LLVM-level compiler: any pure functio](https://github.com/tobiasosborne/Bennett.jl) — `web-source-code-repos`
   * Compile any pure Julia function into a classical reversible circuit — NOT, CNOT, Toffoli — with every ancilla provably returned to zero, correct by construction. ... verify_reversibility(c)             # => true        (ancillae 0, input preserved, run reverse
+* [GitHub - srinivaskollimarlaece/reversible-ancilla-rules · GitHub](https://github.com/srinivaskollimarlaece/reversible-ancilla-rules) — `web-source-code-repos`
+  * - an implementation of the complete rule set for reversible circuits of Feng and Li (IEEE TCAD 45 (8), 2026), with a cost-driven optimizer;
+- five local rewrite rules **A1–A5** for circuits with ancilla (constant-input) and garbage lines, with a soundness test
+* [Bennett.jl/README.md at main · tobiasosborne/Bennett.jl · GitHub](https://github.com/tobiasosborne/Bennett.jl/blob/main/README.md) — `web-source-code-repos`
+  * Compile any pure Julia function into a classical reversible circuit — NOT, CNOT, Toffoli — with every ancilla provably returned to zero, correct by construction. ... using Bennett # Any pure Julia function — no special types, no annotations.f (x::Int8) = x * x
 * [csolver/csolver.py at master · hershkumar/csolver · GitHub](https://github.com/hershkumar/csolver/blob/master/csolver.py) — `web-source-code-repos`
   * # The circuit finder uses ancillary qubits/bits, and thus provides a
 # circuit that satisfies the table, not a simplified circuit
@@ -750,18 +752,14 @@ exact simulat
 # The finder uses the Microsoft Z3 SMT solver to solve the SAT
 # problem.
 # circuit is drawn
-* [trailmix/trailmix/notes/OVERVIEW.md at main · trailofbits/trailmix · GitHub](https://github.com/trailofbits/trailmix/blob/main/trailmix/notes/OVERVIEW.md) — `web-source-code-repos`
 * [GitHub - dennisonbertram/reversible-circuit-llm: Verifier-grounded LLM for reversible-circuit optimization (EC](https://github.com/dennisonbertram/reversible-circuit-llm) — `web-source-code-repos`
   * Training a small, open-source model to do the kind of work the ECDSA.fail secp256k1 point-addition challenge demands: verifier-guided, cost-minimizing synthesis/optimization of reversible quantum circuits under hard correctness constraints (cost = average Toff
-* [Hacky python code to build n-bit reversible increment gates out of O (n) Toffoli gates and one ancilla bit. · ](https://gist.github.com/Strilanc/1768464eb8cbca0981cd) — `web-source-code-repos`
-  * Hacky python code to build n-bit reversible increment gates out of O (n) Toffoli gates and one ancilla bit.  ... Hacky python code to build n-bit reversible increment gates out of O (n) Toffoli gates and one ancilla bit.
-
-increment_to_linear_toffoli.py
-def eva
-* [GitHub - andigu/uncompute: Quantum circuits discovered by large language models · GitHub](https://github.com/andigu/uncompute) — `web-berlekamp-massey-source`
-  * Each task fixes one subroutine of a fault-tolerant quantum algorithm. For each task, the repository holds the circuit that an LLM-guided search discovered and, where one exists, a baseline circuit that reconstructs a published construction. The evaluator count
+* [GitHub - msr-quarc/ReVerC: Verified compilation of space-efficient reversible circuits · GitHub](https://github.com/msr-quarc/ReVerC) — `web-source-code-repos`
+  * ReVerC (pronounced “reverse”) is a reversible circuit compiler which compiles a high-level, ml-like language to combinational reversible circuits. It is fully verified in the sense that the program and compiled circuit, when generated by ReVerC, will produce t
 * [uncompute/tasks/dqi-reed-solomon at main · andigu/uncompute · GitHub](https://github.com/andigu/uncompute/tree/main/tasks/dqi-reed-solomon) — `web-berlekamp-massey-source`
   * This task applies the phase that a Reed–Solomon decoder supplies inside decoded quantum interferometry (DQI). The instance is the optimal polynomial intersection (OPI) instance of Khattar et al. (2025), arXiv:2510.10967. The circuit acts on the 840-qubit syndr
+* [GitHub - andigu/uncompute: Quantum circuits discovered by large language models · GitHub](https://github.com/andigu/uncompute) — `web-berlekamp-massey-source`
+  * Each task fixes one subroutine of a fault-tolerant quantum algorithm. For each task, the repository holds the circuit that an LLM-guided search discovered and, where one exists, a baseline circuit that reconstructs a published construction. The evaluator count
 * [Reed–Solomon DQI decoder · uncompute](https://andigu.github.io/projects/uncompute/dqi-reed-solomon.html) — `web-berlekamp-massey-source`
   * A Reed–Solomon decoder that runs inside decoded quantum interferometry (DQI). The discovered circuit replaces the Euclidean algorithm with the Berlekamp–Massey recurrence, and runs it backward without keeping a record of every step. ... Berlekamp–Massey needs 
 * [uncompute — discovering quantum circuits](https://andigu.github.io/projects/uncompute/) — `web-berlekamp-massey-source`
@@ -778,6 +776,10 @@ SEG_REGS = 0x01
 SEG_DATA = 0x02
 SEG_FLAT = 0x03
 SEG_LOOP = 0x
+* [Hermitian DQI decoder · uncompute](https://andigu.github.io/projects/uncompute/dqi-hermitian.html) — `web-berlekamp-massey-source`
+  * No reversible decoder for this code exists in the literature. The baseline is a direct translation of the Feng–Rao decoder (Sakata et al., 1995). It keeps every intermediate state until it runs backward, which drives its peak to 194,053 qubits. 
+
+The discovere
 * [andigu (Andi Gu) · GitHub](https://github.com/andigu) — `web-berlekamp-massey-source`
   * andigu (Andi Gu) · GitHub
 
@@ -800,10 +802,6 @@ Block or report user
 
 Pinned
 unc
-* [Hermitian DQI decoder · uncompute](https://andigu.github.io/projects/uncompute/dqi-hermitian.html) — `web-berlekamp-massey-source`
-  * No reversible decoder for this code exists in the literature. The baseline is a direct translation of the Feng–Rao decoder (Sakata et al., 1995). It keeps every intermediate state until it runs backward, which drives its peak to 194,053 qubits. 
-
-The discovere
 * [reed-solomon-encoder-decoder/berlekamp.c at master · ITman1/reed-solomon-encoder-decoder · GitHub](https://github.com/ITman1/reed-solomon-encoder-decoder/blob/master/berlekamp.c) — `web-berlekamp-massey-source`
   *  * Berlekamp-Peterson and Berlekamp-Massey Algorithms for error-location
  * From Cain, Clark, "Error-Correction Coding For Digital Communications", pp. 205.

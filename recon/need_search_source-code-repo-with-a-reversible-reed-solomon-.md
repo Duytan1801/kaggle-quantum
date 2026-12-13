@@ -1,6 +1,6 @@
 # Model-driven search: source-code repo with a reversible Reed-Solomon decoder generator and exact evaluator to turn into a DQI circuit candidate
 
-run 2026-12-13 06:07:49 (UTC) — `harness/need_search.py`
+run 2026-12-13 07:11:35 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -37,6 +37,8 @@ run 2026-12-13 06:07:49 (UTC) — `harness/need_search.py`
 
 ### datasets (20)
 
+* `hostedmcp/mcp-servers-dataset` (, 10521378 B, 2026-12-13T06:37:16.760000)
+  MCP Servers, Agent Skills and Claude Plugins
 * `arsalankaleem/swe-inject-steps` (, 108299 B, 2026-12-12T19:59:43.677000)
   SWE-Inject-Steps: Coding-Agent Prompt Injection
 * `ipinfo/ipinfo-country-asn` (, 41717241 B, 2026-12-12T11:22:22.907000)
@@ -71,8 +73,6 @@ run 2026-12-13 06:07:49 (UTC) — `harness/need_search.py`
   The Same Seventeen Tasks: measurement code
 * `noriresearch/verified-voice-telephony-agents-sample` (, 9571 B, 2026-12-07T13:42:24.183000)
   AI Voice, WebRTC & Telephony SDKs
-* `hostedmcp/mcp-servers-dataset` (, 10443398 B, 2026-12-06T05:29:57.847000)
-  MCP Servers, Agent Skills and Claude Plugins
 * `specstream/us-school-districts-nces-2026` (, 2225495 B, 2026-12-06T01:27:59.900000)
   US Public School Districts NCES 2026
 * `specstream/us-franchise-brands-sba-2026` (, 196484 B, 2026-12-06T01:27:39.143000)
