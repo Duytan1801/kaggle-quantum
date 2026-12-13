@@ -1,6 +1,6 @@
 # Model-driven search: source-code repo with a reversible Reed-Solomon decoder generator and exact evaluator to turn into a DQI circuit candidate
 
-run 2026-12-12 08:28:13 (UTC) — `harness/need_search.py`
+run 2026-12-13 00:05:22 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -22,15 +22,25 @@ run 2026-12-12 08:28:13 (UTC) — `harness/need_search.py`
 * [MaricelPS/verifiable-quantum-compilation](https://github.com/MaricelPS/verifiable-quantum-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   GitHub - MaricelPS/verifiable-quantum-compilation: Own circuits for the Google Quantum AI verifiable compilation challenge: FeMoCo Hamiltonian compression, 1/√x phasing and a tower-field Reed–Solomon decoder for DQI. Score 2.27.  ... Own circuits for the Google Quantum AI verifiable compilation chal
 
-* [egorman44/Reed-Solomon](https://github.com/egorman44/Reed-Solomon) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  GitHub - egorman44/Reed-Solomon: Highly Customizable Reed-Solomon Decoder Generator in Chisel HDL for Synthesizable SystemVerilog · GitHub ... I chose Ubuntu 22.04 as the OS because all the tools below work perfectly on it. These are the required tools to build the decoder:
-
-- **Chisel tools**: JDK,
+* [nimrody/rs](https://github.com/nimrody/rs) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+   * Generate the coefficients of a Reed-Solomon generator
+ * polynomial of degree n (n = 2t).
+ *
+ * In our case the roots are a^0 to a^n:
+ *   p_2T(x) = (x+1)(x+a^1)(x+a^2)....(x+a^n)
+ *
+ * So we use the recursion:
+ * The degree of the generator polynomial is b = n-k
+ *   c(x) = m(x)g(x) = c[0] + c[1
 
 ## Kaggle
 
 ### datasets (20)
 
+* `arsalankaleem/swe-inject-steps` (, 108299 B, 2026-12-12T19:59:43.677000)
+  SWE-Inject-Steps: Coding-Agent Prompt Injection
+* `ipinfo/ipinfo-country-asn` (, 41717241 B, 2026-12-12T11:22:22.907000)
+  IPinfo - IP to Country and ASN Data
 * `aslanahmedov/self-driving-carbehavioural-cloning` (, 18420532 B, 2026-12-12T03:22:32.800000)
   Self Driving Car
 * `swiftbotlabs/done-check-adapted` (, 1193166 B, 2026-12-12T00:34:09.560000)
@@ -67,10 +77,6 @@ run 2026-12-12 08:28:13 (UTC) — `harness/need_search.py`
   US Public School Districts NCES 2026
 * `specstream/us-franchise-brands-sba-2026` (, 196484 B, 2026-12-06T01:27:39.143000)
   US Franchise Brands SBA Directory 2026
-* `specstream/norway-companies-register-2026` (, 564195 B, 2026-12-06T01:27:10.933000)
-  Norway Companies Register 2026 (5,000 Sample)
-* `specstream/fda-gudid-medical-devices-2026` (, 726554 B, 2026-12-06T01:25:50.143000)
-  FDA GUDID Medical Devices 2026 (5,000 Sample)
 ### kernels (5)
 
 * `alexchilton/24-94-lb-verified-three-task-portfolio` (alex chilton,  B, 2026-11-15T05:03:20.680000)

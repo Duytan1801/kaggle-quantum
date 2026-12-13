@@ -1,6 +1,6 @@
 # Model-driven search: the private mechanism behind competition scores above 34.16 on google-verifiable-quantum-circuit-compilation
 
-run 2026-12-12 08:28:05 (UTC) — `harness/need_search.py`
+run 2026-12-13 00:04:58 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -9,20 +9,21 @@ run 2026-12-12 08:28:05 (UTC) — `harness/need_search.py`
 ## Source repos (github) — generator + evaluator leads
 
 * [zikuanqi/google-verifiable-quantum-circuit-compilation](https://github.com/zikuanqi/google-verifiable-quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  Google Quantum AI 举办的比赛,总奖金 $150,000。目标:优化 容错量子算法中占主导成本的子程序电路,降低 空间-时间成本 (qubits × Toffoli)。核心工具是 kickmix —— 一个 C++20/Python 的电路构建与经典模拟库 (Qualtran 的一部分)。 ... - 每个 x 模拟 64 shots (共 200,540,928 shots),必须 **0 失败**,容差 tol (x) = 2⁻²⁴·β/√x turns (64-bit 定点相位)。
-- 评分: S = Q × C,Q = 总 qubit 数,C = 每 shot 平均 T
+  Google Quantum AI 举办的比赛,总奖金 $150,000。目标:优化 容错量子算法中占主导成本的子程序电路,降低 空间-时间成本 (qubits × Toffoli)。核心工具是 kickmix —— 一个 C++20/Python 的电路构建与经典模拟库 (Qualtran 的一部分)。 ... - 失败率 ε 经 Clopper-Pearson 上界 ε⁺ (置信 1−2⁻¹²⁸)约束,用于部分评分或拒绝提交。
 
-* [Acceleratorer/quantum-circuit-compilation-clean](https://github.com/Acceleratorer/quantum-circuit-compilation-clean) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  For general quantum circuits, checking that a candidate does what it should is believed to be intractable: beyond roughly 40 qubits, it's out of reach for classical computers. The subroutines in this competition are different. They're built only from reversible classical gates, phase gates, and meas
+- 每个 x 模拟 64 shots (共 200,540,928 shots),必须 **0 失败**,容差 tol (x) = 2⁻²⁴·β/√x turns
+
+* [any-context/kaggle-google-quantum-ai](https://github.com/any-context/kaggle-google-quantum-ai) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  The competition scores three independent circuit-compilation benchmarks. The overall score is the geometric mean of the three cost ratios against a reference implementation: ... We showed s can be carried as a compact binary register and re-expanded on demand inside the two control paths that actual
+
+* [zjukop3/google-quantum-circuit-compilation-2026-support](https://github.com/zjukop3/google-quantum-circuit-compilation-2026-support) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  The competition scores three independent circuit-compilation benchmarks. The overall score is the geometric mean of the three cost ratios against a reference implementation:
+
+Score = ( prod_{b=1..3}  baseline_cost_b / cost_b ) ** (1/3) ... | invsqrt | Q=260, T=7,735, C=7,987.59, score 2,076,774.23 |
 
 * [allu0786ansari/Google-Quantum-AI---Verifiable-Quantum-Circuit-Compilation](https://github.com/allu0786ansari/Google-Quantum-AI---Verifiable-Quantum-Circuit-Compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   Working repo for the Kaggle competition. The goal is to beat three reference quantum circuits (scored by geometric mean of baseline cost / our cost) while passing Google's verifiers. ... | invsqrt | Q × (Toffolis + T/4) | Q 260, 7,735 Toffolis, 1 T, 37 rotations | 2,076,774 |
 | dqi | R (ε₊) × Q² × T
-
-* [any-context/kaggle-google-quantum-ai](https://github.com/any-context/kaggle-google-quantum-ai) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  The competition scores three independent circuit-compilation benchmarks. The overall score is the geometric mean of the three cost ratios against a reference implementation:
-
-Score = ( prod_{b=1..3}  baseline_cost_b / cost_b ) ** (1/3) ... | invsqrt | Q=260, T=7,735, C=7,987.59, score 2,076,774.23 |
 
 * [Inzainos/quantum-circuit-compilation](https://github.com/Inzainos/quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   Esta es una competición de compilación verificable de circuitos cuánticos organizada por Google Quantum AI (Kaggle, 2026). El objetivo es encontrar compilaciones más pequeñas y rápidas de subrutinas críticas (kickmix circuits) usando agentes de programación AI, optimización clásica y conocimientos a
@@ -31,10 +32,10 @@ Score = ( prod_{b=1..3}  baseline_cost_b / cost_b ) ** (1/3) ... | invsqrt | Q=2
 
 ### datasets (20)
 
+* `openlandscape/obesity-and-lung-cancer-drug-pipeline-lists` (, 34608 B, 2026-12-12T18:32:07.013000)
+  Drug pipeline lists and FDA calendar
 * `compbond/us-surety-insurance-switching-rdd-panel` (, 2135796 B, 2026-12-11T05:47:44.513000)
   Insurance Churn & Switching: 149K Natural Exp RDD
-* `openlandscape/obesity-and-lung-cancer-drug-pipeline-lists` (, 30972 B, 2026-12-05T19:15:57.103000)
-  Drug pipeline lists and FDA calendar
 * `atoosabiglari/sibuild-hvac-preliminary-research-report` (, 204822 B, 2026-11-13T20:37:34.703000)
   SIBuild HVAC - Preliminary Research Report
 * `yaroslavgarashchenko/marching-cubes-reconstruction-of-machine-parts` (, 1388850 B, 2026-11-09T11:44:22.270000)
@@ -73,7 +74,7 @@ Score = ( prod_{b=1..3}  baseline_cost_b / cost_b ) ** (1/3) ... | invsqrt | Q=2
   USAID Feed the Future Activities Data
 ### kernels (6)
 
-* `manwithacat/the-real-150k-was-the-friends-we-made` (manwithacat,  B, 2026-12-12T06:56:52.553000)
+* `manwithacat/the-real-150k-was-the-friends-we-made` (manwithacat,  B, 2026-12-12T22:45:24.507000)
   The Real $150K Was the Friends We Made
 * `manwithacat/dqi-salt-check-public-frontier` (manwithacat,  B, 2026-10-31T13:40:08.343000)
   DQI Salt Check: Public Frontier
