@@ -21,16 +21,16 @@
    "size": 41717
   },
   "state/KERNEL_WATCH.md": {
-   "sha256": "205c5a4603f3749d756f29a4e21bea282583a7c4da73167cd986f25a01fcf64c",
-   "size": 256897
+   "sha256": "7f9ab483ff1a93fafa9ddbd4074fa5a0060797b10aca54968fd096fc7c5f055f",
+   "size": 257767
   },
   "state/RESEARCH_STATE.md": {
    "sha256": "d09dd82b93307a7b6f6f44a70dd046a3c085f2ca04ca779fb4b6068d6a4648d0",
    "size": 296857
   },
   "state/CALIBRATION.md": {
-   "sha256": "b28d86c9c5517f93ee7863bec16c4ceb4e23b6b8d8fc8eadf68ff8c234e1438e",
-   "size": 74006
+   "sha256": "138e896553bfcc43baf9c85f9836524c3bcb89e15d24434b91515aa0ae69bc3c",
+   "size": 74866
   },
   "state/GOALS.md": {
    "sha256": "d326cf7e4b50c697b5162fd6a71426c8dbd9a03d89a36a86f8da031f95a37f57",
@@ -41,16 +41,16 @@
    "size": 443726
   },
   "harvest/watch.log": {
-   "sha256": "1118b65f64f9609155738fc3eeea4bd6d397db03b83f77011648779e348334a9",
-   "size": 1290125
+   "sha256": "9d66711a1d13f584683d8766f5f1f89776140bb36d631356578e3e282174ef94",
+   "size": 1290187
   },
   "harvest/PENDING.tsv": {
-   "sha256": "a591135106cce9698a4819b36b57eb9cf7f0418a7ce618ccecd58d88875b58ae",
-   "size": 12802
+   "sha256": "ec23df95be7556658d658f2d5f278d225ed03af39d827239632a46692489a166",
+   "size": 13432
   },
   "harvest/SEEN.tsv": {
-   "sha256": "dac7e8c416762b218a2680d5cbe655273202d779139dbba2e1f49bfdea3f40af",
-   "size": 210554
+   "sha256": "21bf48ad05362c5ee5dbc5371db7a4a40553ca53eb0becc58261678afd211270",
+   "size": 210860
   },
   "harvest/AUTHORS.txt": {
    "sha256": "d27ff6d930dd4488c79c9129056c7be14e6c5e1c05e04538596400e3270677d2",
@@ -2141,8 +2141,8 @@
    "size": 2354
   },
   "recon/active_research.md": {
-   "sha256": "e2e841fd306ba3669548c33115703c71d3763de5d740b29d45b80ae05260ca8d",
-   "size": 927
+   "sha256": "c97a9f493d6f7fcfca9effef2f7e44778ae3fb93b89679eb3dce515a4f8fd35b",
+   "size": 921
   },
   "recon/lit_paper_sensor_fix_2026-12-02.md": {
    "sha256": "d5feab8f27dbf0dc2fe76761f162dea07eb94ce5c25b7f54ad9e4a82b5da6205",
@@ -3131,6 +3131,22 @@
   "gens/q2026_v154/chemistry/README.md": {
    "sha256": "15a65f8ebcb7053c0dea85e5023d77805ba88359e0ce78ad40f5a80f8798c522",
    "size": 2826
+  },
+  "trees/v174/SHA_TABLE.json": {
+   "sha256": "9be8fd816e596e97ca72ea730b19ac736ffe5c3d4538d9ef9cc5c4b2da2dcbd9",
+   "size": 2090
+  },
+  "trees/v174/RECEIPT.json": {
+   "sha256": "1818c21c5bd4275290318dc8f69da7d5fdbaceb5ba638a6cdae495d6d81eb6a8",
+   "size": 4219
+  },
+  "trees/v174/submission.zip": {
+   "sha256": "91db1d3c924e17202759a4eb1924905307966ca3033708c2c84dfb1fac2d325d",
+   "size": 151446640
+  },
+  "trees/v174/README.txt": {
+   "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+   "size": 1
   }
  }
 }

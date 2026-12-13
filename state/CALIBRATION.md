@@ -1162,3 +1162,17 @@ was a +0.0947 GM lucky public draw whose neutral value is 33.53729.
   33.63122. So the published component ceiling is *unobservable* in the score: no
   combination of the 926 best public components can move the board score at all.
   My receipt predicted 33.63125 (over-estimate by 4e-5) — corrected here.
+
+### 2026-12-13 — v174 (ref 59780939): the first gain from a genuinely new component since v169
+
+Adopted from the re-verified public frontier (RezOps briefing 767390 + local runs):
+* DQI 7bfa5695b582 (Vladislav Lavrentev, Bezout-Schur + 5-Word QROM v16, Apache-2.0):
+  official moat-lab PASS **305,012,153,052.14**, 0 value / 0 phase errors @102,400 shots,
+  Q=900, mean T 316,100.66. v173's DQI was 305,041,647,011.40 ⇒ **-0.00965%**.
+* chemistry a377d731 (Kaliden Aiarys v5): locally verified PASS **244,110,648.061**
+  (v173: 244,111,036.886 ⇒ -388.8 units).
+* invsqrt 1e3077c34b08 unchanged (61,127.73 is the public best).
+
+**Prediction 33.63232** (v173 measured 33.63122 × (305.0416/305.0122 × 244111036.9/244110648.1)^(1/3)).
+That is +0.0011 GM and sits at the new silver line (33.63239 per the 12 Dec briefing).
+Awaiting COMPLETE; 4 slots left.
