@@ -3,6 +3,7 @@ dataset	ozertuu/quantum-sim-linalg-cache	2026-12-13 06:08:26	Quantum Sim Linalg 
 kernel	manwithacat/the-real-150k-was-the-friends-we-made	2026-12-13 06:08:25	The Real $150K Was the Friends We Made	manwithacat	2026-12-13T06:05:30.937000	comp-kernels
 dataset	manwithacat/vqcc-apache-public-picks	2026-12-13 06:08:26	VQCC Apache Public Circuits: Current Picks	manwithacat	2026-12-13T06:04:52.937000	global-updated
 kernel	primeccsoc/quantum-circuit-compiler-v1	2026-12-13 06:08:25	Quantum Circuit Compiler v1	ROZERHOST	2026-12-13T06:00:59.587000	comp-kernels
+kernel	lightningv08/33-63281-inverse-sqrt-9-masks-phase-reuse	2026-12-13 06:38:59	33.63281 | Inverse Sqrt · 9 Masks + Phase Reuse	Vladislav Lavrentev	2026-12-13T05:54:01.850000	comp-kernels
 kernel	lightningv08/33-63237-dqi-early-measurement-qubit-reuse	2026-12-13 05:58:13	33.63237 | DQI Early Measurement & Qubit Reuse	Vladislav Lavrentev	2026-12-13T05:54:01.850000	comp-kernels
 kernel	ramprasadatluri/vqcc-verifier-audited-sota-portfolio	2026-12-13 05:48:00	VQCC: Verifier-Audited SOTA Portfolio	Ramprasad Atluri	2026-12-13T05:40:54.960000	comp-kernels
 dataset	zhurunda/vqcc-sota-tracker	2026-12-13 05:37:54	VQCC SOTA & Private-Salt Tracker	zhurunda	2026-12-13T05:37:17.887000	user:zhurunda

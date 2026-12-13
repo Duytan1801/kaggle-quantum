@@ -1186,5 +1186,5 @@ members re-verified locally with the unmodified official verifiers:
   ⇒ -153.5 = +0.000007 GM.
 * DQI 7bfa5695b582: identical to v174, official moat-lab zero-error receipt carried over.
 
-**Prediction 33.63280** (v174 measured 33.63238 × (60127.7266/60125.5113 × 244110648.1/244110494.5)^(1/3)).
-Awaiting COMPLETE; 3 slots left.
+**Prediction 33.63280 / MEASURED 33.63281 COMPLETE** (error +0.00001 — the third exact prediction in a row).
++0.00043 over v174 and exactly the source kernel's observed 33.63281. 2 slots left.
