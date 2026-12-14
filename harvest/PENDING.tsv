@@ -1,13 +1,21 @@
+kernel	lestep/vqcc-hybrid-v36	2026-12-14 03:25:18	VQCC  Hybrid V36	Leonid Stepanov	2026-12-14T03:20:42.743000	comp-kernels
+kernel	manwithacat/the-real-150k-was-the-friends-we-made	2026-12-14 03:25:18	The Real $150K Was the Friends We Made	manwithacat	2026-12-14T03:20:15.157000	comp-kernels
+dataset	manwithacat/vqcc-apache-public-picks	2026-12-14 03:25:22	VQCC Apache Public Circuits: Current Picks	manwithacat	2026-12-14T03:19:04.797000	search:vqcc
+kernel	kozykappa/vqcc-crossfit-v2-adaptive-dqi-l-bfgs	2026-12-14 03:25:18	VQCC | CrossFit V2 + Adaptive DQI & L-BFGS	Kydyrbek Kozykorpesh	2026-12-14T03:15:47.237000	comp-kernels
+kernel	areebbb/qai-beyond-the-quantum-frontier-33-63508	2026-12-14 03:25:18	QAI | Beyond the Quantum Frontier | 33.63508	Areeb Ali	2026-12-14T03:12:40.137000	comp-kernels
+kernel	areebbb/qai-beyond-the-quantum-frontier-33-63341	2026-12-14 03:15:05	QAI | Beyond the Quantum Frontier | 33.63341	Areeb Ali	2026-12-14T03:12:40.137000	comp-kernels
+dataset	manwithacat/vqcc-apache-public-circuits	2026-12-14 03:25:22	VQCC public circuits (Apache-2.0)	manwithacat	2026-12-14T02:57:29.333000	search:vqcc
+kernel	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-6351	2026-12-14 03:00:32	QCC | Past the One-Norm Kink | LB 33.6351	goodpjw2008	2026-12-14T02:53:18.020000	comp-kernels
+kernel	ozertuu/google-quantum-ai-vqcc-33-63509-sota-apex	2026-12-14 02:29:53	Google Quantum AI VQCC 33.63509 SOTA Apex	Ertuğrul Özer	2026-12-14T02:26:24.440000	comp-kernels
+dataset	ozertuu/quantum-sim-linalg-cache	2026-12-14 02:29:55	Quantum Sim Linalg Cache	ozertuu	2026-12-14T02:24:59.203000	global-updated
+kernel	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-6334	2026-12-14 01:44:36	QCC | Past the One-Norm Kink | LB 33.6334	goodpjw2008	2026-12-14T01:39:23.047000	comp-kernels
 kernel	kozykappa/vqcc-dqi-21-bit-prefix-and-three-projected-chk	2026-12-14 01:34:22	VQCC | DQI · 21-bit prefix and three projected chk	Kydyrbek Kozykorpesh	2026-12-14T01:29:47.723000	comp-kernels
 kernel	alexchilton/33-63-lb-which-circuits-survive-private-salt	2026-12-14 01:34:22	33.63 LB | Which Circuits Survive Private Salt?	alex chilton	2026-12-14T01:28:43.637000	comp-kernels
 kernel	dionysuscamus/qcc-kink-v17-copy	2026-12-14 01:34:22	QCC Kink V17 Copy	Dionysus Camus	2026-12-14T01:12:16.577000	comp-kernels
+kernel	varianceofx/vqcc-eight-control-inverse-shift	2026-12-14 02:19:37	VQCC Eight Control Inverse Shift	varianceofx	2026-12-14T01:10:38.620000	comp-kernels
 kernel	areebbb/qai-trim-the-loader-tune-the-circuit-33-63341	2026-12-14 01:03:49	QAI | Trim the Loader, Tune the Circuit | 33.63341	Areeb Ali	2026-12-14T00:54:51.163000	comp-kernels
 kernel	ozertuu/google-quantum-ai-vqcc-33-63341-sota-apex	2026-12-14 00:52:41	Google Quantum AI VQCC 33.63341 SOTA Apex	ozertuu	2026-12-14T00:49:41.267000	user:ozertuu
-dataset	ozertuu/quantum-sim-linalg-cache	2026-12-14 00:49:14	Quantum Sim Linalg Cache	ozertuu	2026-12-14T00:48:16.413000	global-updated
 kernel	ozertuu/google-quantum-ai-vqcc-33-63329-sota-apex	2026-12-14 00:08:19	Google Quantum AI VQCC 33.63329 SOTA Apex	Ertuğrul Özer	2026-12-14T00:08:02.607000	comp-kernels
-kernel	manwithacat/the-real-150k-was-the-friends-we-made	2026-12-13 23:58:08	The Real $150K Was the Friends We Made	manwithacat	2026-12-13T23:01:12.133000	comp-kernels
-dataset	manwithacat/vqcc-apache-public-picks	2026-12-13 23:58:12	VQCC Apache Public Circuits: Current Picks	manwithacat	2026-12-13T23:00:02.880000	search:vqcc
-kernel	woofery/qcc-hourly-optimize-log-official-33-62448	2026-12-13 23:58:08	QCC hourly optimize log | Official 33.62448	woofery	2026-12-13T20:51:44.603000	comp-kernels
 dataset	prvsiyan/vqcc-frontier-components	2026-12-13 23:47:09	VQCC verified components, V60 and tables	prvsiyan	2026-12-13T20:18:11.773000	user:prvsiyan
 kernel	ghazarosbarseghyan91/vqcc-leaf-port-chemistry-swap	2026-12-13 23:58:08	VQCC leaf-port chemistry swap	Ghazaros Barseghyan	2026-12-13T18:34:18.950000	comp-kernels
 kernel	omralinovtllama/vqcc-chemistry-refit-assignment-guard-c-u	2026-12-13 23:46:53	VQCC chemistry refit assignment guard (C&U)	omralinovtllama	2026-12-13T18:28:12.527000	user:omralinovtllama
@@ -30,7 +38,6 @@ kernel	kalidenaiarys/vqcc-33-63299-lb-apex-adaptive-invsqrt-dqi	2026-12-13 23:58
 kernel	prvsiyan/quantum-circuit-compilation-visual-guide	2026-12-13 23:47:11	Quantum Circuit Compilation: Visual Guide	prvsiyan	2026-12-13T10:36:32.520000	user:prvsiyan
 kernel	evgendvorkin/google-quantum-ai-deep-eda-with-analogies	2026-12-13 23:58:08	🧠 Google Quantum AI | Deep EDA with Analogies	Дворкин Евгений Владимирович	2026-12-13T10:04:50.150000	comp-kernels
 dataset	evgendvorkin/proba-2	2026-12-13 09:34:27	SOL | Quantum Circuit Atlas	evgendvorkin	2026-12-13T09:32:40.483000	global-updated
-kernel	lestep/vqcc-hybrid-v36	2026-12-13 09:03:50	VQCC  Hybrid V36	Leonid Stepanov	2026-12-13T08:59:58.413000	comp-kernels
 kernel	kalidenaiarys/vqcc-33-63287-lb-apex-adaptive-invsqrt-dqi	2026-12-13 08:29:18	VQCC | 33.63287 LB | Apex Adaptive InvSqrt + DQI	Kaliden Aiarys	2026-12-13T07:42:47.993000	comp-kernels
 kernel	kalidenaiarys/vqcc-33-63281-lb-apex-adaptive-invsqrt-dqi	2026-12-13 07:44:11	VQCC | 33.63281 LB | Apex Adaptive InvSqrt + DQI	Kaliden Aiarys	2026-12-13T07:42:47.993000	comp-kernels
 kernel	mzishran/google-quantum-ai-certified-toffoli-cancellation	2026-12-13 07:23:46	Google Quantum AI | Certified Toffoli Cancellation	Mirza Ishran	2026-12-13T07:14:35.203000	comp-kernels

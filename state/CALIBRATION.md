@@ -1248,3 +1248,20 @@ v179 ref 59836600 COMPLETE 33.63299 = ties the silver line; board salt passed de
 with the 59-team observation. New best. v180 (45782483 CLEAN 0/0 receipt @305,005,106,792.09 + new best
 invsqrt 60,123.2797 + best chem) pre-registered prediction: **33.63349** at 0 errors (submitted next).
 v181 (59c9f83e CLEAN 0/0 @305,002,089,557.70 + 8c58a7af + b7a04382) pre-registered: **33.63360** at 0 errors.
+v180 MEASURED 33.58223 (pred 33.63349 at 0 err — board salt drew ~1 err; clean default-salt did NOT transfer).
+v181 MEASURED 33.58221 (pred 33.63360 — same period failure). de246c is the only DQI with a demonstrated
+board pass (2 separated periods + 113-team tie). v182 (de246c + NEW best invsqrt 8c58a7af) pre-registered:
+**33.63341** at a passing period, ~33.58 fallback.
+v182 MEASURED **33.63341** (prediction 33.63341 — EXACT). ref 59841797 COMPLETE 02:51 UTC.
+Board state: BEST = 33.63341 (v182), silver 33.63299 CLEARED (+0.00042).
+
+### Salt-screen results (qcc-salt-screen-1, work/recon/salt_screen_2026-12-14.json)
+| DQI | clean salts /8 | est. P(board pass) | zero-fail cost |
+|---|---|---|---|
+| 45782483c18a | **5** (def,p1,p3,p5,p7) | ~0.63 | 305.0051e9 |
+| 59c9f83e7dca | 2 (def,p4) | ~0.25 | 305.0021e9 (cheapest) |
+| de246c6aac93 | 2 (p2,p6; NOT default) | ~0.25 | 305.0063-305.0090e9 |
+| sample baseline 959471d05a26 | 8/8 (24.4e9) | anchor ✓ | — |
+Screen overturns the prior: default-salt cleanliness does NOT predict board-salt robustness
+(45782483: clean default, board failed once; de246c: 2 default errors, board passed twice —
+both explained by the per-salt failing-input structure).

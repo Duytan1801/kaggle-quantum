@@ -2518,3 +2518,6 @@ To search for one, try 'kaggle search <query>'.
 2026-12-14 00:43:04	dennis6886/qcc-verified-circuit-refit-lab	research-ledger	奶龙 Refit Lab source; its 4aef9ea9c0e0 chem already adopted in v179/v180
 2026-12-14 00:43:04	avazaku/gauge-prox-sign-copy-qrom	research-ledger	QROM variant kernel; component index shows no sub-900 DQI progress; below frontier
 2026-12-14 00:43:04	atakanaldemir/qcc-cost-surface-and-phase-checks	research-ledger	cost-surface analysis; no new components
+2026-12-14 02:49:51	dariushafshar/quantum-circuits-silver-line-is-a-113-team-tie	research-ledger	LB tie-block analysis: silver 33.63299 now a 113-team tie; tie-break = hidden exact score; medal-line mechanics; no new components
+2026-12-14 02:49:52	dariushafshar/kaggle-board-snapshots-santa-quantum-ntl-ptcg	research-ledger	board snapshot dataset; supporting data for the tie analysis
+2026-12-14 02:49:52	woofery/qcc-hourly-optimize-log-official-33-62448	research-ledger	33.62448 hourly log, far below frontier
