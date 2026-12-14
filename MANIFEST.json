@@ -21,8 +21,8 @@
    "size": 41717
   },
   "state/KERNEL_WATCH.md": {
-   "sha256": "5230bd7f97333cc560a1c1de34a03bf6741e6087433253c70117a4a38ee80f03",
-   "size": 264037
+   "sha256": "571af38cbf133b3903514e51ecf69922ce230f3b659cb1ccda5a67e893245b29",
+   "size": 264499
   },
   "state/RESEARCH_STATE.md": {
    "sha256": "d09dd82b93307a7b6f6f44a70dd046a3c085f2ca04ca779fb4b6068d6a4648d0",
@@ -33,24 +33,24 @@
    "size": 81788
   },
   "state/GOALS.md": {
-   "sha256": "d326cf7e4b50c697b5162fd6a71426c8dbd9a03d89a36a86f8da031f95a37f57",
-   "size": 7025
+   "sha256": "9e0b423d11af607ecb7b0ac019a55f7dc71ace390478633bf1d06573db730f51",
+   "size": 8258
   },
   "harvest/ADOPTED.tsv": {
-   "sha256": "6de98f462b6a1e0cd0545688c5d5890ceb1ec9e71983bb697e16f805d0e9ffcf",
-   "size": 448889
+   "sha256": "7730d8d28e3b202ba85c0221e705d4557befb120b33b5616d9c1c26752a95dc3",
+   "size": 450165
   },
   "harvest/watch.log": {
-   "sha256": "39ebd47c44120215dac2a0fbd6d1b93c3b70ca2f34c6294cd6ba71610354fcd7",
-   "size": 1352382
+   "sha256": "d9e779e02f1039ab8bbf6ac2c7628c5e916f9d52cbc02b0232558ba30e5202c0",
+   "size": 1352823
   },
   "harvest/PENDING.tsv": {
-   "sha256": "3839b49c030d54008dc2d478ba6d6b45b79564e4bae1cdb559cbb6850753ae26",
-   "size": 19171
+   "sha256": "3011f1c7deb6cb075d30ae54f70a5b21a83ff1531e04e80efaa8431b05277cf3",
+   "size": 18224
   },
   "harvest/SEEN.tsv": {
-   "sha256": "0602a0990d1cd90312b194e9992576af6ec2917a3fca8cc5cc463d90a15a58ae",
-   "size": 220901
+   "sha256": "b7cc370618370d8901508f609937ae3526090ad992042a38f993b8c1536e1e90",
+   "size": 221359
   },
   "harvest/AUTHORS.txt": {
    "sha256": "ec0d2b1cdc34f2a7cc3e2527a7ad77fbdaf76c284210618b762bd0a5a63f5027",
@@ -2181,8 +2181,8 @@
    "size": 2354
   },
   "recon/active_research.md": {
-   "sha256": "1b48e7afeb65d3f5ea3144fcaabaaf9c0a34ee38f64ed242c12df19d76692c7e",
-   "size": 1007
+   "sha256": "7c91297a1d54da096e9ec05358dcb80e27ad7fc77223a382e624ebb2c081b7bd",
+   "size": 991
   },
   "recon/lit_paper_sensor_fix_2026-12-02.md": {
    "sha256": "d5feab8f27dbf0dc2fe76761f162dea07eb94ce5c25b7f54ad9e4a82b5da6205",

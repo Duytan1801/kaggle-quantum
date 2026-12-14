@@ -97,3 +97,18 @@ DQI is 305.0e9 at Q=900 / 316,116 mean T.
 
 **Binding lesson:** do not mistake "another +0.0001 adoption" for progress on
 the objective. Only a measured (Q, T) point under the break-even curve counts.
+
+## 2026-12-14 05:0x — leverage re-rank (post salt-model regime change)
+1. **[TOP] Distinct-variant ticket diversification** — each byte-distinct DQI variant is a legal
+   daily draw of the period lottery. Screen (running) ranks 318,923-triple variants by salt
+   pass-count; adopt any ≥5/8 clean at ≤305.009e9 → daily tickets at 33.6350+ composite
+   (with invsqrt 4b5b3f86). EV per slot ≈ P(pass) × (+0.0016 over 33.63341) + (1−P) × 0.
+2. **[HIGH] Window-rewrite pipeline extensions** — the kalidenaiarys cell reproduces byte-exact
+   in 8.2 s; the family floor via THIS pipeline is 318,923 triples (45782483's 318,915 is a
+   different lineage). Next: rewrite plans targeting 45782483's own window structure (needs
+   its fingerprint set — the screen kernel's sha12-gated attachments carry it).
+3. **[MEDIUM] Watch 45782483-lineage authors** (ozertuu/kalidenaiarys iterate daily; their
+   next drop may combine 318,915 cost with better salt luck).
+4. **[HOLD] in-place RS decoder Q≤865** — unchanged blocker (no source in any corpus).
+5. **[ENDGAME] Selection anchor** — v175-class 7bfa-margin tree; private board zeroes failed
+   tasks (alexchilton). Do NOT let fragile highs become the only selection.

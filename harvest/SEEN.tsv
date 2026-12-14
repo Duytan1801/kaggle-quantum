@@ -621,6 +621,8 @@ dataset|manwithacat/vqcc-apache-public-circuits|2026-12-13T08:57:58.203000
 dataset|manwithacat/vqcc-apache-public-circuits|2026-12-13T14:32:50.543000
 dataset|manwithacat/vqcc-apache-public-circuits|2026-12-13T23:59:17.750000
 dataset|manwithacat/vqcc-apache-public-circuits|2026-12-14T02:57:29.333000
+dataset|manwithacat/vqcc-apache-public-circuits|2026-12-14T04:15:35.230000
+dataset|manwithacat/vqcc-apache-public-circuits|2026-12-14T05:14:37.073000
 dataset|manwithacat/vqcc-apache-public-picks|2026-12-11T21:24:30.953000
 dataset|manwithacat/vqcc-apache-public-picks|2026-12-12T06:56:10.443000
 dataset|manwithacat/vqcc-apache-public-picks|2026-12-12T22:44:45.757000
@@ -1009,6 +1011,7 @@ dataset|zhurunda/vqcc-sota-tracker|2026-12-11T15:15:50.823000
 dataset|zhurunda/vqcc-sota-tracker|2026-12-12T05:16:11.557000
 dataset|zhurunda/vqcc-sota-tracker|2026-12-13T05:37:17.887000
 dataset|zhurunda/vqcc-sota-tracker|2026-12-13T15:15:54.073000
+dataset|zhurunda/vqcc-sota-tracker|2026-12-14T05:16:24.527000
 kernel|aaronflouro/pushing-the-limits-bundle-apache-2-0|2026-12-02T17:24:38.430000
 kernel|abcode80/qcc-frontier-v3|2026-11-19T04:06:01.263000
 kernel|abdelghanicharouiti/quantum-omni-v16-8-4-1|2026-11-20T23:14:10.197000
@@ -2413,6 +2416,7 @@ kernel|prvsiyan/quantum-circuit-compilation-visual-guide|2026-12-11T17:07:20.817
 kernel|prvsiyan/quantum-circuit-compilation-visual-guide|2026-12-12T16:50:06.013000
 kernel|prvsiyan/quantum-circuit-compilation-visual-guide|2026-12-13T03:23:34.863000
 kernel|prvsiyan/quantum-circuit-compilation-visual-guide|2026-12-13T10:36:32.520000
+kernel|prvsiyan/quantum-circuit-compilation-visual-guide|2026-12-14T05:30:13.577000
 kernel|prvsiyan/the-shorter-way-home|2026-11-15T23:10:40.607000
 kernel|prvsiyan/verifier-guided-quantum-circuit-optimization|2026-11-15T09:29:42.003000
 kernel|prvsiyan/verifier-guided-quantum-circuit-optimization|2026-11-21T00:32:59.290000
@@ -2546,6 +2550,7 @@ kernel|rupam2020/no-bodies-vqcc-verified-portfolio|2026-11-21T00:00:23.260000
 kernel|sabreenelkamash/vqcc-slack-step-kink-audit-upstream-ops|2026-12-11T19:36:00.913000
 kernel|sabreenelkamash/vqcc-slack-step-kink-audit-upstream-ops|2026-12-12T08:39:23.250000
 kernel|sabreenelkamash/vqcc-slack-step-kink-audit-upstream-ops|2026-12-13T08:51:58.733000
+kernel|sabreenelkamash/vqcc-slack-step-kink-audit-upstream-ops|2026-12-14T05:37:27.327000
 kernel|sachchidanandadaki/vqcc-spliced-loader|2026-11-21T17:29:35.547000
 kernel|sachchidanandadaki/vqcc-spliced-loader|2026-11-23T08:23:33.517000
 kernel|sachchidanandadaki/vqcc-spliced-loader|2026-11-25T06:36:32.137000
@@ -2718,5 +2723,6 @@ kernel|zhurunda/vqcc-verified-sota-portfolio|2026-12-07T15:39:47.323000
 kernel|zhurunda/vqcc-verified-sota-portfolio|2026-12-09T15:15:47.917000
 kernel|zhurunda/vqcc-verified-sota-portfolio|2026-12-10T05:16:10.917000
 kernel|zhurunda/vqcc-verified-sota-portfolio|2026-12-13T14:03:31.963000
+kernel|zhurunda/vqcc-verified-sota-portfolio|2026-12-14T05:16:29.750000
 kernel|zitaili/vqcc-33-62699-repro-areebbb-wave20|2026-12-10T00:26:39.447000
 kernel|znidhal/verifiable-quantum-circuit-compilation|2026-12-04T14:18:46.570000

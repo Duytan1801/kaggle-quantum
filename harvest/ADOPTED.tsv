@@ -2521,3 +2521,10 @@ To search for one, try 'kaggle search <query>'.
 2026-12-14 02:49:51	dariushafshar/quantum-circuits-silver-line-is-a-113-team-tie	research-ledger	LB tie-block analysis: silver 33.63299 now a 113-team tie; tie-break = hidden exact score; medal-line mechanics; no new components
 2026-12-14 02:49:52	dariushafshar/kaggle-board-snapshots-santa-quantum-ntl-ptcg	research-ledger	board snapshot dataset; supporting data for the tie analysis
 2026-12-14 02:49:52	woofery/qcc-hourly-optimize-log-official-33-62448	research-ledger	33.62448 hourly log, far below frontier
+2026-12-14 04:38:57	mizeroluckygall/quantum-circuits-33-63508-eight-control-release	research-ledger	33.63508 eight-control release; output empty/not public; same frontier tree family (de246c+4b5b3f86), identical-tree resample forbidden
+2026-12-14 04:38:57	kozykappa/vqcc-eight-control-crossfit-8-50e-8	research-ledger	eight-control micro-refit +8.50e-8 GM — below the 5-decimal board resolution; no adoption
+2026-12-14 04:38:57	manwithacat/vqcc-apache-public-picks	research-ledger	picks refresh 04:20 — re-verify at next adoption; currently carries de246c/4aef9ea picks already adopted
+2026-12-14 04:38:57	manwithacat/the-real-150k-was-the-friends-we-made	research-ledger	Friends notebook refresh 04:20; picks-manager tooling, no new components
+2026-12-14 04:38:57	prvsiyan/vqcc-frontier-components	research-ledger	frontier components refresh 04:06; carries de246c/316ef8cf/b7a04382 (already adopted)
+2026-12-14 05:56:27	zhurunda/vqcc-verified-sota-portfolio	research-ledger	tracker portfolio; own SOTA 33.63509 pending = same 33.63508-tier tree (de246c+4b5b3f86 family); identical-tree resample forbidden
+2026-12-14 05:56:27	zhurunda/vqcc-sota-tracker	research-ledger	TRACKER.md: lineage table + component notes (Eight Control CrossFit + 21-bit prefix DQI); no new bytes
