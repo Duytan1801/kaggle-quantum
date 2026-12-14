@@ -39,10 +39,10 @@ HARVEST_CAP_GB=${HARVEST_CAP_GB:-1}
 PULLED=$PROJ/work/research/pulled
 PULLED_CAP_GB=${PULLED_CAP_GB:-1}
 TOP_ARTIF=$PROJ/work/recon/top_team_artifacts
-TOP_CAP_GB=${TOP_CAP_GB:-0.5}
+TOP_CAP_GB=${TOP_CAP_GB:-0}
 EMERGENCY_PCT=${EMERGENCY_PCT:-85}
 
-KEEP_TREES=${KEEP_TREES:-"v175 v179 v163 v163_eigenos_chem v164 v164_maox_k11 v165 v165_frontier_dqi"}
+KEEP_TREES=${KEEP_TREES:-"v181 v180 v175 v179 v163 v163_eigenos_chem v164 v164_maox_k11 v165 v165_frontier_dqi"}
 STALE_DIRS=${STALE_DIRS:-"work/run_qqqqqq_v21 work/run_qqqqqq_v22 work/gens/schur_2026-11-23 work/datasets/ds_v091 work/datasets/ds_q18 work/atlas/kmx work/recon/need_pull work/audit_q18/q18_tree"}
 
 size_bytes() { du -sB1 -- "$1" 2>/dev/null | awk '{print $1+0}'; }

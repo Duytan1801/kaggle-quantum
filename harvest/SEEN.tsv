@@ -1108,6 +1108,7 @@ kernel|alexchilton/33-63-lb-which-circuits-survive-private-salt|2026-12-12T21:02
 kernel|alexchilton/33-63-lb-which-circuits-survive-private-salt|2026-12-13T01:36:56.177000
 kernel|alexchilton/33-63-lb-which-circuits-survive-private-salt|2026-12-13T09:01:34.347000
 kernel|alexchilton/33-63-lb-which-circuits-survive-private-salt|2026-12-13T13:51:11.750000
+kernel|alexchilton/33-63-lb-which-circuits-survive-private-salt|2026-12-14T01:28:43.637000
 kernel|almondlabs/almond-labs-qcc-31-69054-demonstrable-advantage|2026-11-20T19:50:34.373000
 kernel|almondlabs/almond-labs-qcc-31-69692-demonstrable-advantage|2026-11-20T23:19:16.277000
 kernel|almondlabs/almond-labs-qcc-31-70105-demonstrable-advantage|2026-11-20T23:57:45.767000
@@ -1399,6 +1400,7 @@ kernel|dionysuscamus/qcc-33-63202-ozertuu-apex-copy|2026-12-10T14:32:37.270000
 kernel|dionysuscamus/qcc-33-63237-dqi-reuse-clean|2026-12-12T13:14:43.687000
 kernel|dionysuscamus/qcc-kink-v14-copy|2026-12-13T01:10:50.673000
 kernel|dionysuscamus/qcc-kink-v16-copy|2026-12-13T13:08:16.170000
+kernel|dionysuscamus/qcc-kink-v17-copy|2026-12-14T01:12:16.577000
 kernel|divyanshurathore0008/qcc-36344-fork|2026-12-05T08:28:29.457000
 kernel|dmitriigluzdov/casmi-26-from-spectra-to-structures|2026-10-21T14:37:15.207000
 kernel|dmitriigluzdov/casmi-26-the-data-behind-spectra-to-structures|2026-10-28T06:23:11.877000
@@ -1808,6 +1810,8 @@ kernel|kozykappa/vqcc-33-62347-frontier-archive-tightness-audit|2026-12-06T06:43
 kernel|kozykappa/vqcc-33-6235-frontier-archive-tightness-audit|2026-12-06T06:43:55.723000
 kernel|kozykappa/vqcc-33-62521-sota-apex-tightness-audit|2026-12-06T16:02:37.567000
 kernel|kozykappa/vqcc-dqi-21-bit-prefix-and-three-projected-chk|2026-12-13T16:51:40.383000
+kernel|kozykappa/vqcc-dqi-21-bit-prefix-and-three-projected-chk|2026-12-14T01:24:10.397000
+kernel|kozykappa/vqcc-dqi-21-bit-prefix-and-three-projected-chk|2026-12-14T01:29:47.723000
 kernel|kozykappa/vqcc-shorter-loaders-verified-post-processing|2026-11-29T06:56:29.453000
 kernel|kozykappa/vqcc-tests|2026-11-25T04:06:44.377000
 kernel|kozykappa/vqcc-tests|2026-11-27T14:57:48.307000

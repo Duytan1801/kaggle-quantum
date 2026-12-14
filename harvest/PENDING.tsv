@@ -1,3 +1,6 @@
+kernel	kozykappa/vqcc-dqi-21-bit-prefix-and-three-projected-chk	2026-12-14 01:34:22	VQCC | DQI · 21-bit prefix and three projected chk	Kydyrbek Kozykorpesh	2026-12-14T01:29:47.723000	comp-kernels
+kernel	alexchilton/33-63-lb-which-circuits-survive-private-salt	2026-12-14 01:34:22	33.63 LB | Which Circuits Survive Private Salt?	alex chilton	2026-12-14T01:28:43.637000	comp-kernels
+kernel	dionysuscamus/qcc-kink-v17-copy	2026-12-14 01:34:22	QCC Kink V17 Copy	Dionysus Camus	2026-12-14T01:12:16.577000	comp-kernels
 kernel	areebbb/qai-trim-the-loader-tune-the-circuit-33-63341	2026-12-14 01:03:49	QAI | Trim the Loader, Tune the Circuit | 33.63341	Areeb Ali	2026-12-14T00:54:51.163000	comp-kernels
 kernel	ozertuu/google-quantum-ai-vqcc-33-63341-sota-apex	2026-12-14 00:52:41	Google Quantum AI VQCC 33.63341 SOTA Apex	ozertuu	2026-12-14T00:49:41.267000	user:ozertuu
 dataset	ozertuu/quantum-sim-linalg-cache	2026-12-14 00:49:14	Quantum Sim Linalg Cache	ozertuu	2026-12-14T00:48:16.413000	global-updated
@@ -12,7 +15,6 @@ kernel	mizeroluckygall/quantum-circuits-33-633-apex-chemistry-search	2026-12-13 
 kernel	moranzavdi/vqcc-33-63299-lb-copy	2026-12-13 23:58:08	VQCC | 33.63299 LB copy	Moran Zavdi	2026-12-13T17:40:45.893000	comp-kernels
 kernel	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	2026-12-13 23:58:08	VQCC EDA, errors, ablation, explainability, etc	Ghazaros Barseghyan	2026-12-13T17:27:20.940000	comp-kernels
 kernel	manwithacat/vqcc-negative-results	2026-12-14 00:52:02	VQCC Negative Results	manwithacat	2026-12-13T17:13:51.317000	user:manwithacat
-kernel	kozykappa/vqcc-dqi-21-bit-prefix-and-three-projected-chk	2026-12-13 23:58:08	VQCC | DQI · 21-bit prefix and three projected chk	Kydyrbek Kozykorpesh	2026-12-13T16:51:40.383000	comp-kernels
 dataset	zhurunda/vqcc-sota-tracker	2026-12-13 23:48:04	VQCC SOTA & Private-Salt Tracker	zhurunda	2026-12-13T15:15:54.073000	user:zhurunda
 kernel	primeccsoc/quantum-circuit-optimizer-v2	2026-12-13 23:47:06	Quantum Circuit Optimizer v2	primeccsoc	2026-12-13T14:57:03.690000	user:primeccsoc
 kernel	zhurunda/vqcc-verified-sota-portfolio	2026-12-13 23:48:05	VQCC Verified SOTA Portfolio	zhurunda	2026-12-13T14:03:31.963000	user:zhurunda

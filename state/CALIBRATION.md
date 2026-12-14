@@ -1247,3 +1247,4 @@ New public frontier measured this wake (all official runs, default salt):
 v179 ref 59836600 COMPLETE 33.63299 = ties the silver line; board salt passed de246c (0 errors), consistent
 with the 59-team observation. New best. v180 (45782483 CLEAN 0/0 receipt @305,005,106,792.09 + new best
 invsqrt 60,123.2797 + best chem) pre-registered prediction: **33.63349** at 0 errors (submitted next).
+v181 (59c9f83e CLEAN 0/0 @305,002,089,557.70 + 8c58a7af + b7a04382) pre-registered: **33.63360** at 0 errors.
