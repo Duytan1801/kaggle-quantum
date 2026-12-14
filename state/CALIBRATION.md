@@ -1274,3 +1274,10 @@ v183 MEASURED 33.58390 (pred 33.63517 at pass / ~33.58 fail → board salt faile
 Day-1 draw ledger: de246c 2/2 board passes (33.63299, 33.63341 banked); 45782483 0/2 (screen 5/8 —
 P(0/2|0.63)=0.14, board salt distribution may differ from alexchilton's private-1..7 family);
 59c9f83e 0/1 (screen 2/8, consistent). Best banked: **33.63341** (v182). 5/5 slots used today.
+
+### 2026-12-14 07:2x — PRE-REGISTERED: v184 = OUR variant 57eafc80 (6/8 salts) + 4b5b3f86 + b7a04382
+The variant sweep hit: WIDTHS (20,20,20,12) plan [6,3] → 57eafc8020e7 (318,923 triples, exhaustive
+2^20 oracle PASS). Screen: CLEAN AT 6/8 SALTS (default,p1,p2,p3,p4,p6) — the most robust cheap
+DQI measured; its screen default-salt run IS the official clean receipt (305,008,064,991.04).
+**Prediction: 33.63506 ± 0.00006 at a passing period (P≈0.75); ~33.58 fallback.**
+Submit as the FIRST slot after the 00:00 UTC reset (v184 gate-kept: zip 8b28433ac9465ac8).

@@ -1,0 +1,37 @@
+{
+ "verdict": "V184-RECEIPT-PASS (official default-salt verifier on DQI 57eafc8020e7: PASS, cost 305,008,064,991.0372 = 0 value / 0 phase errors @102,400 shots, Q=900, meanT 316,096.42 \u2014 CLEAN receipt (in-kernel run in qcc-variants-screen, the same official verifier). This is a NEW circuit built by the public window-rewrite pipeline (WIDTHS (20,20,20,12), phase-check plan [6,3], 318,923 static triples, exhaustive 2^20-input oracle PASS) from the d856de9b base. 8-salt screen: CLEAN AT 6/8 SALTS (default, private-1,2,3,4,6) = the most salt-robust cheap circuit measured (45782483: 5/8, de246c: 2/8). NEW BEST invsqrt 4b5b3f864542b95d = 60,114.2470 (official local run); chemistry b7a043823410edf2 = 244,110,470.208. Predicted composite 33.63506 at a passing period (P~0.75); ~33.58 fallback.)",
+ "shas_ok": true,
+ "measured_utc": "2026-12-14T07:09:23Z",
+ "portfolio": {
+  "dqi.kmb": "57eafc8020e726307c03fa9851847bc951d29afffbd74fcb1658d7f377aaaa8d",
+  "invsqrt.kmb": "4b5b3f864542b95d6b5ace20af0112ebf8bdc2374db48961df1fd1c3b6d19c9e",
+  "dfthcsos/submission.npz": "b7a043823410edf2de3e98a202f652672a61d0e6e44d313cbc94925bddfe3d5d"
+ },
+ "verifies": {
+  "dfthcsos": {
+   "status": "PASS",
+   "score": 244110470.20812583,
+   "num_qubits": 405,
+   "toffoli_count": 12862.0,
+   "note": "our official local run 2026-12-14"
+  },
+  "dqi": {
+   "status": "PASS",
+   "cost": 305008064991.0372,
+   "val": 0,
+   "ph": 0,
+   "toffoli_count": 316096.41869140626,
+   "sha256": "57eafc8020e726307c03fa9851847bc951d29afffbd74fcb1658d7f377aaaa8d",
+   "source": "qcc-variants-screen kernel, official verifier at default salt"
+  },
+  "invsqrt": {
+   "status": "PASS",
+   "score": 60114.24702438171,
+   "num_qubits": 36,
+   "toffoli_count": 1432.8743677200896,
+   "note": "our official local run 2026-12-14"
+  }
+ },
+ "predicted_gm": "33.63506 at a passing period (P~0.75 from the 8-salt screen); ~33.58 fallback",
+ "provenance": "DQI: built by work/recon/dqi_variants_sweep.py (kalidenaiarys v10 Apache-2.0 pipeline); invsqrt: areebbb (Apache-2.0); chem: \u5976\u9f99 via manwithacat picks (Apache-2.0)"
+}

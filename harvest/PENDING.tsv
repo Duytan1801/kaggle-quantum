@@ -1,3 +1,9 @@
+dataset	rdaccel/qcc-33-63341-bundle-ozertuu	2026-12-14 07:04:41	QCC 33.63341 bundle (ozertuu)	rdaccel	2026-12-14T07:02:50.987000	global-updated
+kernel	pablodiegoo/google-quantum-salt-survival-toffoli-audit	2026-12-14 06:34:01	Google Quantum Salt Survival Toffoli Audit	Pablo Diego Pereira	2026-12-14T06:27:44.587000	comp-kernels
+dataset	pablodiegoo/google-quantum-compilation-verified-circuits-atlas	2026-12-14 06:34:02	Google Quantum Verified Circuits Atlas	pablodiegoo	2026-12-14T06:27:16.477000	global-updated
+kernel	dennis6886/qcc-verified-circuit-refit-lab	2026-12-14 06:34:01	QCC | Verified Circuit Refit Lab	奶龙	2026-12-14T06:23:38.840000	comp-kernels
+kernel	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	2026-12-14 06:18:05	VQCC EDA, errors, ablation, explainability, etc	Ghazaros Barseghyan	2026-12-14T06:09:06.967000	comp-kernels
+dataset	ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation	2026-12-14 06:18:10	VQCC 33.29009 portfolio and ablation parts	ghazarosbarseghyan91	2026-12-14T06:07:52.327000	search:qcc
 kernel	sabreenelkamash/vqcc-slack-step-kink-audit-upstream-ops	2026-12-14 05:47:21	VQCC | Slack Step + Kink Audit (Upstream + Ops)	Sabreen Elkamash	2026-12-14T05:37:27.327000	comp-kernels
 kernel	prvsiyan/quantum-circuit-compilation-visual-guide	2026-12-14 05:37:05	Quantum Circuit Compilation: Visual Guide	prvsiyan	2026-12-14T05:30:13.577000	comp-kernels
 dataset	manwithacat/vqcc-apache-public-circuits	2026-12-14 05:37:11	VQCC public circuits (Apache-2.0)	manwithacat	2026-12-14T05:14:37.073000	search:vqcc
@@ -20,7 +26,6 @@ kernel	ghazarosbarseghyan91/vqcc-leaf-port-chemistry-swap	2026-12-13 23:58:08	VQ
 kernel	omralinovtllama/vqcc-chemistry-refit-assignment-guard-c-u	2026-12-13 23:46:53	VQCC chemistry refit assignment guard (C&U)	omralinovtllama	2026-12-13T18:28:12.527000	user:omralinovtllama
 kernel	mizeroluckygall/quantum-circuits-33-633-apex-chemistry-search	2026-12-13 23:58:08	Quantum Circuits | 33.633 Apex Chemistry Search	Mizero Lucky Gall	2026-12-13T17:57:30.047000	comp-kernels
 kernel	moranzavdi/vqcc-33-63299-lb-copy	2026-12-13 23:58:08	VQCC | 33.63299 LB copy	Moran Zavdi	2026-12-13T17:40:45.893000	comp-kernels
-kernel	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	2026-12-13 23:58:08	VQCC EDA, errors, ablation, explainability, etc	Ghazaros Barseghyan	2026-12-13T17:27:20.940000	comp-kernels
 kernel	manwithacat/vqcc-negative-results	2026-12-14 00:52:02	VQCC Negative Results	manwithacat	2026-12-13T17:13:51.317000	user:manwithacat
 kernel	primeccsoc/quantum-circuit-optimizer-v2	2026-12-13 23:47:06	Quantum Circuit Optimizer v2	primeccsoc	2026-12-13T14:57:03.690000	user:primeccsoc
 kernel	rdaccel/qcc-33-63239-reproduction-areebbb	2026-12-13 23:47:24	QCC 33.63239 reproduction (areebbb)	rdaccel	2026-12-13T13:52:31.490000	user:rdaccel
@@ -60,7 +65,6 @@ kernel	ghazarosbarseghyan91/vqcc-28-24398-leaf-port	2026-12-13 00:05:00	VQCC 28.
 kernel	dionysuscamus/qcc-33-63237-dqi-reuse-clean	2026-12-13 00:05:00	QCC 33.63237 DQI Reuse Clean	Dionysus Camus	2026-12-12T13:14:43.687000	comp-kernels
 kernel	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-63202	2026-12-13 00:05:00	QCC | Past the One-Norm Kink | LB 33.63202	goodpjw2008	2026-12-12T11:47:46.690000	comp-kernels
 kernel	damndeepesh/vqcc-portfolio	2026-12-13 00:05:00	VQCC Portfolio	Deepesh Gupta	2026-12-12T09:14:22.140000	comp-kernels
-dataset	pablodiegoo/google-quantum-compilation-verified-circuits-atlas	2026-12-12 06:45:46	Google Quantum Verified Circuits Atlas	pablodiegoo	2026-12-12T06:42:43.637000	global-updated
 dataset	kami1976/qcc-compiler-v2-projectsub	2026-12-12 06:35:35	qcc_compiler_v2_projectsub	kami1976	2026-12-12T06:27:56.327000	global-updated
 dataset	alexchilton/qcc-llm-gauge	2026-12-12 02:00:48	qcc-llm-gauge	alexchilton	2026-12-11T18:00:28.697000	search:qcc
 kernel	mos3santos/google-quantum-ai-test2	2026-12-12 02:00:45	 Google Quantum AI - - TEST2	Márcio Santos	2026-12-11T16:10:42.060000	comp-kernels
