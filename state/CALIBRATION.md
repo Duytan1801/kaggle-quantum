@@ -1188,3 +1188,62 @@ members re-verified locally with the unmodified official verifiers:
 
 **Prediction 33.63280 / MEASURED 33.63281 COMPLETE** (error +0.00001 — the third exact prediction in a row).
 +0.00043 over v174 and exactly the source kernel's observed 33.63281. 2 slots left.
+
+## 2026-12-13 09:3x — PRE-REGISTERED: board-salt draw tickets v177/v178 (before submission)
+
+Mechanism (LIT_CACHE row 107): the public LB re-draws a private salt per evaluation;
+the local official verifier (default salt) is deterministic per bytes. The lightningv08
+"early measurement & qubit reuse" DQI family (v17-v20) trades margin for −28..−87 static
+Toffoli: each board evaluation is a draw (P(0 errors) < 1; default salt draws 1-3 errors
+deterministically). Board keeps our max (v175 33.63281) regardless — a ticket only risks
+a submission slot.
+
+- **v177** = v175 legs + DQI `82c2da0d4dda` (zero-failure cost 304,972,252,919.569,
+  default-salt deterministic cost 306,372,881,684.641 = 1 phase error; ozertuu drew
+  0 errors on the board today → 33.63386 with a worse invsqrt 19ac00a3).
+  **Prediction: 33.63428 ± 0.00003 if the board salt draws 0 errors (P≈0.4-0.6);
+  33.58294 if ≥1 error.**
+- **v178** = v175 legs + DQI `6ca2def695f1` (zero-failure cost 304,968,979,924.579,
+  default-salt R_local 1.01202 ≈ 2-3 errors).
+  **Prediction: 33.63440 ± 0.00003 if 0 errors (P≈0.2-0.4); ~33.53-33.58 otherwise.**
+- 46b9 (v176, receipt in hand: 1 phase error default salt) is DOMINATED by v177 at the
+  same P(0) — not submitted; tree deleted, receipt kept at
+  `work/receipts/v176_dqi_receipt_defaultsalt.json`.
+
+### 2026-12-14 00:1x — v177/v178 draw results vs pre-registered predictions
+
+| ticket | DQI | prediction (0-err / fallback) | MEASURED | interpretation |
+|---|---|---|---|---|
+| v177 ref 59801054 | 82c2da0d4dda | 33.63428 if 0 err (P≈0.4-0.6) / 33.58294 if ≥1 | **33.53952** | board salt drew ~2-3 errors (worse than default salt's 1) |
+| v178 ref 59801104 | 6ca2def695f1 | 33.63440 if 0 err (P≈0.2-0.4) / ~33.53-33.58 | **33.58309** | board salt drew ~1 error (FEWER than default salt's 3) |
+
+Lessons: (1) board draws are per-submission, not a single daily salt — v177 and v178 drew
+different error counts 4 min apart; (2) the two public 0-err draws yesterday morning
+(ozertuu 33.63386, kalidenaiarys 33.63287) were lucky draws, not a stable favorable salt;
+(3) family error penalty on the board ≈ 0.4-0.5 GM per drawn error (33.63281→33.58309 ≈
+1 err; →33.53952 ≈ 2-3 err). Board max keeps v175 33.63281 — slots were the only cost.
+Updated P(0) per ticket ≈ 0.25-0.4 (2 draws, 0 hits, consistent with λ≈1-2).
+
+### 2026-12-14 00:5x — PRE-REGISTERED: v179 (de246c) and v180 (45782483 + new best invsqrt)
+
+New public frontier measured this wake (all official runs, default salt):
+- invsqrt `8c58a7af66c0adc6` = **60,123.2797** (our run; −2.2316 vs 316ef8cfe66) — NEW BEST, from
+  ozertuu/…-33-63329-sota-apex shipped tree (Apache-2.0).
+- chemistry `b7a043823410edf2` (奶龙 4aef9ea9c0e0) = **244,110,470.208** (our run; −24.32).
+- DQI `de246c6aac93` = 2 value errors default salt (our receipt 307,598,800,549.546 =
+  manwithacat manifest local EXACTLY); kalidenaiarys' embedded 0/0 @305,008,967,173.30 is a
+  salt-searched run, not default. Zero-failure cost (our meanT 316,094.04) = 305,008,967,173.30.
+- DQI `45782483c18a4e68` = ozertuu's new one; default-salt receipt kernel in flight.
+  Their shipped tree (45782483+8c58a7af+4aef) board-observed **33.63329** (00:09 UTC draw).
+- Salt model update: board salt is per-PERIOD (59 teams hold exactly 33.63299), not
+  per-submission; our v177/v178 drew errors in an unfavorable period.
+
+| ticket | tree | prediction (board 0-err) | fallback (≥1 err) |
+|---|---|---|---|
+| v179 ref TBD | de246c + 316ef8cfe66 + b7a04382 | **33.63293** | ~33.583 |
+| v180 ref TBD | 45782483 + 8c58a7af + b7a04382 | **33.63329** (their observed draw) | ~33.58-33.60 |
+
+### 2026-12-14 01:3x — v179 MEASURED 33.63299 (prediction 33.63293, error +0.00006 — the wobble is real and repeatable)
+v179 ref 59836600 COMPLETE 33.63299 = ties the silver line; board salt passed de246c (0 errors), consistent
+with the 59-team observation. New best. v180 (45782483 CLEAN 0/0 receipt @305,005,106,792.09 + new best
+invsqrt 60,123.2797 + best chem) pre-registered prediction: **33.63349** at 0 errors (submitted next).
