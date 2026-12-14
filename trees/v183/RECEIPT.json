@@ -1,0 +1,71 @@
+{
+ "verdict": "V183-RECEIPT-PASS (official default-salt verifier on DQI 45782483c18a: PASS, cost 305,005,106,792.0919 = 0 value / 0 phase errors @102,400 shots, Q=900, meanT 316,093.35 \u2014 CLEAN receipt; salt screen: clean at 5/8 salts (default,p1,p3,p5,p7) = the robust frontier DQI. NEW BEST invsqrt 4b5b3f864542b95d = 60,114.2470 (our official local run, -9.0326 vs 8c58a7af, -11.264 vs 316ef8cfe66). chemistry b7a043823410edf2 = 244,110,470.208 (our official local run). Board evidence: 45782483 failed one period (v180 33.58223) after passing another (ozertuu 33.63329); screen P(pass)~0.63. Predicted composite 33.63517 at a passing period; ~33.58 fallback.)",
+ "shas_ok": true,
+ "measured_utc": "2026-12-14T03:37:01Z",
+ "portfolio": {
+  "dqi.kmb": "45782483c18a4e68e81c45e57007edbf081bd146489e164837decc7d55cb694e",
+  "invsqrt.kmb": "4b5b3f864542b95d6b5ace20af0112ebf8bdc2374db48961df1fd1c3b6d19c9e",
+  "dfthcsos/submission.npz": "b7a043823410edf2de3e98a202f652672a61d0e6e44d313cbc94925bddfe3d5d"
+ },
+ "verifies": {
+  "dfthcsos": {
+   "status": "PASS",
+   "score": 244110470.20812583,
+   "num_qubits": 405,
+   "toffoli_count": 12862.0,
+   "note": "our official local run 2026-12-14"
+  },
+  "dqi": {
+   "status": "PASS",
+   "score": 305005106792.0919,
+   "m": 4095,
+   "n": 70,
+   "degree": 12,
+   "r": 2016,
+   "verified_shots": 102400,
+   "value_errors": 0,
+   "phase_errors": 0,
+   "empirical_error_rate": 0.0,
+   "effective_error_rate": 0.0008660587301657926,
+   "log2_delta": -128.0,
+   "repetition_factor": 1.1912604648115832,
+   "mean_error_weight": 31.046737331746634,
+   "toffoli_count": 316093.35294921877,
+   "max_toffoli_count": 318915,
+   "reaction_depth": 40885,
+   "num_ops": 132046826,
+   "shot_operation_counts": {
+    "NEG": 11906006,
+    "BIT_INVERT": 1892751328919,
+    "BIT_STORE0": 563662309827,
+    "BIT_STORE1": 11886103428,
+    "X": 20380478947,
+    "Z": 13960363257,
+    "R": 4166276958,
+    "HMR": 8192235914,
+    "CX": 3758247254169,
+    "CZ": 90862109637,
+    "SWAP": 16601526593,
+    "CCX": 31692108507,
+    "CCZ": 675850835,
+    "POP_CONDITION": 1155798732800,
+    "PUSH_CONDITION": 1155798732800
+   },
+   "num_qubits": 900,
+   "num_bits": 691947,
+   "circuit_sha256": "45782483c18a4e68e81c45e57007edbf081bd146489e164837decc7d55cb694e",
+   "sha256": "45782483c18a4e68e81c45e57007edbf081bd146489e164837decc7d55cb694e",
+   "rc": 0,
+   "stderr_tail": ""
+  },
+  "invsqrt": {
+   "status": "PASS",
+   "score": 60114.24702438171,
+   "num_qubits": 36,
+   "toffoli_count": 1432.8743677200896,
+   "note": "our official local run 2026-12-14 (new best invsqrt 4b5b3f86)"
+  }
+ },
+ "predicted_gm": "33.63517 at a passing period (P~0.63 from the 8-salt screen); ~33.58 fallback",
+ "provenance": "DQI: ozertuu 33.63329 shipped tree (Apache-2.0); invsqrt: areebbb Beyond-the-Quantum-Frontier v382499252 output (Apache-2.0); chem: \u5976\u9f99 refit via manwithacat picks (Apache-2.0)"
+}

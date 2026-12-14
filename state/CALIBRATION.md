@@ -1265,3 +1265,8 @@ Board state: BEST = 33.63341 (v182), silver 33.63299 CLEARED (+0.00042).
 Screen overturns the prior: default-salt cleanliness does NOT predict board-salt robustness
 (45782483: clean default, board failed once; de246c: 2 default errors, board passed twice —
 both explained by the per-salt failing-input structure).
+
+### 2026-12-14 03:4x — PRE-REGISTERED: v183 = 45782483 (5/8-salt robust) + NEW best invsqrt 4b5b3f86 (60,114.247, −9.03)
+areebbb's 33.63508 tree = de246c + 4b5b3f86 + b7a04382 (identical bytes → resample forbidden).
+Our pairing swaps in the 5/8-salt-robust DQI 45782483: predicted **33.63517** at a passing
+period (P≈0.63 from the screen), ~33.58 fallback.
