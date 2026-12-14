@@ -1,0 +1,37 @@
+{
+ "verdict": "V186-RECEIPT-PASS (best-of-all-known components: DQI 57eafc8020e7 \u2014 our window-rewrite variant, official default-salt receipt 305,008,064,991.04 = 0 value / 0 phase errors @102,400 shots, Q=900, from the qcc-variants-screen kernel; screen: CLEAN AT 6/8 SALTS. NEW BEST invsqrt 4b5b3f864542b95d = 60,114.2470 (official local run). NEW BEST chemistry e27914587207fca8 = 244,110,468.357 (official local run 2026-12-14, -1.851 vs b7a04382; ozertuu 33.63341-tier tree). Displayed prediction 33.63506 (unchanged from v184 \u2014 the chem gain is below the 5-decimal resolution) but the hidden exact score improves, which breaks 113-team tie blocks. Fallback ~33.58.)",
+ "shas_ok": true,
+ "measured_utc": "2026-12-14T08:28:46Z",
+ "portfolio": {
+  "dqi.kmb": "57eafc8020e726307c03fa9851847bc951d29afffbd74fcb1658d7f377aaaa8d",
+  "invsqrt.kmb": "4b5b3f864542b95d6b5ace20af0112ebf8bdc2374db48961df1fd1c3b6d19c9e",
+  "dfthcsos/submission.npz": "e27914587207fca890b8860d5dda90cf97ff010c760293587ea9b3b5e9e73483"
+ },
+ "verifies": {
+  "dfthcsos": {
+   "status": "PASS",
+   "score": 244110468.3573007,
+   "num_qubits": 405,
+   "toffoli_count": 12862.0,
+   "note": "our official local run, npz e27914587207fca8 (new best chem)"
+  },
+  "dqi": {
+   "status": "PASS",
+   "score": 305008064991.0372,
+   "value_errors": 0,
+   "phase_errors": 0,
+   "toffoli_count": 316096.41869140626,
+   "zero_failure_cost": 305008064991.0372,
+   "sha256": "57eafc8020e726307c03fa9851847bc951d29afffbd74fcb1658d7f377aaaa8d",
+   "source": "qcc-variants-screen official default-salt run"
+  },
+  "invsqrt": {
+   "status": "PASS",
+   "score": 60114.24702438171,
+   "num_qubits": 36,
+   "toffoli_count": 1432.8743677200896
+  }
+ },
+ "predicted_gm": "33.63506 displayed (hidden exact improved by the -1.85 chemistry); P(pass)~0.75; ~33.58 fallback",
+ "provenance": "DQI: our variant (kalidenaiarys v10 Apache-2.0 pipeline); invsqrt: areebbb (Apache-2.0); chemistry: ozertuu 33.63341 shipped tree (Apache-2.0, e27914587207fca8)"
+}

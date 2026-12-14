@@ -1281,3 +1281,9 @@ The variant sweep hit: WIDTHS (20,20,20,12) plan [6,3] → 57eafc8020e7 (318,923
 DQI measured; its screen default-salt run IS the official clean receipt (305,008,064,991.04).
 **Prediction: 33.63506 ± 0.00006 at a passing period (P≈0.75); ~33.58 fallback.**
 Submit as the FIRST slot after the 00:00 UTC reset (v184 gate-kept: zip 8b28433ac9465ac8).
+v185 (8e07e1864dde, 5/8 salts but 1 phase error at default salt) + 4b5b3f86 + b7a04382 PRE-REGISTERED:
+ prediction from its clean-salt cost; P(pass)~0.63, fallback ~33.58. Second gate-ready ticket for the 00:00 UTC reset.
+NEW BEST CHEMISTRY: e27914587207fca8 = 244,110,468.357 (our official local run; -1.851 vs b7a04382;
+below display resolution but improves the hidden exact score that breaks 113-team tie blocks).
+v186 = 57eafc80 + 4b5b3f86 + e2791458 gated as the FIRST reset submission (displayed prediction
+33.63506, hidden exact 33.635062+); v185 second.

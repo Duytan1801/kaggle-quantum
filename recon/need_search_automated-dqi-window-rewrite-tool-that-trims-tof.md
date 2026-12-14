@@ -1,11 +1,11 @@
 # Model-driven search: automated DQI window-rewrite tool that trims Toffolis and re-verifies at multiple salts
 
-run 2026-12-14 07:13:36 (UTC) — `harness/need_search.py`
+run 2026-12-14 07:59:38 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
-* **doi:10.64898/2026.08.28.747856** — Automated wildlife re-identification by merging information from multiple body parts: A case study in sea turtles
-  *Abstract Wildlife re-identification (re-ID) is a widely used and powerful tool with diverse applications in animal ecology and conservation. Current automated methods typically operate on single images of a single body part of the animal. However, a single encounter may contain multiple images capturing different body regions, each providing complementary individual-specific information. In contrast to automated appr*
+* **2209.15193** — Quantum Fourier Addition, Simplified to Toffoli Addition
+  *Quantum addition circuits are considered being of two types: 1) Toffolli-adder circuits which use only classical reversible gates (CNOT and Toffoli), and 2) QFT-adder circuits based on the quantum Fourier transformation. We present the first systematic translation of the QFT-addi… [truncated]*
 
 ## Source repos (github) — generator + evaluator leads
 

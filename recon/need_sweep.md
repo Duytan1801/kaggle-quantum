@@ -1,4 +1,4 @@
-# Need-driven search sweep — 2026-12-14 07:11 UTC
+# Need-driven search sweep — 2026-12-14 07:59 UTC
 
 `harness/need_sweep.py` · **4 needs** (0 duplicates dropped)
 
@@ -51,8 +51,8 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 
 **FOUND — 8 fresh hits (`/home/bandoc/Downloads/opencode/work/recon/need_search_automated-dqi-window-rewrite-tool-that-trims-tof.md`):**
 
-* doi:10.64898/2026.08.28.747856** — Automated wildlife re-identification by merging information from multiple body parts: A case study in sea turtles
-* Abstract Wildlife re-identification (re-ID) is a widely used and powerful tool with diverse applications in animal ecology and conservation. Current automated methods typically operate on single images of a single body p
+* 2209.15193** — Quantum Fourier Addition, Simplified to Toffoli Addition
+* Quantum addition circuits are considered being of two types: 1) Toffolli-adder circuits which use only classical reversible gates (CNOT and Toffoli), and 2) QFT-adder circuits based on the quantum Fourier transformation.
 * [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [corcondor/gvqcc](https://github.com/corcondor/gvqcc) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
