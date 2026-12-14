@@ -1123,6 +1123,7 @@ kernel|alexchilton/33-63-lb-which-circuits-survive-private-salt|2026-12-13T01:36
 kernel|alexchilton/33-63-lb-which-circuits-survive-private-salt|2026-12-13T09:01:34.347000
 kernel|alexchilton/33-63-lb-which-circuits-survive-private-salt|2026-12-13T13:51:11.750000
 kernel|alexchilton/33-63-lb-which-circuits-survive-private-salt|2026-12-14T01:28:43.637000
+kernel|alexchilton/33-64-lb-which-circuits-survive-private-salt|2026-12-14T07:23:59.273000
 kernel|almondlabs/almond-labs-qcc-31-69054-demonstrable-advantage|2026-11-20T19:50:34.373000
 kernel|almondlabs/almond-labs-qcc-31-69692-demonstrable-advantage|2026-11-20T23:19:16.277000
 kernel|almondlabs/almond-labs-qcc-31-70105-demonstrable-advantage|2026-11-20T23:57:45.767000
@@ -1905,6 +1906,7 @@ kernel|lestep/vqcc-hybrid-v36|2026-12-11T13:55:01.017000
 kernel|lestep/vqcc-hybrid-v36|2026-12-13T00:49:16.517000
 kernel|lestep/vqcc-hybrid-v36|2026-12-13T08:59:58.413000
 kernel|lestep/vqcc-hybrid-v36|2026-12-14T03:20:42.743000
+kernel|lestep/vqcc-hybrid-v36|2026-12-14T07:20:26.047000
 kernel|letusassume/verifiable-quantum-circuit-compilation-three-smal|2026-11-27T06:40:00.760000
 kernel|lightningv08/33-63237-dqi-early-measurement-qubit-reuse|2026-12-12T12:00:29.167000
 kernel|lightningv08/33-63237-dqi-early-measurement-qubit-reuse|2026-12-13T01:51:50.690000
@@ -2503,6 +2505,7 @@ kernel|rdaccel/qcc-33-62521-reproduction-ozertuu|2026-12-08T03:21:46.463000
 kernel|rdaccel/qcc-33-62524-reproduction-ozertuu|2026-12-09T10:15:45.327000
 kernel|rdaccel/qcc-33-62699-reproduction-areebbb|2026-12-10T05:54:58.630000
 kernel|rdaccel/qcc-33-63239-reproduction-areebbb|2026-12-13T13:52:31.490000
+kernel|rdaccel/qcc-33-63341-reproduction-ozertuu|2026-12-14T07:04:09.257000
 kernel|rdaccel/qcc-v58-c40b-reproduction-lb-23-73311-heliosli|2026-11-01T05:45:23.120000
 kernel|ricardoestudiomdix/thembones-verified-vqcc-portfolio-31-67924|2026-11-20T19:43:22.513000
 kernel|rishabhbafnaiiitd/beyond-the-baseline-building-better-qcc|2026-11-18T18:13:47.267000

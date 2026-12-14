@@ -1,13 +1,8 @@
-dataset	rdaccel/qcc-33-63341-bundle-ozertuu	2026-12-14 07:04:41	QCC 33.63341 bundle (ozertuu)	rdaccel	2026-12-14T07:02:50.987000	global-updated
-kernel	pablodiegoo/google-quantum-salt-survival-toffoli-audit	2026-12-14 06:34:01	Google Quantum Salt Survival Toffoli Audit	Pablo Diego Pereira	2026-12-14T06:27:44.587000	comp-kernels
-dataset	pablodiegoo/google-quantum-compilation-verified-circuits-atlas	2026-12-14 06:34:02	Google Quantum Verified Circuits Atlas	pablodiegoo	2026-12-14T06:27:16.477000	global-updated
-kernel	dennis6886/qcc-verified-circuit-refit-lab	2026-12-14 06:34:01	QCC | Verified Circuit Refit Lab	奶龙	2026-12-14T06:23:38.840000	comp-kernels
 kernel	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	2026-12-14 06:18:05	VQCC EDA, errors, ablation, explainability, etc	Ghazaros Barseghyan	2026-12-14T06:09:06.967000	comp-kernels
 dataset	ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation	2026-12-14 06:18:10	VQCC 33.29009 portfolio and ablation parts	ghazarosbarseghyan91	2026-12-14T06:07:52.327000	search:qcc
 kernel	sabreenelkamash/vqcc-slack-step-kink-audit-upstream-ops	2026-12-14 05:47:21	VQCC | Slack Step + Kink Audit (Upstream + Ops)	Sabreen Elkamash	2026-12-14T05:37:27.327000	comp-kernels
 kernel	prvsiyan/quantum-circuit-compilation-visual-guide	2026-12-14 05:37:05	Quantum Circuit Compilation: Visual Guide	prvsiyan	2026-12-14T05:30:13.577000	comp-kernels
 dataset	manwithacat/vqcc-apache-public-circuits	2026-12-14 05:37:11	VQCC public circuits (Apache-2.0)	manwithacat	2026-12-14T05:14:37.073000	search:vqcc
-kernel	lestep/vqcc-hybrid-v36	2026-12-14 03:25:18	VQCC  Hybrid V36	Leonid Stepanov	2026-12-14T03:20:42.743000	comp-kernels
 kernel	kozykappa/vqcc-crossfit-v2-adaptive-dqi-l-bfgs	2026-12-14 03:25:18	VQCC | CrossFit V2 + Adaptive DQI & L-BFGS	Kydyrbek Kozykorpesh	2026-12-14T03:15:47.237000	comp-kernels
 kernel	areebbb/qai-beyond-the-quantum-frontier-33-63508	2026-12-14 03:25:18	QAI | Beyond the Quantum Frontier | 33.63508	Areeb Ali	2026-12-14T03:12:40.137000	comp-kernels
 kernel	areebbb/qai-beyond-the-quantum-frontier-33-63341	2026-12-14 03:15:05	QAI | Beyond the Quantum Frontier | 33.63341	Areeb Ali	2026-12-14T03:12:40.137000	comp-kernels

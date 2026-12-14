@@ -2528,3 +2528,10 @@ To search for one, try 'kaggle search <query>'.
 2026-12-14 04:38:57	prvsiyan/vqcc-frontier-components	research-ledger	frontier components refresh 04:06; carries de246c/316ef8cf/b7a04382 (already adopted)
 2026-12-14 05:56:27	zhurunda/vqcc-verified-sota-portfolio	research-ledger	tracker portfolio; own SOTA 33.63509 pending = same 33.63508-tier tree (de246c+4b5b3f86 family); identical-tree resample forbidden
 2026-12-14 05:56:27	zhurunda/vqcc-sota-tracker	research-ledger	TRACKER.md: lineage table + component notes (Eight Control CrossFit + 21-bit prefix DQI); no new bytes
+2026-12-14 07:11:00	rdaccel/qcc-33-63341-bundle-ozertuu	research-ledger	MANIFEST matches our v180/v182 member set exactly (de246c+8c58a7af+b7a04382); third-party re-bundle, no new bytes
+2026-12-14 07:11:00	pablodiegoo/google-quantum-salt-survival-toffoli-audit	adopted-knowledge	independent 5-salt DQI survival study (30 GiB local): splice variant on d856de9b clears 3/5 draws; confirms the salt-draw model (LIT_CACHE 107/109); their GM_default 33.63279 vs our 33.63341 banked
+2026-12-14 07:11:00	pablodiegoo/google-quantum-compilation-verified-circuits-atlas	research-ledger	atlas dataset refresh; known components
+2026-12-14 07:11:00	dennis6886/qcc-verified-circuit-refit-lab	research-ledger	refit lab refresh; chem floor already adopted (b7a04382 = 4aef9ea9c0e0)
+2026-12-14 07:55:29	alexchilton/33-64-lb-which-circuits-survive-private-salt	adopted-knowledge	updated 8-salt study: 4b5b3f86 invsqrt ~60,114 (our 60,114.247 confirms), de246c+80ca4fca = 33.63341 tier (26 teams); validates our screen salt family; private board zeroes failed tasks
+2026-12-14 07:55:29	lestep/vqcc-hybrid-v36	research-ledger	hybrid v36 kernel; no output files; v36-era components below frontier
+2026-12-14 07:55:29	rdaccel/qcc-33-63341-reproduction-ozertuu	research-ledger	reproduction bundle of our 33.63341-tier tree (de246c+8c58a7af+b7a04382); known bytes
