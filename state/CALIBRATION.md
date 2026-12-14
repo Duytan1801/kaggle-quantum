@@ -1270,3 +1270,7 @@ both explained by the per-salt failing-input structure).
 areebbb's 33.63508 tree = de246c + 4b5b3f86 + b7a04382 (identical bytes → resample forbidden).
 Our pairing swaps in the 5/8-salt-robust DQI 45782483: predicted **33.63517** at a passing
 period (P≈0.63 from the screen), ~33.58 fallback.
+v183 MEASURED 33.58390 (pred 33.63517 at pass / ~33.58 fail → board salt failed 45782483 again).
+Day-1 draw ledger: de246c 2/2 board passes (33.63299, 33.63341 banked); 45782483 0/2 (screen 5/8 —
+P(0/2|0.63)=0.14, board salt distribution may differ from alexchilton's private-1..7 family);
+59c9f83e 0/1 (screen 2/8, consistent). Best banked: **33.63341** (v182). 5/5 slots used today.
