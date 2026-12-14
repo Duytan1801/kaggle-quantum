@@ -1,6 +1,6 @@
 # Model-driven search: github generator evaluator publish Pareto family of DQI decoder circuits trading qubits for Toffolis
 
-run 2026-12-14 07:59:28 (UTC) — `harness/need_search.py`
+run 2026-12-14 09:37:46 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -11,35 +11,33 @@ run 2026-12-14 07:59:28 (UTC) — `harness/need_search.py`
 * [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   This repository provides an implementation of the Decoded Quantum Interferometry (DQI) algorithm originally introduced in arXiv:2408.08292. Detailed implementation choices, performance benchmarks, and extensions are described in our paper "Quantum Circuit Design for Decoded Quantum Interferometry" (
 
+* [cotrum/BFWHT-DQI](https://github.com/cotrum/BFWHT-DQI) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  The repository contains the complete seven-stage DQI circuit, backend-free exact state calculations, gate-level Qiskit construction, decoder resource accounting, one deterministic example, and focused tests. ... As a representative operation-count estimate, for $n=64$ $n=64$, $m=2^{21}$ $m=2^ {21}$,
+
 * [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   The cost of a circuit is its TQ-cost: the executed Toffoli count times the peak number of live qubits. A gate controlled on a classical bit counts at its promoted arity. Clifford gates are free. The evaluator measures both numbers from the op stream. results.jsonl holds the certified values.
 
 |
-
-* [cotrum/BFWHT-DQI](https://github.com/cotrum/BFWHT-DQI) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  The repository contains the complete seven-stage DQI circuit, backend-free exact state calculations, gate-level Qiskit construction, decoder resource accounting, one deterministic example, and focused tests. ... As a representative operation-count estimate, for $n=64$ $n=64$, $m=2^{21}$ $m=2^ {21}$,
 
 * [BCG-X-Official/dqi](https://github.com/BCG-X-Official/dqi) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   Develop a detailed **quantum circuit implementation** of the Decoded Quantum Interferometry (DQI) algorithm using a **quantum version of belief propagation**, a heuristic algorithm for decoding LDPC codes.
 
 - Implements a **full quantum-circuit realization of DQI**, including a **quantum binary beli
 
-* [lfd/qce2026-dqi-tutorial](https://github.com/lfd/qce2026-dqi-tutorial) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  DQI performance estimation in both the perfect and imperfect decoding regimes
-automatic transformation of domain objectives/constraints into the Max-LINSAT format:
- ... # Estimate DQI solution quality for degree ℓ = 3
-dqi = Dqi(prob)
-print("DQI:", dqi.estimate_solution_quality(l = 3))
- ... If left e
+* [lfd/dqi-kit](https://github.com/lfd/dqi-kit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  - 6 implemented classical decoders + the ability to implement custom decoders ... # Estimate the DQI solution quality for degree l = 3
+dqi = Dqi(max_lin_sat)
+print("DQI:", dqi.estimate_solution_quality(l=3))
+ ... WEIGHTS produces one row per right-hand side and keeps the weights in a separate weight
 
 ## Kaggle
 
 ### datasets (20)
 
+* `monishsoundarraj/tomesphere-v2026-08` (,  B, 2026-12-14T08:26:35.513000)
+  Tomesphere: 8.6M Papers with Full Text
 * `nicholasnassim/california-crash-data` (, 1031344 B, 2026-12-14T01:40:40.027000)
   California Intersection Crashes: The Accident Line
-* `monishsoundarraj/tomesphere-v2026-08` (, 417231762 B, 2026-12-13T16:02:46.960000)
-  Tomesphere: 8.6M Papers with Full Text
 * `auditdatalab/synthetic-sap-data-for-audit-analytics-lakeside` (, 5565255 B, 2026-12-13T14:37:29.393000)
   Synthetic SAP Data for Audit Analytics (Lakeside)
 * `mh0386/toys-images` (, 53485433 B, 2026-12-13T13:22:26.860000)

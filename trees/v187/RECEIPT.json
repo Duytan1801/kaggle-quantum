@@ -1,0 +1,37 @@
+{
+ "verdict": "V187-RECEIPT-PASS (best-of-all-known components: DQI 57eafc8020e7 \u2014 our window-rewrite variant, official default-salt receipt 305,008,064,991.04 = 0 value / 0 phase errors @102,400 shots, Q=900 (qcc-variants-screen kernel); 8-salt screen CLEAN AT 6/8 SALTS. invsqrt 4b5b3f864542b95d = 60,114.2470 (official local run, best tier). NEW BEST chemistry 0713afc3b41d0850 = 244,110,468.2975 (official local run 2026-12-14, -0.0598 vs e2791458, -26.23 vs the v175 baseline; mingkangyan one-norm refit, Apache-2.0). Displayed prediction 33.63506; hidden exact improved again for 113-team tie-breaks. Fallback ~33.58.)",
+ "shas_ok": true,
+ "measured_utc": "2026-12-14T10:27:52Z",
+ "portfolio": {
+  "dqi.kmb": "57eafc8020e726307c03fa9851847bc951d29afffbd74fcb1658d7f377aaaa8d",
+  "invsqrt.kmb": "4b5b3f864542b95d6b5ace20af0112ebf8bdc2374db48961df1fd1c3b6d19c9e",
+  "dfthcsos/submission.npz": "0713afc3b41d085087a1ca3ac3c136aed55b07b2f983e67099dad49b6e95b8b1"
+ },
+ "verifies": {
+  "dfthcsos": {
+   "status": "PASS",
+   "score": 244110468.29752713,
+   "num_qubits": 405,
+   "toffoli_count": 12862.0,
+   "note": "our official local run, npz 0713afc3b41d0850 (new best chem)"
+  },
+  "dqi": {
+   "status": "PASS",
+   "score": 305008064991.0372,
+   "value_errors": 0,
+   "phase_errors": 0,
+   "toffoli_count": 316096.41869140626,
+   "zero_failure_cost": 305008064991.0372,
+   "sha256": "57eafc8020e726307c03fa9851847bc951d29afffbd74fcb1658d7f377aaaa8d",
+   "source": "qcc-variants-screen official default-salt run"
+  },
+  "invsqrt": {
+   "status": "PASS",
+   "score": 60114.24702438171,
+   "num_qubits": 36,
+   "toffoli_count": 1432.8743677200896
+  }
+ },
+ "predicted_gm": "33.63506 displayed (hidden exact improved by the -0.06 chemistry); P(pass)~0.75; ~33.58 fallback",
+ "provenance": "DQI: our variant (kalidenaiarys v10 Apache-2.0 pipeline); invsqrt: areebbb (Apache-2.0); chemistry: mingkangyan seven-controls-with-one-norm-refit (Apache-2.0, 0713afc3b41d0850)"
+}

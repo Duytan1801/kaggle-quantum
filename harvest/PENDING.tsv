@@ -1,13 +1,20 @@
-kernel	kalidenaiarys/vqcc-33-63509-lb-seven-controls-for-invsqrt	2026-12-14 08:20:16	VQCC | 33.63509 LB | Seven Controls for InvSqrt	Kaliden Aiarys	2026-12-14T07:32:46.883000	comp-kernels
+dataset	zhurunda/vqcc-sota-tracker	2026-12-14 10:20:21	VQCC SOTA & Private-Salt Tracker	zhurunda	2026-12-14T10:16:15.250000	global-updated
+kernel	mingkangyan/vqcc-seven-controls-with-one-norm-refit	2026-12-14 10:20:20	VQCC Seven Controls with One Norm Refit	Mingkang YAN	2026-12-14T10:15:23.197000	comp-kernels
+kernel	kozykappa/vqcc-eight-control-crossfit-8-50e-8	2026-12-14 10:10:09	VQCC | Eight Control CrossFit +8.50e-8	Kydyrbek Kozykorpesh	2026-12-14T10:07:14.907000	comp-kernels
+kernel	manwithacat/the-real-150k-was-the-friends-we-made	2026-12-14 10:10:09	The Real $150K Was the Friends We Made	manwithacat	2026-12-14T10:04:43.947000	comp-kernels
+dataset	manwithacat/vqcc-apache-public-picks	2026-12-14 10:10:10	VQCC Apache Public Circuits: Current Picks	manwithacat	2026-12-14T10:04:04.987000	global-updated
+dataset	manwithacat/vqcc-apache-public-circuits	2026-12-14 10:20:24	VQCC public circuits (Apache-2.0)	manwithacat	2026-12-14T09:54:42.257000	search:vqcc
+kernel	sabreenelkamash/vqcc-slack-step-kink-audit-upstream-ops	2026-12-14 09:49:44	VQCC | Slack Step + Kink Audit (Upstream + Ops)	Sabreen Elkamash	2026-12-14T09:48:05.720000	comp-kernels
+kernel	areebbb/qai-beyond-the-quantum-frontier-33-63509	2026-12-14 09:35:44	QAI | Beyond the Quantum Frontier | 33.63509	Areeb Ali	2026-12-14T09:29:52.257000	comp-kernels
+kernel	evgendvorkin/google-quantum-ai-deep-eda-with-analogies	2026-12-14 09:05:09	🧠 Google Quantum AI | Deep EDA with Analogies	Дворкин Евгений Владимирович	2026-12-14T08:55:27.277000	comp-kernels
+dataset	evgendvorkin/proba-2	2026-12-14 08:54:59	SOL | Quantum Circuit Atlas	evgendvorkin	2026-12-14T08:50:41.933000	global-updated
+kernel	kalidenaiarys/vqcc-204-800-clean-dqi-tests-and-a-0-051-lb-drop	2026-12-14 09:49:44	VQCC | 204,800 Clean DQI Tests and a 0.051 LB Drop	Kaliden Aiarys	2026-12-14T08:49:00.290000	comp-kernels
 kernel	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	2026-12-14 06:18:05	VQCC EDA, errors, ablation, explainability, etc	Ghazaros Barseghyan	2026-12-14T06:09:06.967000	comp-kernels
 dataset	ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation	2026-12-14 06:18:10	VQCC 33.29009 portfolio and ablation parts	ghazarosbarseghyan91	2026-12-14T06:07:52.327000	search:qcc
-kernel	sabreenelkamash/vqcc-slack-step-kink-audit-upstream-ops	2026-12-14 05:47:21	VQCC | Slack Step + Kink Audit (Upstream + Ops)	Sabreen Elkamash	2026-12-14T05:37:27.327000	comp-kernels
 kernel	prvsiyan/quantum-circuit-compilation-visual-guide	2026-12-14 05:37:05	Quantum Circuit Compilation: Visual Guide	prvsiyan	2026-12-14T05:30:13.577000	comp-kernels
-dataset	manwithacat/vqcc-apache-public-circuits	2026-12-14 05:37:11	VQCC public circuits (Apache-2.0)	manwithacat	2026-12-14T05:14:37.073000	search:vqcc
 kernel	kozykappa/vqcc-crossfit-v2-adaptive-dqi-l-bfgs	2026-12-14 03:25:18	VQCC | CrossFit V2 + Adaptive DQI & L-BFGS	Kydyrbek Kozykorpesh	2026-12-14T03:15:47.237000	comp-kernels
 kernel	areebbb/qai-beyond-the-quantum-frontier-33-63508	2026-12-14 03:25:18	QAI | Beyond the Quantum Frontier | 33.63508	Areeb Ali	2026-12-14T03:12:40.137000	comp-kernels
 kernel	areebbb/qai-beyond-the-quantum-frontier-33-63341	2026-12-14 03:15:05	QAI | Beyond the Quantum Frontier | 33.63341	Areeb Ali	2026-12-14T03:12:40.137000	comp-kernels
-kernel	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-6351	2026-12-14 03:00:32	QCC | Past the One-Norm Kink | LB 33.6351	goodpjw2008	2026-12-14T02:53:18.020000	comp-kernels
 kernel	ozertuu/google-quantum-ai-vqcc-33-63509-sota-apex	2026-12-14 02:29:53	Google Quantum AI VQCC 33.63509 SOTA Apex	Ertuğrul Özer	2026-12-14T02:26:24.440000	comp-kernels
 dataset	ozertuu/quantum-sim-linalg-cache	2026-12-14 02:29:55	Quantum Sim Linalg Cache	ozertuu	2026-12-14T02:24:59.203000	global-updated
 kernel	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-6334	2026-12-14 01:44:36	QCC | Past the One-Norm Kink | LB 33.6334	goodpjw2008	2026-12-14T01:39:23.047000	comp-kernels
@@ -33,8 +40,6 @@ kernel	dionysuscamus/qcc-kink-v16-copy	2026-12-13 23:58:08	QCC Kink V16 Copy	Dio
 kernel	lucifer19/black-cat-quantum-heist-three-locks	2026-12-13 23:58:08	🐈‍⬛⚛️ Black Cat Quantum Heist | Three Locks	Krizsó Gergely	2026-12-13T12:18:22.413000	comp-kernels
 kernel	ozertuu/google-quantum-ai-vqcc-33-63287-sota-apex	2026-12-13 23:46:57	Google Quantum AI VQCC 33.63287 SOTA Apex	ozertuu	2026-12-13T11:48:16.110000	user:ozertuu
 kernel	kalidenaiarys/vqcc-33-63299-lb-apex-adaptive-invsqrt-dqi	2026-12-13 23:58:08	VQCC | 33.63299 LB | Apex Adaptive InvSqrt + DQI	Kaliden Aiarys	2026-12-13T11:44:34.600000	comp-kernels
-kernel	evgendvorkin/google-quantum-ai-deep-eda-with-analogies	2026-12-13 23:58:08	🧠 Google Quantum AI | Deep EDA with Analogies	Дворкин Евгений Владимирович	2026-12-13T10:04:50.150000	comp-kernels
-dataset	evgendvorkin/proba-2	2026-12-13 09:34:27	SOL | Quantum Circuit Atlas	evgendvorkin	2026-12-13T09:32:40.483000	global-updated
 kernel	kalidenaiarys/vqcc-33-63287-lb-apex-adaptive-invsqrt-dqi	2026-12-13 08:29:18	VQCC | 33.63287 LB | Apex Adaptive InvSqrt + DQI	Kaliden Aiarys	2026-12-13T07:42:47.993000	comp-kernels
 kernel	kalidenaiarys/vqcc-33-63281-lb-apex-adaptive-invsqrt-dqi	2026-12-13 07:44:11	VQCC | 33.63281 LB | Apex Adaptive InvSqrt + DQI	Kaliden Aiarys	2026-12-13T07:42:47.993000	comp-kernels
 kernel	mzishran/google-quantum-ai-certified-toffoli-cancellation	2026-12-13 07:23:46	Google Quantum AI | Certified Toffoli Cancellation	Mirza Ishran	2026-12-13T07:14:35.203000	comp-kernels

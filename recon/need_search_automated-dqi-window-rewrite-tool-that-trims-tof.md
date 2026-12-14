@@ -1,11 +1,10 @@
 # Model-driven search: automated DQI window-rewrite tool that trims Toffolis and re-verifies at multiple salts
 
-run 2026-12-14 07:59:38 (UTC) — `harness/need_search.py`
+run 2026-12-14 09:37:53 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
-* **2209.15193** — Quantum Fourier Addition, Simplified to Toffoli Addition
-  *Quantum addition circuits are considered being of two types: 1) Toffolli-adder circuits which use only classical reversible gates (CNOT and Toffoli), and 2) QFT-adder circuits based on the quantum Fourier transformation. We present the first systematic translation of the QFT-addi… [truncated]*
+*nothing new — every hit is already in `work/LIT_CACHE.md` or the seen-state.*
 
 ## Source repos (github) — generator + evaluator leads
 
@@ -25,65 +24,13 @@ run 2026-12-14 07:59:38 (UTC) — `harness/need_search.py`
 
 - **QHDL** (scripts/qhdl.py + scripts/qhdl\_\*.py): one agent-facing command line that answers questions about a .kmb /.kmx circuit (width peak, executed Toffolis, what a block of o
 
-* [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  Write a Python program that builds a reversible circuit; the arena proves it correct on thousands of random inputs and scores it by Toffolis × qubits. No quantum computer, no dependencies.
-
-In seven of eight tasks the discovered circuits beat the state of the art in both Toffoli count and qubit coun
+* [MonitSharma/elliptic_curve_dsa](https://github.com/MonitSharma/elliptic_curve_dsa) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  The all-input constructor contract has fourteen raw inputs: six accumulator bits, three E bits, three Nm bits and the two shift controls. Its outputs are the 21 correction fields, six low result bits and the carry into bit six. All 16,384 input states satisfy the arithmetic/carry identities. The
 
 ## Kaggle
 
-### datasets (20)
+### datasets (0)
 
-* `pablodiegoo/google-quantum-compilation-verified-circuits-atlas` (, 31503 B, 2026-12-14T06:27:16.477000)
-  Google Quantum Verified Circuits Atlas
-* `ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation` (, 2553855294 B, 2026-12-14T06:07:52.327000)
-  VQCC 33.29009 portfolio and ablation parts
-* `manwithacat/vqcc-apache-public-circuits` (, 13344800567 B, 2026-12-14T05:14:37.073000)
-  VQCC public circuits (Apache-2.0)
-* `manwithacat/vqcc-apache-public-picks` (, 173913593 B, 2026-12-14T04:19:01.300000)
-  VQCC Apache Public Circuits: Current Picks
-* `prvsiyan/vqcc-frontier-components` (, 159322180 B, 2026-12-14T03:59:53.910000)
-  VQCC verified components, V60 and tables
-* `ozertuu/quantum-sim-linalg-cache` (, 159318191 B, 2026-12-14T02:24:59.203000)
-  Quantum Sim Linalg Cache
-* `manwithacat/vqcc-chemistry-negative-results` (, 489219 B, 2026-12-13T17:12:47.337000)
-  VQCC Negative Results
-* `rdaccel/qcc-33-63239-bundle-areebbb` (, 159349897 B, 2026-12-13T13:51:13.260000)
-  QCC 33.63239 bundle (areebbb)
-* `evgendvorkin/proba-2` (, 159421543 B, 2026-12-13T09:32:40.483000)
-  SOL | Quantum Circuit Atlas
-* `kutomiy/vqcc-parent-dqi-apex-chemistry-archive` (, 159352387 B, 2026-12-13T00:45:09.993000)
-  VQCC parent DQI + Apex V5 chemistry archive
-* `franciscoangulo/fran-quantum-lab-blender-and-slides` (, 6273287 B, 2026-12-11T12:51:58.860000)
-  Fran Quantum Lab - Blender and Slides
-* `rdaccel/qcc-33-62699-bundle-areebbb` (, 159330365 B, 2026-12-10T05:54:13.197000)
-  QCC 33.62699 bundle (areebbb)
-* `manwithacat/vqcc-own-circuit-generators` (, 178448188 B, 2026-12-09T03:17:39.270000)
-  VQCC public circuit generators
-* `manvenderraparia/vqcc-33-62344-submission-and-negative-results` (, 123669792 B, 2026-12-06T19:59:19.877000)
-  VQCC 33.62344 submission + negative results
-* `rdaccel/qcc-33-62343-bundle-ozertuu` (, 159246735 B, 2026-12-05T02:39:46.187000)
-  QCC 33.62343 bundle (ozertuu)
-* `asteriospanoras/qcc-circuit-atlas` (, 1198676136 B, 2026-12-04T22:31:18.880000)
-  QCC Circuit Atlas + Verified Refit Toolkit
-* `manwithacat/vqcc-hedge-wizardry` (, 542182245 B, 2026-12-03T01:07:02.540000)
-  VQCC Hedge Wizardry
-* `konradbhopenottaken/qcc-light-mu-selector-dqi` (, 85887684 B, 2026-12-02T15:03:01.270000)
-  QCC light MU selector DQI
-* `rdaccel/qcc-33-40543-bundle-areebbb` (, 159300423 B, 2026-12-02T12:17:39.620000)
-  QCC 33.40543 bundle (areebbb)
-* `adisak/vqcc-dqi-failed-shot-audit-48-salts` (, 4517 B, 2026-12-02T06:38:42.870000)
-  VQCC DQI Failed-Shot Audit (48 Salts)
-### kernels (5)
+### kernels (0)
 
-* `ozertuu/25-295-i-m-better-verified-sota-portfolio` (Ertuğrul Özer,  B, 2026-11-10T23:39:53.150000)
-  25.295+ I'M BETTER! | Verified SOTA Portfolio
-* `syed3000/vqcc-24-43-portfolio` (Syed Asad Ali,  B, 2026-11-03T17:34:47.623000)
-  VQCC 24.43 Portfolio
-* `anglolodorf/qcc-agentic-qwen-sota-portfolio` (ANGOUAH,  B, 2026-11-03T12:45:11.470000)
-  QCC Agentic Qwen SOTA Portfolio
-* `jeffemerson/28-071-44-qubit-stack-our-and-merge-cut` (jeff emerson,  B, 2026-11-15T19:34:03.920000)
-  28.071: 44-Qubit Stack + Our AND-Merge Cut
-* `avikdas567/fiat-shamir-quantum-subroutine-spacetime-co-design` (Avik Das,  B, 2026-11-15T18:46:02.507000)
-  Fiat-Shamir Quantum Subroutine Spacetime Co-Design
 
