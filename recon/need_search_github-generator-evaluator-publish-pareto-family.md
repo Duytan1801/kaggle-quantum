@@ -1,6 +1,6 @@
 # Model-driven search: github generator evaluator publish Pareto family of DQI decoder circuits trading qubits for Toffolis
 
-run 2026-12-15 06:03:47 (UTC) — `harness/need_search.py`
+run 2026-12-15 06:27:00 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -14,6 +14,11 @@ run 2026-12-15 06:03:47 (UTC) — `harness/need_search.py`
 * [cotrum/BFWHT-DQI](https://github.com/cotrum/BFWHT-DQI) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   The repository contains the complete seven-stage DQI circuit, backend-free exact state calculations, gate-level Qiskit construction, decoder resource accounting, one deterministic example, and focused tests. ... As a representative operation-count estimate, for $n=64$ $n=64$, $m=2^{21}$ $m=2^ {21}$,
 
+* [BCG-X-Official/dqi](https://github.com/BCG-X-Official/dqi) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  Develop a detailed **quantum circuit implementation** of the Decoded Quantum Interferometry (DQI) algorithm using a **quantum version of belief propagation**, a heuristic algorithm for decoding LDPC codes.
+
+- Implements a **full quantum-circuit realization of DQI**, including a **quantum binary beli
+
 * [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   Clifford gates are free. 
 
@@ -21,11 +26,6 @@ run 2026-12-15 06:03:47 (UTC) — `harness/need_search.py`
 | khattar-eea | baseline: Khattar et al. (2025) | 5,125,070 | 1,938 | 9.93×10⁹ |
 
 The discovered circuit uses 12× fewer Toffolis and 5.2% fewer qubits than the baseline, a 12× lower TQ-cost. The accompanying
-
-* [BCG-X-Official/dqi](https://github.com/BCG-X-Official/dqi) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  Develop a detailed **quantum circuit implementation** of the Decoded Quantum Interferometry (DQI) algorithm using a **quantum version of belief propagation**, a heuristic algorithm for decoding LDPC codes.
-
-- Implements a **full quantum-circuit realization of DQI**, including a **quantum binary beli
 
 * [lfd/qce2026-dqi-tutorial](https://github.com/lfd/qce2026-dqi-tutorial) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   DQI performance estimation in both the perfect and imperfect decoding regimes
@@ -39,14 +39,14 @@ print("DQI:", dqi.estimate_solution_quality(l = 3))
 
 ### datasets (20)
 
+* `nicholasnassim/california-crash-data` (, 1733449 B, 2026-12-15T06:12:08.800000)
+  California Intersection Crashes: The Accident Line
 * `sudheervallandas/policyswapbench` (, 124410 B, 2026-12-15T01:53:10.487000)
   PolicySwapBench: Guardrail Policy-Swap Benchmark
 * `zubairhussain786/pixelforge-stock15-sample-training` (, 42225325 B, 2026-12-14T20:23:42.803000)
   PixelForge Stock-15 Sample Training Package
 * `monishsoundarraj/tomesphere-v2026-08` (, 140265173104 B, 2026-12-14T08:26:35.513000)
   Tomesphere: 8.6M Papers with Full Text
-* `nicholasnassim/california-crash-data` (, 1031344 B, 2026-12-14T01:40:40.027000)
-  California Intersection Crashes: The Accident Line
 * `auditdatalab/synthetic-sap-data-for-audit-analytics-lakeside` (, 5565255 B, 2026-12-13T14:37:29.393000)
   Synthetic SAP Data for Audit Analytics (Lakeside)
 * `mh0386/toys-images` (, 53485433 B, 2026-12-13T13:22:26.860000)

@@ -2546,3 +2546,6 @@ To search for one, try 'kaggle search <query>'.
 2026-12-15 02:32:52	kutomiy/vqcc-submit-seven-controls-v2-with-0713afc3-table	research-ledger	third-party reuse of our 0713afc3 chemistry (LIT_CACHE 113), superseded by 2aa24095 (−4.16, row 114)
 2026-12-15 02:46:48	jinusun/vqcc-lb-33-63554-slack-step-kink-audit	research-ledger	33.63554 = same frontier architecture (e24f98be + e7528f56 + 2aa24095-tier), another draw; no new components
 2026-12-15 02:46:48	alexchilton/33-64-lb-which-circuits-survive-private-salt	adopted-knowledge	Aldemir parity mechanism (8 parities of a linear code on 3 windows, 318,905 triples) explains salt robustness; e24f98be board cost est 305,005,644,719; LIT_CACHE row 115
+2026-12-15 06:49:58	varianceofx/vqcc-quadratic-exponent-filter	research-ledger	tree = de246c DQI + c9d357ce invsqrt (SAME as ours) + b7a04382 chem (older than our 18cf9188); no new components
+2026-12-15 06:49:58	omralinovtllama/vqcc-chemistry-refit-assignment-guard-c-u	research-ledger	component b5b4ef3d = 244,110,466.348 (0.02 worse than our 297446ad/18cf9188 = 244,110,466.327); already superseded
+2026-12-15 06:49:58	manwithacat/vqcc-apache-public-picks	research-ledger	picks refresh 06:22: confirms our 3 components are the ranked best (ce644eb0 clean DQI, c9d357ce 60,096.264, 2aa24095/297446ad chemistry)

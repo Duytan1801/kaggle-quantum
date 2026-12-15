@@ -1,5 +1,6 @@
+kernel	dennis6886/qcc-verified-circuit-refit-lab	2026-12-15 06:47:33	QCC | Verified Circuit Refit Lab	奶龙	2026-12-15T06:47:01.913000	comp-kernels
+kernel	manwithacat/the-real-150k-was-the-friends-we-made	2026-12-15 06:22:32	The Real $150K Was the Friends We Made	manwithacat	2026-12-15T06:18:09.413000	comp-kernels
 dataset	ozertuu/quantum-sim-linalg-cache	2026-12-15 05:51:55	Quantum Sim Linalg Cache	ozertuu	2026-12-15T05:49:33.183000	global-updated
-kernel	omralinovtllama/vqcc-chemistry-refit-assignment-guard-c-u	2026-12-15 05:31:30	VQCC chemistry refit assignment guard (C&U)	Omralinov Tamerlan	2026-12-15T05:27:39.570000	comp-kernels
 kernel	kalidenaiarys/vqcc-33-63554-lb-seven-controls-dqi-audit	2026-12-15 05:31:30	VQCC | 33.63554 LB | Seven Controls + DQI Audit	Kaliden Aiarys	2026-12-15T04:17:59.767000	comp-kernels
 kernel	kalidenaiarys/vqcc-33-63550-lb-seven-controls-for-invsqrt	2026-12-15 04:24:35	VQCC | 33.63550 LB | Seven Controls for InvSqrt	Kaliden Aiarys	2026-12-15T04:17:59.767000	comp-kernels
 kernel	lestep/vqcc-hybrid-v36	2026-12-15 01:15:55	VQCC  Hybrid V36	Leonid Stepanov	2026-12-15T01:15:31.800000	comp-kernels
@@ -8,8 +9,6 @@ kernel	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-6355	2026-12-15 01:05:41	QCC
 kernel	orecord/quantum-circuit-compilation-pipeline	2026-12-15 01:05:41	Quantum circuit compilation pipeline 	Or4k2!	2026-12-15T00:51:45.737000	comp-kernels
 dataset	manwithacat/vqcc-apache-public-circuits	2026-12-14 23:47:30	VQCC public circuits (Apache-2.0)	manwithacat	2026-12-14T21:41:30.393000	user:manwithacat
 kernel	atakanaldemir/qcc-cost-surface-and-phase-checks	2026-12-14 23:59:46	QCC: Cost Surface and Phase Checks	Atakan Aldemir	2026-12-14T21:18:46.820000	comp-kernels
-kernel	manwithacat/the-real-150k-was-the-friends-we-made	2026-12-14 23:59:46	The Real $150K Was the Friends We Made	manwithacat	2026-12-14T20:42:48.687000	comp-kernels
-dataset	manwithacat/vqcc-apache-public-picks	2026-12-14 23:47:30	VQCC Apache Public Circuits: Current Picks	manwithacat	2026-12-14T20:41:38.987000	user:manwithacat
 kernel	lucifer19/black-cat-quantum-heist-three-locks	2026-12-14 23:47:21	🐈‍⬛⚛️ Black Cat Quantum Heist | Three Locks	lucifer19	2026-12-14T20:10:07.910000	user:lucifer19
 kernel	prvsiyan/quantum-circuit-compilation-visual-guide	2026-12-14 23:48:42	Quantum Circuit Compilation: Visual Guide	prvsiyan	2026-12-14T20:06:59.177000	user:prvsiyan
 kernel	mzishran/google-quantum-ai-inverse-triangle-fusion	2026-12-14 23:47:56	Google Quantum AI | Inverse Triangle Fusion	mzishran	2026-12-14T19:18:51.247000	user:mzishran

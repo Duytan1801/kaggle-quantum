@@ -1,6 +1,6 @@
 # Model-driven search: automated DQI window-rewrite tool that trims Toffolis and re-verifies at multiple salts
 
-run 2026-12-15 06:03:54 (UTC) — `harness/need_search.py`
+run 2026-12-15 06:27:09 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -16,6 +16,9 @@ run 2026-12-15 06:03:54 (UTC) — `harness/need_search.py`
 | ローカルDQIコスト | 359753461767.22644 |
 | 信頼度設定 / salt / seed | log2\_delta=-128 / 空文字 / 既定値 | ... 元回路の平均Toffoli数382599.9932617188に対し、v2は382115.5671582031で、平均 484.426103515625 Toffoli削減、DQIコスト0.1266142478%改善 です。内訳は無条件のCCX削減480と、gauge変更による平均4.426103515625です。比較にはv2の通常の回路
 
+* [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  This repository provides an implementation of the Decoded Quantum Interferometry (DQI) algorithm originally introduced in arXiv:2408.08292. Detailed implementation choices, performance benchmarks, and extensions are described in our paper "Quantum Circuit Design for Decoded Quantum Interferometry" (
+
 * [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   Write a Python program that builds a reversible circuit; the arena proves it correct on thousands of random inputs and scores it by Toffolis × qubits. No quantum computer, no dependencies.
 
@@ -25,19 +28,16 @@ In seven of eight tasks the discovered circuits beat the state of the art in bot
   - **QHDL** (scripts/qhdl.py + scripts/qhdl\_\*.py): one agent-facing command line that answers questions about a .kmb /.kmx circuit (width peak, executed Toffolis, what a block of ops computes, rewrite targets) and prints every answer as one JSON envelope with an evidence tier and a rerun command.
  
 
-* [MonitSharma/elliptic_curve_dsa](https://github.com/MonitSharma/elliptic_curve_dsa) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  The all-input constructor contract has fourteen raw inputs: six accumulator bits, three E bits, three Nm bits and the two shift controls. Its outputs are the 21 correction fields, six low result bits and the carry into bit six. All 16,384 input states satisfy the arithmetic/carry identities. The
-
 ## Kaggle
 
 ### datasets (20)
 
+* `manwithacat/vqcc-apache-public-picks` (, 174001382 B, 2026-12-15T06:17:29.877000)
+  VQCC Apache Public Circuits: Current Picks
 * `ozertuu/quantum-sim-linalg-cache` (, 159348195 B, 2026-12-15T05:49:33.183000)
   Quantum Sim Linalg Cache
 * `manwithacat/vqcc-apache-public-circuits` (, 13671603898 B, 2026-12-14T21:41:30.393000)
   VQCC public circuits (Apache-2.0)
-* `manwithacat/vqcc-apache-public-picks` (, 173990810 B, 2026-12-14T20:41:38.987000)
-  VQCC Apache Public Circuits: Current Picks
 * `prvsiyan/vqcc-frontier-components` (, 159352445 B, 2026-12-14T18:23:20.043000)
   VQCC verified components, V60 and tables
 * `evgendvorkin/proba-2` (, 159407217 B, 2026-12-14T08:50:41.933000)

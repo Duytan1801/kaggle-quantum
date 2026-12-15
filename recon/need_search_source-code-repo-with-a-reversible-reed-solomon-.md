@@ -1,6 +1,6 @@
 # Model-driven search: source-code repo with a reversible Reed-Solomon decoder generator and exact evaluator to turn into a DQI circuit candidate
 
-run 2026-12-15 06:03:42 (UTC) — `harness/need_search.py`
+run 2026-12-15 06:26:50 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -19,6 +19,9 @@ run 2026-12-15 06:03:42 (UTC) — `harness/need_search.py`
 * [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   This repository provides an implementation of the Decoded Quantum Interferometry (DQI) algorithm originally introduced in arXiv:2408.08292. Detailed implementation choices, performance benchmarks, and extensions are described in our paper "Quantum Circuit Design for Decoded Quantum Interferometry" (
 
+* [MaricelPS/verifiable-quantum-compilation](https://github.com/MaricelPS/verifiable-quantum-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  GitHub - MaricelPS/verifiable-quantum-compilation: Own circuits for the Google Quantum AI verifiable compilation challenge: FeMoCo Hamiltonian compression, 1/√x phasing and a tower-field Reed–Solomon decoder for DQI. Score 2.27.  ... Own circuits for the Google Quantum AI verifiable compilation chal
+
 * [nimrody/rs](https://github.com/nimrody/rs) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
    * Generate the coefficients of a Reed-Solomon generator
  * polynomial of degree n (n = 2t).
@@ -29,9 +32,6 @@ run 2026-12-15 06:03:42 (UTC) — `harness/need_search.py`
  * So we use the recursion:
  * The degree of the generator polynomial is b = n-k
  *   c(x) = m(x)g(x) = c[0] + c[1
-
-* [MaricelPS/verifiable-quantum-compilation](https://github.com/MaricelPS/verifiable-quantum-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  GitHub - MaricelPS/verifiable-quantum-compilation: Own circuits for the Google Quantum AI verifiable compilation challenge: FeMoCo Hamiltonian compression, 1/√x phasing and a tower-field Reed–Solomon decoder for DQI. Score 2.27.  ... Own circuits for the Google Quantum AI verifiable compilation chal
 
 ## Kaggle
 

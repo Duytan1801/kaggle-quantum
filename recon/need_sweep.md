@@ -1,4 +1,4 @@
-# Need-driven search sweep — 2026-12-15 06:03 UTC
+# Need-driven search sweep — 2026-12-15 06:26 UTC
 
 `harness/need_sweep.py` · **5 needs** (0 duplicates dropped)
 
@@ -26,8 +26,8 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 * [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [fnazmul/Decoder_Reed_Solomon](https://github.com/fnazmul/Decoder_Reed_Solomon) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [nimrody/rs](https://github.com/nimrody/rs) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [MaricelPS/verifiable-quantum-compilation](https://github.com/MaricelPS/verifiable-quantum-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [nimrody/rs](https://github.com/nimrody/rs) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * `aslanahmedov/self-driving-carbehavioural-cloning` (, 18420532 B, 2026-12-15T03:23:23.623000)
 * `sudheervallandas/policyswapbench` (, 124410 B, 2026-12-15T01:53:10.487000)
 * `plastictime/open-source-ai-github-weekly-tracker` (, 22872992 B, 2026-12-14T17:29:06.183000)
@@ -39,12 +39,12 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 
 * [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [cotrum/BFWHT-DQI](https://github.com/cotrum/BFWHT-DQI) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [BCG-X-Official/dqi](https://github.com/BCG-X-Official/dqi) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [lfd/qce2026-dqi-tutorial](https://github.com/lfd/qce2026-dqi-tutorial) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* `nicholasnassim/california-crash-data` (, 1733449 B, 2026-12-15T06:12:08.800000)
 * `sudheervallandas/policyswapbench` (, 124410 B, 2026-12-15T01:53:10.487000)
 * `zubairhussain786/pixelforge-stock15-sample-training` (, 42225325 B, 2026-12-14T20:23:42.803000)
-* `monishsoundarraj/tomesphere-v2026-08` (, 140265173104 B, 2026-12-14T08:26:35.513000)
 
 ## 4. [NEEDS.tsv] automated DQI window-rewrite tool that trims Toffolis and re-verifies at multiple salts
 *why:* lane: salt-robust cheaper DQI (row 109); kalidenaiarys 46b9->de246c lineage proves the lever
@@ -53,12 +53,12 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 
 * [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [corcondor/gvqcc](https://github.com/corcondor/gvqcc) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [manwithacat/vqcc-tools](https://github.com/manwithacat/vqcc-tools) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [MonitSharma/elliptic_curve_dsa](https://github.com/MonitSharma/elliptic_curve_dsa) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* `manwithacat/vqcc-apache-public-picks` (, 174001382 B, 2026-12-15T06:17:29.877000)
 * `ozertuu/quantum-sim-linalg-cache` (, 159348195 B, 2026-12-15T05:49:33.183000)
 * `manwithacat/vqcc-apache-public-circuits` (, 13671603898 B, 2026-12-14T21:41:30.393000)
-* `manwithacat/vqcc-apache-public-picks` (, 173990810 B, 2026-12-14T20:41:38.987000)
 
 ## 5. [NEEDS.tsv] a concrete reversible-circuit synthesis tool (e-graph/SMT/ANF) that can build an in-place GF(256) syndrome/BM block at Q<=865, T<=317k
 *why:* ALL public components measured and closed; harness can find/verify but cannot GENERATE a decoder — rows 16/26 measured N
@@ -67,8 +67,8 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 
 * [dmitry-zakablukov/ReversibleLogicGenerator](https://github.com/dmitry-zakablukov/ReversibleLogicGenerator) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [RiscInside/egraph-smt-bv](https://github.com/RiscInside/egraph-smt-bv) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [TanmayManjunath/syrec](https://github.com/TanmayManjunath/syrec) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [Gy-Hu/E-Syn](https://github.com/Gy-Hu/E-Syn) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [TanmayManjunath/syrec](https://github.com/TanmayManjunath/syrec) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [Flians/eLogic](https://github.com/Flians/eLogic) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * `motherofdata/smpd-data` (, 6752907 B, 2026-12-08T14:15:04.020000)
 * `emailshelp/email-provider-settings-imap-pop3-and-smtp` (, 2978 B, 2026-12-04T11:14:32.727000)
