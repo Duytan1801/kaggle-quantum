@@ -1,6 +1,6 @@
 # Model-driven search: a concrete reversible-circuit synthesis tool (e-graph/SMT/ANF) that can build an in-place GF(256) syndrome/BM block at Q<=865, T<=317k
 
-run 2026-12-15 06:27:20 (UTC) — `harness/need_search.py`
+run 2026-12-15 07:45:22 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -12,6 +12,9 @@ run 2026-12-15 06:27:20 (UTC) — `harness/need_search.py`
   <tr><td colspan="2">synthesis-result</td><td>synthesis-result</td><td>Circuits were added for the 'permanent' function</td><td>11 years ago</td></tr>
 <tr><td colspan="2">test</td><td>test</td><td>Circuits were added for the 'permanent' function</td><td>11 years ago</td></tr>
 <tr><td colspan="2">tool
+
+* [TanmayManjunath/syrec](https://github.com/TanmayManjunath/syrec) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  A tool for HDL-based synthesis of reversible circuits developed by the Chair for Design Automation at the Technical University of Munich. The SyReC Synthesizer is part of the Munich Quantum Toolkit (MQT) and builds upon our quantum functionality representation (QFR). ... The SyReC Synthesizer is ava
 
 * [RiscInside/egraph-smt-bv](https://github.com/RiscInside/egraph-smt-bv) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   RiscInside / egraph-smt-bv Public
@@ -32,15 +35,6 @@ With the help of yosys, egra
 
 ### For alpha version
 1. Convert the circui
-
-* [TanmayManjunath/syrec](https://github.com/TanmayManjunath/syrec) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  A tool for HDL-based synthesis of reversible circuits developed by the Chair for Design Automation at the Technical University of Munich. The SyReC Synthesizer is part of the Munich Quantum Toolkit (MQT) and builds upon our quantum functionality representation (QFR). ... The SyReC Synthesizer is ava
-
-* [Flians/eLogic](https://github.com/Flians/eLogic) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  This project implements and compares different approaches for Majority-Inverter Graph (MIG) optimization, including traditional methods and novel e-graph-based techniques. ... - pygraphviz
-- pydot
-- circuitgraph ... --config-setting="--global-option=build_ext" \
---config-setting="--global-option=-I$
 
 ## Kaggle
 

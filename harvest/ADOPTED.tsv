@@ -2549,3 +2549,7 @@ To search for one, try 'kaggle search <query>'.
 2026-12-15 06:49:58	varianceofx/vqcc-quadratic-exponent-filter	research-ledger	tree = de246c DQI + c9d357ce invsqrt (SAME as ours) + b7a04382 chem (older than our 18cf9188); no new components
 2026-12-15 06:49:58	omralinovtllama/vqcc-chemistry-refit-assignment-guard-c-u	research-ledger	component b5b4ef3d = 244,110,466.348 (0.02 worse than our 297446ad/18cf9188 = 244,110,466.327); already superseded
 2026-12-15 06:49:58	manwithacat/vqcc-apache-public-picks	research-ledger	picks refresh 06:22: confirms our 3 components are the ranked best (ce644eb0 clean DQI, c9d357ce 60,096.264, 2aa24095/297446ad chemistry)
+2026-12-15 07:18:41	dennis6886/qcc-verified-circuit-refit-lab	research-ledger	chem 55218285 = 244,110,466.426 (our official run), 0.10 worse than our 18cf9188 (244,110,466.327); DQI e24f98be older than ce644eb0; nothing new
+2026-12-15 07:18:41	kalidenaiarys/vqcc-33-63554-lb-seven-controls-dqi-audit	research-ledger	already adopted its new chemistry 18cf9188 (244,110,466.327) into v197; its DQI/invsqrt are superseded
+2026-12-15 07:18:41	manwithacat/the-real-150k-was-the-friends-we-made	research-ledger	picks manager refresh, no new components
+2026-12-15 07:44:18	manwithacat/vqcc-apache-public-circuits	research-ledger	refresh 07:42; picks index confirms our ce644eb0/c9d357ce/297446ad are the ranked best; blob download raced (could be retried)
