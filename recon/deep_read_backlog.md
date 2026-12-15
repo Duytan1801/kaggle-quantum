@@ -1,6 +1,6 @@
 # DEEP-READ COVERAGE
 
-- ledger rows: 134; deep-read: 29/134 deep-read (21%)
+- ledger rows: 135; deep-read: 29/135 deep-read (21%)
 - abstract-closed on-lane backlog: 34 (ranked below)
 
 - 6 [GEN] 1206.5236 — Exact synthesis of single-qubit unitaries (KMM) | ABS

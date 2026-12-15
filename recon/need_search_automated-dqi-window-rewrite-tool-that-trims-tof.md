@@ -1,6 +1,6 @@
 # Model-driven search: automated DQI window-rewrite tool that trims Toffolis and re-verifies at multiple salts
 
-run 2026-12-15 09:49:10 (UTC) — `harness/need_search.py`
+run 2026-12-15 10:06:09 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -32,7 +32,7 @@ In seven of eight tasks the discovered circuits beat the state of the art in bot
 
 ### datasets (20)
 
-* `manwithacat/vqcc-apache-public-picks` (, 174010727 B, 2026-12-15T09:35:50.060000)
+* `manwithacat/vqcc-apache-public-picks` (, 173881645 B, 2026-12-15T10:04:21.847000)
   VQCC Apache Public Circuits: Current Picks
 * `manwithacat/vqcc-apache-public-circuits` (, 13836308152 B, 2026-12-15T07:15:32.417000)
   VQCC public circuits (Apache-2.0)

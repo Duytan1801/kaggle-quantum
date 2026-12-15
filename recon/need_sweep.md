@@ -1,4 +1,4 @@
-# Need-driven search sweep — 2026-12-15 09:48 UTC
+# Need-driven search sweep — 2026-12-15 10:05 UTC
 
 `harness/need_sweep.py` · **5 needs** (0 duplicates dropped)
 
@@ -56,7 +56,7 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 * [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [manwithacat/vqcc-tools](https://github.com/manwithacat/vqcc-tools) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* `manwithacat/vqcc-apache-public-picks` (, 174010727 B, 2026-12-15T09:35:50.060000)
+* `manwithacat/vqcc-apache-public-picks` (, 173881645 B, 2026-12-15T10:04:21.847000)
 * `manwithacat/vqcc-apache-public-circuits` (, 13836308152 B, 2026-12-15T07:15:32.417000)
 * `ozertuu/quantum-sim-linalg-cache` (, 159348195 B, 2026-12-15T05:49:33.183000)
 

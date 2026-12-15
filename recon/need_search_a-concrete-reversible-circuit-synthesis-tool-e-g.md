@@ -1,6 +1,6 @@
 # Model-driven search: a concrete reversible-circuit synthesis tool (e-graph/SMT/ANF) that can build an in-place GF(256) syndrome/BM block at Q<=865, T<=317k
 
-run 2026-12-15 09:49:22 (UTC) — `harness/need_search.py`
+run 2026-12-15 10:06:18 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
