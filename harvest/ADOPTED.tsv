@@ -2541,3 +2541,8 @@ To search for one, try 'kaggle search <query>'.
 2026-12-14 09:17:55	manwithacat/vqcc-apache-public-picks	research-ledger	picks refresh 09:05; check at next adoption cycle
 2026-12-14 09:17:55	prvsiyan/vqcc-frontier-components	research-ledger	components refresh 08:44; known frontier bytes
 2026-12-14 09:17:55	goodpjw2008/deep-eda	research-ledger	EDA analysis kernel; no components
+2026-12-15 02:32:52	jinusun/vqcc-lb-33-63565-slack-step-kink-audit	adopted-knowledge	their 33.63565 tree = e24f98be + e7528f56 + 2cd1e4fe; we adopted e7528f56 (new best invsqrt 60,111.997) and paired it with our cheaper DQI + better chem (v193, 33.635604 predicted)
+2026-12-15 02:32:52	practricia/qcc-v7-public-frontier-33-63550	research-ledger	same frontier architecture (e24f98be + e7528f56 + 2cd1e4fe); 33.63550 lucky close to v193 prediction; no new components
+2026-12-15 02:32:52	kutomiy/vqcc-submit-seven-controls-v2-with-0713afc3-table	research-ledger	third-party reuse of our 0713afc3 chemistry (LIT_CACHE 113), superseded by 2aa24095 (−4.16, row 114)
+2026-12-15 02:46:48	jinusun/vqcc-lb-33-63554-slack-step-kink-audit	research-ledger	33.63554 = same frontier architecture (e24f98be + e7528f56 + 2aa24095-tier), another draw; no new components
+2026-12-15 02:46:48	alexchilton/33-64-lb-which-circuits-survive-private-salt	adopted-knowledge	Aldemir parity mechanism (8 parities of a linear code on 3 windows, 318,905 triples) explains salt robustness; e24f98be board cost est 305,005,644,719; LIT_CACHE row 115

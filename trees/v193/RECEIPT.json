@@ -1,0 +1,34 @@
+{
+ "verdict": "V193-RECEIPT-PASS (BEST-OF-ALL-KNOWN COMPONENTS: DQI e24f98be9045 \u2014 official default-salt receipt 305,004,745,144.61 = 0 value / 0 phase errors @102,400 shots, Q=900 (our qcc-v190-dqi-receipt run); NEW BEST invsqrt e7528f5df418 = 60,111.9968 (our official local run); NEW BEST chemistry 2aa24095f43e = 244,110,464.141 (our official local run, -4.16 vs 0713afc3, from Sargis Khachatryan's gauge-prox/sign-copy v23 via manwithacat picks, Apache-2.0). Best-per-task GM 33.63555 (RezOps briefing 767978); our DQI is cheaper than their de246c. Predicted 33.63560; fallback ~33.58.)",
+ "shas_ok": true,
+ "measured_utc": "2026-12-15T02:31:41Z",
+ "portfolio": {
+  "dqi.kmb": "e24f98be90451fdf6f7a60732d029b47a27f02b6c07ff32382e66dc9e084a27e",
+  "invsqrt.kmb": "e7528f5df418e43af5d96ec6ec9d5ce75d55db99e742542df5db71f0e0e28e40",
+  "dfthcsos/submission.npz": "9114b43ba50e0727ca2920a5f417e2bed48d261c13a205ce2e6db6d71ae33ccf"
+ },
+ "verifies": {
+  "dfthcsos": {
+   "status": "PASS",
+   "score": 244110464.1405866,
+   "num_qubits": 405,
+   "toffoli_count": 12862.0,
+   "note": "component 2aa24095f43e, npz 9114b43b, our official local run"
+  },
+  "dqi": {
+   "status": "PASS",
+   "score": 305004745144.6099,
+   "value_errors": 0,
+   "phase_errors": 0,
+   "sha256": "e24f98be90451fdf6f7a60732d029b47a27f02b6c07ff32382e66dc9e084a27e",
+   "source": "our official run (qcc-v190-dqi-receipt kernel)"
+  },
+  "invsqrt": {
+   "status": "PASS",
+   "score": 60111.996809323355,
+   "num_qubits": 36
+  }
+ },
+ "predicted_gm": "33.63560 at a zero-error board draw; ~33.58 fallback",
+ "provenance": "DQI: Atakan Aldemir via manwithacat picks (Apache-2.0); invsqrt: Kaliden Aiarys Seven Controls v2 (Apache-2.0); chemistry: Sargis Khachatryan v23 via manwithacat picks (Apache-2.0)"
+}

@@ -1297,3 +1297,19 @@ Day-2: 4/5 slots (v188/v189/v187 draw-fails ~33.583x; v190 33.63512 BANKED). v19
 0.42, zero-fail GM 33.63650) PRE-REGISTERED: **33.63650 ± 6e-5 at a zero-error draw; ~33.53-33.58 fallback.**
 **v191 (6ca2def, census p_clean 0.42, zero-fail GM 33.63650) submitted ref 59896500 — last slot Day-2.
 PRE-REGISTERED: 33.63650 ± 6e-5 at a zero-error draw; ~33.53-33.58 fallback. Board keeps 33.63512 (v190) regardless.**
+v191 MEASURED 33.58518 (pred 33.63650 at 0-err / fallback — board drew errors; 6ca2def 0/1).
+**Day-2 final: banked best = 33.63512 (v190, e24f98be).** Board-proven DQIs: de246c 3/3, e24f98be 1/1;
+45782483 1/3; our private variants 0/3; 6ca2def 0/1. Tomorrow's tickets must come from NEW lineage
+drops (Aldemir/kalidenaiarys iterate daily; our rewrite pipeline is d856-fingerprint-bound, family
+floor 318,923 triples — cannot reach the 318,905 Aldemir tier).
+NEW BEST INVSQRT: e7528f5df418e43a = 60,111.9968 (our run; −2.2503 vs 4b5b3f86). v192 = e24f98be + e7528f56 +
+0713afc3 PRE-REGISTERED: **33.63560 ± 6e-5** (board already showed 33.63565 on the same DQI with a worse chem).
+**v190 MEASURED 33.63512 — NEW BEST BANKED** (pred 33.63518, error −0.00006; the e24f98be zero-error draw HIT).
+Day-2 final 5/5: v188 33.58377, v189 33.58358, v187 33.58377, v190 **33.63512 BANKED**, v191 33.58518.
+NEW BEST INVSQRT: e7528f5df418e43a = 60,111.9968 (our run; −2.2503 vs 4b5b3f86; −13.25 vs the v175 baseline).
+v192 (e24f98be + e7528f56 + 0713afc3) GATED (zip f6266addd5642aa9), submission rejected at the 5/day cap —
+PRE-REGISTERED for the next reset: **33.63560 ± 6e-5** (board already showed 33.63565 on the same DQI with a
+worse chemistry). Daily-cap note: Kaggle enforced exactly 5 — v192 was submission #6 (400 Bad Request).
+v193 (e24f98be + e7528f56 + 2aa24095f43e) GATED (zip a103d8a76e62c709), replaces v192 as the first reset ticket.
+PRE-REGISTERED: **33.63560 ± 6e-5 at a zero-error board draw; ~33.58 fallback.** Best-per-task GM from
+RezOps 767978 = 33.63555; our DQI is cheaper than their de246c.

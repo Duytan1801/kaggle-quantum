@@ -1,11 +1,7 @@
-kernel	alexchilton/33-64-lb-which-circuits-survive-private-salt	2026-12-15 01:36:23	33.64 LB | Which Circuits Survive Private Salt?	alex chilton	2026-12-15T01:36:01.393000	comp-kernels
-kernel	jinusun/vqcc-lb-33-63565-slack-step-kink-audit	2026-12-15 01:26:09	VQCC | LB 33.63565 | Slack Step + Kink Audit	jindata	2026-12-15T01:18:21.583000	comp-kernels
 kernel	lestep/vqcc-hybrid-v36	2026-12-15 01:15:55	VQCC  Hybrid V36	Leonid Stepanov	2026-12-15T01:15:31.800000	comp-kernels
 kernel	dionysuscamus/qcc-kink-v22-copy	2026-12-15 01:36:23	QCC Kink V22 Copy	Dionysus Camus	2026-12-15T01:10:02.357000	comp-kernels
-kernel	practricia/qcc-v7-public-frontier-33-63550	2026-12-15 01:15:55	QCC v7 public frontier (33.63550)	practricia	2026-12-15T01:09:02.597000	comp-kernels
 kernel	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-6355	2026-12-15 01:05:41	QCC | Past the One-Norm Kink | LB 33.6355	goodpjw2008	2026-12-15T00:54:09.933000	comp-kernels
 kernel	orecord/quantum-circuit-compilation-pipeline	2026-12-15 01:05:41	Quantum circuit compilation pipeline 	Or4k2!	2026-12-15T00:51:45.737000	comp-kernels
-kernel	kutomiy/vqcc-submit-seven-controls-v2-with-0713afc3-table	2026-12-15 00:50:48	VQCC submit Seven Controls V2 with 0713afc3 table	Kutomiy	2026-12-15T00:44:39.240000	comp-kernels
 dataset	manwithacat/vqcc-apache-public-circuits	2026-12-14 23:47:30	VQCC public circuits (Apache-2.0)	manwithacat	2026-12-14T21:41:30.393000	user:manwithacat
 kernel	atakanaldemir/qcc-cost-surface-and-phase-checks	2026-12-14 23:59:46	QCC: Cost Surface and Phase Checks	Atakan Aldemir	2026-12-14T21:18:46.820000	comp-kernels
 kernel	manwithacat/the-real-150k-was-the-friends-we-made	2026-12-14 23:59:46	The Real $150K Was the Friends We Made	manwithacat	2026-12-14T20:42:48.687000	comp-kernels

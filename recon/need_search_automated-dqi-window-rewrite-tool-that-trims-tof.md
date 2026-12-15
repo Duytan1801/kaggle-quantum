@@ -1,6 +1,6 @@
 # Model-driven search: automated DQI window-rewrite tool that trims Toffolis and re-verifies at multiple salts
 
-run 2026-12-14 23:46:55 (UTC) — `harness/need_search.py`
+run 2026-12-15 02:33:45 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -9,29 +9,29 @@ run 2026-12-14 23:46:55 (UTC) — `harness/need_search.py`
 ## Source repos (github) — generator + evaluator leads
 
 * [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  This task applies the phase that a Reed–Solomon decoder supplies inside decoded quantum interferometry (DQI). The circuit acts on the 840-qubit syndrome register: 70 field symbols of 12 bits each. On a superposition of syndromes, the basis-state signs become the relative phases that drive the
+  The circuit acts on the 840-qubit syndrome register: 70 field symbols of 12 bits each.  ... The generator truncates the stream to 6143 bytes and packs it little-endian into 49140 bits. Bit $k$ $k$ of $c$ $c$ is bit $k\bmod 8$ $k\bmod 8$ of byte $\lfloor k/8\rfloor$ $\lfloor k/8\rfloor$; the top four
 
 * [theNelsonLab/pyREyes](https://github.com/theNelsonLab/pyREyes) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  pyREyes is a Python package to support REyes (Reciprocal Eyes), an end-to-end autonomous electron diffraction data collection and processing pipeline. REyes generates diffraction heatmaps, identifies key targets, and manages navigator files for SerialEM. ... - Diffraction pattern quality classificat
+  pyREyes is a Python package to support REyes (Reciprocal Eyes), an end-to-end autonomous electron diffraction data collection and processing pipeline. REyes generates diffraction heatmaps, identifies key targets, and manages navigator files for SerialEM. ... - Manual or automated grid square selecti
 
 * [corcondor/gvqcc](https://github.com/corcondor/gvqcc) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   | 平均Toffoli数 | 382115.5671582031 |
 | ローカルDQIコスト | 359753461767.22644 |
 | 信頼度設定 / salt / seed | log2\_delta=-128 / 空文字 / 既定値 | ... 元回路の平均Toffoli数382599.9932617188に対し、v2は382115.5671582031で、平均 484.426103515625 Toffoli削減、DQIコスト0.1266142478%改善 です。内訳は無条件のCCX削減480と、gauge変更による平均4.426103515625です。比較にはv2の通常の回路
 
-* [manwithacat/vqcc-tools](https://github.com/manwithacat/vqcc-tools) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  The competition scores three fixed tasks compiled to kickmix circuits: invsqrt, dqi and dfthcsos (FeMoCo chemistry). 
-
-- **QHDL** (scripts/qhdl.py + scripts/qhdl\_\*.py): one agent-facing command line that answers questions about a .kmb /.kmx circuit (width peak, executed Toffolis, what a block of o
-
 * [MonitSharma/elliptic_curve_dsa](https://github.com/MonitSharma/elliptic_curve_dsa) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   The all-input constructor contract has fourteen raw inputs: six accumulator bits, three E bits, three Nm bits and the two shift controls. Its outputs are the 21 correction fields, six low result bits and the carry into bit six. All 16,384 input states satisfy the arithmetic/carry identities. The
+
+* [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  Write a Python program that builds a reversible circuit; the arena proves it correct on thousands of random inputs and scores it by Toffolis × qubits. No quantum computer, no dependencies.
+
+In seven of eight tasks the discovered circuits beat the state of the art in both Toffoli count and qubit coun
 
 ## Kaggle
 
 ### datasets (20)
 
-* `manwithacat/vqcc-apache-public-circuits` (,  B, 2026-12-14T21:41:30.393000)
+* `manwithacat/vqcc-apache-public-circuits` (, 13671603898 B, 2026-12-14T21:41:30.393000)
   VQCC public circuits (Apache-2.0)
 * `manwithacat/vqcc-apache-public-picks` (, 173990810 B, 2026-12-14T20:41:38.987000)
   VQCC Apache Public Circuits: Current Picks
