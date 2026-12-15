@@ -1,6 +1,6 @@
 # Model-driven search: github generator evaluator publish Pareto family of DQI decoder circuits trading qubits for Toffolis
 
-run 2026-12-15 09:04:02 (UTC) — `harness/need_search.py`
+run 2026-12-15 09:26:05 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -39,7 +39,7 @@ print("DQI:", dqi.estimate_solution_quality(l = 3))
 
 ### datasets (20)
 
-* `nicholasnassim/california-crash-data` (, 1733449 B, 2026-12-15T06:12:08.800000)
+* `nicholasnassim/california-crash-data` (, 1770305 B, 2026-12-15T09:15:35.343000)
   California Intersection Crashes: The Accident Line
 * `sudheervallandas/policyswapbench` (, 124410 B, 2026-12-15T01:53:10.487000)
   PolicySwapBench: Guardrail Policy-Swap Benchmark

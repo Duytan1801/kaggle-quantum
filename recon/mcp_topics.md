@@ -1,6 +1,6 @@
 # Competition-discussion radar — Kaggle forum topics
 
-Generated 2026-12-15 09:21 UTC by `harness/topics_search.py`. 202 topic(s) exist; **1 NEW**, **12 still un-adjudicated**.
+Generated 2026-12-15 09:47 UTC by `harness/topics_search.py`. 202 topic(s) exist; **1 NEW**, **13 still un-adjudicated**.
 
 ## NEW this wake
 
@@ -26,6 +26,7 @@ The write-up is One Free Slot, in case the layout is useful to anyone building a
 
 | id | posted | title | excerpt |
 |---|---|---|---|
+| 768118 | 2026-12-15T03:20:37 | One Free Slot: fixed sweeps in a reversible DQI decoder | The write-up is One Free Slot, in case the layout is useful to anyone building a reversible decoder. |
 | 768118 | 2026-12-15T03:20:37 | One Free Slot: fixed sweeps in a reversible DQI decoder | The write-up is One Free Slot, in case the layout is useful to anyone building a reversible decoder. |
 | 768118 | 2026-12-15T03:20:37 | One Free Slot: fixed sweeps in a reversible DQI decoder | The write-up is One Free Slot, in case the layout is useful to anyone building a reversible decoder. |
 | 768118 | 2026-12-15T03:20:37 | One Free Slot: fixed sweeps in a reversible DQI decoder | The write-up is One Free Slot, in case the layout is useful to anyone building a reversible decoder. |

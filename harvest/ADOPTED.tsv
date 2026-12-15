@@ -2555,3 +2555,4 @@ To search for one, try 'kaggle search <query>'.
 2026-12-15 07:44:18	manwithacat/vqcc-apache-public-circuits	research-ledger	refresh 07:42; picks index confirms our ce644eb0/c9d357ce/297446ad are the ranked best; blob download raced (could be retried)
 2026-12-15 09:03:37	kalidenaiarys/vqcc-seven-controls-quadratic-filter	research-ledger	kernel ships only parent/dqi.kmb = de246c (old DQI); no new components
 2026-12-15 09:03:37	ayman0al0araishi/notebook3639cceb7f	research-ledger	invsqrt e2bf8eb6 = 2,076,774.23 at 260 qubits — a DIFFERENT benchmark scale (n_p-style kickmix), not our 36-qubit invsqrt; not applicable to our legs
+2026-12-15 09:48:37	mizeroluckygall/quantum-circuits-33-63890-quadratic-flag	research-ledger	33.63890 tree = de246c DQI (OLD, 305.0058e9 zero-fail) + 339c2325 + 18cf9188; their claimed 33.63890 must be a lucky board draw or optimistic — ce644eb0 in v198 is cheaper with a CLEAN receipt

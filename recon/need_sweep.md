@@ -1,4 +1,4 @@
-# Need-driven search sweep — 2026-12-15 09:03 UTC
+# Need-driven search sweep — 2026-12-15 09:25 UTC
 
 `harness/need_sweep.py` · **5 needs** (0 duplicates dropped)
 
@@ -42,7 +42,7 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 * [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [BCG-X-Official/dqi](https://github.com/BCG-X-Official/dqi) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [lfd/qce2026-dqi-tutorial](https://github.com/lfd/qce2026-dqi-tutorial) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* `nicholasnassim/california-crash-data` (, 1733449 B, 2026-12-15T06:12:08.800000)
+* `nicholasnassim/california-crash-data` (, 1770305 B, 2026-12-15T09:15:35.343000)
 * `sudheervallandas/policyswapbench` (, 124410 B, 2026-12-15T01:53:10.487000)
 * `zubairhussain786/pixelforge-stock15-sample-training` (, 42225325 B, 2026-12-14T20:23:42.803000)
 

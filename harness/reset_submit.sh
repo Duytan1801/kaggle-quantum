@@ -16,7 +16,8 @@ DRY=0
 
 # Ordered by predicted board score / hidden-exact quality.
 TICKETS=(
-  "v197|all-best: ce644eb0 (clean 0/0) + c9d357ce (60,096.264) + 18cf9188 (244,110,466.327). Predicted 33.63866, best hidden exact"
+  "v198|all-best ceiling: ce644eb0 (clean 0/0) + NEW invsqrt 339c2325 (60,094.022) + 18cf9188. Predicted 33.63908, best hidden exact"
+  "v197|ce644eb0 + c9d357ce (60,096.264) + 18cf9188. Predicted 33.63866"
   "v196|ce644eb0 + c9d357ce + 2aa24095. Predicted 33.63866"
   "v195|cheapest clean DQI ce644eb0 + c9d357ce + 2aa24095. Predicted 33.63572"
   "v194|salt-robust 7bfa (guaranteed 33.63533) + c9d357ce + 18cf9188"

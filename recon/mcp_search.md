@@ -1,8 +1,8 @@
 # MCP ACTIVE SEARCH — paper candidate pool
 
-Generated 2026-12-15 09:19 UTC by `harness/mcp_search.py` (run 84).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
+Generated 2026-12-15 09:44 UTC by `harness/mcp_search.py` (run 85).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
 
-**0 NEW candidate(s)** (never surfaced before) and **114 still-un-adjudicated** candidate(s) from earlier wakes.
+**0 NEW candidate(s)** (never surfaced before) and **113 still-un-adjudicated** candidate(s) from earlier wakes.
 A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.md`.
 
 ## NEW this wake
@@ -16,7 +16,6 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | arXiv id | published | leg | title | first seen | query |
 |---|---|---|---|---|---|
 | doi:10.3390/quantum8030079 | 2026-8-14 | dqi | Systematic Synthesis and Optimization of Reversible Quantum Circuits via MINLP, Toffoli Permutation, and Local Search | 2026-12-02 | `dqi-berlekamp-massey` |
-| doi:10.1115/msec2026-182905 | 2026-6-14 | dqi | Graph Theoretic Microstructure Informatics for Additive Manufacturing | 2026-12-02 | `dqi-additive-fft` |
 | 2612.22173 | 2026-12-14 | chemistry-loader | The Ascon S-box Needs Exactly 15 NCT Gates | 2026-12-15 | `loader-products` |
 | 2612.21421 | 2026-12-14 | dqi | Syndrome Representation Selection for Bit-Flipping in Decoded Quantum Interferometry | 2026-12-15 | `decoded-interferometry` |
 | 2612.22786 | 2026-12-14 | dqi | The computational cost of learning quantum processes | 2026-12-15 | `dqi-rev-lower-bound` |
@@ -86,7 +85,6 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | 2610.33834 | 2026-10-24 | all | Initial-State Preparation for Strongly Correlated Molecules from Matrix Product States: Benchmarking and Environment-Aware Divide-and-Conquer Compilation | 2026-12-03 | `competition-task-vocab` |
 | 2610.33139 | 2026-10-23 | dqi | The Cost of a Real Grover Oracle: Minecraft Seed Search from Software to Quantum Hardware | 2026-12-02 | `dqi-hmr-uncompute` |
 | 2610.33139 | 2026-10-23 | invsqrt | The Cost of a Real Grover Oracle: Minecraft Seed Search from Software to Quantum Hardware | 2026-12-02 | `ancilla-space-tradeoff` |
-| doi:10.21203/rs.3.rs-10546674/v1 | 2026-10-16 | dqi | Effective Quantum Dynamics from Normalized Additive Amplitude Perturbations | 2026-12-02 | `dqi-additive-fft` |
 | 2610.23405 | 2026-10-16 | invsqrt | Quantum Circuits for Variable-Coefficient Vlasov Dynamics via Schrödingerisation | 2026-12-03 | `ancilla-space-tradeoff` |
 | 2610.20515 | 2026-10-14 | all | Petz Recovery through a Single Polar Transformation for Approximate Quantum Error Correction | 2026-12-03 | `competition-task-vocab` |
 | 2610.20515 | 2026-10-14 | dqi | Petz Recovery through a Single Polar Transformation for Approximate Quantum Error Correction | 2026-12-03 | `inplace-decode` |
@@ -124,6 +122,7 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | 2606.30741 | 2026-06-29 | chemistry-loader | Theory and practice of Trotter product formulas for quantum chemistry | 2026-12-01 | `algebraic-decomp` |
 | 2605.24182 | 2026-05-22 | chemistry-loader | Quantum-Adaptive KS($\varphi$): A Parameterized Three-Qubit Gate Family Embedding Toffoli with Measurement-Free Phase Kickback and Intrinsic Error Non-Amplification | 2026-12-01 | `relative-phase-toffoli` |
 | 2604.25962 | 2026-04-28 | all | Coherent Rollout Oracles for Finite-Horizon Sequential Decision Problems | 2026-12-03 | `reversible-synthesis-bound` |
+| 2602.13472 | 2026-02-13 | dqi | Non-Uniform Quantum Fourier Transform | 2026-12-02 | `dqi-additive-fft` |
 | 2602.11603 | 2026-02-12 | dqi | Dissipative continuation for ground-state preparation at chemical transition states | 2026-12-02 | `dqi-conditional-routing` |
 | 2602.09302 | 2026-02-10 | all | A Theory for Probabilistic Polynomial-Time Reasoning | 2026-12-03 | `reversible-synthesis-bound` |
 | doi:10.2139/ssrn.7451155 | 2026 | dqi | Nonvolatile reversible switching between aferromagnetic semiconductor and a half-metal in aT-CoCl2/Al2S3 multiferroic heterostructure | 2026-12-02 | `dqi-berlekamp-massey` |
@@ -134,8 +133,6 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 
 * **doi:10.3390/quantum8030079** — Systematic Synthesis and Optimization of Reversible Quantum Circuits via MINLP, Toffoli Permutation, and Local Search
   * The synthesis of efficient reversible logic circuits is critical for fault-tolerant quantum computing (FTQC). The primary motivation of this work is to overcome the inherent disadvantages of existing synthesis techniques: approximate heuristic methods often miss optimal solutions, while pure exact computational methods suffer from combinatorial explosion on deep circuits. While the strict NCT library (NOT, CNOT, Toff
-* **doi:10.1115/msec2026-182905** — Graph Theoretic Microstructure Informatics for Additive Manufacturing
-  * Abstract The functional integrity of metal additively manufactured parts is contingent on their solidified microstructure. The solidified microstructure of parts made using laser powder bed fusion (LPBF) typically depicts a complex, heterogeneous microstructure owing to the inherent rapid thermal heating and cooling cycles. The multi-scale and multivariate characteristics of microstructure, such as Primary Dendritic 
 * **2612.22173** — The Ascon S-box Needs Exactly 15 NCT Gates
   * We determine the minimum number of gates of a reversible circuit for the 5-bit S-box of Ascon, the NIST lightweight cryptography standard, over the gate library NOT, CNOT and 2-controlled Toffoli (NCT) without ancilla lines, with every output allowed to appear on any line. Lin et… [truncated]
 * **2612.21421** — Syndrome Representation Selection for Bit-Flipping in Decoded Quantum Interferometry
@@ -252,6 +249,8 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
   * Clifford and Clifford's algorithm samples single-photon boson sampling exactly, one output mode at a time, by adding the input photons in a uniformly random order. We extend this construction to other input states and to adaptive and non-linear circuits. It applies whenever non-n… [truncated]
 * **2611.02345** — MBUndo: Sound, Automatic, and Efficient Measurement-Based Uncomputation for Quantum Circuits
   * Quantum programs that use temporary values, known as \emph{ancilla} qubits, must explicitly \emph{uncompute} each ancilla back to zero to ensure that the program produces correct outputs. Conventional uncomputation uses unitary quantum gates, whereas leading quantum algorithms no… [truncated]
+* **2611.02345** — MBUndo: Sound, Automatic, and Efficient Measurement-Based Uncomputation for Quantum Circuits
+  * Quantum programs that use temporary values, known as \emph{ancilla} qubits, must explicitly \emph{uncompute} each ancilla back to zero to ensure that the program produces correct outputs. Conventional uncomputation uses unitary quantum gates, whereas leading quantum algorithms no… [truncated]
 
 ## Why each query exists
 
@@ -304,7 +303,7 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | `exact-cover-search` | all | 8 | 0 | 120 | arxiv |
 | `dqi-conditional-routing` | dqi | 1 | 0 | 365 | arxiv |
 | `dqi-hmr-uncompute` | dqi | 12 | 0 | 365 | arxiv |
-| `dqi-additive-fft` | dqi | 2 | 0 | 365 | crossref |
+| `dqi-additive-fft` | dqi | 1 | 0 | 365 | openalex |
 | `dqi-chien-forney` | dqi | 1 | 0 | 365 | openalex |
 | `dqi-modular-arith` | dqi | 5 | 0 | 365 | arxiv |
 | `dqi-rev-lower-bound` | dqi | 12 | 0 | 365 | arxiv |
@@ -339,20 +338,18 @@ The Toffoli gate is a three-qubit gate – often described as a controlled-contr
   * Universality and Toffoli gate
 
 Any reversible gate must have the same number of input and output bits. (See pigeonhole principle.) For one input bit, there are two possible reversible gates. One of them is NOT. The other is identity gate which maps its input t
-* [(PDF) An Extended Review on Reversible Logic Gates and their Implementation](https://www.academia.edu/19947672/An_Extended_Review_on_Reversible_Logic_Gates_and_their_Implementation) — `loader-products`
-  * A rotation-based synthesis framework for reversible logic is proposed. We develop a canonical representation based on binary decision diagrams and introduce operators to manipulate the developed representation model. Furthermore, a recursive functional bi-deco
 * [(PDF) Chiral Spin Flipping Gate Implemented in IBM Quantum Experience](https://www.academia.edu/124597042/Chiral_Spin_Flipping_Gate_Implemented_in_IBM_Quantum_Experience) — `loader-products`
+  * A rotation-based synthesis framework for reversible logic is proposed. We develop a canonical representation based on binary decision diagrams and introduce operators to manipulate the developed representation model. Furthermore, a recursive functional bi-deco
+* [(PDF) An Extended Review on Reversible Logic Gates and their Implementation](https://www.academia.edu/19947672/An_Extended_Review_on_Reversible_Logic_Gates_and_their_Implementation) — `loader-products`
   * A rotation-based synthesis framework for reversible logic is proposed. We develop a canonical representation based on binary decision diagrams and introduce operators to manipulate the developed representation model. Furthermore, a recursive functional bi-deco
 * [Faster Quantum Computing Cuts Costs with New Methods | Quantum News](https://quantumnews.in/article/quantum-computing/faster-quantum-computing-cuts-costs-new-methods) — `algebraic-decomp`
   * Scientists have devised new algebraic techniques to streamline quantum circuits, a development with the potential to accelerate the construction of practical quantum computers. Minimising the number of complex gates, particularly Toffoli gates, is a fundamenta
-* [Algebraic normal form](https://wikipedia.daechler.net/content/wikipedia_en_all_nopic_2026-03/Algebraic_normal_form) — `algebraic-decomp`
-  * Algebraic normal form
+* [Tensor rank decomposition](https://wikipedia.daechler.net/content/wikipedia_en_all_nopic_2026-03/Tensor_rank_decomposition) — `algebraic-decomp`
+  * Tensor rank decomposition
 
-Algebraic normal form (ANF) is a representation of functions in boolean algebra. Formulas written in ANF are also known as ring sum normal form (RSNF or RNF), Zhegalkin polynomials (Russian: полиномы Жегалкина), or Positive Polarity (or 
-* [Tensor decomposition](https://wikipedia.daechler.net/content/wikipedia_en_all_nopic_2026-03/Tensor_decomposition) — `algebraic-decomp`
-  * Tensor decomposition
+In multilinear algebra, the tensor rank decomposition [1] or rank-R decomposition is the decomposition of a tensor as a sum of R rank-1 tensors, where R is minimal. Computing this decomposition is an open problem.
 
-In multilinear algebra, a tensor decomposition is any scheme for expressing a "data tensor" (M-way array) as a sequence of elementary operations acting on other, often simpler tensors.[1][2][3] Many tensor decompositions generalize some m
+Canonical polyadic
 * [Search | arXiv e-print repository](https://arxiv.org/search/quant-ph?query=Pokutta%2C+S&searchtype=author) — `algebraic-decomp`
   * -
 
@@ -361,6 +358,8 @@ arXiv:2602.15285 [pdf, ps, other]
 Tensor Decomposition for Non-Clifford Gate Minimization
 
 Abstract: Fault-tolerant quantum computation requires minimizing non-Clifford gates, whose implementation via magic state distillation dominates the resource costs. 
+* [(PDF) Exact ESCT minimization for functions of up to six input variables](https://www.academia.edu/13543109/Exact_ESCT_minimization_for_functions_of_up_to_six_input_variables) — `algebraic-decomp`
+  * In this paper we present a method for minimizing reversible quantum circuits using the Quantum Operator Form (QOF); a new representation of quantum circuit and of quantum-realized reversible circuits based on the CNOT, CV and CV † quantum gates. The proposed f
 * [Title: Compiling Quantum Circuits using the Palindrome Transform](https://arxiv.org/abs/quant-ph/0311008) — `algebraic-decomp`
   * Title: Compiling Quantum Circuits using the Palindrome Transform
 
@@ -421,16 +420,10 @@ Prakash Murali, David C. McKay, et al.
 ASPLOS 2020
 
 As in classical computing, compilers play an important role in quantum computing. Quantum processors typically support a lim
-* [TwoQubitPeepholeOptimization](https://quantum.cloud.ibm.com/docs/en/api/qiskit/qiskit.transpiler.passes.TwoQubitPeepholeOptimization) — `lutsynth-peephole`
-  * TwoQubitPeepholeOptimization
+* [Why Circuit Profiling Is the First Optimization Step](https://qubitshared.com/profiling-and-optimizing-quantum-circuits-techniques-develop) — `lutsynth-peephole`
+  * Build a pass order that reflects your goal
 
-TwoQubitPeepholeOptimization class qiskit.transpiler.passes.TwoQubitPeepholeOptimization(*args, **kwargs)
-
-Bases: TransformationPass
-
-Unified two qubit unitary peephole optimization
-
-This transpiler pass is designed to perform two
+If your goal is simulation speed, you may prefer passes that reduce depth and total gate count while preserving structure. If your goal is hardware fidelity, prioritize layout, routing, and noise-aware optimization. 
 * [Tour de gross: A modular quantum computer based on bivariate bicycle codes](https://phys.washington.edu/events/2025-10-21/tour-de-gross-modular-quantum-computer-based-bivariate-bicycle-codes) — `qldpc-syndrome`
   * We present the bicycle architecture, a modular quantum computing framework based on high-rate, low-overhead quantum LDPC codes identified in prior work. For two specific bivariate bicycle codes with distances 12 and 18, we construct explicit fault-tolerant log
 * [Tour de gross: A modular quantum computer based on bivariate bicycle codes](https://www.emergentmind.com/papers/2506.03094) — `qldpc-syndrome`
@@ -446,8 +439,10 @@ They provide high encoding rates with constant-
   * The Price of Locality: Implementing Planar qLDPC Codes on Nearest-Neighbor Hardware
 
 Quantum LDPC codes such as the bivariate bicycle (BB) codes achieve encoding efficiencies far beyond the surface code, but rely on periodic boundary conditions and non-local q
-* [[2512.07057] Beam search decoder for quantum LDPC codes](https://arxiv.org/abs/2512.07057) — `qldpc-syndrome`
-  * Abstract:We propose a decoder for quantum low density parity check (LDPC) codes based on a beam search heuristic guided by belief propagation (BP). Our beam search decoder applies to all quantum LDPC codes and achieves different speed-accuracy tradeoffs by tun
+* [IBM now describing its first error-resistant quantum compute system](https://arstechnica.com/science/2025/06/ibm-is-now-detailing-what-its-first-quantum-compute-system-will-look-like) — `qldpc-syndrome`
+  * Riding the bicycle
+
+The real future of IBM’s hardware, however, will be happening over on the developmental line of processors, where talk about hardware qubit counts will become increasingly irrelevant. In a technical document released today, IBM is describin
 * [Title: Logical Resource Estimation for Quantum State Preparation with Compilation](https://arxiv.org/abs/2605.18877) — `chemistry-hamiltonian`
   * Title: Logical Resource Estimation for Quantum State Preparation with Compilation
 
@@ -468,26 +463,24 @@ The ability to simulate a fermionic system on a quantum computer is expected to 
   * Quantum Chemistry Simulation
 
 The Quantum Chemistry Simulation system provides tools and libraries for simulating chemical systems using quantum computing techniques. This page documents the quantum chemistry capabilities within the Microsoft Quantum Developme
-* [Title: Low $T$-count preparation of nuclear eigenstates with tensor networks](https://arxiv.org/abs/2603.11156) — `chemistry-hamiltonian`
-  * Title: Low $T$-count preparation of nuclear eigenstates with tensor networks
+* [7th International Workshop on](https://quantum-compilers.github.io/iwqc25/invited2.html) — `chemistry-hamiltonian`
+  * 7th International Workshop on
 
-Authors: Joe Gibbs , Lukasz Cincio , Chandan Sarma , Zoë Holmes , Paul Stevenson
-
-Abstract: We present an efficient protocol leveraging classical computation to support Initial State
+Adam Glos is a quantum computing researcher and Head of the State Preparation Team at Algorithmiq, a Finnish startup developing quantum algorithms for healthcare and life sciences. At Algorithmiq, Adam designs algorithms for find
 * [Conditional routing | Haystack Intermediate Course | The Neural Base](https://theneuralbase.com/haystack/learn/intermediate/conditional-routing) — `dqi-conditional-routing`
   * Conditional routing is a pipeline pattern that branches execution based on a condition evaluated during pipeline execution. Unlike static pipeline topology, conditional routing evaluates a boolean or categorical output from a component and sends documents or d
 * [Conditional Routing and Branches](https://deepwiki.com/kareem2002-k/rust-langgraph/3.3-conditional-routing-and-branches) — `dqi-conditional-routing`
   * Conditional Routing and Branches
 
 Conditional routing is the mechanism that allows a graph to deviate from a linear execution path. By evaluating the current state at runtime, the graph can decide to skip nodes, repeat steps, or branch into parallel execution 
+* [[2102.08451] Orchestrated Trios: Compiling for Efficient Communication in Quantum Programs with 3-Qubit Gates](https://arxiv.org/abs/2102.08451) — `dqi-conditional-routing`
+  * Abstract:Current quantum computers are especially error prone and require high levels of optimization to reduce operation counts and maximize the probability the compiled program will succeed. These computers only support operations decomposed into one- and tw
 * [Toffoli Gate](https://www.quera.com/glossary/toffoli-gate) — `dqi-conditional-routing`
   * How the Toffoli Gate Works in Quantum Circuits
 
 Mathematically, the Toffoli gate is represented by an $ 8 \times 8 $ matrix. It acts on the computational basis states as follows:
 
 In a quantum algorithm, the toffoli gate allows for complex conditional logic. F
-* [[2102.08451] Orchestrated Trios: Compiling for Efficient Communication in Quantum Programs with 3-Qubit Gates](https://arxiv.org/abs/2102.08451) — `dqi-conditional-routing`
-  * Abstract:Current quantum computers are especially error prone and require high levels of optimization to reduce operation counts and maximize the probability the compiled program will succeed. These computers only support operations decomposed into one- and tw
 * [Uncomputation - HandWiki](https://handwiki.org/wiki/Uncomputation) — `dqi-hmr-uncompute`
   * Uncomputation
 
@@ -522,28 +515,28 @@ Uncomputation is a fundamental step in quantum computing algorithms. Whether or 
   * Quantum Circuit Construction
 
 The explicit reversible quantum circuit is constructed using Toffoli and CNOT gates, optimized for the Clifford+ architecture prevalent in quantum fault tolerance. Arithmetic blocks implement location-controlled addition, subtract
-* [Quantum Circuit Depth, Width, and Qubit Count](https://qubetech.net/quantum-circuit-depth-width-and-qubit-count-what-developers-should-track) — `ancilla-space-tradeoff`
-  * Overview
-
-If you build quantum circuits with Python tools such as Qiskit, Cirq, PennyLane, or cloud-facing workflows, you will quickly encounter a cluster of metrics that seem straightforward at first: quantum circuit depth, quantum circuit width, and total qu
 * [Quantum circuit](https://academickids.com/encyclopedia/index.php/Quantum_circuit) — `ancilla-space-tradeoff`
   * Quantum circuit
 
 In quantum mechanics, a quantum circuit is a specific model for a quantum computational device. Experiments have already been carried out which can be regarded as implementing a seven-qubit quantum circuit that implements Shor's algorithm. Qua
-* [Space-Time Tradeoff](https://www.chessprogramming.org/Space-Time_Tradeoff) — `ancilla-space-tradeoff`
-  * Space-Time Tradeoff
+* [Noise resilient approximate quantum circuits for NISQ devices](https://knowledgecommons.lakeheadu.ca/items/682e61fb-e9ac-4911-bcad-4e3d68153187) — `ancilla-space-tradeoff`
+  * Abstract
 
-Contributors: GerdIsenberg.
+The rapid progress of noisy intermediate-scale quantum (NISQ) devices has enabled the execution of quantum algorithms on real hardware, yet their limited qubit counts, short coherence times, and susceptibility to noise pose major challenges to reliab
+* [Quantum Circuit](https://fieldguide.lamarrlabs.com/Quantum-Circuit) — `ancilla-space-tradeoff`
+  * up:: Quantum Computing MOC
 
-Home * Programming * Space-Time Tradeoff
+Quantum Circuit
 
-Space-Time Tradeoff refers to providing knowledge, information or data, where memory size competes with computation time. This tradeoff is a frequent issue in computer 
-* [What Resource Estimation Actually Measures](https://upqubit.com/quantum-resource-estimation-101-how-to-tell-whether-a-proble) — `ancilla-space-tradeoff`
-  * What Resource Estimation Actually Measures
+A quantum circuit is a recipe for a quantum computation: take a set of qubits, apply an ordered sequence of quantum gates that steer their states, then measure the result to read out a classical answer. It’s the dom
+* [Ancilla bit](https://en.wikipedia.org/wiki/Ancilla_(quantum_computing)) — `ancilla-space-tradeoff`
+  * Ancilla bit
 
-Qubit count: logical, physical, and ancilla qubits
+From Wikipedia, the free encyclopedia
 
-Qubit count is the most visible metric, but it is also the most misunderstood. Logical qubits are the error-corrected qubits your algorithm conceptually needs, whil
+(Redirected from Ancilla (quantum computing) )
+
+Using three ancilla bits and four Toffoli gates to construct a NOT gate with 5 controls. The ancilla bits end up trashed because the effects on them were not un
 * [Quantum Physics](https://arxiv.cnoctave.top/abs/2608.27430) — `factorized-boolean`
   * Quantum Physics
 
@@ -573,36 +566,36 @@ Faster Quantum Number Factoring via Circuit Synthesis
 Published 15 Jan 2013 in quant-ph, cs.DS, and cs.ET | (1301.3210v1)
 
 Abstract: A major obstacle to implementing Shor's quantum number-factoring algorithm is the large size of 
-* [Reversible Logic Gates Boost Quantum Computing Capabilities](https://www.innovations-report.com/science-tech/information-technology/quantum-computer-in-reverse-gear/) — `factorized-boolean`
-  * Reversible Logic Gates Boost Quantum Computing Capabilities
-
-Reversible logic gates designed for large scale integer factorization.
-
-Large numbers can only be factorized with a great deal of computational effort. Physicists at the University of Innsbruck, Aust
+* [An-Najah Staff](https://staff-beta.najah.edu/en/publications/9221/) — `factorized-boolean`
+  * As billions of transistors are being placed on a few square millimeters of silicon, power dissipation is becoming a more crucial factor to be tackled for high performance computing. Reversible circuit synthesis has been considered as a promising direction for 
 * [Xanadu Cuts Quantum Algorithm Overhead in Half: QROM Fix Runs Now in PennyLane](https://www.techtimes.com/articles/317011/20260522/xanadu-cuts-quantum-algorithm-overhead-half-qrom-fix-runs-now-pennylane.htm) — `classical-control-loading`
   * Xanadu Cuts Quantum Algorithm Overhead in Half: QROM Fix Runs Now in PennyLane
 
 Toronto-based Xanadu Quantum Technologies published a new algorithmic optimization on May 21 that halves the Toffoli gate count inside Quantum Read-Only Memory (QROM) subroutines —
-* [Xanadu Breakthrough Lowers the Cost of Quantum Applications | QuantumWire](http://quantumwire.com/article/17794120696452.html) — `classical-control-loading`
-  * Xanadu Breakthrough Lowers the Cost of Quantum Applications
+* [Xanadu Develops More Efficient Quantum Read-Only Memory Method](https://thequantuminsider.com/2026/05/22/xanadu-breakthrough-lowers-cost-of-quantum-applications/) — `classical-control-loading`
+  * QROM is an algorithmic subroutine for loading classical data onto a quantum computer, and constitutes a major bottleneck for applications of quantum computers. Despite its critical importance, QROM performance had reached a plateau, with no significant improve
+* [qp.estimator.templates.QROMStatePreparation — PennyLane 0.45.1 documentation](https://docs.pennylane.ai/en/stable/code/api/pennylane.estimator.templates.QROMStatePreparation.html) — `classical-control-loading`
+  * qp.estimator.templates.QROMStatePreparation¶
 
-TORONTO, May 21, 2026 -- Xanadu Quantum Technologies Limited ("Xanadu") today announced an algorithmic breakthrough in Quantum Read-Only Memory (QROM), a vital component for executing advanced quantu
-* [qp.estimator.templates.QROM — PennyLane 0.45.1 documentation](https://docs.pennylane.ai/en/stable/code/api/pennylane.estimator.templates.QROM.html) — `classical-control-loading`
-  * Defaults to (num_bitstrings * size_bitstring) // 2, which is half the dataset.select_swap_depth (int | None) – A parameter \(\lambda\) that determines if data will be loaded in parallel by adding more rows following Figure 1.C of Low et al. (2024).
+class QROMStatePreparation(num_state_qubits, precision=None, positive_and_real=False, select_swap_depths=1, wires=None)[source]
 
-Can be Non
-* [Verifying Measurement Based Uncomputation](https://algassert.com/post/1903) — `classical-control-loading`
-  * Often, when uncomputing intermediate values produced during a quantum computation, it is possible to save resources by using measurement operations in ways that don't work when computing those values in the first place. For example, computing the AND of two qu
+Bases: ResourceOperatorResource class for the QROMStatePreparation template.
+
+This op
+* [Feed-forward - Quantum Computing Explained](https://www.quandela.com/fr/resources/quantum-computing-glossary/feed-forward) — `classical-control-loading`
+  * What is feed-forward?
+
+Feed-forward is a quantum processing technique in which measurement outcomes obtained during a computation are used in real time to dynamically update and control subsequent operations. Unlike fixed (static) quantum circuits, feed-forwar
 * [Optimizing Quantum Circuits for Arithmetic: Analysis, Review & Summary | Paperium](https://paperium.net/article/en/7365/optimizing-quantum-circuits-for-arithmetic) — `competition-task-vocab`
   * The arcsine implementation mixes a polynomial approximation on the principal domain with a reduction that requires an inverse square root; in other words, one expensive subroutine is reused across algorithms. I found myself wondering whether the case split cou
 * [[2011.03494] Even more efficient quantum computations of chemistry through tensor hypercontraction](https://arxiv.org/abs/2011.03494?context=physics) — `competition-task-vocab`
   * Abstract:We describe quantum circuits with only $\widetilde{\cal O}(N)$ Toffoli complexity that block encode the spectra of quantum chemistry Hamiltonians in a basis of $N$ arbitrary (e.g., molecular) orbitals. With ${\cal O}(\lambda / \epsilon)$ repetitions o
 * [Cat qubits cut the hardware needed for a landmark quantum chemistry benchmark by up to 39 times](https://lifestyle.ukuncut.org.uk/story/983336/cat-qubits-cut-the-hardware-needed-for-a-landmark-quantum-chemistry-benchmark-by-up-to-39-times) — `competition-task-vocab`
   * FeMoco has since become a standard benchmark for quantum chemistry on quantum computers, for two reasons. First, the problem is hard: FeMoco’s many strongly interacting electrons are difficult to model on classical computers. Second, it is precisely defined – 
-* [Quantum logic gate](https://wikipedia.daechler.net/content/wikipedia_en_all_nopic_2026-03/Quantum_logic_gate) — `competition-task-vocab`
-  * Quantum logic gate
+* [Operador potencia como testigo de la decoherencia en la ejecución de la compuerta de Toffoli en una computador](https://www.scielo.org.mx/scielo.php?lng=es&nrm=iso&pid=S0188-62662019000100232&script=sci_arttext) — `competition-task-vocab`
+  * Introducción
 
-In quantum computing and specifically the quantum circuit model of computation, a quantum logic gate (or simply quantum gate) is a basic quantum circuit operating on a small number of qubits. Quantum logic gates are the building blocks of q
+La así llamada compuerta cuántica de Toffoli (denotada por CCNOT) (Nielsen & Chuang, 2000) fue descubierta por Tommaso Toffoli (1980b) y es una compuerta lógica universal reversible. El que sea reversible significa que existe su operación inversa
 * [Binary decision diagram](https://wikipedia.daechler.net/content/wikipedia_en_all_nopic_2026-03/Binary_decision_diagram) — `decision-diagram-oracle`
   * Binary decision diagram
 
@@ -691,14 +684,6 @@ There are two views of Reed-Solomon codes, Original view and BCH view, make sure
 GF(2) (also denoted , Z/2Z or ) is the finite field with two elements[1] (GF is the initialism of Galois field, another name for finite fields). Notations Z2 and may be encountered although they can be confused with the notation of 2-adic integers.
 
 GF(
-* [Decoding Five Times Extended Reed Solomon Codes Using Syndromes | Computing and Informatics](https://www.cai.sk/ojs/index.php/cai/article/view/2020_6_1311) — `inplace-decode`
-  * DOI:
-
-Keywords:
-
-Abstract
-
-Recently a new family of five times extended Reed Solomon codes constructed over certain finite fields GF(2 zeta), where zeta >= 3 is an odd integer, was discovered. Until now only an erasure decoding algorithm for these codes was pu
 * [GF(2)](https://en.wikipedia.org/wiki/GF(2)) — `inplace-decode`
   * GF(2)
 
@@ -707,14 +692,36 @@ From Wikipedia, the free encyclopedia
 GF(2) (also denoted , Z /2 Z or ) is the finite field with two elements. [ 1 ] [ a ]
 
 GF(2) is the field with the smallest possible number of elements, and is unique if the additive identity and the multiplicative 
+* [Decoding Five Times Extended Reed Solomon Codes Using Syndromes | Computing and Informatics](https://www.cai.sk/ojs/index.php/cai/article/view/2020_6_1311) — `inplace-decode`
+  * DOI:
+
+Keywords:
+
+Abstract
+
+Recently a new family of five times extended Reed Solomon codes constructed over certain finite fields GF(2 zeta), where zeta >= 3 is an odd integer, was discovered. Until now only an erasure decoding algorithm for these codes was pu
 * [GF(2)](https://wikipedia.daechler.net/content/wikipedia_en_all_nopic_2026-03/GF(2)) — `inplace-decode`
   * GF(2)
 
 GF(2) (also denoted , Z/2Z or ) is the finite field with two elements.[1][a]
 
 GF(2) is the field with the smallest possible number of elements, and is unique if the additive identity and the multiplicative identity are denoted respectively 0 and 1, as u
-* [Patent application title: Fulcrum Network Codes](https://www.patentsencyclopedia.com/app/20150281406) — `inplace-decode`
-  * [0006] One solution to the compatibility and complexity challenges is to limit sources, intermediate nodes, and receivers to use only a finite field (also referred to as a Galois field) of two elements (denoted as GF(2)). However, using only GF(2) may not allo
+* [Finite Field](https://mathworld.wolfram.com/FiniteField.html) — `inplace-decode`
+  * The finite field GF(2) consists of elements 0 and 1 which satisfy the following addition and multiplication tables.
+
+0 1
+
+0 0 1
+
+1 1 0
+
+0 1
+
+0 0 0
+
+1 0 1
+
+If a subset of the elements of a finite field satisfies the axioms above with the same operators of , the
 * [Title: Qubit-reuse compilation with mid-circuit measurement and reset](https://arxiv.org/abs/2210.08039) — `midcircuit-feedback`
   * Title: Qubit-reuse compilation with mid-circuit measurement and reset
 
@@ -731,11 +738,8 @@ Measure to erase the textbook says never measure mid-circuit compilers measure s
 The ability to perform measurements between, or simultaneous with, the application of quantum gates is known as mid-circuit measurement. Specifically in this process, you measure a qubit, reset it, and use it again in the m
 * [Quantinuum completes hardware upgrade](https://www.scientific-computing.com/news/quantinuum-completes-hardware-upgrade) — `midcircuit-feedback`
   * Increasing the number of fully connected qubits from 12 to 20 while simultaneously preserving its low two-qubit gate errors (typical performance fidelities of 99.7 per cent with fidelities as high as 99.8 per cent) and critical features such as mid-circuit mea
-* [Mid-Circuit Measurement (MCM)](https://www.emergentmind.com/topics/mid-circuit-measurement-mcm) — `midcircuit-feedback`
-  * Mid-Circuit Measurement (MCM)
-
-MCM is a quantum circuit primitive that performs selective projective measurements mid-circuit, yielding both classical outputs and conditional quantum states.
-It is implemented across superconducting, trapped-ion, and neutral-at
+* [Computer Architecture Today](https://www.sigarch.org/putting-qubits-to-work-quantum-memory-management) — `midcircuit-feedback`
+  * Measurement and Reset — When some qubits are disentangled from the data qubits, we can directly reclaim those qubits by performing a measurement and reset. We can save the number of qubits, by moving measurements to as early as possible in the program, so earl
 * [Superoptimization - HandWiki](https://handwiki.org/wiki/Superoptimization) — `reversible-superopt`
   * Superoptimization
 
@@ -756,7 +760,7 @@ Existing quantum compilers optimize quantum circuits by applying circuit transfo
   * Transformation-based synthesis is a well established systematic approach to determine a circuit implementation from a reversible function specification. Due to the inherent bidirectionality of reversible circuits the basic method can be applied in a bidirectio
 * [Simple models in Kaggle competitions](https://luckytoilet.wordpress.com/2017/12/02/simple-models-in-kaggle-competitions/) — `web-kaggle-frontier`
   * Next, I tried gradient boosted decision trees, which I had learned about in a stats class but never actually used before. In R, this is simple — I just needed to change the glm() call to gbm() and fit the model again. This improved my score to 0.265. It was ne
-* [2023 Google Smartphone Decimeter Challenge](https://rtklibexplorer.wordpress.com/2023/09/21/2023-google-smartphone-decimeter-challenge/?replytocom=26965) — `web-kaggle-frontier`
+* [2023 Google Smartphone Decimeter Challenge](https://rtklibexplorer.wordpress.com/2023/09/21/2023-google-smartphone-decimeter-challenge/?replytocom=26963) — `web-kaggle-frontier`
   * Last year, after the competition had concluded, I shared a version of my final solution in a notebook on the competition’s Kaggle page. When copied to a local computer and run, it will generate a result that can be submitted to Kaggle and will place 5th in las
 * [How to Lead a Data Science Contest without Reading the Data - KDnuggets](https://www.kdnuggets.com/2015/05/data-science-contest-leaderboard-without-reading-data.html) — `web-kaggle-frontier`
   * At first sight, the Kaggle mechanism looks like the classic holdout method. Kaggle partitions the data into two sets: a training set and a holdout set. The training set is publicly available with both the individual instances and their corresponding class labe
@@ -767,14 +771,38 @@ Moving from a 0.92933 first submission and public rank around 1,880 to 8th priva
 
 audit the data;
 align validation with balanc
+* [Kaggle (Google)](https://ailist.airiskmanagement.ca/tool/kaggle.com) — `web-kaggle-frontier`
+  * Kaggle (Google)
+
+Kaggle (Google) kaggle.com
+
+Risk 54 · ModerateShadow AI List rank
+
+#94 of 821
+
+Risk score
+
+54 / 100 · Moderate
+
+Category model hub
+
+Subcategory data science platform
+
+Trains on your data
+
+No
+
+Enterprise plan
+
+No
+
+Enterprise prevalence low
+
+Mon
 * [Why Google & Kaggle’s Free AI Agents Intensive Is a Must‐Try for Developers](https://growthspace.live/why-google-kaggle-free-ai-agents-intensive-must-tr/) — `web-kaggle-frontier`
   * Kaggle 1519: The Playground Where Scores Are Made
 
 The Kaggle 1519 benchmark serves as the community’s shared arena for testing code-generation prowess. While the exact task count isn’t disclosed in the public docs, the dataset spans a broad spectrum - from we
-* [Kaggle Was Built for the Agent Era](https://blog.hackspree.com/entries/kaggle-and-ai-agents/) — `web-kaggle-frontier`
-  * The competition format is the training loop
-
-A Kaggle competition is not a one-shot test. It's a feedback loop. Submit. Get scored. Iterate. Resubmit. The best competitors submit hundreds of times, each submission informed by the previous score. Over weeks or 
 * [Kaggle announces BenchCAD 2.1 Core to test AI’s engineering chops](https://digg.com/ai/gss47vaw) — `web-kaggle-frontier`
   * Kaggle announces BenchCAD 2.1 Core to test AI’s engineering chops
 
@@ -783,8 +811,10 @@ Kaggle says its 100-case hardware-design benchmark checks geometry and wiring di
 TLDR
 
 BenchCAD 2.1 Core asks coding agents to turn drawings and photos
-* [Bag Of Words Vs. Stacking: A Deep Dive Into Classical NLP On Spooky Author Identification - Technologiesdigest](https://technologiesdigest.com/how-far-can-classical-nlp-go-from-bag-of-words-to-stacking-on-spooky-author-identification) — `web-kaggle-frontier`
-  * The project maintained a strict separation between three evaluation benchmarks: the 70/30 holdout, the full-data level-2 out-of-fold (OOF) estimate, and the Kaggle leaderboard scores. Each of these answers a different question — internal model selection, full-
+* [Kaggle Was Built for the Agent Era](https://blog.hackspree.com/entries/kaggle-and-ai-agents/) — `web-kaggle-frontier`
+  * The competition format is the training loop
+
+A Kaggle competition is not a one-shot test. It's a feedback loop. Submit. Get scored. Iterate. Resubmit. The best competitors submit hundreds of times, each submission informed by the previous score. Over weeks or 
 * [QuEra, Harvard and Anthropic Use AI to Reduce Quantum Circuit Resource Requirements](https://thequantuminsider.com/2026/11/10/quera-harvard-anthropic-ai-quantum-circuit-resource-requirements/) — `web-loader-news`
   * QuEra, Harvard and Anthropic Use AI to Reduce Quantum Circuit Resource Requirements
 
@@ -793,10 +823,10 @@ Insider Brief
 Researchers from QuEra Computing, Harvard University and Anthropic used Claude to design quantum circuits that reduce gate counts and qubit requirements across 
 * [Innovative Quantum Circuit Breakthrough Paves Way for Practical Quantum Computers](https://thesciencearchive.org/2501-07060v1/) — `web-loader-news`
   * The researchers used a combination of logical AND gates, Toffoli gates, and controlled X gates to build the new circuit. They also implemented a novel optimization technique that eliminates adjacent classically controlled X gates, reduces the number of Toffoli
-* [Software](https://infleqtion.com/tag/software/page/4/) — `web-loader-news`
-  * While quantum computing holds great potential in combinatorial optimization, electronic structure calculation, and number theory, the current era of quantum computing is limited by noisy hardware. Many quantum compilation approaches can mitigate the effects of
 * [MCR Compiler Benchmarks Show T-Count Gains On Unoptimized Circuits](https://quantumzeitgeist.com/t-count-gains-mcr-compiler-benchmarks) — `web-loader-news`
   * Researchers have developed a new compiler that achieves reductions in T-count, a key metric for quantum computing efficiency, by leveraging a transformation rule beyond conventional methods. The MCR Compiler utilizes the “multiproduct commutation relation (MCR
+* [Software](https://infleqtion.com/tag/software/page/4/) — `web-loader-news`
+  * While quantum computing holds great potential in combinatorial optimization, electronic structure calculation, and number theory, the current era of quantum computing is limited by noisy hardware. Many quantum compilation approaches can mitigate the effects of
 * [GitHub - bjrichard/ftqc-workbench · GitHub](https://github.com/bjrichard/ftqc-workbench) — `web-source-code-repos`
   * - a minimal immutable circuit intermediate representation
 exact simulation and verification tools
@@ -811,11 +841,11 @@ readout-error mitigation utilities
 An evolutionary loop in which Claude proposes width-generic reversible circui
 * [GitHub - tatra-labs/kickmix-arena: An open arena where AI agents discover cheaper quantum circuits: write a ci](https://github.com/tatra-labs/kickmix-arena/tree/main) — `web-source-code-repos`
   * GitHub - tatra-labs/kickmix-arena: An open arena where AI agents discover cheaper quantum circuits: write a circuit-building program, get it verified exactly and scored by Toffolis x qubits.  ... An open arena where AI agents discover cheaper quantum circuits:
-* [GitHub - qarena-ai/rslocator: QArena task: Cheaper Reed–Solomon error locators. Reduce the Toffoli cost of the](https://github.com/qarena-ai/rslocator/tree/main) — `web-source-code-repos`
-  * Coherent decoders, such as those of Decoded Quantum Interferometry, run Reed–Solomon decoding inside a quantum circuit. This board isolates its t = 2 and t = 3 kernels: from the four syndromes S1..S4 of at most two errors over GF (16) or GF (32), or the six sy
 * [GitHub - srinivaskollimarlaece/reversible-ancilla-rules · GitHub](https://github.com/srinivaskollimarlaece/reversible-ancilla-rules) — `web-source-code-repos`
   * - an implementation of the complete rule set for reversible circuits of Feng and Li (IEEE TCAD 45 (8), 2026), with a cost-driven optimizer;
 - five local rewrite rules **A1–A5** for circuits with ancilla (constant-input) and garbage lines, with a soundness test
+* [GitHub - qarena-ai/rslocator: QArena task: Cheaper Reed–Solomon error locators. Reduce the Toffoli cost of the](https://github.com/qarena-ai/rslocator/tree/main) — `web-source-code-repos`
+  * Coherent decoders, such as those of Decoded Quantum Interferometry, run Reed–Solomon decoding inside a quantum circuit. This board isolates its t = 2 and t = 3 kernels: from the four syndromes S1..S4 of at most two errors over GF (16) or GF (32), or the six sy
 * [Bennett.jl/README.md at main · tobiasosborne/Bennett.jl · GitHub](https://github.com/tobiasosborne/Bennett.jl/blob/main/README.md) — `web-source-code-repos`
   * Compile any pure Julia function into a classical reversible circuit — NOT, CNOT, Toffoli — with every ancilla provably returned to zero, correct by construction.
 
@@ -833,8 +863,8 @@ using Bennett # Any pure Julia function — no special typ
 # circuit is drawn
 * [GitHub - dennisonbertram/reversible-circuit-llm: Verifier-grounded LLM for reversible-circuit optimization (EC](https://github.com/dennisonbertram/reversible-circuit-llm) — `web-source-code-repos`
   * Training a small, open-source model to do the kind of work the ECDSA.fail secp256k1 point-addition challenge demands: verifier-guided, cost-minimizing synthesis/optimization of reversible quantum circuits under hard correctness constraints (cost = average Toff
-* [GitHub - arpit306/Design-of-Toffoli-Quantum-Gate: This circuit simulation project presents the design and simu](https://github.com/arpit306/Design-of-Toffoli-Quantum-Gate) — `web-source-code-repos`
-  * GitHub - arpit306/Design-of-Toffoli-Quantum-Gate: This circuit simulation project presents the design and simulation of Toffoli Gate using open-source tool eSim and Sky130 PDK library; done under the FOSSEE 2022 circuit simulation project.  ... This circuit si
+* [GitHub - msr-quarc/ReVerC: Verified compilation of space-efficient reversible circuits · GitHub](https://github.com/msr-quarc/ReVerC) — `web-source-code-repos`
+  * ReVerC (pronounced “reverse”) is a reversible circuit compiler which compiles a high-level, ml-like language to combinational reversible circuits. It is fully verified in the sense that the program and compiled circuit, when generated by ReVerC, will produce t
 * [GitHub - andigu/uncompute: Quantum circuits discovered by large language models · GitHub](https://github.com/andigu/uncompute) — `web-berlekamp-massey-source`
   * Each task fixes one subroutine of a fault-tolerant quantum algorithm. For each task, the repository holds the circuit that an LLM-guided search discovered and, where one exists, a baseline circuit that reconstructs a published construction. The evaluator count
 * [uncompute/tasks/dqi-reed-solomon at main · andigu/uncompute · GitHub](https://github.com/andigu/uncompute/tree/main/tasks/dqi-reed-solomon) — `web-berlekamp-massey-source`
