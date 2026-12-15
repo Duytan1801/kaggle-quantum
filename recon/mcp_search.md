@@ -1,21 +1,33 @@
 # MCP ACTIVE SEARCH — paper candidate pool
 
-Generated 2026-12-15 03:15 UTC by `harness/mcp_search.py` (run 71).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
+Generated 2026-12-15 03:38 UTC by `harness/mcp_search.py` (run 72).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
 
-**1 NEW candidate(s)** (never surfaced before) and **98 still-un-adjudicated** candidate(s) from earlier wakes.
+**12 NEW candidate(s)** (never surfaced before) and **101 still-un-adjudicated** candidate(s) from earlier wakes.
 A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.md`.
 
 ## NEW this wake
 
 | arXiv id | published | leg | title | query |
 |---|---|---|---|---|
-| 2612.20052 | 2026-12-12 | dqi | Agentic AI Optimization of a Verifiable $1/\sqrt{x}$ Quantum Circuit | `dqi-rev-lower-bound` |
+| 2612.06503 | 2026-12-03 | dqi | Quantum machine learning for breast imaging: comparative benchmarks and resource estimates for amplitude encoding | `inplace-decode` |
+| 2612.00839 | 2026-12-01 | dqi | Quantum-Enhanced RainNet: A Hybrid Quantum-Classical Framework for Pixel-Level Segmentation of Hourly Heavy-Rainfall Events | `inplace-decode` |
+| 2611.41818 | 2026-11-30 | dqi | Quantum Circuits for Exact Preparation of Colored Motzkin and Fredkin States | `midcircuit-feedback` |
+| 2611.39462 | 2026-11-29 | dqi | Sub-2-microseconds round trip between an FPGA and a decoding host for quantum error correction | `inplace-decode` |
+| 2611.26329 | 2026-11-19 | dqi | Stitching Quantum Codes into Quilts: Universal Logic with no Ancillary Qubits | `inplace-decode` |
+| 2611.14583 | 2026-11-10 | dqi | Circuit-aware protection against burst errors in lattice surgery | `inplace-decode` |
+| 2610.16401 | 2026-10-12 | dqi | Magic-Free Certification of Logical Error Rates in Universal Fault-Tolerant Circuits | `inplace-decode` |
+| 2610.15083 | 2026-10-10 | dqi | Generative learning of time series with holographic quantum circuit sampling | `midcircuit-feedback` |
+| 2610.06792 | 2026-10-05 | dqi | Error Mitigation From a Single Unmodified Error-Corrected Circuit | `inplace-decode` |
+| 2609.35239 | 2026-09-28 | all | Computational Complexity of Clifford Template Compilation: Are Quantum Computers Useful for Compiling Quantum Circuits? | `field-arith` |
+| 2609.31520 | 2026-09-25 | dqi | Complexity Barriers to State Preparation in Quantum Approximate Optimization | `inplace-decode` |
+| 2612.08014 | 2026-09-15 | all | Fast Quantum-Circuit Superoptimization | `reversible-superopt` |
 
 ## Still un-adjudicated (surfaced earlier — read or close them)
 
 | arXiv id | published | leg | title | first seen | query |
 |---|---|---|---|---|---|
 | doi:10.3390/quantum8030079 | 2026-8-14 | dqi | Systematic Synthesis and Optimization of Reversible Quantum Circuits via MINLP, Toffoli Permutation, and Local Search | 2026-12-02 | `dqi-berlekamp-massey` |
+| 2612.20052 | 2026-12-12 | dqi | Agentic AI Optimization of a Verifiable $1/\sqrt{x}$ Quantum Circuit | 2026-12-15 | `dqi-rev-lower-bound` |
 | 2612.18734 | 2026-12-11 | dqi | Gradual Patch Rotations: Logical Hadamards at a Quarter of the Space-Time Volume in the Rotated Surface Code | 2026-12-14 | `qldpc-syndrome` |
 | 2612.18015 | 2026-12-11 | invsqrt | Hybrid quantum simulation of ultraweak bond-quadrupolar anisotropy in a spin-1/2 antiferromagnet | 2026-12-14 | `amplitude-amplification` |
 | 2612.18831 | 2026-12-11 | all | A Size-precision Admissibility Criterion for Quantum Advantage in Quantum Linear Solvers | 2026-12-14 | `competition-task-vocab` |
@@ -66,6 +78,7 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | 2611.11044 | 2026-11-08 | chemistry | Exact sampling beyond Fock inputs and linear optics: photon-number superpositions, photonic matrix-product states, adaptive and non-linear circuits | 2026-12-01 | `tensor-contraction` |
 | 2611.02345 | 2026-11-02 | invsqrt | MBUndo: Sound, Automatic, and Efficient Measurement-Based Uncomputation for Quantum Circuits | 2026-12-01 | `measurement-based` |
 | 2611.02345 | 2026-11-02 | dqi | MBUndo: Sound, Automatic, and Efficient Measurement-Based Uncomputation for Quantum Circuits | 2026-12-01 | `dqi-hmr-uncompute` |
+| 2611.02345 | 2026-11-02 | dqi | MBUndo: Sound, Automatic, and Efficient Measurement-Based Uncomputation for Quantum Circuits | 2026-12-01 | `midcircuit-feedback` |
 | 2610.39392 | 2026-10-29 | chemistry | Conditional Information Flow and Neural Representability of One-Dimensional Rotated Cluster States | 2026-12-01 | `tensor-contraction` |
 | 2610.40988 | 2026-10-29 | all | Variational Quantum Programs with Open Clocks | 2026-12-01 | `dyadic-rotation` |
 | 2610.40573 | 2026-10-29 | dqi | What Can Be Computed with Indefinite Causal Structure? | 2026-12-03 | `dqi-rev-lower-bound` |
@@ -77,6 +90,7 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | 2610.33139 | 2026-10-23 | invsqrt | The Cost of a Real Grover Oracle: Minecraft Seed Search from Software to Quantum Hardware | 2026-12-02 | `ancilla-space-tradeoff` |
 | 2610.23405 | 2026-10-16 | invsqrt | Quantum Circuits for Variable-Coefficient Vlasov Dynamics via Schrödingerisation | 2026-12-03 | `ancilla-space-tradeoff` |
 | 2610.20515 | 2026-10-14 | all | Petz Recovery through a Single Polar Transformation for Approximate Quantum Error Correction | 2026-12-03 | `competition-task-vocab` |
+| 2610.20515 | 2026-10-14 | dqi | Petz Recovery through a Single Polar Transformation for Approximate Quantum Error Correction | 2026-12-03 | `inplace-decode` |
 | 2610.13283 | 2026-10-09 | dqi | Circuit Design Problems in Binary Polynomial Quantum Optimization | 2026-12-03 | `dqi-rev-lower-bound` |
 | 2610.06753 | 2026-10-05 | dqi | Discovering New Problems for Decoded Quantum Interferometry | 2026-12-01 | `decoded-interferometry` |
 | 2610.06667 | 2026-10-05 | dqi | Quantum Gibbs State Preparation via Relative Decoding: From Fast-Mixing Sources to Broader Target Classes | 2026-12-01 | `decoded-interferometry` |
@@ -116,10 +130,34 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 
 ## Abstract snippets — the triage evidence
 
-* **2612.20052** — Agentic AI Optimization of a Verifiable $1/\sqrt{x}$ Quantum Circuit  *(NEW)*
-  * Google's Kaggle competition google-verifiable-quantum-circuit-compilation seeks better compilations of three bottleneck subroutines in fault-tolerant quantum algorithms. Benchmark I is a kickmix circuit applying the phase exp(2 pi i / sqrt(x)) for every x in [1, 3133452] (n_p = 1… [truncated]
+* **2612.06503** — Quantum machine learning for breast imaging: comparative benchmarks and resource estimates for amplitude encoding  *(NEW)*
+  * Objective: Quantum machine learning is a promising route to better generalisation from the limited labelled data typical of breast imaging. We compare variational quantum models with matched classical models on clinical breast-imaging tasks and quantify the circuit resources that… [truncated]
+* **2612.00839** — Quantum-Enhanced RainNet: A Hybrid Quantum-Classical Framework for Pixel-Level Segmentation of Hourly Heavy-Rainfall Events  *(NEW)*
+  * Accurate nowcasting of heavy rainfall remains difficult because convective extremes evolve abruptly, are highly non-stationary, and occupy only a small fraction of radar pixels. Existing deep learning models frequently generate over-smoothed predictions and excessive false alarms… [truncated]
+* **2611.41818** — Quantum Circuits for Exact Preparation of Colored Motzkin and Fredkin States  *(NEW)*
+  * Motzkin and Fredkin states are ground states of local, frustration-free spin chains, yet they violate the area law of entanglement: their half-chain entanglement entropy grows as $\log N$, $\sqrt{N}$ or $N$ with the number of sites $N$ for the uncolored, colored and area-weighted… [truncated]
+* **2611.39462** — Sub-2-microseconds round trip between an FPGA and a decoding host for quantum error correction  *(NEW)*
+  * Real-time quantum error correction places a classical round trip inside the control loop: syndrome data leave the control electronics, a decoder responds, and the decision must return before the next dependent gate. NVIDIA's NVQLink demonstrated that a quantum controller could ex… [truncated]
+* **2611.26329** — Stitching Quantum Codes into Quilts: Universal Logic with no Ancillary Qubits  *(NEW)*
+  * Proposals abound for performing fault-tolerant logical Pauli-product measurements between quantum codes beyond the surface code. We introduce a new construction, the code quilt, whereby a target joint logical operator of two or more codeblocks is directly measured without the use… [truncated]
+* **2611.14583** — Circuit-aware protection against burst errors in lattice surgery  *(NEW)*
+  * Large-scale quantum computing will require logical operations protected against high-energy impacts that disturb many superconducting qubits at once. Gap engineering suppresses relaxation induced by these impacts, but protecting only a subset of qubits requires choosing where tha… [truncated]
+* **2610.16401** — Magic-Free Certification of Logical Error Rates in Universal Fault-Tolerant Circuits  *(NEW)*
+  * As quantum hardware enters the fault-tolerant regime, algorithms are beginning to be executed on encoded qubits, yet scalable certification of how well they run remains an open problem. Here we introduce magic-free certification, a certification protocol for universal fault-toler… [truncated]
+* **2610.15083** — Generative learning of time series with holographic quantum circuit sampling  *(NEW)*
+  * Quantum generative models face growing qubit requirements and concentrated loss landscapes when learning long time series. Here we introduce holographic quantum circuit sampling (HQCS), which combines mid-circuit measurements, qubit reuse and independently parameterized temporal… [truncated]
+* **2610.06792** — Error Mitigation From a Single Unmodified Error-Corrected Circuit  *(NEW)*
+  * Recent work has shown that syndrome information obtained during error-corrected quantum computation can be utilized for logical error mitigation (LEM), yielding exponential reductions in runtime overhead compared to "external'' LEM methods, which do not make use of syndrome data.… [truncated]
+* **2609.35239** — Computational Complexity of Clifford Template Compilation: Are Quantum Computers Useful for Compiling Quantum Circuits?  *(NEW)*
+  * A Clifford template is a finite ordered family of repeatable Clifford operations, and an instantiation specifies how many times each operation is applied. The Clifford template compilation problem asks how to choose these repetition numbers so that the template realizes a target… [truncated]
+* **2609.31520** — Complexity Barriers to State Preparation in Quantum Approximate Optimization  *(NEW)*
+  * For many important optimization problems we are restricted to approximate solutions in practice due to computational complexity. Distinct from the exact optimization setting, approximate optimization admits performance measures beyond whether the optimum is found, with different… [truncated]
+* **2612.08014** — Fast Quantum-Circuit Superoptimization  *(NEW)*
+  * Optimizing quantum circuits is critical: circuits must fit within the resource limits of a quantum computer, and every unnecessary operation increases their cost and probability of failure. We present a simple optimization algorithm for quantum circuits that (1) is very fast, (2)… [truncated]
 * **doi:10.3390/quantum8030079** — Systematic Synthesis and Optimization of Reversible Quantum Circuits via MINLP, Toffoli Permutation, and Local Search
   * The synthesis of efficient reversible logic circuits is critical for fault-tolerant quantum computing (FTQC). The primary motivation of this work is to overcome the inherent disadvantages of existing synthesis techniques: approximate heuristic methods often miss optimal solutions, while pure exact computational methods suffer from combinatorial explosion on deep circuits. While the strict NCT library (NOT, CNOT, Toff
+* **2612.20052** — Agentic AI Optimization of a Verifiable $1/\sqrt{x}$ Quantum Circuit
+  * Google's Kaggle competition google-verifiable-quantum-circuit-compilation seeks better compilations of three bottleneck subroutines in fault-tolerant quantum algorithms. Benchmark I is a kickmix circuit applying the phase exp(2 pi i / sqrt(x)) for every x in [1, 3133452] (n_p = 1… [truncated]
 * **2612.18734** — Gradual Patch Rotations: Logical Hadamards at a Quarter of the Space-Time Volume in the Rotated Surface Code
   * Patch rotations and logical Hadamard gates in the rotated surface code are conventionally built from purely spatial deformation steps, each of which displaces logical corners within a single time slice and is followed by $d$ rounds of syndrome extraction. We introduce a family of… [truncated]
 * **2612.18015** — Hybrid quantum simulation of ultraweak bond-quadrupolar anisotropy in a spin-1/2 antiferromagnet
@@ -212,30 +250,6 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
   * Finite matrix-product-state sweep algorithms, such as the density-matrix renormalization group (DMRG) and the time-dependent variational principle (TDVP), store one environment tensor per site. At the bond dimensions needed for frustrated and two-dimensional systems this stack, r… [truncated]
 * **2611.16398** — Loss of the quadratic speedup in Grover search under local and coherent noise
   * Grover's algorithm searches an unstructured database with a number of oracle queries that grows only as the square root of its size. Noise erodes this advantage, and we ask, analytically, how quickly. When a depolarizing channel acts on the whole register after every gate layer,… [truncated]
-* **2611.13852** — Assessing the expressive power of a gauge-invariant PEPS ansatz across a topological phase transition
-  * We investigate the expressive power of the gauged Gaussian fermionic projected entangled pair state (GGFPEPS) ansatz, which is a manifestly gauge-invariant tensor network ansatz for $(2+1)$-dimensional lattice gauge theories. In the GGFPEPS ansatz, the gauge field on each link is… [truncated]
-* **2611.11044** — Exact sampling beyond Fock inputs and linear optics: photon-number superpositions, photonic matrix-product states, adaptive and non-linear circuits
-  * Clifford and Clifford's algorithm samples single-photon boson sampling exactly, one output mode at a time, by adding the input photons in a uniformly random order. We extend this construction to other input states and to adaptive and non-linear circuits. It applies whenever non-n… [truncated]
-* **2611.02345** — MBUndo: Sound, Automatic, and Efficient Measurement-Based Uncomputation for Quantum Circuits
-  * Quantum programs that use temporary values, known as \emph{ancilla} qubits, must explicitly \emph{uncompute} each ancilla back to zero to ensure that the program produces correct outputs. Conventional uncomputation uses unitary quantum gates, whereas leading quantum algorithms no… [truncated]
-* **2611.02345** — MBUndo: Sound, Automatic, and Efficient Measurement-Based Uncomputation for Quantum Circuits
-  * Quantum programs that use temporary values, known as \emph{ancilla} qubits, must explicitly \emph{uncompute} each ancilla back to zero to ensure that the program produces correct outputs. Conventional uncomputation uses unitary quantum gates, whereas leading quantum algorithms no… [truncated]
-* **2610.39392** — Conditional Information Flow and Neural Representability of One-Dimensional Rotated Cluster States
-  * I study how measurement outcomes can remain conditionally dependent over long distances while the underlying state carries only a small internal memory, using one-dimensional rotated cluster states, whose exact matrix product state (MPS) bond dimension is $D=2$ at every rotation… [truncated]
-* **2610.40988** — Variational Quantum Programs with Open Clocks
-  * Variational quantum algorithms leave the durations of Hamiltonian evolutions open for a classical optimizer to set. The Hamilton quantum programming language writes programs as such evolutions, but fixes every duration as an exact dyadic time. We present VHamilton, a minimal exte… [truncated]
-* **2610.40573** — What Can Be Computed with Indefinite Causal Structure?
-  * Can quantum computation become more powerful when operations do not need to follow a definite causal order? We study this question in the process matrix formalism of Oreshkov et al. (Nature Communications, 2012), which allows quantum operations to be connected without a fixed glo… [truncated]
-* **2610.38193** — Barren Plateaus in Quantum Linear Combinations: Interference and Lie-Algebraic Control
-  * A coherent sum of quantum circuits introduces interference that can alter the training signal. We distinguish a single linear combination of unitaries (LCU) from a circuit that repeatedly alternates branch operations and ancilla mixing. For a single-pass LCU, independent branches… [truncated]
-* **2610.37839** — Shor's algorithm compiled on cat qubits: 22 593 qubits for RSA-2048 in 3.14 days
-  * We present an end-to-end resource estimation of Shor's algorithm on superconducting cat qubits, from its mathematical description to the allocation and scheduling of physical qubits on a chip layout. We review modern versions of Shor's algorithm for RSA, ECDLP and FFDLP, and make… [truncated]
-* **2610.36070** — Equilibrium Learning of Quantum Circuits
-  * Equilibrium learning trains a physical system using observables of its relaxed states. We extend this principle to gate-based quantum circuits by embedding a parametrized circuit in a Feynman-Kitaev (FK) Hamiltonian and imposing the compilation target either through an output cla… [truncated]
-* **2610.33834** — Initial-State Preparation for Strongly Correlated Molecules from Matrix Product States: Benchmarking and Environment-Aware Divide-and-Conquer Compilation
-  * Compiling classically optimized matrix product states (MPSs) into quantum circuits is a promising route to initial-state preparation for strongly correlated molecules, but the accuracy, gate cost, and classical scalability of existing MPS compilation methods have not been systema… [truncated]
-* **2610.33139** — The Cost of a Real Grover Oracle: Minecraft Seed Search from Software to Quantum Hardware
-  * We present the resource estimation of how known-constant arithmetic changes the cost of a Grover oracle for Minecraft 1.13.1 seed recovery, an application of quantum search to procedural content generation. The oracle developed here combines a structure-placement predicate with a… [truncated]
 
 ## Why each query exists
 
@@ -265,6 +279,10 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 * `decision-diagram-oracle` (chemistry-loader): H73: the decision-diagram phase-oracle family (arXiv 2407.01671) is now CLOSED for our loader by a 1,219-leaf / 2,442-ancilla bound, but a WEIGHTED or multi-output variant with a different ancilla profile must be swept, not assumed.
 * `reversible-synthesis-bound` (all): 2609.04160 (2026-12-02): exact Toffoli/CNOT-count minimization is NP-hard, so H48 must exploit structure rather than solve exactly. This query keeps the bound literature swept so we learn which construction CLASSES are impossible instead of re-deriving it.
 * `rs-decoder-ancilla-bound` (dqi): GOALS appendix #1: the only remaining gap-spanning mechanism is an RS decoder with fewer than 60 ancillas. Need a published in-place construction with a concrete ancilla count below the syndrome width (840 fixed qubits). Current family has all 60 used.
+* `inplace-decode` (dqi): BREAKTHROUGH: the Q<=865/T<=317k in-place RS decoder blocker needs terms outside the saturated DQI vocabulary; watches alone were empty.
+* `midcircuit-feedback` (dqi): BREAKTHROUGH: the public frontier's actual gains came from early measurement/qubit reuse (lightningv08/Aldemir lineage).
+* `field-arith` (all): BREAKTHROUGH: RS syndrome/BM are GF(256) arithmetic; rows 16/26 are CLOSED with numbers — seek successors that beat their measured +7-18% NO-GO.
+* `reversible-superopt` (all): CAPABILITY: the harness can find/verify but not GENERATE a new decoder; seek a synthesis tool that can build a Q<=865 candidate.
 
 ## Per-query census
 
@@ -287,7 +305,7 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | `dqi-additive-fft` | dqi | 1 | 0 | 365 | openalex |
 | `dqi-chien-forney` | dqi | 1 | 0 | 365 | openalex |
 | `dqi-modular-arith` | dqi | 5 | 0 | 365 | arxiv |
-| `dqi-rev-lower-bound` | dqi | 12 | 1 | 365 | arxiv |
+| `dqi-rev-lower-bound` | dqi | 12 | 0 | 365 | arxiv |
 | `dqi-berlekamp-massey` | dqi | 5 | 0 | 365 | crossref |
 | `ancilla-space-tradeoff` | invsqrt | 12 | 0 | 365 | arxiv |
 | `factorized-boolean` | chemistry-loader | 6 | 0 | 365 | arxiv |
@@ -296,6 +314,10 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | `decision-diagram-oracle` | chemistry-loader | 1 | 0 | 365 | arxiv |
 | `reversible-synthesis-bound` | all | 2 | 0 | 365 | arxiv |
 | `rs-decoder-ancilla-bound` | dqi | 1 | 0 | 365 | arxiv |
+| `inplace-decode` | dqi | 10 | 8 | 120 | arxiv |
+| `midcircuit-feedback` | dqi | 6 | 2 | 120 | arxiv |
+| `field-arith` | all | 1 | 1 | 120 | arxiv |
+| `reversible-superopt` | all | 1 | 1 | 180 | arxiv |
 
 ## Web sweep (langsearch) — leads only, never evidence
 
@@ -661,6 +683,75 @@ US5130990A (en) * 1990-0
 Reed-Solomon Error Correction Codes
 
 There are two views of Reed-Solomon codes, Original view and BCH view, make sure which view you are readin
+* [GF(2) - HandWiki](https://handwiki.org/wiki/GF(2)) — `inplace-decode`
+  * GF(2)
+
+GF(2) (also denoted , Z/2Z or ) is the finite field with two elements[1] (GF is the initialism of Galois field, another name for finite fields). Notations Z2 and may be encountered although they can be confused with the notation of 2-adic integers.
+
+GF(
+* [Decoding Five Times Extended Reed Solomon Codes Using Syndromes | Computing and Informatics](https://www.cai.sk/ojs/index.php/cai/article/view/2020_6_1311) — `inplace-decode`
+  * DOI:
+
+Keywords:
+
+Abstract
+
+Recently a new family of five times extended Reed Solomon codes constructed over certain finite fields GF(2 zeta), where zeta >= 3 is an odd integer, was discovered. Until now only an erasure decoding algorithm for these codes was pu
+* [GF(2)](https://en.wikipedia.org/wiki/GF(2)) — `inplace-decode`
+  * GF(2)
+
+From Wikipedia, the free encyclopedia
+
+GF(2) (also denoted , Z /2 Z or ) is the finite field with two elements. [ 1 ] [ a ]
+
+GF(2) is the field with the smallest possible number of elements, and is unique if the additive identity and the multiplicative 
+* [GF(2)](https://wikipedia.daechler.net/content/wikipedia_en_all_nopic_2026-03/GF(2)) — `inplace-decode`
+  * GF(2)
+
+GF(2) (also denoted , Z/2Z or ) is the finite field with two elements.[1][a]
+
+GF(2) is the field with the smallest possible number of elements, and is unique if the additive identity and the multiplicative identity are denoted respectively 0 and 1, as u
+* [Patent application title: Fulcrum Network Codes](https://www.patentsencyclopedia.com/app/20150281406) — `inplace-decode`
+  * [0006] One solution to the compatibility and complexity challenges is to limit sources, intermediate nodes, and receivers to use only a finite field (also referred to as a Galois field) of two elements (denoted as GF(2)). However, using only GF(2) may not allo
+* [Title: Qubit-reuse compilation with mid-circuit measurement and reset](https://arxiv.org/abs/2210.08039) — `midcircuit-feedback`
+  * Title: Qubit-reuse compilation with mid-circuit measurement and reset
+
+Authors: Matthew DeCross , Eli Chertkov , Megan Kohagen , Michael Foss-Feig
+
+Abstract: A number of commercially available quantum computers, such as those based on trapped-ion or supercondu
+* [A Programmer’s Guide to Building the Right Oracle](https://shukla.io/quantum-oracle-engineering/) — `midcircuit-feedback`
+  * Bennett: compute, copy out, uncompute the inverse must see the same inputs as the forward pass peak scratch sets the qubit bill clean scratch is necessary, not sufficient
+
+Measure to erase the textbook says never measure mid-circuit compilers measure scratch t
+* [iQuHACK 2023 - Quantinuum Challenge](https://github.com/TomyangSydney/2023_Quantinuum) — `midcircuit-feedback`
+  * For the QAOA challenges click here.
+
+The ability to perform measurements between, or simultaneous with, the application of quantum gates is known as mid-circuit measurement. Specifically in this process, you measure a qubit, reset it, and use it again in the m
+* [Quantinuum completes hardware upgrade](https://www.scientific-computing.com/news/quantinuum-completes-hardware-upgrade) — `midcircuit-feedback`
+  * Increasing the number of fully connected qubits from 12 to 20 while simultaneously preserving its low two-qubit gate errors (typical performance fidelities of 99.7 per cent with fidelities as high as 99.8 per cent) and critical features such as mid-circuit mea
+* [Mid-Circuit Measurement (MCM)](https://www.emergentmind.com/topics/mid-circuit-measurement-mcm) — `midcircuit-feedback`
+  * Mid-Circuit Measurement (MCM)
+
+MCM is a quantum circuit primitive that performs selective projective measurements mid-circuit, yielding both classical outputs and conditional quantum states.
+It is implemented across superconducting, trapped-ion, and neutral-at
+* [Superoptimization - HandWiki](https://handwiki.org/wiki/Superoptimization) — `reversible-superopt`
+  * Superoptimization
+
+Superoptimization is the process where a compiler automatically finds the optimal sequence for a loop-free sequence of instructions. Real-world compilers generally cannot produce genuinely optimal code, and while most standard compiler optim
+* [Program synthesis - HandWiki](https://handwiki.org/wiki/Program_synthesis) — `reversible-superopt`
+  * Program synthesis
+
+In computer science, program synthesis is the task to construct a program that provably satisfies a given high-level formal specification. In contrast to program verification, the program is to be constructed rather than given; however, both
+* [Program synthesis](https://wikipedia.daechler.net/content/wikipedia_en_all_nopic_2026-03/Program_synthesis) — `reversible-superopt`
+  * Program synthesis
+
+In computer science, program synthesis is the task to construct a program that provably satisfies a given high-level formal specification. In contrast to program verification, the program is to be constructed rather than given; however, both
+* [Quartz: Superoptimization of Quantum Circuits](https://quantumpl.github.io/bib/publication/Xu2022/) — `reversible-superopt`
+  * Quartz: Superoptimization of Quantum Circuits
+
+Existing quantum compilers optimize quantum circuits by applying circuit transformations designed by experts. This approach requires significant manual effort to design and implement circuit transformations for di
+* [(PDF) Depth-optimized reversible circuit synthesis](https://www.academia.edu/14954516/Depth_optimized_reversible_circuit_synthesis) — `reversible-superopt`
+  * Transformation-based synthesis is a well established systematic approach to determine a circuit implementation from a reversible function specification. Due to the inherent bidirectionality of reversible circuits the basic method can be applied in a bidirectio
 * [Simple models in Kaggle competitions](https://luckytoilet.wordpress.com/2017/12/02/simple-models-in-kaggle-competitions/) — `web-kaggle-frontier`
   * Next, I tried gradient boosted decision trees, which I had learned about in a stats class but never actually used before. In R, this is simple — I just needed to change the glm() call to gbm() and fit the model again. This improved my score to 0.265. It was ne
 * [2023 Google Smartphone Decimeter Challenge](https://rtklibexplorer.wordpress.com/2023/09/21/2023-google-smartphone-decimeter-challenge/?replytocom=26965) — `web-kaggle-frontier`

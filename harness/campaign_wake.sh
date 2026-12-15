@@ -136,6 +136,23 @@ else
   log "need sweep skipped (harness/need_sweep.py missing)"
 fi
 
+# ---- Stage 0.78: CROSS-PAPER TECHNIQUE SYNTHESIS --------------------------
+#   work/recon/technique_cards/*.md  one card per paper: Mechanism / Key numbers /
+#                                    Results / Limits / Transfer proposal
+#   work/recon/synthesis_queue.md    research questions + pairwise bridges +
+#                                    card x lane landings (pre-registered on --apply)
+# WHY: the ledger had 129 rows with 67 abstract-only verdicts and ZERO cross-paper
+# synthesis; reading the math and bridging mechanisms is now a pipeline stage, not
+# a hope. New cards: harness/paper_card.py <arxiv_id> [leg], then fill TODO(agent).
+if [ -f "$PROJ/harness/synthesize.py" ]; then
+  SYN_START=$(date +%s)
+  python3 "$PROJ/harness/synthesize.py" --apply >>"$LOG" 2>&1 \
+    && log "synthesis done in $(( $(date +%s) - SYN_START ))s -> work/recon/synthesis_queue.md" \
+    || log "synthesis FAILED (see $LOG)"
+else
+  log "synthesis skipped (harness/synthesize.py missing)"
+fi
+
 # ---- Stage 0.75: DENSE STATE DIGEST + FRESHNESS-AWARE RECON FAN-OUT -----------
 # Pattern ported from Mirendil's Lor (https://mirendil.com/lor/): dozens of narrow
 # agents in parallel, while a dense operational context tells each one what the

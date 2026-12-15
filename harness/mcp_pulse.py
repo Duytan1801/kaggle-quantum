@@ -38,6 +38,8 @@ import pathlib
 import sys
 
 ROOT = pathlib.Path('/home/bandoc/Downloads/opencode')
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
 RECON = ROOT / 'work/recon'
 PAPER_DIR = pathlib.Path.home() / '.arxiv-mcp-server/papers'
 ALERTS = RECON / 'mcp_alerts.md'
@@ -70,13 +72,17 @@ def cache_index() -> str:
 
 
 async def run_alerts() -> str:
+    # Self-heal an empty watch store (2026-12-15: 0 watches => 0 alerts every wake).
+    from harness.watch_seed import seed as seed_watches
+    seed_note = await seed_watches()
+
     from arxiv_mcp_server.tools import alerts as al
     res = await al.handle_check_alerts({})
     parts = []
     for item in res:
         text = getattr(item, 'text', None)
         parts.append(text if text is not None else str(item))
-    return '\n\n'.join(parts)
+    return seed_note + '\n' + '\n\n'.join(parts)
 
 
 def main() -> int:
