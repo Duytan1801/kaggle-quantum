@@ -1,0 +1,67 @@
+{
+ "verdict": "V195-RECEIPT-PASS (NEW FRONTIER DQI ce644eb08b5764316f \u2014 official default-salt receipt 305,001,512,320.1086 = 0 value / 0 phase errors @102,400 shots, Q=900, meanT 316,089.63, maxT 318,897 \u2014 CLEAN, the cheapest verified DQI public (Atakan Aldemir V24 column patch on e24f98be: 318,905\u2192318,897 static Toffolis). invsqrt e7528f5df418 = 60,111.9968 (official local run). chemistry 2aa24095f43e = 244,110,468.141 (official local run). Predicted composite 33.63572 at a zero-error board draw; ~33.58 fallback.)",
+ "shas_ok": true,
+ "measured_utc": "2026-12-15T05:31:46Z",
+ "portfolio": {
+  "dqi.kmb": "ce644eb08b5764316f55888b31fe0387a7e327692586f255410e3ff3768fa106",
+  "invsqrt.kmb": "e7528f5df418e43af5d96ec6ec9d5ce75d55db99e742542df5db71f0e0e28e40",
+  "dfthcsos/submission.npz": "9114b43ba50e0727ca2920a5f417e2bed48d261c13a205ce2e6db6d71ae33ccf"
+ },
+ "verifies": {
+  "dfthcsos": {
+   "status": "PASS",
+   "score": 244110468.1405866,
+   "num_qubits": 405
+  },
+  "dqi": {
+   "status": "PASS",
+   "score": 305001512320.1086,
+   "m": 4095,
+   "n": 70,
+   "degree": 12,
+   "r": 2016,
+   "verified_shots": 102400,
+   "value_errors": 0,
+   "phase_errors": 0,
+   "empirical_error_rate": 0.0,
+   "effective_error_rate": 0.0008660587301657926,
+   "log2_delta": -128.0,
+   "repetition_factor": 1.1912604648115832,
+   "mean_error_weight": 31.046737331746634,
+   "toffoli_count": 316089.6278027344,
+   "max_toffoli_count": 318897,
+   "reaction_depth": 40890,
+   "num_ops": 132047404,
+   "shot_operation_counts": {
+    "NEG": 11905794,
+    "BIT_INVERT": 1892737162956,
+    "BIT_STORE0": 563660021899,
+    "BIT_STORE1": 11885309349,
+    "X": 20381625330,
+    "Z": 13957655191,
+    "R": 4166278428,
+    "HMR": 8192474526,
+    "CX": 3758245828029,
+    "CZ": 90866045402,
+    "SWAP": 16601629913,
+    "CCX": 31691780555,
+    "CCZ": 675797332,
+    "POP_CONDITION": 1155798528000,
+    "PUSH_CONDITION": 1155798528000
+   },
+   "num_qubits": 900,
+   "num_bits": 691947,
+   "circuit_sha256": "ce644eb08b5764316f55888b31fe0387a7e327692586f255410e3ff3768fa106",
+   "sha256": "ce644eb08b5764316f55888b31fe0387a7e327692586f255410e3ff3768fa106",
+   "rc": 0,
+   "stderr_tail": ""
+  },
+  "invsqrt": {
+   "status": "PASS",
+   "score": 60111.996809323355,
+   "num_qubits": 36
+  }
+ },
+ "predicted_gm": "33.63572 at a zero-error board draw (clean default receipt); ~33.58 fallback",
+ "provenance": "DQI: atakanaldemir/qcc-cost-surface-and-phase-checks V24 (Apache-2.0); invsqrt: kalidenaiarys Seven Controls v2; chem: Sargis v23 \u2014 all via manwithacat picks"
+}

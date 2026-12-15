@@ -1828,6 +1828,7 @@ kernel|kalidenaiarys/vqcc-33-63299-lb-apex-adaptive-invsqrt-dqi|2026-12-13T11:44
 kernel|kalidenaiarys/vqcc-33-63509-lb-seven-controls-for-invsqrt|2026-12-14T07:32:46.883000
 kernel|kalidenaiarys/vqcc-33-63550-lb-seven-controls-for-invsqrt|2026-12-14T12:31:57.550000
 kernel|kalidenaiarys/vqcc-33-63550-lb-seven-controls-for-invsqrt|2026-12-15T04:17:59.767000
+kernel|kalidenaiarys/vqcc-33-63554-lb-seven-controls-dqi-audit|2026-12-15T04:17:59.767000
 kernel|kalidenaiarys/vqcc-apex-chemistry-offset-refit|2026-12-10T03:52:30.027000
 kernel|kalidenaiarys/vqcc-apex-chemistry-offset-refit|2026-12-11T13:16:56.973000
 kernel|kalidenaiarys/vqcc-verified-circuit-refinement-33-62524-lb|2026-12-07T20:54:09.253000
@@ -2333,6 +2334,8 @@ kernel|nursrijan/santa-2026-frontier-milp-cost-alloc-v2|2026-11-20T04:36:25.2400
 kernel|olaflundstrom/notebook15e18f5413|2026-11-22T06:52:36.350000
 kernel|omralinovtllama/vqcc-chemistry-refit-assignment-guard-c-u|2026-12-12T20:17:06.340000
 kernel|omralinovtllama/vqcc-chemistry-refit-assignment-guard-c-u|2026-12-13T18:28:12.527000
+kernel|omralinovtllama/vqcc-chemistry-refit-assignment-guard-c-u|2026-12-15T05:03:12.563000
+kernel|omralinovtllama/vqcc-chemistry-refit-assignment-guard-c-u|2026-12-15T05:27:39.570000
 kernel|orecord/quantum-circuit-compilation-pipeline|2026-11-21T01:12:56.553000
 kernel|orecord/quantum-circuit-compilation-pipeline|2026-11-21T01:39:02.410000
 kernel|orecord/quantum-circuit-compilation-pipeline|2026-11-21T02:14:16.397000

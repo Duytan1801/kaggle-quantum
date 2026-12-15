@@ -1,6 +1,6 @@
 # MCP ACTIVE SEARCH — paper candidate pool
 
-Generated 2026-12-15 04:29 UTC by `harness/mcp_search.py` (run 74).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
+Generated 2026-12-15 04:53 UTC by `harness/mcp_search.py` (run 75).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
 
 **0 NEW candidate(s)** (never surfaced before) and **112 still-un-adjudicated** candidate(s) from earlier wakes.
 A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.md`.
@@ -435,15 +435,15 @@ This transpiler pass is designed to perform two
   * Tour de gross: A modular quantum computer based on bivariate bicycle codes
 
 Abstract: We present the bicycle architecture, a modular quantum computing framework based on high-rate, low-overhead quantum LDPC codes identified in prior work. For two specific biva
+* [The Price of Locality: Implementing Planar qLDPC Codes on Nearest-Neighbor Hardware](https://talks.cam.ac.uk/talk/index/272870/) — `qldpc-syndrome`
+  * The Price of Locality: Implementing Planar qLDPC Codes on Nearest-Neighbor Hardware
+
+Quantum LDPC codes such as the bivariate bicycle (BB) codes achieve encoding efficiencies far beyond the surface code, but rely on periodic boundary conditions and non-local q
 * [Bivariate Bicycle Codes in Quantum LDPC](https://www.emergentmind.com/topics/bivariate-bicycle-codes) — `qldpc-syndrome`
   * Bivariate Bicycle Codes in Quantum LDPC
 
 Bivariate Bicycle Codes are defined by two-variable polynomial constructions over finite rings that generalize classical cyclic codes to robust quantum LDPC architectures.
 They provide high encoding rates with constant-
-* [The Price of Locality: Implementing Planar qLDPC Codes on Nearest-Neighbor Hardware](https://talks.cam.ac.uk/talk/index/272870/) — `qldpc-syndrome`
-  * The Price of Locality: Implementing Planar qLDPC Codes on Nearest-Neighbor Hardware
-
-Quantum LDPC codes such as the bivariate bicycle (BB) codes achieve encoding efficiencies far beyond the surface code, but rely on periodic boundary conditions and non-local q
 * [[2512.07057] Beam search decoder for quantum LDPC codes](https://arxiv.org/abs/2512.07057) — `qldpc-syndrome`
   * Abstract:We propose a decoder for quantum low density parity check (LDPC) codes based on a beam search heuristic guided by belief propagation (BP). Our beam search decoder applies to all quantum LDPC codes and achieves different speed-accuracy tradeoffs by tun
 * [Title: Logical Resource Estimation for Quantum State Preparation with Compilation](https://arxiv.org/abs/2605.18877) — `chemistry-hamiltonian`

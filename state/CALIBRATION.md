@@ -1324,3 +1324,7 @@ Steiner-optimized. Remaining routes for DQI tickets: new lineage drops only.
 H-SYN-2502.045-9152 (flip-graph loader) KILLED by probe: tree symmetry broken by Hsym weights
 (row-diff 0.204–0.457); U/W 127 rank-one terms: 0 exact, 0 negated, 0 near-cosine=1 duplicates.
 Chemistry floor 244,110,464.141 stands — no rank-reduction lever at this granularity.
+NEW FRONTIER DQI ce644eb08b (Aldemir V24 column patch: 318,905→318,897 static Toffolis): our official
+default-salt receipt 305,001,512,320.11 = 0/0 errors — cheapest clean DQI yet. v195 = ce644eb0 +
+e7528f56 + 2aa24095 PRE-REGISTERED: **33.63572** at a zero-error board draw; ~33.58 fallback.
+Submit order at reset: v195 (new best tier) → v194 (guaranteed 33.63533) → v193 (33.63560 upside).

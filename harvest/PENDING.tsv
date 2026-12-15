@@ -1,3 +1,5 @@
+kernel	omralinovtllama/vqcc-chemistry-refit-assignment-guard-c-u	2026-12-15 05:31:30	VQCC chemistry refit assignment guard (C&U)	Omralinov Tamerlan	2026-12-15T05:27:39.570000	comp-kernels
+kernel	kalidenaiarys/vqcc-33-63554-lb-seven-controls-dqi-audit	2026-12-15 05:31:30	VQCC | 33.63554 LB | Seven Controls + DQI Audit	Kaliden Aiarys	2026-12-15T04:17:59.767000	comp-kernels
 kernel	kalidenaiarys/vqcc-33-63550-lb-seven-controls-for-invsqrt	2026-12-15 04:24:35	VQCC | 33.63550 LB | Seven Controls for InvSqrt	Kaliden Aiarys	2026-12-15T04:17:59.767000	comp-kernels
 kernel	lestep/vqcc-hybrid-v36	2026-12-15 01:15:55	VQCC  Hybrid V36	Leonid Stepanov	2026-12-15T01:15:31.800000	comp-kernels
 kernel	dionysuscamus/qcc-kink-v22-copy	2026-12-15 01:36:23	QCC Kink V22 Copy	Dionysus Camus	2026-12-15T01:10:02.357000	comp-kernels
@@ -72,7 +74,6 @@ kernel	areebbb/qai-trim-the-loader-tune-the-circuit-33-63341	2026-12-14 01:03:49
 kernel	ozertuu/google-quantum-ai-vqcc-33-63341-sota-apex	2026-12-14 00:52:41	Google Quantum AI VQCC 33.63341 SOTA Apex	ozertuu	2026-12-14T00:49:41.267000	user:ozertuu
 kernel	ozertuu/google-quantum-ai-vqcc-33-63329-sota-apex	2026-12-14 00:08:19	Google Quantum AI VQCC 33.63329 SOTA Apex	Ertuğrul Özer	2026-12-14T00:08:02.607000	comp-kernels
 kernel	ghazarosbarseghyan91/vqcc-leaf-port-chemistry-swap	2026-12-13 23:58:08	VQCC leaf-port chemistry swap	Ghazaros Barseghyan	2026-12-13T18:34:18.950000	comp-kernels
-kernel	omralinovtllama/vqcc-chemistry-refit-assignment-guard-c-u	2026-12-13 23:46:53	VQCC chemistry refit assignment guard (C&U)	omralinovtllama	2026-12-13T18:28:12.527000	user:omralinovtllama
 kernel	mizeroluckygall/quantum-circuits-33-633-apex-chemistry-search	2026-12-13 23:58:08	Quantum Circuits | 33.633 Apex Chemistry Search	Mizero Lucky Gall	2026-12-13T17:57:30.047000	comp-kernels
 kernel	moranzavdi/vqcc-33-63299-lb-copy	2026-12-13 23:58:08	VQCC | 33.63299 LB copy	Moran Zavdi	2026-12-13T17:40:45.893000	comp-kernels
 kernel	manwithacat/vqcc-negative-results	2026-12-14 00:52:02	VQCC Negative Results	manwithacat	2026-12-13T17:13:51.317000	user:manwithacat

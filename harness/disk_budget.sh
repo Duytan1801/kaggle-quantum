@@ -42,7 +42,7 @@ TOP_ARTIF=$PROJ/work/recon/top_team_artifacts
 TOP_CAP_GB=${TOP_CAP_GB:-0}
 EMERGENCY_PCT=${EMERGENCY_PCT:-85}
 
-KEEP_TREES=${KEEP_TREES:-"v194 v193 v192 v191 v190 v189 v188 v187 v186 v185 v184 v183 v182 v181 v180 v175 v179"}
+KEEP_TREES=${KEEP_TREES:-"v195 v194 v193 v192 v191 v190 v189 v188 v187 v186 v185 v184 v183 v182 v181 v180 v175 v179"}
 STALE_DIRS=${STALE_DIRS:-"work/run_qqqqqq_v21 work/run_qqqqqq_v22 work/gens/schur_2026-11-23 work/datasets/ds_v091 work/datasets/ds_q18 work/atlas/kmx work/recon/need_pull work/audit_q18/q18_tree"}
 
 size_bytes() { du -sB1 -- "$1" 2>/dev/null | awk '{print $1+0}'; }
