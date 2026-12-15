@@ -1313,3 +1313,8 @@ worse chemistry). Daily-cap note: Kaggle enforced exactly 5 — v192 was submiss
 v193 (e24f98be + e7528f56 + 2aa24095f43e) GATED (zip a103d8a76e62c709), replaces v192 as the first reset ticket.
 PRE-REGISTERED: **33.63560 ± 6e-5 at a zero-error board draw; ~33.58 fallback.** Best-per-task GM from
 RezOps 767978 = 33.63555; our DQI is cheaper than their de246c.
+**v194 (7bfa + e7528f56 + 2aa24095) GATED (zip b4947e0356e617f4): PREDICTED 33.63533 with NO DRAW RISK.**
+7bfa's official 0/0 receipt (v175, same bytes) and zero failures across dozens of board draws mean the zero-fail
+composite is realized deterministically. This is the ENDGAME ANCHOR: it survives the private salt (no failed
+task → no zeroing), and it strictly improves the banked 33.63512. Reset order: v194 (guaranteed) then v193
+(33.63560 upside at P~0.5-0.75), then v192 backup.

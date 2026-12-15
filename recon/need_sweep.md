@@ -1,4 +1,4 @@
-# Need-driven search sweep — 2026-12-15 02:33 UTC
+# Need-driven search sweep — 2026-12-15 03:06 UTC
 
 `harness/need_sweep.py` · **4 needs** (0 duplicates dropped)
 
@@ -26,8 +26,8 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 * [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [fnazmul/Decoder_Reed_Solomon](https://github.com/fnazmul/Decoder_Reed_Solomon) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [nimrody/rs](https://github.com/nimrody/rs) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [MaricelPS/verifiable-quantum-compilation](https://github.com/MaricelPS/verifiable-quantum-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [nimrody/rs](https://github.com/nimrody/rs) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * `sudheervallandas/policyswapbench` (, 124410 B, 2026-12-15T01:53:10.487000)
 * `plastictime/open-source-ai-github-weekly-tracker` (, 22872992 B, 2026-12-14T17:29:06.183000)
 * `aslanahmedov/self-driving-carbehavioural-cloning` (, 18420532 B, 2026-12-14T03:22:33.850000)
@@ -52,8 +52,8 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 **FOUND — 8 fresh hits (`/home/bandoc/Downloads/opencode/work/recon/need_search_automated-dqi-window-rewrite-tool-that-trims-tof.md`):**
 
 * [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [theNelsonLab/pyREyes](https://github.com/theNelsonLab/pyREyes) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [corcondor/gvqcc](https://github.com/corcondor/gvqcc) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [manwithacat/vqcc-tools](https://github.com/manwithacat/vqcc-tools) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [MonitSharma/elliptic_curve_dsa](https://github.com/MonitSharma/elliptic_curve_dsa) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * `manwithacat/vqcc-apache-public-circuits` (, 13671603898 B, 2026-12-14T21:41:30.393000)
