@@ -1,6 +1,6 @@
 # Model-driven search: automated DQI window-rewrite tool that trims Toffolis and re-verifies at multiple salts
 
-run 2026-12-15 05:34:02 (UTC) — `harness/need_search.py`
+run 2026-12-15 06:03:54 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -32,14 +32,14 @@ In seven of eight tasks the discovered circuits beat the state of the art in bot
 
 ### datasets (20)
 
+* `ozertuu/quantum-sim-linalg-cache` (, 159348195 B, 2026-12-15T05:49:33.183000)
+  Quantum Sim Linalg Cache
 * `manwithacat/vqcc-apache-public-circuits` (, 13671603898 B, 2026-12-14T21:41:30.393000)
   VQCC public circuits (Apache-2.0)
 * `manwithacat/vqcc-apache-public-picks` (, 173990810 B, 2026-12-14T20:41:38.987000)
   VQCC Apache Public Circuits: Current Picks
 * `prvsiyan/vqcc-frontier-components` (, 159352445 B, 2026-12-14T18:23:20.043000)
   VQCC verified components, V60 and tables
-* `ozertuu/quantum-sim-linalg-cache` (, 159321441 B, 2026-12-14T17:03:47.043000)
-  Quantum Sim Linalg Cache
 * `evgendvorkin/proba-2` (, 159407217 B, 2026-12-14T08:50:41.933000)
   SOL | Quantum Circuit Atlas
 * `manwithacat/kickmix-engine-wheels` (, 1283183 B, 2026-12-14T08:02:08.137000)

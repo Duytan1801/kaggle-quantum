@@ -1,15 +1,15 @@
 # MCP ACTIVE SEARCH — paper candidate pool
 
-Generated 2026-12-15 05:52 UTC by `harness/mcp_search.py` (run 76).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
+Generated 2026-12-15 06:17 UTC by `harness/mcp_search.py` (run 77).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
 
-**0 NEW candidate(s)** (never surfaced before) and **112 still-un-adjudicated** candidate(s) from earlier wakes.
+**1 NEW candidate(s)** (never surfaced before) and **111 still-un-adjudicated** candidate(s) from earlier wakes.
 A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.md`.
 
 ## NEW this wake
 
 | arXiv id | published | leg | title | query |
 |---|---|---|---|---|
-| — | — | — | *no new candidates in the look-back window* | — |
+| 2612.21421 | 2026-12-14 | dqi | Syndrome Representation Selection for Bit-Flipping in Decoded Quantum Interferometry | `decoded-interferometry` |
 
 ## Still un-adjudicated (surfaced earlier — read or close them)
 
@@ -93,7 +93,6 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | 2610.06792 | 2026-10-05 | dqi | Error Mitigation From a Single Unmodified Error-Corrected Circuit | 2026-12-15 | `inplace-decode` |
 | 2610.03697 | 2026-10-02 | dqi | On The Complexity of Redundancy-Free Quantum Hamiltonians | 2026-12-01 | `decoded-interferometry` |
 | 2610.03645 | 2026-10-02 | dqi | Exponential quantum space advantage in random data streams | 2026-12-01 | `decoded-interferometry` |
-| 2610.03566 | 2026-10-02 | dqi | Gibbs state preparation through quantum decoding | 2026-12-01 | `decoded-interferometry` |
 | 2610.03393 | 2026-10-02 | all | Multivariate quantum signal processing with optimal query complexity | 2026-12-03 | `competition-task-vocab` |
 | 2610.02029 | 2026-10-01 | all | (A Variant of) Clifford Circuit Synthesis is NP-Complete | 2026-12-01 | `exact-cover-search` |
 | 2610.03800 | 2026-10-01 | dqi | Exponentially Compressed and Garbage-Free Alias Sampling for Polynomial State Preparation | 2026-12-02 | `dqi-hmr-uncompute` |
@@ -130,6 +129,8 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 
 ## Abstract snippets — the triage evidence
 
+* **2612.21421** — Syndrome Representation Selection for Bit-Flipping in Decoded Quantum Interferometry  *(NEW)*
+  * In decoded quantum interferometry (DQI), the same bit-flipping rule can recover different errors when applied to equivalent parity-check matrices. For binary MAX-XORSAT, an invertible row transformation $H=UA$ preserves the code and the number of syndrome qubits. After measuremen… [truncated]
 * **doi:10.3390/quantum8030079** — Systematic Synthesis and Optimization of Reversible Quantum Circuits via MINLP, Toffoli Permutation, and Local Search
   * The synthesis of efficient reversible logic circuits is critical for fault-tolerant quantum computing (FTQC). The primary motivation of this work is to overcome the inherent disadvantages of existing synthesis techniques: approximate heuristic methods often miss optimal solutions, while pure exact computational methods suffer from combinatorial explosion on deep circuits. While the strict NCT library (NOT, CNOT, Toff
 * **2612.18734** — Gradual Patch Rotations: Logical Hadamards at a Quarter of the Space-Time Volume in the Rotated Surface Code
@@ -248,8 +249,6 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
   * Quantum programs that use temporary values, known as \emph{ancilla} qubits, must explicitly \emph{uncompute} each ancilla back to zero to ensure that the program produces correct outputs. Conventional uncomputation uses unitary quantum gates, whereas leading quantum algorithms no… [truncated]
 * **2610.39392** — Conditional Information Flow and Neural Representability of One-Dimensional Rotated Cluster States
   * I study how measurement outcomes can remain conditionally dependent over long distances while the underlying state carries only a small internal memory, using one-dimensional rotated cluster states, whose exact matrix product state (MPS) bond dimension is $D=2$ at every rotation… [truncated]
-* **2610.40988** — Variational Quantum Programs with Open Clocks
-  * Variational quantum algorithms leave the durations of Hamiltonian evolutions open for a classical optimizer to set. The Hamilton quantum programming language writes programs as such evolutions, but fixes every duration as an exact dyadic time. We present VHamilton, a minimal exte… [truncated]
 
 ## Why each query exists
 
@@ -293,7 +292,7 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | `relative-phase-toffoli` | chemistry-loader | 4 | 0 | 365 | arxiv |
 | `lutsynth-peephole` | all | 3 | 0 | 120 | arxiv |
 | `qldpc-syndrome` | dqi | 12 | 0 | 120 | arxiv |
-| `decoded-interferometry` | dqi | 10 | 0 | 365 | arxiv |
+| `decoded-interferometry` | dqi | 10 | 1 | 365 | arxiv |
 | `amplitude-amplification` | invsqrt | 12 | 0 | 180 | arxiv |
 | `measurement-based` | invsqrt | 8 | 0 | 365 | arxiv |
 | `chemistry-hamiltonian` | chemistry | 12 | 0 | 120 | arxiv |

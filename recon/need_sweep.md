@@ -1,4 +1,4 @@
-# Need-driven search sweep — 2026-12-15 05:33 UTC
+# Need-driven search sweep — 2026-12-15 06:03 UTC
 
 `harness/need_sweep.py` · **5 needs** (0 duplicates dropped)
 
@@ -56,9 +56,9 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 * [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [manwithacat/vqcc-tools](https://github.com/manwithacat/vqcc-tools) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [MonitSharma/elliptic_curve_dsa](https://github.com/MonitSharma/elliptic_curve_dsa) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* `ozertuu/quantum-sim-linalg-cache` (, 159348195 B, 2026-12-15T05:49:33.183000)
 * `manwithacat/vqcc-apache-public-circuits` (, 13671603898 B, 2026-12-14T21:41:30.393000)
 * `manwithacat/vqcc-apache-public-picks` (, 173990810 B, 2026-12-14T20:41:38.987000)
-* `prvsiyan/vqcc-frontier-components` (, 159352445 B, 2026-12-14T18:23:20.043000)
 
 ## 5. [NEEDS.tsv] a concrete reversible-circuit synthesis tool (e-graph/SMT/ANF) that can build an in-place GF(256) syndrome/BM block at Q<=865, T<=317k
 *why:* ALL public components measured and closed; harness can find/verify but cannot GENERATE a decoder — rows 16/26 measured N

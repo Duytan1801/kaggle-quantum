@@ -1,0 +1,68 @@
+{
+ "verdict": "V197-RECEIPT-PASS (best-of-all-known components: DQI ce644eb0 \u2014 official 0/0 default-salt receipt 305,001,512,320.11, maxT 318,897; invsqrt c9d357ce = 60,096.2644; NEW BEST chemistry 18cf91881913870d = 244,110,466.3274 (our official local run, -1.81 vs 2aa24095). Displayed prediction 33.63866 with improved hidden exact for tie blocks; ~33.58 fallback.)",
+ "shas_ok": true,
+ "measured_utc": "2026-12-15T06:23:06Z",
+ "portfolio": {
+  "dqi.kmb": "ce644eb08b5764316f55888b31fe0387a7e327692586f255410e3ff3768fa106",
+  "invsqrt.kmb": "c9d357ce3e74b29902c83176d1340640a8a434407e785663de4cce1bbf8758c3",
+  "dfthcsos/submission.npz": "18cf91881913870d6585c17dcbae7ab0c7aae5c8142781d671c8e502072cbafe"
+ },
+ "verifies": {
+  "dfthcsos": {
+   "status": "PASS",
+   "score": 244110466.32744104,
+   "num_qubits": 405,
+   "note": "npz 18cf9188, our official local run"
+  },
+  "dqi": {
+   "status": "PASS",
+   "score": 305001512320.1086,
+   "m": 4095,
+   "n": 70,
+   "degree": 12,
+   "r": 2016,
+   "verified_shots": 102400,
+   "value_errors": 0,
+   "phase_errors": 0,
+   "empirical_error_rate": 0.0,
+   "effective_error_rate": 0.0008660587301657926,
+   "log2_delta": -128.0,
+   "repetition_factor": 1.1912604648115832,
+   "mean_error_weight": 31.046737331746634,
+   "toffoli_count": 316089.6278027344,
+   "max_toffoli_count": 318897,
+   "reaction_depth": 40890,
+   "num_ops": 132047404,
+   "shot_operation_counts": {
+    "NEG": 11905794,
+    "BIT_INVERT": 1892737162956,
+    "BIT_STORE0": 563660021899,
+    "BIT_STORE1": 11885309349,
+    "X": 20381625330,
+    "Z": 13957655191,
+    "R": 4166278428,
+    "HMR": 8192474526,
+    "CX": 3758245828029,
+    "CZ": 90866045402,
+    "SWAP": 16601629913,
+    "CCX": 31691780555,
+    "CCZ": 675797332,
+    "POP_CONDITION": 1155798528000,
+    "PUSH_CONDITION": 1155798528000
+   },
+   "num_qubits": 900,
+   "num_bits": 691947,
+   "circuit_sha256": "ce644eb08b5764316f55888b31fe0387a7e327692586f255410e3ff3768fa106",
+   "sha256": "ce644eb08b5764316f55888b31fe0387a7e327692586f255410e3ff3768fa106",
+   "rc": 0,
+   "stderr_tail": ""
+  },
+  "invsqrt": {
+   "status": "PASS",
+   "score": 60096.2643990046,
+   "num_qubits": 36
+  }
+ },
+ "predicted_gm": "33.63866 displayed, hidden exact improved (-1.81 chemistry); P(0-err draw)~0.5-0.75",
+ "provenance": "DQI: Aldemir V24; invsqrt: ozertuu linalg-cache; chem: kalidenaiarys Seven Controls + DQI Audit (Apache-2.0)"
+}
