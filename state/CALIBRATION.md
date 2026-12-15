@@ -1287,3 +1287,13 @@ NEW BEST CHEMISTRY: e27914587207fca8 = 244,110,468.357 (our official local run; 
 below display resolution but improves the hidden exact score that breaks 113-team tie blocks).
 v186 = 57eafc80 + 4b5b3f86 + e2791458 gated as the FIRST reset submission (displayed prediction
 33.63506, hidden exact 33.635062+); v185 second.
+Day-2 draws: v188 (1be036f9) 33.58377 FAIL, v189 (460e8cff) 33.58358 FAIL, v187 (57eafc80) 33.58377 FAIL —
+our screen-5-6/8 variants are 0/3 on the board; the alexchilton private-1..7 salt family OVERESTIMATES
+board pass rates. de246c remains 3/3 board-proven. manwithacat's 48-draw census (work/recon/dqi_draw_risk.csv)
+is the better prior: de246c p_clean=0.52 but E[cost] 305.874e9 (expensive failures); e24f98be E[cost]
+305.7487e9 = best. v190 (e24f98be + 4b5b3f86 + 0713afc3) PRE-REGISTERED: **33.63518** at a zero-error draw.
+**v190 MEASURED 33.63512 — NEW BEST BANKED** (pred 33.63518, error −0.00006; e24f98be zero-error draw HIT).
+Day-2: 4/5 slots (v188/v189/v187 draw-fails ~33.583x; v190 33.63512 BANKED). v191 (6ca2def, census p_clean
+0.42, zero-fail GM 33.63650) PRE-REGISTERED: **33.63650 ± 6e-5 at a zero-error draw; ~33.53-33.58 fallback.**
+**v191 (6ca2def, census p_clean 0.42, zero-fail GM 33.63650) submitted ref 59896500 — last slot Day-2.
+PRE-REGISTERED: 33.63650 ± 6e-5 at a zero-error draw; ~33.53-33.58 fallback. Board keeps 33.63512 (v190) regardless.**

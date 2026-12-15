@@ -11916,3 +11916,306 @@ You have been rate limited. Wait a little while before retrying.
 2026-12-14 10:00:07 pass done: pending=111 (new 0) authors=120
 2026-12-14 10:10:19 pass done: pending=114 (new 3) authors=120
 2026-12-14 10:20:30 pass done: pending=116 (new 3) authors=121
+2026-12-14 10:30:43 pass done: pending=116 (new 1) authors=121
+2026-12-14 10:43:53 POLL-FAILED (rc=1): kaggle kernels list --user prvsiyan --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:43:54 POLL-FAILED (rc=1): kaggle datasets list --user qiuqiuh --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:43:54 POLL-FAILED (rc=1): kaggle kernels list --user qiuqiuh --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:43:56 POLL-FAILED (rc=1): kaggle datasets list --user ramprasadatluri --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:43:56 POLL-FAILED (rc=1): kaggle kernels list --user ramprasadatluri --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:43:57 POLL-FAILED (rc=1): kaggle datasets list --user ranjeet258 --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:43:58 POLL-FAILED (rc=1): kaggle kernels list --user ranjeet258 --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:43:58 POLL-FAILED (rc=1): kaggle datasets list --user ratnachand --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:43:59 POLL-FAILED (rc=1): kaggle kernels list --user ratnachand --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:00 POLL-FAILED (rc=1): kaggle datasets list --user rdaccel --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:01 POLL-FAILED (rc=1): kaggle kernels list --user rdaccel --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:02 POLL-FAILED (rc=1): kaggle datasets list --user rishabhbafnaiiitd --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:03 POLL-FAILED (rc=1): kaggle kernels list --user rishabhbafnaiiitd --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:04 POLL-FAILED (rc=1): kaggle datasets list --user rithvikredrouthu --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:05 POLL-FAILED (rc=1): kaggle kernels list --user rithvikredrouthu --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:06 POLL-FAILED (rc=1): kaggle datasets list --user robertwalkup --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:06 POLL-FAILED (rc=1): kaggle kernels list --user robertwalkup --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:07 POLL-FAILED (rc=1): kaggle datasets list --user sabreenelkamash --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:09 POLL-FAILED (rc=1): kaggle kernels list --user sabreenelkamash --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:10 POLL-FAILED (rc=1): kaggle datasets list --user santiagozazo --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:11 POLL-FAILED (rc=1): kaggle kernels list --user santiagozazo --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:12 POLL-FAILED (rc=1): kaggle datasets list --user shoryakumarmishra --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:13 POLL-FAILED (rc=1): kaggle kernels list --user shoryakumarmishra --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:13 POLL-FAILED (rc=1): kaggle datasets list --user srinath2495 --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:14 POLL-FAILED (rc=1): kaggle kernels list --user srinath2495 --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:15 POLL-FAILED (rc=1): kaggle datasets list --user syed3000 --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:16 POLL-FAILED (rc=1): kaggle kernels list --user syed3000 --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:17 POLL-FAILED (rc=1): kaggle datasets list --user taylorclark637 --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:18 POLL-FAILED (rc=1): kaggle kernels list --user taylorclark637 --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:18 POLL-FAILED (rc=1): kaggle datasets list --user thomasgamet --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:19 POLL-FAILED (rc=1): kaggle kernels list --user thomasgamet --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:20 POLL-FAILED (rc=1): kaggle datasets list --user varianceofx --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:21 POLL-FAILED (rc=1): kaggle kernels list --user varianceofx --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:22 POLL-FAILED (rc=1): kaggle datasets list --user victorzhong0110 --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:23 POLL-FAILED (rc=1): kaggle kernels list --user victorzhong0110 --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:24 POLL-FAILED (rc=1): kaggle datasets list --user vumaniacom --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:25 POLL-FAILED (rc=1): kaggle kernels list --user vumaniacom --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:26 POLL-FAILED (rc=1): kaggle datasets list --user woofery --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:27 POLL-FAILED (rc=1): kaggle kernels list --user woofery --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:28 POLL-FAILED (rc=1): kaggle datasets list --user yalickj --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:29 POLL-FAILED (rc=1): kaggle kernels list --user yalickj --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:30 POLL-FAILED (rc=1): kaggle datasets list --user yiyanghhh --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:30 POLL-FAILED (rc=1): kaggle kernels list --user yiyanghhh --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:31 POLL-FAILED (rc=1): kaggle datasets list --user yoyobar --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:32 POLL-FAILED (rc=1): kaggle kernels list --user yoyobar --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:33 POLL-FAILED (rc=1): kaggle datasets list --user yuna5577 --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:34 POLL-FAILED (rc=1): kaggle kernels list --user yuna5577 --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:35 POLL-FAILED (rc=1): kaggle datasets list --user zhurunda --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:35 POLL-FAILED (rc=1): kaggle kernels list --user zhurunda --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:36 POLL-FAILED (rc=1): kaggle datasets list --user zitaili --sort-by updated --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasets
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:37 POLL-FAILED (rc=1): kaggle kernels list --user zitaili --sort-by dateRun --page-size 10 --format json :: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
+
+You have been rate limited. Wait a little while before retrying.
+2026-12-14 10:44:37 pass done: pending=117 (new 2) authors=121
+2026-12-14 10:54:47 pass done: pending=118 (new 2) authors=121
+2026-12-14 11:04:57 pass done: pending=117 (new 0) authors=121
+2026-12-14 11:15:08 pass done: pending=138 (new 21) authors=121
+2026-12-14 11:25:20 pass done: pending=138 (new 1) authors=121
+2026-12-14 23:46:17 POLL-FAILED (rc=1): kaggle kernels list --competition google-verifiable-quantum-circuit-compilation --sort-by dateRun --page-size 40 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:17 POLL-FAILED (rc=1): kaggle datasets list --sort-by updated --page-size 40 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:17 POLL-FAILED (rc=1): kaggle datasets list --sort-by published --page-size 40 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:17 POLL-FAILED (rc=1): kaggle datasets list -s qcc --sort-by updated --page-size 40 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:18 POLL-FAILED (rc=1): kaggle datasets list -s vqcc --sort-by updated --page-size 40 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:18 POLL-FAILED (rc=1): kaggle datasets list -s quantum circuit --sort-by updated --page-size 40 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:18 POLL-FAILED (rc=1): kaggle datasets list -s invsqrt --sort-by updated --page-size 40 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:19 POLL-FAILED (rc=1): kaggle datasets list -s dqi --sort-by updated --page-size 40 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:19 POLL-FAILED (rc=1): kaggle datasets list -s verifiable quantum --sort-by updated --page-size 40 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:19 POLL-FAILED (rc=1): kaggle datasets list -s circuit compilation --sort-by updated --page-size 40 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:20 POLL-FAILED (rc=1): kaggle datasets list -s dfthc --sort-by updated --page-size 40 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:20 POLL-FAILED (rc=1): kaggle datasets list --user aaronflouro --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:20 POLL-FAILED (rc=1): kaggle kernels list --user aaronflouro --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:20 POLL-FAILED (rc=1): kaggle datasets list --user abhirupdas10 --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:21 POLL-FAILED (rc=1): kaggle kernels list --user abhirupdas10 --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:21 POLL-FAILED (rc=1): kaggle datasets list --user adilshamim8 --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:21 POLL-FAILED (rc=1): kaggle kernels list --user adilshamim8 --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:22 POLL-FAILED (rc=1): kaggle datasets list --user adisak --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:22 POLL-FAILED (rc=1): kaggle kernels list --user adisak --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:22 POLL-FAILED (rc=1): kaggle datasets list --user ahmedberatozer --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:23 POLL-FAILED (rc=1): kaggle kernels list --user ahmedberatozer --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:23 POLL-FAILED (rc=1): kaggle datasets list --user ahoirg --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:23 POLL-FAILED (rc=1): kaggle kernels list --user ahoirg --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:24 POLL-FAILED (rc=1): kaggle datasets list --user aimanalshalfi --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:24 POLL-FAILED (rc=1): kaggle kernels list --user aimanalshalfi --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:24 POLL-FAILED (rc=1): kaggle datasets list --user aiokajima --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:25 POLL-FAILED (rc=1): kaggle kernels list --user aiokajima --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:25 POLL-FAILED (rc=1): kaggle datasets list --user alexahern --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:25 POLL-FAILED (rc=1): kaggle kernels list --user alexahern --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:26 POLL-FAILED (rc=1): kaggle datasets list --user alexchilton --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:26 POLL-FAILED (rc=1): kaggle kernels list --user alexchilton --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:27 POLL-FAILED (rc=1): kaggle datasets list --user apogean --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:27 POLL-FAILED (rc=1): kaggle kernels list --user apogean --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:27 POLL-FAILED (rc=1): kaggle datasets list --user areebbb --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:28 POLL-FAILED (rc=1): kaggle kernels list --user areebbb --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:28 POLL-FAILED (rc=1): kaggle datasets list --user arizalfirdaus123 --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:28 POLL-FAILED (rc=1): kaggle kernels list --user arizalfirdaus123 --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:29 POLL-FAILED (rc=1): kaggle datasets list --user arsen123 --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:29 POLL-FAILED (rc=1): kaggle kernels list --user arsen123 --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:30 POLL-FAILED (rc=1): kaggle datasets list --user aslan007x --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:30 POLL-FAILED (rc=1): kaggle kernels list --user aslan007x --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:30 POLL-FAILED (rc=1): kaggle datasets list --user asteriospanoras --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:31 POLL-FAILED (rc=1): kaggle kernels list --user asteriospanoras --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:31 POLL-FAILED (rc=1): kaggle datasets list --user atakanaldemir --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:31 POLL-FAILED (rc=1): kaggle kernels list --user atakanaldemir --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:32 POLL-FAILED (rc=1): kaggle datasets list --user auriclee --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:32 POLL-FAILED (rc=1): kaggle kernels list --user auriclee --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:32 POLL-FAILED (rc=1): kaggle datasets list --user avazaku --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:33 POLL-FAILED (rc=1): kaggle kernels list --user avazaku --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:33 POLL-FAILED (rc=1): kaggle datasets list --user b05204047elias --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:33 POLL-FAILED (rc=1): kaggle kernels list --user b05204047elias --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:34 POLL-FAILED (rc=1): kaggle datasets list --user balramsrinivasan --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:34 POLL-FAILED (rc=1): kaggle kernels list --user balramsrinivasan --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:34 POLL-FAILED (rc=1): kaggle datasets list --user billedenfield --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:35 POLL-FAILED (rc=1): kaggle kernels list --user billedenfield --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:35 POLL-FAILED (rc=1): kaggle datasets list --user boristown --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:36 POLL-FAILED (rc=1): kaggle kernels list --user boristown --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:36 POLL-FAILED (rc=1): kaggle datasets list --user busyaprime --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:36 POLL-FAILED (rc=1): kaggle kernels list --user busyaprime --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:37 POLL-FAILED (rc=1): kaggle datasets list --user c6519219f598 --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:37 POLL-FAILED (rc=1): kaggle kernels list --user c6519219f598 --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:38 POLL-FAILED (rc=1): kaggle datasets list --user chenshiyo --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:38 POLL-FAILED (rc=1): kaggle kernels list --user chenshiyo --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:38 POLL-FAILED (rc=1): kaggle datasets list --user codeatlantis --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:39 POLL-FAILED (rc=1): kaggle kernels list --user codeatlantis --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:39 POLL-FAILED (rc=1): kaggle datasets list --user codrin18 --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:39 POLL-FAILED (rc=1): kaggle kernels list --user codrin18 --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:40 POLL-FAILED (rc=1): kaggle datasets list --user cosmorin --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:40 POLL-FAILED (rc=1): kaggle kernels list --user cosmorin --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:40 POLL-FAILED (rc=1): kaggle datasets list --user damndeepesh --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:41 POLL-FAILED (rc=1): kaggle kernels list --user damndeepesh --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:41 POLL-FAILED (rc=1): kaggle datasets list --user danielvking --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:42 POLL-FAILED (rc=1): kaggle kernels list --user danielvking --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:42 POLL-FAILED (rc=1): kaggle datasets list --user dariushafshar --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:42 POLL-FAILED (rc=1): kaggle kernels list --user dariushafshar --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:43 POLL-FAILED (rc=1): kaggle datasets list --user darkgobelin --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:43 POLL-FAILED (rc=1): kaggle kernels list --user darkgobelin --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:43 POLL-FAILED (rc=1): kaggle datasets list --user dennis6886 --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:44 POLL-FAILED (rc=1): kaggle kernels list --user dennis6886 --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:44 POLL-FAILED (rc=1): kaggle datasets list --user dionysuscamus --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:44 POLL-FAILED (rc=1): kaggle kernels list --user dionysuscamus --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:45 POLL-FAILED (rc=1): kaggle datasets list --user dmitriigluzdov --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:45 POLL-FAILED (rc=1): kaggle kernels list --user dmitriigluzdov --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:45 POLL-FAILED (rc=1): kaggle datasets list --user dziyanavalenta --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:46 POLL-FAILED (rc=1): kaggle kernels list --user dziyanavalenta --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:46 POLL-FAILED (rc=1): kaggle datasets list --user dzung271828 --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:46 POLL-FAILED (rc=1): kaggle kernels list --user dzung271828 --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:47 POLL-FAILED (rc=1): kaggle datasets list --user emmanuelmirekumensah --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:47 POLL-FAILED (rc=1): kaggle kernels list --user emmanuelmirekumensah --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:47 POLL-FAILED (rc=1): kaggle datasets list --user evgendvorkin --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:48 POLL-FAILED (rc=1): kaggle kernels list --user evgendvorkin --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:48 POLL-FAILED (rc=1): kaggle datasets list --user fabiomorali --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:48 POLL-FAILED (rc=1): kaggle kernels list --user fabiomorali --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:49 POLL-FAILED (rc=1): kaggle datasets list --user forgottenl5 --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:49 POLL-FAILED (rc=1): kaggle kernels list --user forgottenl5 --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:49 POLL-FAILED (rc=1): kaggle datasets list --user franciscoangulo --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:50 POLL-FAILED (rc=1): kaggle kernels list --user franciscoangulo --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:50 POLL-FAILED (rc=1): kaggle datasets list --user ghazarosbarseghyan91 --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:50 POLL-FAILED (rc=1): kaggle kernels list --user ghazarosbarseghyan91 --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:51 POLL-FAILED (rc=1): kaggle datasets list --user goodpjw2008 --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:51 POLL-FAILED (rc=1): kaggle kernels list --user goodpjw2008 --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:52 POLL-FAILED (rc=1): kaggle datasets list --user hayatohikawa --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:52 POLL-FAILED (rc=1): kaggle kernels list --user hayatohikawa --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:52 POLL-FAILED (rc=1): kaggle datasets list --user heliosli --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:53 POLL-FAILED (rc=1): kaggle kernels list --user heliosli --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:53 POLL-FAILED (rc=1): kaggle datasets list --user henritonnang --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:54 POLL-FAILED (rc=1): kaggle kernels list --user henritonnang --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:54 POLL-FAILED (rc=1): kaggle datasets list --user hmnshudhmn24 --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:54 POLL-FAILED (rc=1): kaggle kernels list --user hmnshudhmn24 --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:55 POLL-FAILED (rc=1): kaggle datasets list --user hosen42 --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:55 POLL-FAILED (rc=1): kaggle kernels list --user hosen42 --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:55 POLL-FAILED (rc=1): kaggle datasets list --user iwanttorungemma9b --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:56 POLL-FAILED (rc=1): kaggle kernels list --user iwanttorungemma9b --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:56 POLL-FAILED (rc=1): kaggle datasets list --user jakomina --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:56 POLL-FAILED (rc=1): kaggle kernels list --user jakomina --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:57 POLL-FAILED (rc=1): kaggle datasets list --user jazivxt --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:57 POLL-FAILED (rc=1): kaggle kernels list --user jazivxt --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:57 POLL-FAILED (rc=1): kaggle datasets list --user jeffemerson --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:58 POLL-FAILED (rc=1): kaggle kernels list --user jeffemerson --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:58 POLL-FAILED (rc=1): kaggle datasets list --user jezzlin --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:58 POLL-FAILED (rc=1): kaggle kernels list --user jezzlin --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:46:59 POLL-FAILED (rc=1): kaggle datasets list --user jinusun --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:46:59 POLL-FAILED (rc=1): kaggle kernels list --user jinusun --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:47:00 POLL-FAILED (rc=1): kaggle datasets list --user junmiaotiao --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:47:00 POLL-FAILED (rc=1): kaggle kernels list --user junmiaotiao --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:47:00 POLL-FAILED (rc=1): kaggle datasets list --user kalidenaiarys --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:47:01 POLL-FAILED (rc=1): kaggle kernels list --user kalidenaiarys --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:47:01 POLL-FAILED (rc=1): kaggle datasets list --user kami1976 --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:47:01 POLL-FAILED (rc=1): kaggle kernels list --user kami1976 --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:47:02 POLL-FAILED (rc=1): kaggle datasets list --user kirilltym --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:47:02 POLL-FAILED (rc=1): kaggle kernels list --user kirilltym --sort-by dateRun --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/kernels.KernelsApiService/ListKernels (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection objec
+2026-12-14 23:47:02 POLL-FAILED (rc=1): kaggle datasets list --user konradbhopenottaken --sort-by updated --page-size 10 --format json :: HTTPSConnectionPool(host='api.kaggle.com', port=443): Max retries exceeded with url: /v1/datasets.DatasetApiService/ListDatasets (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection obj
+2026-12-14 23:49:44 pass done: pending=152 (new 15) authors=121
+2026-12-14 23:59:57 pass done: pending=158 (new 14) authors=122
+2026-12-15 00:10:10 pass done: pending=157 (new 0) authors=122
+2026-12-15 00:20:21 pass done: pending=157 (new 0) authors=122
+2026-12-15 00:30:34 pass done: pending=157 (new 0) authors=122
+2026-12-15 00:40:46 pass done: pending=157 (new 0) authors=122
+2026-12-15 00:55:39 pass done: pending=159 (new 2) authors=122
+2026-12-15 01:05:53 pass done: pending=161 (new 2) authors=123
+2026-12-15 01:16:07 pass done: pending=162 (new 2) authors=123
+2026-12-15 01:26:21 pass done: pending=162 (new 1) authors=123
+2026-12-15 01:36:34 pass done: pending=164 (new 2) authors=123
+2026-12-15 01:46:46 pass done: pending=163 (new 0) authors=123
