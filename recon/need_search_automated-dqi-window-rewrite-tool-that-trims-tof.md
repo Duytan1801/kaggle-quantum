@@ -1,6 +1,6 @@
 # Model-driven search: automated DQI window-rewrite tool that trims Toffolis and re-verifies at multiple salts
 
-run 2026-12-15 07:45:12 (UTC) — `harness/need_search.py`
+run 2026-12-15 08:08:45 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -16,9 +16,6 @@ run 2026-12-15 07:45:12 (UTC) — `harness/need_search.py`
 | ローカルDQIコスト | 359753461767.22644 |
 | 信頼度設定 / salt / seed | log2\_delta=-128 / 空文字 / 既定値 | ... 元回路の平均Toffoli数382599.9932617188に対し、v2は382115.5671582031で、平均 484.426103515625 Toffoli削減、DQIコスト0.1266142478%改善 です。内訳は無条件のCCX削減480と、gauge変更による平均4.426103515625です。比較にはv2の通常の回路
 
-* [theNelsonLab/pyREyes](https://github.com/theNelsonLab/pyREyes) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  pyREyes is a Python package to support REyes (Reciprocal Eyes), an end-to-end autonomous electron diffraction data collection and processing pipeline. REyes generates diffraction heatmaps, identifies key targets, and manages navigator files for SerialEM. ... - Manual or automated grid square selecti
-
 * [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   This repository provides an implementation of the Decoded Quantum Interferometry (DQI) algorithm originally introduced in arXiv:2408.08292. Detailed implementation choices, performance benchmarks, and extensions are described in our paper "Quantum Circuit Design for Decoded Quantum Interferometry" (
 
@@ -26,6 +23,10 @@ run 2026-12-15 07:45:12 (UTC) — `harness/need_search.py`
   Write a Python program that builds a reversible circuit; the arena proves it correct on thousands of random inputs and scores it by Toffolis × qubits. No quantum computer, no dependencies.
 
 In seven of eight tasks the discovered circuits beat the state of the art in both Toffoli count and qubit coun
+
+* [manwithacat/vqcc-tools](https://github.com/manwithacat/vqcc-tools) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  - **QHDL** (scripts/qhdl.py + scripts/qhdl\_\*.py): one agent-facing command line that answers questions about a .kmb /.kmx circuit (width peak, executed Toffolis, what a block of ops computes, rewrite targets) and prints every answer as one JSON envelope with an evidence tier and a rerun command.
+ 
 
 ## Kaggle
 

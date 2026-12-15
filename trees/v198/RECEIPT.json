@@ -1,0 +1,68 @@
+{
+ "verdict": "V198-RECEIPT-PASS (best-of-all-known components: DQI ce644eb0 \u2014 official 0/0 default-salt receipt 305,001,512,320.11, maxT 318,897; NEW BEST invsqrt 339c232546dc = 60,094.0218 (our official local run, -2.24 vs c9d357ce); chemistry 18cf9188 = 244,110,466.3274 (our official local run). Predicted 33.63908 with improved hidden exact; ~33.58 fallback.)",
+ "shas_ok": true,
+ "measured_utc": "2026-12-15T08:33:24Z",
+ "portfolio": {
+  "dqi.kmb": "ce644eb08b5764316f55888b31fe0387a7e327692586f255410e3ff3768fa106",
+  "invsqrt.kmb": "339c232546dc31bb70d689ee07b884105f74f724380a2f524885ec743a977678",
+  "dfthcsos/submission.npz": "18cf91881913870d6585c17dcbae7ab0c7aae5c8142781d671c8e502072cbafe"
+ },
+ "verifies": {
+  "dfthcsos": {
+   "status": "PASS",
+   "score": 244110466.32744104,
+   "num_qubits": 405
+  },
+  "dqi": {
+   "status": "PASS",
+   "score": 305001512320.1086,
+   "m": 4095,
+   "n": 70,
+   "degree": 12,
+   "r": 2016,
+   "verified_shots": 102400,
+   "value_errors": 0,
+   "phase_errors": 0,
+   "empirical_error_rate": 0.0,
+   "effective_error_rate": 0.0008660587301657926,
+   "log2_delta": -128.0,
+   "repetition_factor": 1.1912604648115832,
+   "mean_error_weight": 31.046737331746634,
+   "toffoli_count": 316089.6278027344,
+   "max_toffoli_count": 318897,
+   "reaction_depth": 40890,
+   "num_ops": 132047404,
+   "shot_operation_counts": {
+    "NEG": 11905794,
+    "BIT_INVERT": 1892737162956,
+    "BIT_STORE0": 563660021899,
+    "BIT_STORE1": 11885309349,
+    "X": 20381625330,
+    "Z": 13957655191,
+    "R": 4166278428,
+    "HMR": 8192474526,
+    "CX": 3758245828029,
+    "CZ": 90866045402,
+    "SWAP": 16601629913,
+    "CCX": 31691780555,
+    "CCZ": 675797332,
+    "POP_CONDITION": 1155798528000,
+    "PUSH_CONDITION": 1155798528000
+   },
+   "num_qubits": 900,
+   "num_bits": 691947,
+   "circuit_sha256": "ce644eb08b5764316f55888b31fe0387a7e327692586f255410e3ff3768fa106",
+   "sha256": "ce644eb08b5764316f55888b31fe0387a7e327692586f255410e3ff3768fa106",
+   "rc": 0,
+   "stderr_tail": ""
+  },
+  "invsqrt": {
+   "status": "PASS",
+   "score": 60094.02180711832,
+   "num_qubits": 36,
+   "toffoli_count": 1432.3126399814007
+  }
+ },
+ "predicted_gm": "33.63908 displayed, hidden exact improved; P(0-err draw)~0.5-0.75",
+ "provenance": "DQI: Aldemir V24; invsqrt: kalidenaiarys 33.63554 audit tree (Apache-2.0); chem: kalidenaiarys 18cf9188 (Apache-2.0)"
+}
