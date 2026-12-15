@@ -1321,3 +1321,6 @@ task → no zeroing), and it strictly improves the banked 33.63512. Reset order:
 H-SYN-2612.200-5714 window-resynthesis sub-lane: KILLED by probe — naive GE resynthesis of
 window 0 = 17,738 CNOTs vs raw 3,995 (4.44x worse, 608 wires); frontier windows already
 Steiner-optimized. Remaining routes for DQI tickets: new lineage drops only.
+H-SYN-2502.045-9152 (flip-graph loader) KILLED by probe: tree symmetry broken by Hsym weights
+(row-diff 0.204–0.457); U/W 127 rank-one terms: 0 exact, 0 negated, 0 near-cosine=1 duplicates.
+Chemistry floor 244,110,464.141 stands — no rank-reduction lever at this granularity.

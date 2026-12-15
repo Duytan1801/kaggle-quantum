@@ -1,17 +1,12 @@
 # Model-driven search: a concrete reversible-circuit synthesis tool (e-graph/SMT/ANF) that can build an in-place GF(256) syndrome/BM block at Q<=865, T<=317k
 
-run 2026-12-15 03:56:35 (UTC) — `harness/need_search.py`
+run 2026-12-15 04:17:25 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
 *nothing new — every hit is already in `work/LIT_CACHE.md` or the seen-state.*
 
 ## Source repos (github) — generator + evaluator leads
-
-* [dmitry-zakablukov/ReversibleLogicGenerator](https://github.com/dmitry-zakablukov/ReversibleLogicGenerator) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  <tr><td colspan="2">synthesis-result</td><td>synthesis-result</td><td>Circuits were added for the 'permanent' function</td><td>11 years ago</td></tr>
-<tr><td colspan="2">test</td><td>test</td><td>Circuits were added for the 'permanent' function</td><td>11 years ago</td></tr>
-<tr><td colspan="2">tool
 
 * [RiscInside/egraph-smt-bv](https://github.com/RiscInside/egraph-smt-bv) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   RiscInside / egraph-smt-bv Public
@@ -23,6 +18,14 @@ run 2026-12-15 03:56:35 (UTC) — `harness/need_search.py`
 See SMT2LIB examples of some tacklable problems in tests/unsat.
 
 With the help of yosys, egra
+
+* [dmitry-zakablukov/ReversibleLogicGenerator](https://github.com/dmitry-zakablukov/ReversibleLogicGenerator) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  <tr><td colspan="2">synthesis-result</td><td>synthesis-result</td><td>Circuits were added for the 'permanent' function</td><td>11 years ago</td></tr>
+<tr><td colspan="2">test</td><td>test</td><td>Circuits were added for the 'permanent' function</td><td>11 years ago</td></tr>
+<tr><td colspan="2">tool
+
+* [TanmayManjunath/syrec](https://github.com/TanmayManjunath/syrec) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  A tool for HDL-based synthesis of reversible circuits developed by the Chair for Design Automation at the Technical University of Munich. The SyReC Synthesizer is part of the Munich Quantum Toolkit (MQT) and builds upon our quantum functionality representation (QFR). ... The SyReC Synthesizer is ava
 
 * [Gy-Hu/E-Syn](https://github.com/Gy-Hu/E-Syn) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   ## Prerequisite

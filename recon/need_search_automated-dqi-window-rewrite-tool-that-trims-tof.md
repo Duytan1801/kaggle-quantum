@@ -1,6 +1,6 @@
 # Model-driven search: automated DQI window-rewrite tool that trims Toffolis and re-verifies at multiple salts
 
-run 2026-12-15 03:56:22 (UTC) — `harness/need_search.py`
+run 2026-12-15 04:17:10 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -16,17 +16,17 @@ run 2026-12-15 03:56:22 (UTC) — `harness/need_search.py`
 | ローカルDQIコスト | 359753461767.22644 |
 | 信頼度設定 / salt / seed | log2\_delta=-128 / 空文字 / 既定値 | ... 元回路の平均Toffoli数382599.9932617188に対し、v2は382115.5671582031で、平均 484.426103515625 Toffoli削減、DQIコスト0.1266142478%改善 です。内訳は無条件のCCX削減480と、gauge変更による平均4.426103515625です。比較にはv2の通常の回路
 
-* [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  Write a Python program that builds a reversible circuit; the arena proves it correct on thousands of random inputs and scores it by Toffolis × qubits. No quantum computer, no dependencies.
-
-In seven of eight tasks the discovered circuits beat the state of the art in both Toffoli count and qubit coun
+* [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  This repository provides an implementation of the Decoded Quantum Interferometry (DQI) algorithm originally introduced in arXiv:2408.08292. Detailed implementation choices, performance benchmarks, and extensions are described in our paper "Quantum Circuit Design for Decoded Quantum Interferometry" (
 
 * [manwithacat/vqcc-tools](https://github.com/manwithacat/vqcc-tools) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   - **QHDL** (scripts/qhdl.py + scripts/qhdl\_\*.py): one agent-facing command line that answers questions about a .kmb /.kmx circuit (width peak, executed Toffolis, what a block of ops computes, rewrite targets) and prints every answer as one JSON envelope with an evidence tier and a rerun command.
  
 
-* [MonitSharma/elliptic_curve_dsa](https://github.com/MonitSharma/elliptic_curve_dsa) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  The all-input constructor contract has fourteen raw inputs: six accumulator bits, three E bits, three Nm bits and the two shift controls. Its outputs are the 21 correction fields, six low result bits and the carry into bit six. All 16,384 input states satisfy the arithmetic/carry identities. The
+* [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  Write a Python program that builds a reversible circuit; the arena proves it correct on thousands of random inputs and scores it by Toffolis × qubits. No quantum computer, no dependencies.
+
+In seven of eight tasks the discovered circuits beat the state of the art in both Toffoli count and qubit coun
 
 ## Kaggle
 

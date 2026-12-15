@@ -1,3 +1,4 @@
+kernel	kalidenaiarys/vqcc-33-63550-lb-seven-controls-for-invsqrt	2026-12-15 04:24:35	VQCC | 33.63550 LB | Seven Controls for InvSqrt	Kaliden Aiarys	2026-12-15T04:17:59.767000	comp-kernels
 kernel	lestep/vqcc-hybrid-v36	2026-12-15 01:15:55	VQCC  Hybrid V36	Leonid Stepanov	2026-12-15T01:15:31.800000	comp-kernels
 kernel	dionysuscamus/qcc-kink-v22-copy	2026-12-15 01:36:23	QCC Kink V22 Copy	Dionysus Camus	2026-12-15T01:10:02.357000	comp-kernels
 kernel	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-6355	2026-12-15 01:05:41	QCC | Past the One-Norm Kink | LB 33.6355	goodpjw2008	2026-12-15T00:54:09.933000	comp-kernels
@@ -26,7 +27,6 @@ kernel	cosmorin/how-to-reach-33-63341-in-quantum-verified-chain	2026-12-14 23:59
 kernel	dionysuscamus/qcc-33-63550-ozertuu-apex-copy	2026-12-14 23:59:46	QCC 33.63550 Ozertuu Apex Copy	Dionysus Camus	2026-12-14T14:10:34.490000	comp-kernels
 kernel	ramprasadatluri/vqcc-verifier-audited-sota-portfolio	2026-12-14 23:48:47	VQCC: Verifier-Audited SOTA Portfolio	ramprasadatluri	2026-12-14T13:53:59.320000	user:ramprasadatluri
 kernel	dionysuscamus/qcc-kink-v20-copy	2026-12-14 23:59:46	QCC Kink V20 Copy	Dionysus Camus	2026-12-14T13:08:19.563000	comp-kernels
-kernel	kalidenaiarys/vqcc-33-63550-lb-seven-controls-for-invsqrt	2026-12-14 23:59:46	VQCC | 33.63550 LB | Seven Controls for InvSqrt	Kaliden Aiarys	2026-12-14T12:31:57.550000	comp-kernels
 kernel	practricia/qcc-v6-public-frontier-33-63509	2026-12-14 23:59:46	QCC v6 public frontier (33.63509)	practricia	2026-12-14T11:33:56.617000	comp-kernels
 kernel	cosmorin/how-to-build-a-12-12851-quantum-combined-portfolio	2026-12-14 11:14:59	How to Build a 12.12851 Quantum Combined Portfolio	cosmorin	2026-12-14T11:14:27.200000	comp-kernels
 kernel	cosmorin/how-to-reproduce-mrmeows-13-92043-in-quantum	2026-12-14 11:14:59	How to Reproduce Mrmeows 13.92043 in Quantum	cosmorin	2026-12-14T11:14:16.577000	comp-kernels
