@@ -1,6 +1,6 @@
 # Model-driven search: source-code repo with a reversible Reed-Solomon decoder generator and exact evaluator to turn into a DQI circuit candidate
 
-run 2026-12-15 03:06:32 (UTC) — `harness/need_search.py`
+run 2026-12-15 03:56:04 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -37,12 +37,12 @@ run 2026-12-15 03:06:32 (UTC) — `harness/need_search.py`
 
 ### datasets (20)
 
+* `aslanahmedov/self-driving-carbehavioural-cloning` (, 18420532 B, 2026-12-15T03:23:23.623000)
+  Self Driving Car
 * `sudheervallandas/policyswapbench` (, 124410 B, 2026-12-15T01:53:10.487000)
   PolicySwapBench: Guardrail Policy-Swap Benchmark
 * `plastictime/open-source-ai-github-weekly-tracker` (, 22872992 B, 2026-12-14T17:29:06.183000)
   Open-Source AI on GitHub: Weekly Repo Tracker
-* `aslanahmedov/self-driving-carbehavioural-cloning` (, 18420532 B, 2026-12-14T03:22:33.850000)
-  Self Driving Car
 * `swiftbotlabs/done-check-adapted` (, 1193600 B, 2026-12-13T18:44:16.067000)
   Done Check adapted dataset
 * `hostedmcp/mcp-servers-dataset` (, 10521378 B, 2026-12-13T06:37:16.760000)

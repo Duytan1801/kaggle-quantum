@@ -1,6 +1,6 @@
-# Need-driven search sweep — 2026-12-15 03:06 UTC
+# Need-driven search sweep — 2026-12-15 03:55 UTC
 
-`harness/need_sweep.py` · **4 needs** (0 duplicates dropped)
+`harness/need_sweep.py` · **5 needs** (0 duplicates dropped)
 
 Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and from the live `H<nn>` entries in `work/RESEARCH_STATE.md` — not from a fixed keyword list.
 
@@ -28,9 +28,9 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 * [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [MaricelPS/verifiable-quantum-compilation](https://github.com/MaricelPS/verifiable-quantum-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [nimrody/rs](https://github.com/nimrody/rs) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* `aslanahmedov/self-driving-carbehavioural-cloning` (, 18420532 B, 2026-12-15T03:23:23.623000)
 * `sudheervallandas/policyswapbench` (, 124410 B, 2026-12-15T01:53:10.487000)
 * `plastictime/open-source-ai-github-weekly-tracker` (, 22872992 B, 2026-12-14T17:29:06.183000)
-* `aslanahmedov/self-driving-carbehavioural-cloning` (, 18420532 B, 2026-12-14T03:22:33.850000)
 
 ## 3. [NEEDS.tsv] github generator evaluator publish Pareto family of DQI decoder circuits trading qubits for Toffolis
 *why:* GAP +0.55906 GM: need a Q<=865 / T<=345100 point; the published family has the shape, only the competition-contract adap
@@ -53,15 +53,29 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 
 * [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [corcondor/gvqcc](https://github.com/corcondor/gvqcc) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [manwithacat/vqcc-tools](https://github.com/manwithacat/vqcc-tools) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [MonitSharma/elliptic_curve_dsa](https://github.com/MonitSharma/elliptic_curve_dsa) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * `manwithacat/vqcc-apache-public-circuits` (, 13671603898 B, 2026-12-14T21:41:30.393000)
 * `manwithacat/vqcc-apache-public-picks` (, 173990810 B, 2026-12-14T20:41:38.987000)
 * `prvsiyan/vqcc-frontier-components` (, 159352445 B, 2026-12-14T18:23:20.043000)
 
+## 5. [NEEDS.tsv] a concrete reversible-circuit synthesis tool (e-graph/SMT/ANF) that can build an in-place GF(256) syndrome/BM block at Q<=865, T<=317k
+*why:* ALL public components measured and closed; harness can find/verify but cannot GENERATE a decoder — rows 16/26 measured N
+
+**FOUND — 8 fresh hits (`/home/bandoc/Downloads/opencode/work/recon/need_search_a-concrete-reversible-circuit-synthesis-tool-e-g.md`):**
+
+* [dmitry-zakablukov/ReversibleLogicGenerator](https://github.com/dmitry-zakablukov/ReversibleLogicGenerator) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [RiscInside/egraph-smt-bv](https://github.com/RiscInside/egraph-smt-bv) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [Gy-Hu/E-Syn](https://github.com/Gy-Hu/E-Syn) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [dennisonbertram/reversible-circuit-llm](https://github.com/dennisonbertram/reversible-circuit-llm) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* `motherofdata/smpd-data` (, 6752907 B, 2026-12-08T14:15:04.020000)
+* `emailshelp/email-provider-settings-imap-pop3-and-smtp` (, 2978 B, 2026-12-04T11:14:32.727000)
+* `vietbaor/jlcpcb-smt-pcba-stock-pricing-benchmark-2026` (, 12563 B, 2026-11-28T10:20:03.350000)
+* `aqxlogistics/tooling-industrial-machinery-benchmark-2026` (, 22 B, 2026-10-15T18:04:06.170000)
+
 ---
 
-**4 needs answered · 0 nothing new · 0 failed.**
+**5 needs answered · 0 nothing new · 0 failed.**
 
 A need with no fresh hits is not a dead lane — it is a lane whose answer is already on disk. A need that FAILED is a sensor outage: fix the transport, do not conclude "nothing published".

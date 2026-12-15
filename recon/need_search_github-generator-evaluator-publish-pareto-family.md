@@ -1,6 +1,6 @@
 # Model-driven search: github generator evaluator publish Pareto family of DQI decoder circuits trading qubits for Toffolis
 
-run 2026-12-15 03:06:40 (UTC) — `harness/need_search.py`
+run 2026-12-15 03:56:12 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 

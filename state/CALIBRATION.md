@@ -1318,3 +1318,6 @@ RezOps 767978 = 33.63555; our DQI is cheaper than their de246c.
 composite is realized deterministically. This is the ENDGAME ANCHOR: it survives the private salt (no failed
 task → no zeroing), and it strictly improves the banked 33.63512. Reset order: v194 (guaranteed) then v193
 (33.63560 upside at P~0.5-0.75), then v192 backup.
+H-SYN-2612.200-5714 window-resynthesis sub-lane: KILLED by probe — naive GE resynthesis of
+window 0 = 17,738 CNOTs vs raw 3,995 (4.44x worse, 608 wires); frontier windows already
+Steiner-optimized. Remaining routes for DQI tickets: new lineage drops only.

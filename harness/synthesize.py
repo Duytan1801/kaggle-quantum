@@ -46,6 +46,8 @@ STANDING_BLOCKERS = [
      'board draw lottery; de246c 3/3 board-proven, private variants 0/3'),
     ('chemistry / invsqrt micro-refits below display resolution', 'CHEM/INV', 0.00002,
      'hidden exact score matters only inside tie blocks'),
+    ('GF(2) bilinear-rank reduction of the chemistry loader product set (H57)', 'chemistry', 0.0002,
+     'the saturated chemistry floor 244,110,464 is a decomposition, not a physics, limit'),
 ]
 
 
@@ -84,11 +86,60 @@ def open_lanes(active_text: str):
     return lanes
 
 
+def coverage() -> str:
+    """Deep-read coverage: which ledger papers were closed without a deep read?
+    ABS-first verdicts that are keyword-on-lane form the DEEP-READ BACKLOG (ranked)."""
+    lit = ROOT / 'work/LIT_CACHE.md'
+    s = lit.read_text()
+    rows = [l for l in s.splitlines() if re.match(r'^\| \d+ \|', l)]
+    LANES = {
+        'DQI': ['reed', 'solomon', 'decoder', 'berlekamp', 'syndrome', 'dqi', 'lattice',
+                'gf(2', 'finite field', 'qldpc', 'window', 'parity'],
+        'INV': ['invsqrt', 'sqrt', 'kickmix', 'horner'],
+        'CHEM': ['loader', 'chem', 'femoco', 'preparation'],
+        'GEN': ['synthesis', 'llm', 'agentic', 'superoptim', 'e-graph', 'search'],
+    }
+    backlog = []
+    deep = 0
+    for l in rows:
+        p = [x.strip() for x in l.split('|')]
+        if len(p) < 6:
+            continue
+        rid, ref, title, verdict = p[1], p[2], p[3], p[4]
+        v = verdict.upper()
+        is_deep = v.startswith(('READ', 'DEEP', 'MEASURED', 'OFFICIAL')) or '§' in verdict
+        if is_deep:
+            deep += 1
+            continue
+        t = title.lower()
+        legs = [k for k, h in LANES.items() if any(h2 in t for h2 in h)]
+        if legs and 'WATCH' not in v.split()[0]:
+            backlog.append((rid, ref, legs, title[:90], verdict[:70]))
+    cov = f"{deep}/{len(rows)} deep-read ({100*deep//max(1,len(rows))}%)"
+    lines = ['# DEEP-READ COVERAGE', '',
+             f'- ledger rows: {len(rows)}; deep-read: {cov}',
+             f'- abstract-closed on-lane backlog: {len(backlog)} (ranked below)', '']
+    for rid, ref, legs, title, verdict in backlog[:20]:
+        lines.append(f'- {rid} [{",".join(legs)}] {ref} — {title} | {verdict}')
+    lines.append('')
+    lines.append('Rule: an ABS verdict is allowed only if the paper fails the mechanical '
+                 'lane bar (no decoder/RS/GF(2^m)/Toffoli/LLM-search signal in the title). '
+                 'Otherwise it needs a technique card (harness/paper_card.py) before closing.')
+    (ROOT / 'work/recon/deep_read_backlog.md').write_text('\n'.join(lines) + '\n')
+    return f'coverage {cov}; backlog {len(backlog)} -> work/recon/deep_read_backlog.md'
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument('--apply', action='store_true',
                     help='append new H-SYN hypotheses to RESEARCH_STATE.md')
+    ap.add_argument('--coverage', action='store_true',
+                    help='report deep-read coverage and the abstract-closed backlog')
     args = ap.parse_args()
+
+    if args.coverage:
+        print(coverage())
+        return 0
 
     cards = [parse_card(p) for p in sorted(CARDS.glob('*.md'))]
     active = (ROOT / 'work/ACTIVE_BUILD.md').read_text() if (ROOT / 'work/ACTIVE_BUILD.md').exists() else ''

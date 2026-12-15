@@ -60,3 +60,14 @@ No run needed >25 min; throughput is ~10^4× above need.
    `ozertuu/quantum-sim-linalg-cache` updated its dqi to de246c on 2026-12-14 02:25 UTC.
 
 Scratch: input zip kept at `/tmp/opencode/kal_in/submission.zip` (volatile; refetch above if gone).
+
+## H-SYN-2612.200-5714 probe addendum (2026-12-15 04:0x) — window-resynthesis sub-lane KILLED
+Probe (work/recon/window_probe.py): e24f98be has 175 H-runs >=20 (candidate windows);
+window 0 (ops[83913091:83917091]) = 3,995 CX + 5 CCX over **608 touched wires**. The window's
+linear reversible map, resynthesized by Gaussian elimination, needs **17,738 CNOTs = 4.44x
+WORSE** than the raw 3,995 — the Aldemir-lineage CNOT blocks are already sparse and
+Steiner-optimized (6.57 CNOTs/wire; a naive GE destroys the sparsity). The Toffoli-dense
+windows (66 CCX) are the parity structures already exploited by the lineage's own rewrites.
+KILL: CNOT resynthesis cannot beat the frontier windows; the phase-check plan space is
+exhausted (22 compositions, 3 feasible, all built). The DQI ticket lane now depends on NEW
+lineage drops (Aldemir/kalidenaiarys), not on our resynthesis.

@@ -1,38 +1,40 @@
 # Model-driven search: a concrete reversible-circuit synthesis tool (e-graph/SMT/ANF) that can build an in-place GF(256) syndrome/BM block at Q<=865, T<=317k
 
-run 2026-12-15 03:38:56 (UTC) — `harness/need_search.py`
+run 2026-12-15 03:56:35 (UTC) — `harness/need_search.py`
 
-## Open web (langsearch) — leads, never evidence
+## arXiv (fresh only)
 
-* [reversible-circuit-8b-tool](https://friendli.ai/models/dennisonb/reversible-circuit-8b-tool)
-  Intended use & limitations
+*nothing new — every hit is already in `work/LIT_CACHE.md` or the seen-state.*
 
-A research artifact / proposer for reversible-circuit synthesis on the proxy task — not an end-to-end solver for the full 256-bit secp256k1 circuit, and not a general chat model. Use the base Qwen3-8B for general tasks.
+## Source repos (github) — generator + evaluator leads
 
-* [SyReC Synthesizer: An MQT tool for synthesis of reversible circuits](https://www.emergentmind.com/papers/2212.05903)
-  SyReC Synthesizer: An MQT tool for synthesis of reversible circuits
+* [dmitry-zakablukov/ReversibleLogicGenerator](https://github.com/dmitry-zakablukov/ReversibleLogicGenerator) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  <tr><td colspan="2">synthesis-result</td><td>synthesis-result</td><td>Circuits were added for the 'permanent' function</td><td>11 years ago</td></tr>
+<tr><td colspan="2">test</td><td>test</td><td>Circuits were added for the 'permanent' function</td><td>11 years ago</td></tr>
+<tr><td colspan="2">tool
 
-Abstract: Reversible circuits form the backbone for many promising emerging technologies such as quantum computing, low power/adiabatic design, encoder/decoder devices, and several other applications. In the recent years, the scala
+* [RiscInside/egraph-smt-bv](https://github.com/RiscInside/egraph-smt-bv) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  RiscInside / egraph-smt-bv Public
 
-* [Hardware Architecture](https://papers.cool/arxiv/cs.AR)
-  We describe Renesis, an automated synthesis tool that accepts an ordinary irreversible netlist and produces a verified, technology-mapped energy-recovery (adiabatic) circuit, using energy rather than area or delay as the optimization criterion. Renesis models the netlist with a vector-space formulat
 
-* [E-Syn and E-morphic | Hongce Zhang](http://hongcezh.people.ust.hk/project/egraph)
-  E-Syn and E-morphic
+<td></td><td></td><tr><td colspan="2">playground.smt2</td><td>playground.smt2</td></tr>
+ ... Using egglog to solve (UNSAT) SMT problems in theory of FixedSizeBitVectors.
 
-Logic synthesis plays a crucial role in the digital design flow. It has a decisive influence on the final Quality of Results (QoR) of the circuit implementations. However, existing multi-level logic optimization algorithms often employ greedy approaches with a series of local op
+See SMT2LIB examples of some tacklable problems in tests/unsat.
 
-* [(PDF) Depth-optimized reversible circuit synthesis](https://www.academia.edu/14954516/Depth_optimized_reversible_circuit_synthesis)
-  Transformation-based synthesis is a well established systematic approach to determine a circuit implementation from a reversible function specification. Due to the inherent bidirectionality of reversible circuits the basic method can be applied in a bidirectional manner. In the approaches to date, g
+With the help of yosys, egra
 
-* [(PDF) Synthesis of Reversible Logic Circuits](https://www.academia.edu/562040/Synthesis_of_Reversible_Logic_Circuits)
-  This paper presents a new algorithm MP (multiple pass) to synthesize large reversible binary circuits without ancilla bits. The well-known MMD algorithm for synthesis of reversible circuits requires to store a truth table (or a Reed-Muller-RM transform) as a 2n vector to represent a reversible funct
+* [Gy-Hu/E-Syn](https://github.com/Gy-Hu/E-Syn) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  ## Prerequisite
+1. Enter abc directory and run make
+2. Install necessary dependencies in package.txt
+3. Build all the rust project ( s-converter , analyzer , circuitparser , e-rewriter , infix2lisp , lisp2infix ) by enter dir and run cargo build --release
 
-* [RevLib - An Online resource for Reversible Benchmarks](https://revlib.org/about.php)
-  These issues are faced by RevLib, an online resource for reversible functions and reversible circuits. The motivation behind RevLib is to ease empirical studies in order to improve the evaluation of new approaches by providing an easy access to a large and complementary benchmark database. RevLib pr
+### For alpha version
+1. Convert the circui
 
-* [Contact](https://www.cda.cit.tum.de/research/one_pass_design_of_reversible_circuits/)
-  Here, we propose one-pass design of reversible circuits, which combines embedding and synthesis. This allows for conducting synthesis with a high degree of freedom, since the embedding that suits best is inherently chosen during synthesis. We propose two solutions (an exact an a heuristic one) follo
+* [dennisonbertram/reversible-circuit-llm](https://github.com/dennisonbertram/reversible-circuit-llm) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  Training a small, open-source model to do the kind of work the ECDSA.fail secp256k1 point-addition challenge demands: verifier-guided, cost-minimizing synthesis/optimization of reversible quantum circuits under hard correctness constraints (cost = average Toffoli count × peak qubit width; lower is b
 
 ## Kaggle
 
@@ -78,7 +80,7 @@ Logic synthesis plays a crucial role in the digital design flow. It has a decisi
   SolDef_AI: PCB dataset for defect detection
 * `sahamed/45pct-smt-no-aug-nolm-3epoch` (, 1167772402 B, 2023-09-14T10:34:33.297000)
   45pct_smt_no_aug_nolm_3epoch
-### kernels (8)
+### kernels (6)
 
 * `avikdas567/fiat-shamir-quantum-subroutine-spacetime-co-design` (Avik Das,  B, 2026-11-15T18:46:02.507000)
   Fiat-Shamir Quantum Subroutine Spacetime Co-Design
@@ -92,8 +94,4 @@ Logic synthesis plays a crucial role in the digital design flow. It has a decisi
   Is the 63-Qubit Inverse Square Root Optimal?
 * `clarelaurent/three-programs-one-complete-submission` (Clare Laurent,  B, 2026-10-30T16:50:04.147000)
   Three Programs - One Complete Submission
-* `cosmorin/how-to-reproduce-8-95302-in-quantum-some-joint` (cosmorin,  B, 2026-12-14T11:11:33.677000)
-  How to Reproduce 8.95302 in Quantum: Some Joint
-* `ozertuu/top-100-23-650` (Ertuğrul Özer,  B, 2026-11-01T02:23:19.247000)
-  TOP-100 23.650
 

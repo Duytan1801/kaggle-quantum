@@ -149,6 +149,8 @@ if [ -f "$PROJ/harness/synthesize.py" ]; then
   python3 "$PROJ/harness/synthesize.py" --apply >>"$LOG" 2>&1 \
     && log "synthesis done in $(( $(date +%s) - SYN_START ))s -> work/recon/synthesis_queue.md" \
     || log "synthesis FAILED (see $LOG)"
+  python3 "$PROJ/harness/synthesize.py" --coverage >>"$LOG" 2>&1 \
+    && log "deep-read coverage -> work/recon/deep_read_backlog.md"
 else
   log "synthesis skipped (harness/synthesize.py missing)"
 fi
