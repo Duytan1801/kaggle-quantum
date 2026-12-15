@@ -1,4 +1,8 @@
+kernel	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-6389	2026-12-15 09:18:28	QCC | Past the One-Norm Kink | LB 33.6389	goodpjw2008	2026-12-15T09:09:12.973000	comp-kernels
+kernel	alexchilton/33-64-lb-which-circuits-survive-private-salt	2026-12-15 08:33:41	33.64 LB | Which Circuits Survive Private Salt?	alex chilton	2026-12-15T08:27:03.690000	comp-kernels
+kernel	kalidenaiarys/vqcc-33-63890-lb-seven-controls-quadratic-flag	2026-12-15 09:18:28	VQCC 33.63890 LB | Seven Controls + Quadratic Flag	Kaliden Aiarys	2026-12-15T08:03:22.130000	comp-kernels
 kernel	kalidenaiarys/vqcc-33-63554-lb-seven-controls-dqi-audit	2026-12-15 08:13:19	VQCC | 33.63554 LB | Seven Controls + DQI Audit	Kaliden Aiarys	2026-12-15T08:03:22.130000	comp-kernels
+kernel	varianceofx/vqcc-seven-controls-quadratic-filter	2026-12-15 08:47:53	VQCC Seven Controls Quadratic Filter	varianceofx	2026-12-15T06:16:00.427000	comp-kernels
 dataset	ozertuu/quantum-sim-linalg-cache	2026-12-15 05:51:55	Quantum Sim Linalg Cache	ozertuu	2026-12-15T05:49:33.183000	global-updated
 kernel	kalidenaiarys/vqcc-33-63550-lb-seven-controls-for-invsqrt	2026-12-15 04:24:35	VQCC | 33.63550 LB | Seven Controls for InvSqrt	Kaliden Aiarys	2026-12-15T04:17:59.767000	comp-kernels
 kernel	lestep/vqcc-hybrid-v36	2026-12-15 01:15:55	VQCC  Hybrid V36	Leonid Stepanov	2026-12-15T01:15:31.800000	comp-kernels

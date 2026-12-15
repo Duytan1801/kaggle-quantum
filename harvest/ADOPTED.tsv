@@ -2553,3 +2553,5 @@ To search for one, try 'kaggle search <query>'.
 2026-12-15 07:18:41	kalidenaiarys/vqcc-33-63554-lb-seven-controls-dqi-audit	research-ledger	already adopted its new chemistry 18cf9188 (244,110,466.327) into v197; its DQI/invsqrt are superseded
 2026-12-15 07:18:41	manwithacat/the-real-150k-was-the-friends-we-made	research-ledger	picks manager refresh, no new components
 2026-12-15 07:44:18	manwithacat/vqcc-apache-public-circuits	research-ledger	refresh 07:42; picks index confirms our ce644eb0/c9d357ce/297446ad are the ranked best; blob download raced (could be retried)
+2026-12-15 09:03:37	kalidenaiarys/vqcc-seven-controls-quadratic-filter	research-ledger	kernel ships only parent/dqi.kmb = de246c (old DQI); no new components
+2026-12-15 09:03:37	ayman0al0araishi/notebook3639cceb7f	research-ledger	invsqrt e2bf8eb6 = 2,076,774.23 at 260 qubits — a DIFFERENT benchmark scale (n_p-style kickmix), not our 36-qubit invsqrt; not applicable to our legs

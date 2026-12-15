@@ -1142,6 +1142,7 @@ kernel|alexchilton/33-64-lb-which-circuits-survive-private-salt|2026-12-14T07:23
 kernel|alexchilton/33-64-lb-which-circuits-survive-private-salt|2026-12-14T19:28:54.510000
 kernel|alexchilton/33-64-lb-which-circuits-survive-private-salt|2026-12-15T01:36:01.393000
 kernel|alexchilton/33-64-lb-which-circuits-survive-private-salt|2026-12-15T02:28:55.547000
+kernel|alexchilton/33-64-lb-which-circuits-survive-private-salt|2026-12-15T08:27:03.690000
 kernel|almondlabs/almond-labs-qcc-31-69054-demonstrable-advantage|2026-11-20T19:50:34.373000
 kernel|almondlabs/almond-labs-qcc-31-69692-demonstrable-advantage|2026-11-20T23:19:16.277000
 kernel|almondlabs/almond-labs-qcc-31-70105-demonstrable-advantage|2026-11-20T23:57:45.767000
@@ -1306,6 +1307,7 @@ kernel|aviral342/quantum-v3-kaggle-import|2026-11-19T11:12:49.710000
 kernel|aviral342/quantum-v3-kaggle-import|2026-11-19T11:27:05.053000
 kernel|ayman0al0araishi/notebook3639cceb7f|2026-11-19T09:56:42.713000
 kernel|ayman0al0araishi/notebook3639cceb7f|2026-11-21T01:42:05.163000
+kernel|ayman0al0araishi/notebook3639cceb7f|2026-12-15T08:43:50.587000
 kernel|b05204047elias/vqcc-33-40-sota-deferred-phase-repair|2026-12-01T04:15:03.627000
 kernel|b05204047elias/vqcc-33-40-sota-deferred-phase-repair|2026-12-01T04:18:24.377000
 kernel|b05204047elias/when-fewer-qubits-cost-less|2026-11-30T11:35:15.467000
@@ -1661,6 +1663,7 @@ kernel|goodpjw2008/qcc-past-the-one-norm-kink-lb-33-6351|2026-12-14T02:53:18.020
 kernel|goodpjw2008/qcc-past-the-one-norm-kink-lb-33-6351|2026-12-14T09:09:53.073000
 kernel|goodpjw2008/qcc-past-the-one-norm-kink-lb-33-6355|2026-12-14T14:37:14.427000
 kernel|goodpjw2008/qcc-past-the-one-norm-kink-lb-33-6355|2026-12-15T00:54:09.933000
+kernel|goodpjw2008/qcc-past-the-one-norm-kink-lb-33-6389|2026-12-15T09:09:12.973000
 kernel|goodpjw2008/qcc-public-best-loader-table-swap-lb-33-0753|2026-11-21T01:30:44.910000
 kernel|goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-21011|2026-11-24T20:54:34.437000
 kernel|goodpjw2008/qcc-shorter-chemistry-loaders-lb-33-21179|2026-11-25T01:06:16.333000
@@ -1835,6 +1838,7 @@ kernel|kalidenaiarys/vqcc-33-63550-lb-seven-controls-for-invsqrt|2026-12-14T12:3
 kernel|kalidenaiarys/vqcc-33-63550-lb-seven-controls-for-invsqrt|2026-12-15T04:17:59.767000
 kernel|kalidenaiarys/vqcc-33-63554-lb-seven-controls-dqi-audit|2026-12-15T04:17:59.767000
 kernel|kalidenaiarys/vqcc-33-63554-lb-seven-controls-dqi-audit|2026-12-15T08:03:22.130000
+kernel|kalidenaiarys/vqcc-33-63890-lb-seven-controls-quadratic-flag|2026-12-15T08:03:22.130000
 kernel|kalidenaiarys/vqcc-apex-chemistry-offset-refit|2026-12-10T03:52:30.027000
 kernel|kalidenaiarys/vqcc-apex-chemistry-offset-refit|2026-12-11T13:16:56.973000
 kernel|kalidenaiarys/vqcc-verified-circuit-refinement-33-62524-lb|2026-12-07T20:54:09.253000
@@ -2759,6 +2763,7 @@ kernel|varianceofx/vqcc-eight-control-inverse-shift|2026-12-14T01:10:38.620000
 kernel|varianceofx/vqcc-milestone-circuit-builder|2026-11-21T14:11:10.663000
 kernel|varianceofx/vqcc-phase-and-chemistry-compiler|2026-11-22T12:00:28.033000
 kernel|varianceofx/vqcc-quadratic-exponent-filter|2026-12-14T06:37:54.977000
+kernel|varianceofx/vqcc-seven-controls-quadratic-filter|2026-12-15T06:16:00.427000
 kernel|varianceofx/vqcc-three-t-phase-compiler|2026-11-22T06:45:55.110000
 kernel|varianceofx/vqcc-verified-3333-loader-portfolio|2026-11-25T02:15:58.427000
 kernel|varianceofx/vqcc-verified-3333-loader-portfolio|2026-11-25T08:14:07.143000

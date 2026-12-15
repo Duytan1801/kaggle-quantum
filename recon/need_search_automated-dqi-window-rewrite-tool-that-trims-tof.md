@@ -1,6 +1,6 @@
 # Model-driven search: automated DQI window-rewrite tool that trims Toffolis and re-verifies at multiple salts
 
-run 2026-12-15 08:08:45 (UTC) — `harness/need_search.py`
+run 2026-12-15 09:04:11 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -19,20 +19,20 @@ run 2026-12-15 08:08:45 (UTC) — `harness/need_search.py`
 * [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   This repository provides an implementation of the Decoded Quantum Interferometry (DQI) algorithm originally introduced in arXiv:2408.08292. Detailed implementation choices, performance benchmarks, and extensions are described in our paper "Quantum Circuit Design for Decoded Quantum Interferometry" (
 
+* [manwithacat/vqcc-tools](https://github.com/manwithacat/vqcc-tools) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  - **QHDL** (scripts/qhdl.py + scripts/qhdl\_\*.py): one agent-facing command line that answers questions about a .kmb /.kmx circuit (width peak, executed Toffolis, what a block of ops computes, rewrite targets) and prints every answer as one JSON envelope with an evidence tier and a rerun command.
+ 
+
 * [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   Write a Python program that builds a reversible circuit; the arena proves it correct on thousands of random inputs and scores it by Toffolis × qubits. No quantum computer, no dependencies.
 
 In seven of eight tasks the discovered circuits beat the state of the art in both Toffoli count and qubit coun
 
-* [manwithacat/vqcc-tools](https://github.com/manwithacat/vqcc-tools) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  - **QHDL** (scripts/qhdl.py + scripts/qhdl\_\*.py): one agent-facing command line that answers questions about a .kmb /.kmx circuit (width peak, executed Toffolis, what a block of ops computes, rewrite targets) and prints every answer as one JSON envelope with an evidence tier and a rerun command.
- 
-
 ## Kaggle
 
 ### datasets (20)
 
-* `manwithacat/vqcc-apache-public-circuits` (,  B, 2026-12-15T07:15:32.417000)
+* `manwithacat/vqcc-apache-public-circuits` (, 13836308152 B, 2026-12-15T07:15:32.417000)
   VQCC public circuits (Apache-2.0)
 * `manwithacat/vqcc-apache-public-picks` (, 174001382 B, 2026-12-15T06:17:29.877000)
   VQCC Apache Public Circuits: Current Picks
