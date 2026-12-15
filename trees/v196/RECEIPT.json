@@ -1,0 +1,69 @@
+{
+ "verdict": "V196-RECEIPT-PASS (best-of-all-known components: DQI ce644eb08b \u2014 official default-salt receipt 305,001,512,320.11 = 0 value / 0 phase errors @102,400 shots, Q=900, maxT 318,897 (our qcc-v195-dqi-receipt kernel, cheapest clean DQI public). NEW BEST invsqrt c9d357ce3e74b299 = 60,096.2644 (our official local run, -15.73 vs e7528f56, -29.25 vs 4b5b3f86). chemistry 2aa24095f43e = 244,110,468.141 (official local run). Predicted composite 33.63866 at a zero-error board draw; ~33.58 fallback.)",
+ "shas_ok": true,
+ "measured_utc": "2026-12-15T06:02:16Z",
+ "portfolio": {
+  "dqi.kmb": "ce644eb08b5764316f55888b31fe0387a7e327692586f255410e3ff3768fa106",
+  "invsqrt.kmb": "c9d357ce3e74b29902c83176d1340640a8a434407e785663de4cce1bbf8758c3",
+  "dfthcsos/submission.npz": "9114b43ba50e0727ca2920a5f417e2bed48d261c13a205ce2e6db6d71ae33ccf"
+ },
+ "verifies": {
+  "dfthcsos": {
+   "status": "PASS",
+   "score": 244110468.1405866,
+   "num_qubits": 405
+  },
+  "dqi": {
+   "status": "PASS",
+   "score": 305001512320.1086,
+   "m": 4095,
+   "n": 70,
+   "degree": 12,
+   "r": 2016,
+   "verified_shots": 102400,
+   "value_errors": 0,
+   "phase_errors": 0,
+   "empirical_error_rate": 0.0,
+   "effective_error_rate": 0.0008660587301657926,
+   "log2_delta": -128.0,
+   "repetition_factor": 1.1912604648115832,
+   "mean_error_weight": 31.046737331746634,
+   "toffoli_count": 316089.6278027344,
+   "max_toffoli_count": 318897,
+   "reaction_depth": 40890,
+   "num_ops": 132047404,
+   "shot_operation_counts": {
+    "NEG": 11905794,
+    "BIT_INVERT": 1892737162956,
+    "BIT_STORE0": 563660021899,
+    "BIT_STORE1": 11885309349,
+    "X": 20381625330,
+    "Z": 13957655191,
+    "R": 4166278428,
+    "HMR": 8192474526,
+    "CX": 3758245828029,
+    "CZ": 90866045402,
+    "SWAP": 16601629913,
+    "CCX": 31691780555,
+    "CCZ": 675797332,
+    "POP_CONDITION": 1155798528000,
+    "PUSH_CONDITION": 1155798528000
+   },
+   "num_qubits": 900,
+   "num_bits": 691947,
+   "circuit_sha256": "ce644eb08b5764316f55888b31fe0387a7e327692586f255410e3ff3768fa106",
+   "sha256": "ce644eb08b5764316f55888b31fe0387a7e327692586f255410e3ff3768fa106",
+   "rc": 0,
+   "stderr_tail": ""
+  },
+  "invsqrt": {
+   "status": "PASS",
+   "score": 60096.2643990046,
+   "num_qubits": 36,
+   "toffoli_count": 1432.3748790321745,
+   "note": "npz/invsqrt c9d357ce from ozertuu linalg-cache refresh, our official local run"
+  }
+ },
+ "predicted_gm": "33.63866 at a zero-error board draw; ~33.58 fallback",
+ "provenance": "DQI: Aldemir V24; invsqrt: ozertuu quantum-sim-linalg-cache refresh (c9d357ce); chem: Sargis v23 \u2014 all Apache-2.0"
+}

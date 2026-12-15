@@ -1328,3 +1328,6 @@ NEW FRONTIER DQI ce644eb08b (Aldemir V24 column patch: 318,905→318,897 static 
 default-salt receipt 305,001,512,320.11 = 0/0 errors — cheapest clean DQI yet. v195 = ce644eb0 +
 e7528f56 + 2aa24095 PRE-REGISTERED: **33.63572** at a zero-error board draw; ~33.58 fallback.
 Submit order at reset: v195 (new best tier) → v194 (guaranteed 33.63533) → v193 (33.63560 upside).
+NEW BEST INVSQRT c9d357ce = 60,096.2644 (ozertuu linalg-cache 05:49 refresh, our official local run;
+-15.73 vs e7528f56). v196 = ce644eb0 + c9d357ce + 2aa24095 PRE-REGISTERED: **33.63866** at a
+zero-error board draw, ~33.58 fallback. Reset order: v196 → v195 → v194 → v193.

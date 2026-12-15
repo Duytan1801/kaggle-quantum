@@ -1,3 +1,4 @@
+dataset	ozertuu/quantum-sim-linalg-cache	2026-12-15 05:51:55	Quantum Sim Linalg Cache	ozertuu	2026-12-15T05:49:33.183000	global-updated
 kernel	omralinovtllama/vqcc-chemistry-refit-assignment-guard-c-u	2026-12-15 05:31:30	VQCC chemistry refit assignment guard (C&U)	Omralinov Tamerlan	2026-12-15T05:27:39.570000	comp-kernels
 kernel	kalidenaiarys/vqcc-33-63554-lb-seven-controls-dqi-audit	2026-12-15 05:31:30	VQCC | 33.63554 LB | Seven Controls + DQI Audit	Kaliden Aiarys	2026-12-15T04:17:59.767000	comp-kernels
 kernel	kalidenaiarys/vqcc-33-63550-lb-seven-controls-for-invsqrt	2026-12-15 04:24:35	VQCC | 33.63550 LB | Seven Controls for InvSqrt	Kaliden Aiarys	2026-12-15T04:17:59.767000	comp-kernels
@@ -17,7 +18,6 @@ kernel	mizeroluckygall/quantum-circuits-33-63202-cost-surface-fast	2026-12-14 23
 kernel	areebbb/qai-beyond-the-quantum-frontier-33-63554	2026-12-14 23:59:46	QAI | Beyond the Quantum Frontier | 33.63554	Areeb Ali	2026-12-14T18:25:42.573000	comp-kernels
 dataset	prvsiyan/vqcc-frontier-components	2026-12-14 23:48:41	VQCC verified components, V60 and tables	prvsiyan	2026-12-14T18:23:20.043000	user:prvsiyan
 kernel	ozertuu/google-quantum-ai-vqcc-33-63565-sota-apex	2026-12-14 23:48:08	Google Quantum AI VQCC 33.63565 SOTA Apex	ozertuu	2026-12-14T17:05:12.223000	user:ozertuu
-dataset	ozertuu/quantum-sim-linalg-cache	2026-12-14 23:48:07	Quantum Sim Linalg Cache	ozertuu	2026-12-14T17:03:47.043000	user:ozertuu
 kernel	avazaku/gauge-prox-sign-copy-qrom	2026-12-14 23:59:46	Gauge-Prox + Sign-Copy QROM	Sargis Khachatryan	2026-12-14T16:23:04.883000	comp-kernels
 kernel	mos3santos/quantum-ai-vqcc-33-625	2026-12-14 23:47:50	 Quantum AI VQCC -33.625	mos3santos	2026-12-14T16:05:51.313000	user:mos3santos
 kernel	zhurunda/vqcc-verified-sota-portfolio	2026-12-14 23:49:42	VQCC Verified SOTA Portfolio	zhurunda	2026-12-14T15:16:31.840000	user:zhurunda

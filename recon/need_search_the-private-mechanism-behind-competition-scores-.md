@@ -1,6 +1,6 @@
 # Model-driven search: the private mechanism behind competition scores above 34.16 on google-verifiable-quantum-circuit-compilation
 
-run 2026-12-15 04:33:48 (UTC) — `harness/need_search.py`
+run 2026-12-15 05:33:37 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -16,9 +16,11 @@ run 2026-12-15 04:33:48 (UTC) — `harness/need_search.py`
   The competition scores three independent circuit-compilation benchmarks. The overall score is the geometric mean of the three cost ratios against a reference implementation: ... We showed s can be carried as a compact binary register and re-expanded on demand inside the two control paths that actual
 
 * [Inzainos/quantum-circuit-compilation](https://github.com/Inzainos/quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  Esta es una competición de compilación verificable de circuitos cuánticos organizada por Google Quantum AI (Kaggle, 2026). El objetivo es encontrar compilaciones más pequeñas y rápidas de subrutinas críticas (kickmix circuits) usando agentes de programación AI, optimización clásica y conocimientos a
 
-* [nasir26/vqcc-kaggle](https://github.com/nasir26/vqcc-kaggle) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  The repository holds a scoring harness that reproduces the Kaggle metric exactly, the scripts that rebuild every submission from public sources, and the studies of each task (cost anatomy, a flip graph search for GF (2^n) multipliers, chemistry shape and copy studies).  ... **Score:** ../.venv/bin/p
+* [allu0786ansari/Google-Quantum-AI---Verifiable-Quantum-Circuit-Compilation](https://github.com/allu0786ansari/Google-Quantum-AI---Verifiable-Quantum-Circuit-Compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  Working repo for the Kaggle competition. The goal is to beat three reference quantum circuits (scored by geometric mean of baseline cost / our cost) while passing Google's verifiers. ... | invsqrt | Q × (Toffolis + T/4) | Q 260, 7,735 Toffolis, 1 T, 37 rotations | 2,076,774 |
+| dqi | R (ε₊) × Q² × T
 
 * [manas-vamsi/quantum-circuit-compilation](https://github.com/manas-vamsi/quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   Working repository for the Kaggle competition Google Quantum AI - Verifiable Quantum Circuit Compilation. Goal: make three fault-tolerant quantum subroutines cheaper (fewer qubits and Toffoli gates) while a classical verifier still accepts them. Final submission deadline: 2027-01-20, 23:59 UTC. ... 
