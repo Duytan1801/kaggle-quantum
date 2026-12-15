@@ -1,4 +1,4 @@
-# Need-driven search sweep — 2026-12-15 09:25 UTC
+# Need-driven search sweep — 2026-12-15 09:48 UTC
 
 `harness/need_sweep.py` · **5 needs** (0 duplicates dropped)
 
@@ -14,9 +14,9 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 * [allu0786ansari/Google-Quantum-AI---Verifiable-Quantum-Circuit-Compilation](https://github.com/allu0786ansari/Google-Quantum-AI---Verifiable-Quantum-Circuit-Compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDA
 * [Inzainos/quantum-circuit-compilation](https://github.com/Inzainos/quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [manas-vamsi/quantum-circuit-compilation](https://github.com/manas-vamsi/quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* `origindatalab/odl-video-imu-capture-evaluation` (, 6585 B, 2026-12-15T09:28:54.390000)
 * `openlandscape/obesity-and-lung-cancer-drug-pipeline-lists` (, 34608 B, 2026-12-12T18:32:07.013000)
 * `compbond/us-surety-insurance-switching-rdd-panel` (, 2135796 B, 2026-12-11T05:47:44.513000)
-* `atoosabiglari/sibuild-hvac-preliminary-research-report` (, 204822 B, 2026-11-13T20:37:34.703000)
 
 ## 2. [NEEDS.tsv] source-code repo with a reversible Reed-Solomon decoder generator and exact evaluator to turn into a DQI circuit candidate
 *why:* H-DQI-LOWQ: the andigu/uncompute repo proves the breakthrough mechanism is published as code; no sensor searched GitHub 
@@ -56,8 +56,8 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 * [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [manwithacat/vqcc-tools](https://github.com/manwithacat/vqcc-tools) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* `manwithacat/vqcc-apache-public-picks` (, 174010727 B, 2026-12-15T09:35:50.060000)
 * `manwithacat/vqcc-apache-public-circuits` (, 13836308152 B, 2026-12-15T07:15:32.417000)
-* `manwithacat/vqcc-apache-public-picks` (, 174001382 B, 2026-12-15T06:17:29.877000)
 * `ozertuu/quantum-sim-linalg-cache` (, 159348195 B, 2026-12-15T05:49:33.183000)
 
 ## 5. [NEEDS.tsv] a concrete reversible-circuit synthesis tool (e-graph/SMT/ANF) that can build an in-place GF(256) syndrome/BM block at Q<=865, T<=317k
@@ -69,10 +69,10 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 * [dmitry-zakablukov/ReversibleLogicGenerator](https://github.com/dmitry-zakablukov/ReversibleLogicGenerator) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [RiscInside/egraph-smt-bv](https://github.com/RiscInside/egraph-smt-bv) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [TanmayManjunath/syrec](https://github.com/TanmayManjunath/syrec) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* `studioozk/industrial-aoi-synthetic-defect-dataset-pcb-smt` (, 108100286 B, 2026-12-15T09:26:46.547000)
 * `motherofdata/smpd-data` (, 6752907 B, 2026-12-08T14:15:04.020000)
 * `emailshelp/email-provider-settings-imap-pop3-and-smtp` (, 2978 B, 2026-12-04T11:14:32.727000)
 * `vietbaor/jlcpcb-smt-pcba-stock-pricing-benchmark-2026` (, 12563 B, 2026-11-28T10:20:03.350000)
-* `aqxlogistics/tooling-industrial-machinery-benchmark-2026` (, 22 B, 2026-10-15T18:04:06.170000)
 
 ---
 

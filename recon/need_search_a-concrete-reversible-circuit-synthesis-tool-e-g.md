@@ -1,6 +1,6 @@
 # Model-driven search: a concrete reversible-circuit synthesis tool (e-graph/SMT/ANF) that can build an in-place GF(256) syndrome/BM block at Q<=865, T<=317k
 
-run 2026-12-15 09:26:22 (UTC) — `harness/need_search.py`
+run 2026-12-15 09:49:22 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -40,6 +40,8 @@ With the help of yosys, egra
 
 ### datasets (20)
 
+* `studioozk/industrial-aoi-synthetic-defect-dataset-pcb-smt` (, 108100286 B, 2026-12-15T09:26:46.547000)
+  Industrial AOI Synthetic Defect Dataset —PCB (SMT)
 * `motherofdata/smpd-data` (, 6752907 B, 2026-12-08T14:15:04.020000)
   SMTX Arrest Data
 * `emailshelp/email-provider-settings-imap-pop3-and-smtp` (, 2978 B, 2026-12-04T11:14:32.727000)
@@ -78,8 +80,6 @@ With the help of yosys, egra
   Dataset: Semtech Corporation (SMTC) Stock Perfo...
 * `mauriziocalabrese/soldef-ai-pcb-dataset-for-defect-detection` (, 1178779597 B, 2024-03-05T17:00:59.210000)
   SolDef_AI: PCB dataset for defect detection
-* `sahamed/45pct-smt-no-aug-nolm-3epoch` (, 1167772402 B, 2023-09-14T10:34:33.297000)
-  45pct_smt_no_aug_nolm_3epoch
 ### kernels (6)
 
 * `avikdas567/fiat-shamir-quantum-subroutine-spacetime-co-design` (Avik Das,  B, 2026-11-15T18:46:02.507000)

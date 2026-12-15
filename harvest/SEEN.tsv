@@ -1159,6 +1159,8 @@ kernel|areebbb/qai-beyond-the-quantum-frontier-33-63341|2026-12-14T03:12:40.1370
 kernel|areebbb/qai-beyond-the-quantum-frontier-33-63508|2026-12-14T03:12:40.137000
 kernel|areebbb/qai-beyond-the-quantum-frontier-33-63509|2026-12-14T09:29:52.257000
 kernel|areebbb/qai-beyond-the-quantum-frontier-33-63554|2026-12-14T18:25:42.573000
+kernel|areebbb/qai-beyond-the-quantum-frontier-33-63554|2026-12-15T09:47:50.687000
+kernel|areebbb/qai-beyond-the-quantum-frontier-33-63890|2026-12-15T09:47:50.687000
 kernel|areebbb/qai-cut-the-gates-keep-the-chemistry-33-21180|2026-11-25T08:40:00.020000
 kernel|areebbb/qai-cut-the-gates-keep-the-chemistry-33-25060|2026-11-25T18:23:02.770000
 kernel|areebbb/qai-cut-the-gates-keep-the-chemistry-33-25060|2026-11-26T03:18:52.507000
@@ -1348,6 +1350,7 @@ kernel|chenshiyo/k10-write-test-kernel|2026-12-13T01:30:37.507000
 kernel|chenshiyo/vqcc-3363239-sota-apex-fork|2026-12-13T01:30:52.857000
 kernel|chinnachundu/qcc-portfolio-31-679-credited-reproduction|2026-11-20T20:34:00.563000
 kernel|codeatlantis/vqcc-frontier-portfolio-notebook|2026-11-19T00:23:58.403000
+kernel|cosmorin/how-to-analyze-score-gaps-in-quantum-circuits-ja|2026-12-15T09:48:19.587000
 kernel|cosmorin/how-to-build-a-12-12851-quantum-combined-portfolio|2026-12-14T11:14:27.200000
 kernel|cosmorin/how-to-build-a-28-23441-qcc-verified-portfolio|2026-12-14T11:06:43.987000
 kernel|cosmorin/how-to-build-a-28-24094-qcc-hw31-portfolio|2026-12-14T10:47:33.247000
@@ -1918,6 +1921,8 @@ kernel|kozykappa/vqcc-dqi-21-bit-prefix-and-three-projected-chk|2026-12-14T01:24
 kernel|kozykappa/vqcc-dqi-21-bit-prefix-and-three-projected-chk|2026-12-14T01:29:47.723000
 kernel|kozykappa/vqcc-eight-control-crossfit-8-50e-8|2026-12-14T03:28:49.710000
 kernel|kozykappa/vqcc-eight-control-crossfit-8-50e-8|2026-12-14T10:07:14.907000
+kernel|kozykappa/vqcc-quadratic-flag-parity-optimization|2026-12-15T09:49:59.977000
+kernel|kozykappa/vqcc-quadratic-flag-parity-optimization|2026-12-15T09:58:11.513000
 kernel|kozykappa/vqcc-shorter-loaders-verified-post-processing|2026-11-29T06:56:29.453000
 kernel|kozykappa/vqcc-tests|2026-11-25T04:06:44.377000
 kernel|kozykappa/vqcc-tests|2026-11-27T14:57:48.307000

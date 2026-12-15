@@ -1,6 +1,6 @@
 # Model-driven search: the private mechanism behind competition scores above 34.16 on google-verifiable-quantum-circuit-compilation
 
-run 2026-12-15 09:25:50 (UTC) — `harness/need_search.py`
+run 2026-12-15 09:48:48 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -29,6 +29,8 @@ run 2026-12-15 09:25:50 (UTC) — `harness/need_search.py`
 
 ### datasets (20)
 
+* `origindatalab/odl-video-imu-capture-evaluation` (, 6585 B, 2026-12-15T09:28:54.390000)
+  ODL Video + IMU Capture Evaluation
 * `openlandscape/obesity-and-lung-cancer-drug-pipeline-lists` (, 34608 B, 2026-12-12T18:32:07.013000)
   Drug pipeline lists and FDA calendar
 * `compbond/us-surety-insurance-switching-rdd-panel` (, 2135796 B, 2026-12-11T05:47:44.513000)
@@ -67,11 +69,9 @@ run 2026-12-15 09:25:50 (UTC) — `harness/need_search.py`
   Semantic-KG
 * `mlippo/freedom-economic-index` (, 12723 B, 2024-06-01T17:34:34.653000)
   Freedom Economic Index
-* `thedevastator/usaid-feed-the-future-activities-data` (, 634253 B, 2023-12-20T10:23:41.280000)
-  USAID Feed the Future Activities Data
 ### kernels (7)
 
-* `manwithacat/the-real-150k-was-the-friends-we-made` (manwithacat,  B, 2026-12-15T06:18:09.413000)
+* `manwithacat/the-real-150k-was-the-friends-we-made` (manwithacat,  B, 2026-12-15T09:37:01)
   The Real $150K Was the Friends We Made
 * `manwithacat/dqi-salt-check-public-frontier` (manwithacat,  B, 2026-10-31T13:40:08.343000)
   DQI Salt Check: Public Frontier

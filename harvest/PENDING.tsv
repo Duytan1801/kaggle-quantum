@@ -1,7 +1,10 @@
+kernel	kozykappa/vqcc-quadratic-flag-parity-optimization	2026-12-15 10:03:23	VQCC | Quadratic Flag & Parity Optimization	Kydyrbek Kozykorpesh	2026-12-15T09:58:11.513000	comp-kernels
+kernel	cosmorin/how-to-analyze-score-gaps-in-quantum-circuits-ja	2026-12-15 09:53:09	How to Analyze Score Gaps in Quantum Circuits JA	cosmorin	2026-12-15T09:48:19.587000	comp-kernels
+kernel	areebbb/qai-beyond-the-quantum-frontier-33-63890	2026-12-15 10:03:23	QAI | Beyond the Quantum Frontier | 33.63890	Areeb Ali	2026-12-15T09:47:50.687000	comp-kernels
+kernel	areebbb/qai-beyond-the-quantum-frontier-33-63554	2026-12-15 09:53:09	QAI | Beyond the Quantum Frontier | 33.63554	Areeb Ali	2026-12-15T09:47:50.687000	comp-kernels
 kernel	manwithacat/the-real-150k-was-the-friends-we-made	2026-12-15 09:38:51	The Real $150K Was the Friends We Made	manwithacat	2026-12-15T09:37:01	comp-kernels
 dataset	manwithacat/vqcc-apache-public-picks	2026-12-15 09:38:51	VQCC Apache Public Circuits: Current Picks	manwithacat	2026-12-15T09:35:50.060000	global-updated
 kernel	ayman0al0araishi/notebook3639cceb7f	2026-12-15 09:28:39	notebook3639cceb7f	Ayman Al-Araishi	2026-12-15T09:25:30.647000	comp-kernels
-kernel	atakanaldemir/qcc-cost-surface-and-phase-checks	2026-12-15 09:28:39	QCC: Cost Surface and Phase Checks	Atakan Aldemir	2026-12-15T09:19:38.757000	comp-kernels
 kernel	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-6389	2026-12-15 09:18:28	QCC | Past the One-Norm Kink | LB 33.6389	goodpjw2008	2026-12-15T09:09:12.973000	comp-kernels
 kernel	alexchilton/33-64-lb-which-circuits-survive-private-salt	2026-12-15 08:33:41	33.64 LB | Which Circuits Survive Private Salt?	alex chilton	2026-12-15T08:27:03.690000	comp-kernels
 kernel	kalidenaiarys/vqcc-33-63890-lb-seven-controls-quadratic-flag	2026-12-15 09:18:28	VQCC 33.63890 LB | Seven Controls + Quadratic Flag	Kaliden Aiarys	2026-12-15T08:03:22.130000	comp-kernels
@@ -18,7 +21,6 @@ kernel	prvsiyan/quantum-circuit-compilation-visual-guide	2026-12-14 23:48:42	Qua
 kernel	mzishran/google-quantum-ai-inverse-triangle-fusion	2026-12-14 23:47:56	Google Quantum AI | Inverse Triangle Fusion	mzishran	2026-12-14T19:18:51.247000	user:mzishran
 kernel	kozykappa/vqcc-33-63554-lb-8-83-10-triple-rotation-op	2026-12-14 23:47:06	VQCC | 33.63554 LB • +8.83×10⁻⁸ Triple Rotation Op	kozykappa	2026-12-14T19:09:33.170000	user:kozykappa
 kernel	mizeroluckygall/quantum-circuits-33-63202-cost-surface-fast	2026-12-14 23:47:45	Quantum Circuits | 33.63202 Cost Surface Fast	mizeroluckygall	2026-12-14T19:05:33.277000	user:mizeroluckygall
-kernel	areebbb/qai-beyond-the-quantum-frontier-33-63554	2026-12-14 23:59:46	QAI | Beyond the Quantum Frontier | 33.63554	Areeb Ali	2026-12-14T18:25:42.573000	comp-kernels
 dataset	prvsiyan/vqcc-frontier-components	2026-12-14 23:48:41	VQCC verified components, V60 and tables	prvsiyan	2026-12-14T18:23:20.043000	user:prvsiyan
 kernel	ozertuu/google-quantum-ai-vqcc-33-63565-sota-apex	2026-12-14 23:48:08	Google Quantum AI VQCC 33.63565 SOTA Apex	ozertuu	2026-12-14T17:05:12.223000	user:ozertuu
 kernel	avazaku/gauge-prox-sign-copy-qrom	2026-12-14 23:59:46	Gauge-Prox + Sign-Copy QROM	Sargis Khachatryan	2026-12-14T16:23:04.883000	comp-kernels
