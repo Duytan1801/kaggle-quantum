@@ -1,6 +1,6 @@
 # Model-driven search: a concrete reversible-circuit synthesis tool (e-graph/SMT/ANF) that can build an in-place GF(256) syndrome/BM block at Q<=865, T<=317k
 
-run 2026-12-16 07:37:55 (UTC) — `harness/need_search.py`
+run 2026-12-16 08:17:06 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -14,6 +14,10 @@ run 2026-12-16 07:37:55 (UTC) — `harness/need_search.py`
 - circuitgraph ... --config-setting="--global-option=build_ext" \
 --config-setting="--global-option=-I$
 
+* [dmitry-zakablukov/ReversibleLogicGenerator](https://github.com/dmitry-zakablukov/ReversibleLogicGenerator) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  Merge branch 'master' of https://github.com/dmitry-zakablukov/Reversi… ... <tr><td colspan="2">synthesis-result</td><td>synthesis-result</td><td>Circuits were added for the 'permanent' function</td><td>11 years ago</td></tr>
+<tr><td colspan="2">test</td><td>test</td><td>Circuits were added for the '
+
 * [Gy-Hu/E-Syn](https://github.com/Gy-Hu/E-Syn) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   ## Prerequisite
 1. Enter abc directory and run make
@@ -22,10 +26,6 @@ run 2026-12-16 07:37:55 (UTC) — `harness/need_search.py`
 
 ### For alpha version
 1. Convert the circui
-
-* [dmitry-zakablukov/ReversibleLogicGenerator](https://github.com/dmitry-zakablukov/ReversibleLogicGenerator) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  Merge branch 'master' of https://github.com/dmitry-zakablukov/Reversi… ... <tr><td colspan="2">synthesis-result</td><td>synthesis-result</td><td>Circuits were added for the 'permanent' function</td><td>11 years ago</td></tr>
-<tr><td colspan="2">test</td><td>test</td><td>Circuits were added for the '
 
 * [dennisonbertram/reversible-circuit-llm](https://github.com/dennisonbertram/reversible-circuit-llm) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   Training a small, open-source model to do the kind of work the ECDSA.fail secp256k1 point-addition challenge demands: verifier-guided, cost-minimizing synthesis/optimization of reversible quantum circuits under hard correctness constraints (cost = average Toffoli count × peak qubit width; lower is b

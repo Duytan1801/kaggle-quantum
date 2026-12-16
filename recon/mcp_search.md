@@ -1,6 +1,6 @@
 # MCP ACTIVE SEARCH — paper candidate pool
 
-Generated 2026-12-16 08:01 UTC by `harness/mcp_search.py` (run 107).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
+Generated 2026-12-16 08:31 UTC by `harness/mcp_search.py` (run 108).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
 
 **0 NEW candidate(s)** (never surfaced before) and **121 still-un-adjudicated** candidate(s) from earlier wakes.
 A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.md`.

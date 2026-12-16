@@ -1,5 +1,4 @@
-kernel	sabreenelkamash/vqcc-slack-step-kink-audit-upstream-ops	2026-12-16 07:53:49	VQCC | Slack Step + Kink Audit (Upstream + Ops)	Sabreen Elkamash	2026-12-16T07:53:46.960000	comp-kernels
-kernel	liuzewen123/qcc-frontier-33-63905-fork-areebbb-v24	2026-12-16 07:53:49	QCC Frontier 33.63905 (fork areebbb V24)	liuzewen123	2026-12-16T07:48:15.307000	comp-kernels
+kernel	ayman0al0araishi/notebook3639cceb7f	2026-12-16 08:38:45	notebook3639cceb7f	Ayman Al-Araishi	2026-12-16T08:28:28.117000	comp-kernels
 dataset	suman12345677/quantum-kernel-methods-for-drug-discovery	2026-12-16 05:51:08	Quantum Kernel Methods for Drug Discovery	suman12345677	2026-12-16T05:45:59.783000	global-updated
 kernel	ramprasadatluri/vqcc-verifier-audited-sota-portfolio	2026-12-16 04:44:28	VQCC: Verifier-Audited SOTA Portfolio	Ramprasad Atluri	2026-12-16T04:40:47.220000	comp-kernels
 kernel	manwithacat/the-real-150k-was-the-friends-we-made	2026-12-16 03:59:09	The Real $150K Was the Friends We Made	manwithacat	2026-12-16T03:52:06.287000	comp-kernels
@@ -15,7 +14,6 @@ dataset	hendrichscullen/google-qcc-verifier-atlas-salt-ledger	2026-12-15 23:49:4
 kernel	pablodiegoo/google-quantum-compilation-starter-notebook	2026-12-15 23:49:39	Google Quantum Compilation Starter Notebook	Pablo Diego Pereira	2026-12-15T17:07:40.347000	comp-kernels
 dataset	pablodiegoo/google-quantum-compilation-verified-circuits-atlas	2026-12-15 23:49:45	Google Quantum Verified Circuits Atlas	pablodiegoo	2026-12-15T16:47:15.983000	search:quantum circuit
 kernel	evgendvorkin/google-quantum-ai-deep-eda-with-analogies	2026-12-15 23:49:39	🧠 Google Quantum AI | Deep EDA with Analogies	Дворкин Евгений Владимирович	2026-12-15T16:05:01.247000	comp-kernels
-kernel	ayman0al0araishi/notebook3639cceb7f	2026-12-15 23:49:39	notebook3639cceb7f	Ayman Al-Araishi	2026-12-15T16:01:15.677000	comp-kernels
 dataset	evgendvorkin/proba-2	2026-12-15 23:49:45	SOL | Quantum Circuit Atlas	evgendvorkin	2026-12-15T15:59:52.057000	search:quantum circuit
 kernel	kozykappa/vqcc-33-63898-lb-l1-kink-refinement-6-83e-11	2026-12-15 23:49:39	VQCC | 33.63898 LB | L1 Kink Refinement +6.83e-11	Kydyrbek Kozykorpesh	2026-12-15T15:24:43.013000	comp-kernels
 kernel	cosmorin/how-to-reach-33-63554-quantum-dqi-epsilon-refits	2026-12-16 00:41:57	How to Reach 33.63554: Quantum DQI Epsilon Refits	cosmorin	2026-12-15T15:17:13.377000	user:cosmorin
@@ -181,6 +179,5 @@ kernel	ranjeet258/qcc-final-verified-v31	2026-12-08 10:38:35	QCC Final Verified 
 kernel	areebbb/qai-trim-the-loader-tune-the-circuit-33-62524	2026-12-08 10:38:35	QAI | Trim the Loader, Tune the Circuit | 33.62524	Areeb Ali	2026-12-08T10:24:08.300000	comp-kernels
 kernel	mos3santos/quantum-ai-vqcc-33-62524	2026-12-10 00:50:30	Quantum AI VQCC -33.62524	mos3santos	2026-12-06T12:16:43.873000	user:mos3santos
 kernel	practricia/qcc-v5-frontier-assembly	2026-12-15 00:54:34	QCC v5 frontier assembly	practricia	2026-11-20T06:57:27.733000	user:practricia
-dataset	suman12345677/quantum-noise-modelling	2026-12-16 06:17:21	Quantum Noise Modelling	suman12345677	2026-07-31T09:25:54.093000	user:suman12345677
 dataset	suman12345677/a-minimal-quantum-circuit-decoherence	2026-12-16 06:17:21	A Minimal Quantum Circuit + Decoherence	suman12345677	2026-07-30T03:52:44.207000	user:suman12345677
 dataset	suman12345677/from-qubits-to-circuits-quantum-simulation	2026-12-16 06:17:21	From Qubits to Circuits: Quantum Simulation	suman12345677	2026-07-29T08:21:20.633000	user:suman12345677

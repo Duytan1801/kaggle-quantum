@@ -1,4 +1,4 @@
-# Need-driven search sweep — 2026-12-16 07:37 UTC
+# Need-driven search sweep — 2026-12-16 08:16 UTC
 
 `harness/need_sweep.py` · **6 needs** (0 duplicates dropped)
 
@@ -10,8 +10,8 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 **FOUND — 8 fresh hits (`/home/bandoc/Downloads/opencode/work/recon/need_search_the-private-mechanism-behind-competition-scores-.md`):**
 
 * [zikuanqi/google-verifiable-quantum-circuit-compilation](https://github.com/zikuanqi/google-verifiable-quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [leejianrong/quantum-circuit-compilation](https://github.com/leejianrong/quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [manas-vamsi/quantum-circuit-compilation](https://github.com/manas-vamsi/quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [leejianrong/quantum-circuit-compilation](https://github.com/leejianrong/quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [Inzainos/quantum-circuit-compilation](https://github.com/Inzainos/quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [any-context/kaggle-google-quantum-ai](https://github.com/any-context/kaggle-google-quantum-ai) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * `origindatalab/odl-video-imu-capture-evaluation` (, 6585 B, 2026-12-15T09:28:54.390000)
@@ -26,8 +26,8 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 * [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [MaricelPS/verifiable-quantum-compilation](https://github.com/MaricelPS/verifiable-quantum-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [fnazmul/Decoder_Reed_Solomon](https://github.com/fnazmul/Decoder_Reed_Solomon) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [xizhuwang/Reed-Solomon-decoder](https://github.com/xizhuwang/Reed-Solomon-decoder) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [egorman44/Reed-Solomon](https://github.com/egorman44/Reed-Solomon) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * `joelprince1/tetrascribe-data` (, 246606857 B, 2026-12-16T06:17:04.043000)
 * `aslanahmedov/self-driving-carbehavioural-cloning` (, 18420532 B, 2026-12-16T03:24:41.470000)
 * `haileycheng/llm-evaluation-results-every-eval-ever` (, 1975960 B, 2026-12-16T01:29:56.413000)
@@ -37,11 +37,11 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 
 **FOUND — 8 fresh hits (`/home/bandoc/Downloads/opencode/work/recon/need_search_github-generator-evaluator-publish-pareto-family.md`):**
 
-* [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [cotrum/BFWHT-DQI](https://github.com/cotrum/BFWHT-DQI) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [cotrum/BFWHT-DQI](https://github.com/cotrum/BFWHT-DQI) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [BCG-X-Official/dqi](https://github.com/BCG-X-Official/dqi) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [corcondor/gvqcc](https://github.com/corcondor/gvqcc) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * `joelprince1/tetrascribe-data` (, 246606857 B, 2026-12-16T06:17:04.043000)
 * `theflatratemovers/ai-authority-estate` (, 28067553 B, 2026-12-15T23:12:18.463000)
 * `theflatratemovers/intent-coverage` (, 35756 B, 2026-12-15T23:06:55.600000)
@@ -52,10 +52,10 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 **FOUND — 8 fresh hits (`/home/bandoc/Downloads/opencode/work/recon/need_search_automated-dqi-window-rewrite-tool-that-trims-tof.md`):**
 
 * [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [corcondor/gvqcc](https://github.com/corcondor/gvqcc) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [MaricelPS/verifiable-quantum-compilation](https://github.com/MaricelPS/verifiable-quantum-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [manwithacat/vqcc-tools](https://github.com/manwithacat/vqcc-tools) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [corcondor/gvqcc](https://github.com/corcondor/gvqcc) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * `manwithacat/vqcc-apache-public-circuits` (, 14019006283 B, 2026-12-16T04:52:10.200000)
 * `manwithacat/vqcc-apache-public-picks` (, 173945485 B, 2026-12-16T03:50:56.133000)
 * `prvsiyan/vqcc-frontier-components` (, 159305218 B, 2026-12-15T17:55:43.110000)
@@ -66,8 +66,8 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 **FOUND — 8 fresh hits (`/home/bandoc/Downloads/opencode/work/recon/need_search_a-concrete-reversible-circuit-synthesis-tool-e-g.md`):**
 
 * [Flians/eLogic](https://github.com/Flians/eLogic) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [Gy-Hu/E-Syn](https://github.com/Gy-Hu/E-Syn) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [dmitry-zakablukov/ReversibleLogicGenerator](https://github.com/dmitry-zakablukov/ReversibleLogicGenerator) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [Gy-Hu/E-Syn](https://github.com/Gy-Hu/E-Syn) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [dennisonbertram/reversible-circuit-llm](https://github.com/dennisonbertram/reversible-circuit-llm) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * `motherofdata/smpd-data` (, 6752907 B, 2026-12-15T14:23:13.967000)
 * `studioozk/industrial-aoi-synthetic-defect-dataset-pcb-smt` (, 108100286 B, 2026-12-15T09:26:46.547000)
@@ -79,11 +79,11 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 
 **FOUND — 8 fresh hits (`/home/bandoc/Downloads/opencode/work/recon/need_search_chemistry-loader-product-set-with-np-50-products.md`):**
 
+* [simonbowly/lp-generators](https://github.com/simonbowly/lp-generators) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [automatedchemistry/chemunited-core](https://github.com/automatedchemistry/chemunited-core) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [WEIwjr/FactorEQ](https://github.com/WEIwjr/FactorEQ) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [Laboratoire-de-Chemoinformatique/ChemographyKit](https://github.com/Laboratoire-de-Chemoinformatique/ChemographyKit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [mbzuai-nlp/ChemLab-Assets](https://github.com/mbzuai-nlp/ChemLab-Assets) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [tsudalab/CRYSIM](https://github.com/tsudalab/CRYSIM) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [Laboratoire-de-Chemoinformatique/ChemographyKit](https://github.com/Laboratoire-de-Chemoinformatique/ChemographyKit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * `asteriospanoras/qcc-circuit-atlas` (, 1198676136 B, 2026-12-04T22:31:18.880000)
 * `busyaprime/33-qcc-v8-members` (, 42295487 B, 2026-11-11T10:42:58.523000)
 * `michaelrustad/vqcc-dfthc-r10-merged-groups` (, 6039510 B, 2026-10-28T08:28:05.167000)

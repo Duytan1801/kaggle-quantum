@@ -1480,3 +1480,16 @@ Prediction registered: any decoder candidate we build must show mean per-shot
 toffoli <= 268,594 at 0/102,400 on the official verifier to reach #4's tier;
 cost(k) flatness means adaptive decoding is NOT the mechanism; the cut is in the
 field-arithmetic structure (multiplier towers / inversion chain / chart sharing).
+
+### 2026-12-16 09:3x — decoder = 7,594 x rank-42 mul-adds exactly; multiplier = the lever
+Measured: kickmix controlled GF(2^12) mul-add = 75 T (uncontrolled 63, inverse 315)
+by minimal-circuit construction; public decoder 318,933 = 7,594 x 42.0 exactly =>
+the public family is uniformly rank-42 tower mul-adds (NR-0033's "42-Toffoli tower
+primitive"). Top-tier 262.6-268.6k toff/shot => rank 34-36 multipliers at equal op
+count, or 17.7% fewer ops. A rank-34 multiplier alone => 249.1e9 => GM ~36.0 > #4.
+The QArena mult-16 60-product record (downloaded, CC-BY-4.0) proves computer search
+beats Karatsuba at m=16 (60 vs ~81); no m=12 instance exists on any board.
+Prediction: IF a <=36-product GF(2^12) decomposition is found and swapped into the
+decoder, the score reaches 35.7-36.0 (vs current banked 33.63532). Kill: the
+decomposition search fails to beat 42 products after a bounded budget (to be set
+when the search harness is built next wake).
