@@ -1,6 +1,6 @@
 # Model-driven search: github generator evaluator publish Pareto family of DQI decoder circuits trading qubits for Toffolis
 
-run 2026-12-16 09:42:32 (UTC) — `harness/need_search.py`
+run 2026-12-16 10:13:56 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -8,13 +8,13 @@ run 2026-12-16 09:42:32 (UTC) — `harness/need_search.py`
 
 ## Source repos (github) — generator + evaluator leads
 
+* [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  This repository provides an implementation of the Decoded Quantum Interferometry (DQI) algorithm originally introduced in arXiv:2408.08292.  ... # Advanced Qiskit circuit generationcircuit, properties=generate_dqi_circuit ( H=None, # Use None for random matrix generationn=12, m=8, #
+
 * [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   The cost of a circuit is its TQ-cost: the executed Toffoli count times the peak number of live qubits. A gate controlled on a classical bit counts at its promoted arity. Clifford gates are free. The evaluator measures both numbers from the op stream. results.jsonl holds the certified values.
 
 |
-
-* [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  This repository provides an implementation of the Decoded Quantum Interferometry (DQI) algorithm originally introduced in arXiv:2408.08292.  ... # Advanced Qiskit circuit generationcircuit, properties=generate_dqi_circuit ( H=None, # Use None for random matrix generationn=12, m=8, #
 
 * [cotrum/BFWHT-DQI](https://github.com/cotrum/BFWHT-DQI) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   The repository contains the complete seven-stage DQI circuit, backend-free exact state calculations, gate-level Qiskit construction, decoder resource accounting, one deterministic example, and focused tests. ... As a representative operation-count estimate, for $n=64$ $n=64$, $m=2^{21}$ $m=2^ {21}$,
@@ -24,11 +24,10 @@ run 2026-12-16 09:42:32 (UTC) — `harness/need_search.py`
 
 - Implements a **full quantum-circuit realization of DQI**, including a **quantum binary beli
 
-* [corcondor/gvqcc](https://github.com/corcondor/gvqcc) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  2026-11-14には、実際の公開 821bf8d157c0 回路を改良し、公式DQI検証コードの102,400ショット検証まで実施しました。 ... | 平均Toffoli数 | 382115.5671582031 |
-| 反復係数 R | 1.1912604648115832 |
-| ローカルDQIコスト | 359753461767.22644 |
- ... 元回路の平均Toffoli数382599.9932617188に対し、v2は382115.5671582031で、平均 484.426103515625 Toffoli削減、DQIコスト0.1266142478%改善 です。内訳は
+* [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  Write a Python program that builds a reversible circuit; the arena proves it correct on thousands of random inputs and scores it by Toffolis × qubits. No quantum computer, no dependencies.
+
+Discovering state-of-the-art quantum circuits with large language models (Gu, Kemeny, Yelin and Lukin; Harvard
 
 ## Kaggle
 

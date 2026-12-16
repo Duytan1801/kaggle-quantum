@@ -1493,3 +1493,16 @@ Prediction: IF a <=36-product GF(2^12) decomposition is found and swapped into t
 decoder, the score reaches 35.7-36.0 (vs current banked 33.63532). Kill: the
 decomposition search fails to beat 42 products after a bounded budget (to be set
 when the search harness is built next wake).
+
+### 2026-12-16 12:0x — multiplier lane: rank-45 seed exact; search running
+Prediction (registered 2026-12-16 09:3x): a <=36-product GF(2^12) decomposition,
+swapped into the decoder, reaches GM 35.7-36.0.
+PROGRESS: the rank-45 tower seed is now EXACT (verified over all 16.7M inputs —
+the tower family expresses multiplication; 45 = 5 Toom-3 points x 9 inner rank).
+The FGS search (polytof base1, paper-scale budgets, tower tensor 0536) is running
+to walk 45 -> <=42 -> <=36. cost(k)-flatness, R-fixedness, and the 7,594-mul-add
+decoder structure are unchanged.
+Next measurement: the search's best rank. Decision rule: r<=41 => keep searching
+(warm); r<=36 => decoder rebuild + official verification (the +2.1 GM gate);
+search exhausted above 42 => the tower family is a dead end and the seed gets
+recorded as a negative result with the exact search budget.

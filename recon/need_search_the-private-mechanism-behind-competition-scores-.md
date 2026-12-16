@@ -1,6 +1,6 @@
 # Model-driven search: the private mechanism behind competition scores above 34.16 on google-verifiable-quantum-circuit-compilation
 
-run 2026-12-16 09:42:16 (UTC) — `harness/need_search.py`
+run 2026-12-16 10:13:39 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -15,16 +15,16 @@ run 2026-12-16 09:42:16 (UTC) — `harness/need_search.py`
 * [leejianrong/quantum-circuit-compilation](https://github.com/leejianrong/quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   Our work on Google Quantum AI's Verifiable Quantum Circuit Compilation Kaggle competition: make three fault-tolerant quantum subroutines cheaper, with every circuit checked by the official classical verifiers. It has a verification harness with a results ledger, and a learning site that takes a Pyth
 
+* [any-context/kaggle-google-quantum-ai](https://github.com/any-context/kaggle-google-quantum-ai) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  The competition scores three independent circuit-compilation benchmarks. The overall score is the geometric mean of the three cost ratios against a reference implementation:
+
+Score = ( prod_{b=1..3}  baseline_cost_b / cost_b ) ** (1/3) ... | invsqrt | Q=260, T=7,735, C=7,987.59, score 2,076,774.23 |
+
 * [manas-vamsi/quantum-circuit-compilation](https://github.com/manas-vamsi/quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   Working repository for the Kaggle competition Google Quantum AI - Verifiable Quantum Circuit Compilation. Goal: make three fault-tolerant quantum subroutines cheaper (fewer qubits and Toffoli gates) while a classical verifier still accepts them. Final submission deadline: 2027-01-20, 23:59 UTC. ... 
 
 * [Inzainos/quantum-circuit-compilation](https://github.com/Inzainos/quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   Esta es una competición de compilación verificable de circuitos cuánticos organizada por Google Quantum AI (Kaggle, 2026). El objetivo es encontrar compilaciones más pequeñas y rápidas de subrutinas críticas (kickmix circuits) usando agentes de programación AI, optimización clásica y conocimientos a
-
-* [any-context/kaggle-google-quantum-ai](https://github.com/any-context/kaggle-google-quantum-ai) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  The competition scores three independent circuit-compilation benchmarks. The overall score is the geometric mean of the three cost ratios against a reference implementation:
-
-Score = ( prod_{b=1..3}  baseline_cost_b / cost_b ) ** (1/3) ... | invsqrt | Q=260, T=7,735, C=7,987.59, score 2,076,774.23 |
 
 ## Kaggle
 

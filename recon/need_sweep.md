@@ -1,4 +1,4 @@
-# Need-driven search sweep — 2026-12-16 09:42 UTC
+# Need-driven search sweep — 2026-12-16 10:13 UTC
 
 `harness/need_sweep.py` · **6 needs** (0 duplicates dropped)
 
@@ -11,9 +11,9 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 
 * [zikuanqi/google-verifiable-quantum-circuit-compilation](https://github.com/zikuanqi/google-verifiable-quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [leejianrong/quantum-circuit-compilation](https://github.com/leejianrong/quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [any-context/kaggle-google-quantum-ai](https://github.com/any-context/kaggle-google-quantum-ai) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [manas-vamsi/quantum-circuit-compilation](https://github.com/manas-vamsi/quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [Inzainos/quantum-circuit-compilation](https://github.com/Inzainos/quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [any-context/kaggle-google-quantum-ai](https://github.com/any-context/kaggle-google-quantum-ai) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * `origindatalab/odl-video-imu-capture-evaluation` (, 6585 B, 2026-12-15T09:28:54.390000)
 * `openlandscape/obesity-and-lung-cancer-drug-pipeline-lists` (, 34608 B, 2026-12-12T18:32:07.013000)
 * `compbond/us-surety-insurance-switching-rdd-panel` (, 2135796 B, 2026-12-11T05:47:44.513000)
@@ -37,11 +37,11 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 
 **FOUND — 8 fresh hits (`/home/bandoc/Downloads/opencode/work/recon/need_search_github-generator-evaluator-publish-pareto-family.md`):**
 
-* [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [cotrum/BFWHT-DQI](https://github.com/cotrum/BFWHT-DQI) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [BCG-X-Official/dqi](https://github.com/BCG-X-Official/dqi) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [corcondor/gvqcc](https://github.com/corcondor/gvqcc) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * `joelprince1/tetrascribe-data` (, 246712859 B, 2026-12-16T08:48:27.613000)
 * `theflatratemovers/ai-authority-estate` (, 28067553 B, 2026-12-15T23:12:18.463000)
 * `theflatratemovers/intent-coverage` (, 35756 B, 2026-12-15T23:06:55.600000)
@@ -67,8 +67,8 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 
 * [Flians/eLogic](https://github.com/Flians/eLogic) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [dmitry-zakablukov/ReversibleLogicGenerator](https://github.com/dmitry-zakablukov/ReversibleLogicGenerator) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [dennisonbertram/reversible-circuit-llm](https://github.com/dennisonbertram/reversible-circuit-llm) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [Gy-Hu/E-Syn](https://github.com/Gy-Hu/E-Syn) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [dennisonbertram/reversible-circuit-llm](https://github.com/dennisonbertram/reversible-circuit-llm) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * `motherofdata/smpd-data` (, 6752907 B, 2026-12-15T14:23:13.967000)
 * `studioozk/industrial-aoi-synthetic-defect-dataset-pcb-smt` (, 108100286 B, 2026-12-15T09:26:46.547000)
 * `emailshelp/email-provider-settings-imap-pop3-and-smtp` (, 2978 B, 2026-12-04T11:14:32.727000)
@@ -79,8 +79,8 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 
 **FOUND — 8 fresh hits (`/home/bandoc/Downloads/opencode/work/recon/need_search_chemistry-loader-product-set-with-np-50-products.md`):**
 
-* [automatedchemistry/chemunited-core](https://github.com/automatedchemistry/chemunited-core) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [simonbowly/lp-generators](https://github.com/simonbowly/lp-generators) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [automatedchemistry/chemunited-core](https://github.com/automatedchemistry/chemunited-core) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [WEIwjr/FactorEQ](https://github.com/WEIwjr/FactorEQ) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [Laboratoire-de-Chemoinformatique/ChemographyKit](https://github.com/Laboratoire-de-Chemoinformatique/ChemographyKit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [mbzuai-nlp/ChemLab-Assets](https://github.com/mbzuai-nlp/ChemLab-Assets) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
