@@ -1,6 +1,6 @@
 # SYNTHESIS QUEUE — research questions + cross-paper bridges
 
-Generated 2026-12-15 10:06 UTC from 7 technique cards. A bridge is a LEAD, not a result.
+Generated 2026-12-15 23:38 UTC from 8 technique cards. A bridge is a LEAD, not a result.
 
 ## Research questions (from literature Limits + lane blockers)
 - **LANE DQI: in-place RS decoder Q<=865 / T<=317k** (the only gap-spanning lever; no public construction (LIT_CACHE 33-115))
@@ -37,46 +37,46 @@ Generated 2026-12-15 10:06 UTC from 7 technique cards. A bridge is a LEAD, not a
 - **2603.29894 × 2611.12718** (legs ['dqi'], score 9): complementary [('surrogate', 'search'), ('LLM', 'search'), ('parity', 'window')]. A: "LLM-Guided Evolutionary Search for Algebraic T-Count Optimization (Va. B: "No Exponential Quantum Advantage for DQI with Local Quantum Decoders"
 
 ## Card x lane landings (pre-registered on --apply)
-- **H-SYN-2603.214-1888** [1.66 GM] 2603.21499 → in-place RS decoder Q<=865 / T<=317k
+- **H-SYN-2603.214-9067** [1.66 GM] 2603.21499 → in-place RS decoder Q<=865 / T<=317k
   - Success: a BUILT artifact that passes the local official verifier and beats the lane's current best (banked 33.63512 for DQI tickets).
   - Kill: 500 proposals yield no model-passing candidate, or the surrogate diverges >5% from the official verifier on 20 known circuits.
-- **H-SYN-2603.298-1862** [1.66 GM] 2603.29894 → in-place RS decoder Q<=865 / T<=317k
+- **H-SYN-2603.298-9214** [1.66 GM] 2603.29894 → in-place RS decoder Q<=865 / T<=317k
   - Success: a BUILT artifact that passes the local official verifier and beats the lane's current best (banked 33.63512 for DQI tickets).
   - Kill: 500 proposals yield no model-passing candidate, or the surrogate diverges >5% from the official verifier on 20 known circuits.
-- **H-SYN-2609.403-4277** [1.66 GM] 2609.40319 → in-place RS decoder Q<=865 / T<=317k
+- **H-SYN-2609.403-9470** [1.66 GM] 2609.40319 → in-place RS decoder Q<=865 / T<=317k
   - Success: a BUILT artifact that passes the local official verifier and beats the lane's current best (banked 33.63512 for DQI tickets).
   - Kill: 500 proposals yield no model-passing candidate, or the surrogate diverges >5% from the official verifier on 20 known circuits.
-- **H-SYN-2610.223-5193** [1.66 GM] 2610.22367 → in-place RS decoder Q<=865 / T<=317k
+- **H-SYN-2610.223-4867** [1.66 GM] 2610.22367 → in-place RS decoder Q<=865 / T<=317k
   - Success: a BUILT artifact that passes the local official verifier and beats the lane's current best (banked 33.63512 for DQI tickets).
   - Kill: 500 proposals yield no model-passing candidate, or the surrogate diverges >5% from the official verifier on 20 known circuits.
-- **H-SYN-2611.127-6221** [1.66 GM] 2611.12718 → in-place RS decoder Q<=865 / T<=317k
+- **H-SYN-2611.127-9092** [1.66 GM] 2611.12718 → in-place RS decoder Q<=865 / T<=317k
   - Success: a BUILT artifact that passes the local official verifier and beats the lane's current best (banked 33.63512 for DQI tickets).
   - Kill: 500 proposals yield no model-passing candidate, or the surrogate diverges >5% from the official verifier on 20 known circuits.
-- **H-SYN-2612.200-2294** [1.66 GM] 2612.20052 → in-place RS decoder Q<=865 / T<=317k
+- **H-SYN-2612.200-1769** [1.66 GM] 2612.20052 → in-place RS decoder Q<=865 / T<=317k
   - Success: a BUILT artifact that passes the local official verifier and beats the lane's current best (banked 33.63512 for DQI tickets).
   - Kill: 500 proposals yield no model-passing candidate, or the surrogate diverges >5% from the official verifier on 20 known circuits.
-- **H-SYN-2603.214-1364** [0.0016 GM] 2603.21499 → salt-robust cheap DQI (byte-distinct daily tickets)
+- **H-SYN-2603.214-9032** [0.0016 GM] 2603.21499 → salt-robust cheap DQI (byte-distinct daily tickets)
   - Success: a BUILT artifact that passes the local official verifier and beats the lane's current best (banked 33.63512 for DQI tickets).
   - Kill: 500 proposals yield no model-passing candidate, or the surrogate diverges >5% from the official verifier on 20 known circuits.
-- **H-SYN-2603.298-6782** [0.0016 GM] 2603.29894 → salt-robust cheap DQI (byte-distinct daily tickets)
+- **H-SYN-2603.298-9179** [0.0016 GM] 2603.29894 → salt-robust cheap DQI (byte-distinct daily tickets)
   - Success: a BUILT artifact that passes the local official verifier and beats the lane's current best (banked 33.63512 for DQI tickets).
   - Kill: 500 proposals yield no model-passing candidate, or the surrogate diverges >5% from the official verifier on 20 known circuits.
-- **H-SYN-2609.403-0956** [0.0016 GM] 2609.40319 → salt-robust cheap DQI (byte-distinct daily tickets)
+- **H-SYN-2609.403-0244** [0.0016 GM] 2609.40319 → salt-robust cheap DQI (byte-distinct daily tickets)
   - Success: a BUILT artifact that passes the local official verifier and beats the lane's current best (banked 33.63512 for DQI tickets).
   - Kill: 500 proposals yield no model-passing candidate, or the surrogate diverges >5% from the official verifier on 20 known circuits.
-- **H-SYN-2610.223-8058** [0.0016 GM] 2610.22367 → salt-robust cheap DQI (byte-distinct daily tickets)
+- **H-SYN-2610.223-4902** [0.0016 GM] 2610.22367 → salt-robust cheap DQI (byte-distinct daily tickets)
   - Success: a BUILT artifact that passes the local official verifier and beats the lane's current best (banked 33.63512 for DQI tickets).
   - Kill: 500 proposals yield no model-passing candidate, or the surrogate diverges >5% from the official verifier on 20 known circuits.
-- **H-SYN-2611.127-9542** [0.0016 GM] 2611.12718 → salt-robust cheap DQI (byte-distinct daily tickets)
+- **H-SYN-2611.127-3577** [0.0016 GM] 2611.12718 → salt-robust cheap DQI (byte-distinct daily tickets)
   - Success: a BUILT artifact that passes the local official verifier and beats the lane's current best (banked 33.63512 for DQI tickets).
   - Kill: 500 proposals yield no model-passing candidate, or the surrogate diverges >5% from the official verifier on 20 known circuits.
-- **H-SYN-2612.200-7158** [0.0016 GM] 2612.20052 → salt-robust cheap DQI (byte-distinct daily tickets)
+- **H-SYN-2612.200-0901** [0.0016 GM] 2612.20052 → salt-robust cheap DQI (byte-distinct daily tickets)
   - Success: a BUILT artifact that passes the local official verifier and beats the lane's current best (banked 33.63512 for DQI tickets).
   - Kill: 500 proposals yield no model-passing candidate, or the surrogate diverges >5% from the official verifier on 20 known circuits.
-- **H-SYN-2502.045-7435** [0.0002 GM] 2502.04514 → GF(2) bilinear-rank reduction of the chemistry loader product set (H57)
+- **H-SYN-2502.045-4001** [0.0002 GM] 2502.04514 → GF(2) bilinear-rank reduction of the chemistry loader product set (H57)
   - Success: a BUILT artifact that passes the local official verifier and beats the lane's current best (banked 33.63512 for DQI tickets).
   - Kill: 500 proposals yield no model-passing candidate, or the surrogate diverges >5% from the official verifier on 20 known circuits.
-- **H-SYN-2612.200-8173** [0.0002 GM] 2612.20052 → GF(2) bilinear-rank reduction of the chemistry loader product set (H57)
+- **H-SYN-2612.200-7336** [0.0002 GM] 2612.20052 → GF(2) bilinear-rank reduction of the chemistry loader product set (H57)
   - Success: a BUILT artifact that passes the local official verifier and beats the lane's current best (banked 33.63512 for DQI tickets).
   - Kill: 500 proposals yield no model-passing candidate, or the surrogate diverges >5% from the official verifier on 20 known circuits.
 

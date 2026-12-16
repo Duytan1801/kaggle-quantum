@@ -1,14 +1,13 @@
 # DEEP-READ COVERAGE
 
-- ledger rows: 135; deep-read: 29/135 deep-read (21%)
-- abstract-closed on-lane backlog: 34 (ranked below)
+- ledger rows: 137; deep-read: 33/137 deep-read (24%)
+- abstract-closed on-lane backlog: 32 (ranked below)
 
 - 6 [GEN] 1206.5236 — Exact synthesis of single-qubit unitaries (KMM) | ABS
 - 7 [GEN] 1212.0506 — Exact synthesis of multiqubit Clifford+T circuits (Giles–Selinger) | ABS
 - 9 [GEN] 1501.04944 — Exact synthesis over Clifford-cyclotomic sets | ABS
 - 10 [GEN] 2005.05581 — Cost-optimal single-qubit synthesis in the Clifford hierarchy | ABS
 - 20 [GEN] 2511.10786 — Faster Algorithms for Structured Matrix Multiplication via Flip Graph Search | ABS
-- 23 [DQI] 2607.02365 — The Weight Distribution of the Third-Order Reed-Muller Code of Length 2048 | ABS
 - 26 [DQI] 2511.20618 — Asymptotic yet practical optimization of quantum circuits implementing GF(2^m) multiplicat | ABS
 - 30 [DQI,GEN] 2611.25825 — Structure-Guided Synthesis of Low-Error Syndrome Extraction Circuits | ABS
 - 31 [GEN] 2611.25448 — Atlas: Accelerating Quantum FTQC Compilation with Optimized Algebraic Rotation Synthesis | ABS
@@ -22,6 +21,7 @@
 - 54 [DQI,GEN] 2611.15794 — On Multi-Constrained Path Finding utilizing Grover Search and DQI | ABS
 - 55 [CHEM] 2605.18877 — Logical Resource Estimation for Quantum State Preparation with Compilation | ABS
 - 56 [GEN] 2607.04462 — Noise-Aware Synthesis of Quantum LDPC **Encoder** Circuits via Two-Sided Hamming Descent | ABS
-- 57 [DQI] 2607.16166 — Efficient logical operations in qLDPC codes using simple resource states | ABS
+- 59 [CHEM] 2611.24885 — Quantum Simulation of First-Quantised Chemistry with a Sum-of-Squares Representation | ID
+- 60 [CHEM] 2011.03494 — Even more efficient quantum computations of chemistry through tensor hypercontraction | ABS
 
 Rule: an ABS verdict is allowed only if the paper fails the mechanical lane bar (no decoder/RS/GF(2^m)/Toffoli/LLM-search signal in the title). Otherwise it needs a technique card (harness/paper_card.py) before closing.
