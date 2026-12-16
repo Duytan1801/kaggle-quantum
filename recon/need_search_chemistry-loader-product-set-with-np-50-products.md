@@ -1,6 +1,6 @@
 # Model-driven search: chemistry loader product set with nP<=50 products (GM~36.0) on 1219-address/35-bit loader; proven achievable privately (board #1=36.4) but no public construction
 
-run 2026-12-16 08:17:19 (UTC) — `harness/need_search.py`
+run 2026-12-16 08:39:51 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
