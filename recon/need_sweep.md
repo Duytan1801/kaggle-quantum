@@ -1,6 +1,6 @@
-# Need-driven search sweep — 2026-12-16 04:26 UTC
+# Need-driven search sweep — 2026-12-16 05:00 UTC
 
-`harness/need_sweep.py` · **5 needs** (0 duplicates dropped)
+`harness/need_sweep.py` · **6 needs** (0 duplicates dropped)
 
 Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and from the live `H<nn>` entries in `work/RESEARCH_STATE.md` — not from a fixed keyword list.
 
@@ -24,27 +24,27 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 **FOUND — 8 fresh hits (`/home/bandoc/Downloads/opencode/work/recon/need_search_source-code-repo-with-a-reversible-reed-solomon-.md`):**
 
 * [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [MaricelPS/verifiable-quantum-compilation](https://github.com/MaricelPS/verifiable-quantum-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [xizhuwang/Reed-Solomon-decoder](https://github.com/xizhuwang/Reed-Solomon-decoder) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [fnazmul/Decoder_Reed_Solomon](https://github.com/fnazmul/Decoder_Reed_Solomon) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* `joelprince1/tetrascribe-data` (, 246009444 B, 2026-12-16T04:26:56.807000)
 * `aslanahmedov/self-driving-carbehavioural-cloning` (, 18420532 B, 2026-12-16T03:24:41.470000)
 * `haileycheng/llm-evaluation-results-every-eval-ever` (, 1975960 B, 2026-12-16T01:29:56.413000)
-* `swiftbotlabs/done-check-adapted` (, 4604102 B, 2026-12-15T17:26:57.430000)
 
 ## 3. [NEEDS.tsv] github generator evaluator publish Pareto family of DQI decoder circuits trading qubits for Toffolis
 *why:* GAP +0.55906 GM: need a Q<=865 / T<=345100 point; the published family has the shape, only the competition-contract adap
 
 **FOUND — 8 fresh hits (`/home/bandoc/Downloads/opencode/work/recon/need_search_github-generator-evaluator-publish-pareto-family.md`):**
 
+* [cotrum/BFWHT-DQI](https://github.com/cotrum/BFWHT-DQI) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [cotrum/BFWHT-DQI](https://github.com/cotrum/BFWHT-DQI) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [BCG-X-Official/dqi](https://github.com/BCG-X-Official/dqi) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* `joelprince1/tetrascribe-data` (, 246009444 B, 2026-12-16T04:26:56.807000)
 * `theflatratemovers/ai-authority-estate` (, 28067553 B, 2026-12-15T23:12:18.463000)
 * `theflatratemovers/intent-coverage` (, 35756 B, 2026-12-15T23:06:55.600000)
-* `nicholasnassim/california-crash-data` (, 1802735 B, 2026-12-15T17:35:44.727000)
 
 ## 4. [NEEDS.tsv] automated DQI window-rewrite tool that trims Toffolis and re-verifies at multiple salts
 *why:* lane: salt-robust cheaper DQI (row 109); kalidenaiarys 46b9->de246c lineage proves the lever
@@ -53,11 +53,11 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 
 * [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [corcondor/gvqcc](https://github.com/corcondor/gvqcc) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [manwithacat/vqcc-tools](https://github.com/manwithacat/vqcc-tools) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [MaricelPS/verifiable-quantum-compilation](https://github.com/MaricelPS/verifiable-quantum-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * `manwithacat/vqcc-apache-public-picks` (, 173945485 B, 2026-12-16T03:50:56.133000)
-* `manwithacat/vqcc-apache-public-circuits` (, 14007296201 B, 2026-12-15T18:01:52.197000)
+* `manwithacat/vqcc-apache-public-circuits` (,  B, 2026-12-16T03:43:54.677000)
 * `prvsiyan/vqcc-frontier-components` (, 159305218 B, 2026-12-15T17:55:43.110000)
 
 ## 5. [NEEDS.tsv] a concrete reversible-circuit synthesis tool (e-graph/SMT/ANF) that can build an in-place GF(256) syndrome/BM block at Q<=865, T<=317k
@@ -65,17 +65,31 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 
 **FOUND — 8 fresh hits (`/home/bandoc/Downloads/opencode/work/recon/need_search_a-concrete-reversible-circuit-synthesis-tool-e-g.md`):**
 
-* [Flians/eLogic](https://github.com/Flians/eLogic) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [Gy-Hu/E-Syn](https://github.com/Gy-Hu/E-Syn) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [dennisonbertram/reversible-circuit-llm](https://github.com/dennisonbertram/reversible-circuit-llm) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [dmitry-zakablukov/ReversibleLogicGenerator](https://github.com/dmitry-zakablukov/ReversibleLogicGenerator) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [Flians/eLogic](https://github.com/Flians/eLogic) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [dennisonbertram/reversible-circuit-llm](https://github.com/dennisonbertram/reversible-circuit-llm) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [Gy-Hu/E-Syn](https://github.com/Gy-Hu/E-Syn) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * `motherofdata/smpd-data` (, 6752907 B, 2026-12-15T14:23:13.967000)
 * `studioozk/industrial-aoi-synthetic-defect-dataset-pcb-smt` (, 108100286 B, 2026-12-15T09:26:46.547000)
 * `emailshelp/email-provider-settings-imap-pop3-and-smtp` (, 2978 B, 2026-12-04T11:14:32.727000)
 * `vietbaor/jlcpcb-smt-pcba-stock-pricing-benchmark-2026` (, 12563 B, 2026-11-28T10:20:03.350000)
 
+## 6. [NEEDS.tsv] chemistry loader product set with nP<=50 products (GM~36.0) on 1219-address/35-bit loader; proven achievable privately (board #1=36.4) but no public c
+*why:* H48/H72 reopened at +2 GM: top teams solved this; find the published construction or generator
+
+**FOUND — 8 fresh hits (`/home/bandoc/Downloads/opencode/work/recon/need_search_chemistry-loader-product-set-with-np-50-products.md`):**
+
+* 2610.06076** — Quantum data loading from the learned shared structure of real signals
+* Preparing quantum states from classical data can cost more than the computation they serve; most loaders tailor a circuit to each input. Here we show that the signals of a real dataset share structure that can be learned
+* 2602.02165** — AQER: a scalable and efficient data loader for digital quantum computers
+* Digital quantum computing promises to offer computational capabilities beyond the reach of classical systems, yet its capabilities are often challenged by scarce quantum resources. A critical bottleneck in this context i
+* 2305.05993** — Private Product Computation using Quantum Entanglement
+* In this work, we show that a pair of entangled qubits can be used to compute a product privately. More precisely, two participants with a private input from a finite field can perform local operations on a shared, Bell-l
+* 2003.08291** — Novel methods to construct nonlocal sets of orthogonal product states in arbitrary bipartite high-dimensional system
+* Nonlocal sets of orthogonal product states (OPSs) are widely used in quantum protocols owing to their good property. Thus a lot of attention are paid to how to construct a nonlocal set of orthogonal product states though
+
 ---
 
-**5 needs answered · 0 nothing new · 0 failed.**
+**6 needs answered · 0 nothing new · 0 failed.**
 
 A need with no fresh hits is not a dead lane — it is a lane whose answer is already on disk. A need that FAILED is a sensor outage: fix the transport, do not conclude "nothing published".

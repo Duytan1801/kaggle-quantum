@@ -1351,3 +1351,41 @@ as designed. Key findings:
    that window was hostile to the whole Aldemir lineage.
 4. Board draw ledger update: de246c 3/3, 7bfa 4/4 (v175 33.63281 + v194 33.63532), e24f98be 1/1,
    ce644eb0 0/1, private variants 0/4, 6ca2def 0/1.
+
+### 2026-12-16 04:5x — rslocator/andcount bilinear-rank probe (PRE-REGISTERED KILL)
+Prediction (registered 2026-12-16): GF(2^8/2^16) bilinear-rank products could save
+>0.3% (957 T) of our 318,897 static decoder Toffoli → open a build lane.
+MEASURED: andcount has no GF(2^12) instance (mult-12 API error); frontier DQIs are
+opaque external bytes manipulated only by a fingerprint-bound rewrite (floor 318,923 T)
+that cannot inject a custom multiplier; need_search repos are specs/RTL/bench, not a
+GF(2^12) decoder generator. Realizable saving on our tree = 0 T = 0.0% < 0.3%.
+VERDICT: KILLED by capability. Capability (fast exact verifier + 128T record) retained;
+no bytes change. Prediction error: −0.3%+ (kill threshold not met). Do not re-probe.
+
+### 2026-12-16 05:0x — FRONTIER JUMP measured (MCP get_competition_leaderboard, authoritative)
+Prediction state (2026-12-03): top of board 34.07841 (ZihangL1), gap +0.45669,
+public pool ceiling 33.62285, "adoption alone cannot reach #4".
+MEASURED (2026-12-16 05:0x): #1 36.40105, #2 36.13163, #3 36.09462, #4 35.95799,
+#5 35.94752, #6 35.20359. Our banked 33.63532 (sub 59941204) = rank 855/4952.
+=> +2.32 GM gap to #4; the board moved +2.32 GM in 13 days with NO public 36+ tree.
+Root cause (per RESEARCH_STATE 1458): the 36 tier is the chemistry loader at
+nP<=50 (GM ~36.0) — a 2.5x product-count cut over the public 123-132 construction.
+Prediction error: the 2026-12-03 "public ceiling is fixed" claim is FALSIFIED —
+private synthesis moved the frontier. All previously "closed" priced lanes that
+died on capability (H79 parent absent, H72 QUBIT_CAP=128) must be re-examined:
+the target is now proven achievable by other teams.
+
+### 2026-12-16 05:0x — H48 random-beta rank-1 probe (PRE-REGISTERED control) FAILED
+Built `work/tools/chem_h48_bilinear.py`: M[a][b]=reduce_v(F,f_a&f_b) for the 99
+wired-feature basis; for random beta, N[a]=XOR_{b in beta}M[a][b]; solve GF(2)
+N.alpha=residual to get a rank-1 product hitting the residual.
+Prediction (control): k2 (static loader, known 131-product published plan) should
+report <=~131 if the corrected model is right.
+MEASURED: k2 = 0 products / 30-35 uncovered; k11 = 0 products / 35 uncovered.
+VERDICT: KILLED (sub-probe, do not re-run). Root cause deeper than the original
+"pairwise vs general" diagnosis: for a FIXED beta the achievable image span is
+only dim(F)=99 in a 1219-bit space, so a random beta's span almost surely misses
+the ~35-dim residual target. A general rank-1 product EXISTS but beta must be
+found by a STRUCTURED search (alternating exact solves / flip-graph rank walks /
+matroid-parity), not random sampling. The tool stays as a verified negative;
+next build must implement the structured beta search. No bytes changed.

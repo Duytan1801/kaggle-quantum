@@ -1,6 +1,6 @@
 # Model-driven search: automated DQI window-rewrite tool that trims Toffolis and re-verifies at multiple salts
 
-run 2026-12-16 04:27:22 (UTC) — `harness/need_search.py`
+run 2026-12-16 05:01:12 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -16,13 +16,15 @@ run 2026-12-16 04:27:22 (UTC) — `harness/need_search.py`
 | ローカルDQIコスト | 359753461767.22644 |
 | 信頼度設定 / salt / seed | log2\_delta=-128 / 空文字 / 既定値 | ... 元回路の平均Toffoli数382599.9932617188に対し、v2は382115.5671582031で、平均 484.426103515625 Toffoli削減、DQIコスト0.1266142478%改善 です。内訳は無条件のCCX削減480と、gauge変更による平均4.426103515625です。比較にはv2の通常の回路
 
-* [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  This repository provides an implementation of the Decoded Quantum Interferometry (DQI) algorithm originally introduced in arXiv:2408.08292. Detailed implementation choices, performance benchmarks, and extensions are described in our paper "Quantum Circuit Design for Decoded Quantum Interferometry" (
-
 * [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   Write a Python program that builds a reversible circuit; the arena proves it correct on thousands of random inputs and scores it by Toffolis × qubits. No quantum computer, no dependencies.
 
 In seven of eight tasks the discovered circuits beat the state of the art in both Toffoli count and qubit coun
+
+* [manwithacat/vqcc-tools](https://github.com/manwithacat/vqcc-tools) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  The competition scores three fixed tasks compiled to kickmix circuits: invsqrt, dqi and dfthcsos (FeMoCo chemistry). 
+
+- **QHDL** (scripts/qhdl.py + scripts/qhdl\_\*.py): one agent-facing command line that answers questions about a .kmb /.kmx circuit (width peak, executed Toffolis, what a block of o
 
 * [MaricelPS/verifiable-quantum-compilation](https://github.com/MaricelPS/verifiable-quantum-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   Own circuits for the Google Quantum AI verifiable compilation challenge: FeMoCo Hamiltonian compression, 1/√x phasing and a tower-field Reed–Solomon decoder for DQI.  ... The reference computes 1/√x with Newton–Raphson. The replacement normalizes x bit by bit, reads a 256-entry table of piecewise-qu
@@ -33,7 +35,7 @@ In seven of eight tasks the discovered circuits beat the state of the art in bot
 
 * `manwithacat/vqcc-apache-public-picks` (, 173945485 B, 2026-12-16T03:50:56.133000)
   VQCC Apache Public Circuits: Current Picks
-* `manwithacat/vqcc-apache-public-circuits` (, 14007296201 B, 2026-12-15T18:01:52.197000)
+* `manwithacat/vqcc-apache-public-circuits` (,  B, 2026-12-16T03:43:54.677000)
   VQCC public circuits (Apache-2.0)
 * `prvsiyan/vqcc-frontier-components` (, 159305218 B, 2026-12-15T17:55:43.110000)
   VQCC verified components, V60 and tables

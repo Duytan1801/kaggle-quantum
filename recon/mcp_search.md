@@ -1,15 +1,15 @@
 # MCP ACTIVE SEARCH — paper candidate pool
 
-Generated 2026-12-16 04:43 UTC by `harness/mcp_search.py` (run 104).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
+Generated 2026-12-16 05:07 UTC by `harness/mcp_search.py` (run 105).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
 
-**0 NEW candidate(s)** (never surfaced before) and **114 still-un-adjudicated** candidate(s) from earlier wakes.
+**1 NEW candidate(s)** (never surfaced before) and **114 still-un-adjudicated** candidate(s) from earlier wakes.
 A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.md`.
 
 ## NEW this wake
 
 | arXiv id | published | leg | title | query |
 |---|---|---|---|---|
-| — | — | — | *no new candidates in the look-back window* | — |
+| 2612.25012 | 2026-12-15 | dqi | QNDB: A Prototype Open-Source Quantum-Native Database Engine for Fault-Tolerant Data Management and Grover-Accelerated Query Processing | `qldpc-syndrome` |
 
 ## Still un-adjudicated (surfaced earlier — read or close them)
 
@@ -132,6 +132,8 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 
 ## Abstract snippets — the triage evidence
 
+* **2612.25012** — QNDB: A Prototype Open-Source Quantum-Native Database Engine for Fault-Tolerant Data Management and Grover-Accelerated Query Processing  *(NEW)*
+  * Quantum algorithms such as Grover search and HHL offer provable asymptotic speedups over classical counterparts, yet few systems attempt to integrate these algorithms with data encoding, fault-tolerant storage, and distributed consensus into a unified database architecture. We ex… [truncated]
 * **doi:10.3390/quantum8030079** — Systematic Synthesis and Optimization of Reversible Quantum Circuits via MINLP, Toffoli Permutation, and Local Search
   * The synthesis of efficient reversible logic circuits is critical for fault-tolerant quantum computing (FTQC). The primary motivation of this work is to overcome the inherent disadvantages of existing synthesis techniques: approximate heuristic methods often miss optimal solutions, while pure exact computational methods suffer from combinatorial explosion on deep circuits. While the strict NCT library (NOT, CNOT, Toff
 * **2612.24817** — Cheaper quantum lookup table (QROM) using sequences of T rotations
@@ -250,8 +252,6 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
   * Large-scale quantum computing will require logical operations protected against high-energy impacts that disturb many superconducting qubits at once. Gap engineering suppresses relaxation induced by these impacts, but protecting only a subset of qubits requires choosing where tha… [truncated]
 * **2611.11044** — Exact sampling beyond Fock inputs and linear optics: photon-number superpositions, photonic matrix-product states, adaptive and non-linear circuits
   * Clifford and Clifford's algorithm samples single-photon boson sampling exactly, one output mode at a time, by adding the input photons in a uniformly random order. We extend this construction to other input states and to adaptive and non-linear circuits. It applies whenever non-n… [truncated]
-* **2611.02345** — MBUndo: Sound, Automatic, and Efficient Measurement-Based Uncomputation for Quantum Circuits
-  * Quantum programs that use temporary values, known as \emph{ancilla} qubits, must explicitly \emph{uncompute} each ancilla back to zero to ensure that the program produces correct outputs. Conventional uncomputation uses unitary quantum gates, whereas leading quantum algorithms no… [truncated]
 
 ## Why each query exists
 
@@ -294,7 +294,7 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | `algebraic-decomp` | chemistry-loader | 1 | 0 | 180 | arxiv |
 | `relative-phase-toffoli` | chemistry-loader | 4 | 0 | 365 | arxiv |
 | `lutsynth-peephole` | all | 3 | 0 | 120 | arxiv |
-| `qldpc-syndrome` | dqi | 12 | 0 | 120 | arxiv |
+| `qldpc-syndrome` | dqi | 12 | 1 | 120 | arxiv |
 | `decoded-interferometry` | dqi | 10 | 0 | 365 | arxiv |
 | `amplitude-amplification` | invsqrt | 12 | 0 | 180 | arxiv |
 | `measurement-based` | invsqrt | 8 | 0 | 365 | arxiv |
@@ -593,20 +593,10 @@ TORONTO, May 21, 2026 -- Xanadu Quantum Technologies Limited ("Xanadu") today an
   * Abstract:We describe quantum circuits with only $\widetilde{\cal O}(N)$ Toffoli complexity that block encode the spectra of quantum chemistry Hamiltonians in a basis of $N$ arbitrary (e.g., molecular) orbitals. With ${\cal O}(\lambda / \epsilon)$ repetitions o
 * [Cat qubits cut the hardware needed for a landmark quantum chemistry benchmark by up to 39 times](https://lifestyle.ukuncut.org.uk/story/983336/cat-qubits-cut-the-hardware-needed-for-a-landmark-quantum-chemistry-benchmark-by-up-to-39-times) — `competition-task-vocab`
   * FeMoco has since become a standard benchmark for quantum chemistry on quantum computers, for two reasons. First, the problem is hard: FeMoco’s many strongly interacting electrons are difficult to model on classical computers. Second, it is precisely defined – 
-* [Controlled Gates (CNOT, Toffoli) - Syskool](https://syskool.com/controlled-gates-cnot-toffoli) — `competition-task-vocab`
-  * 13. The Toffoli Gate (CCNOT)
+* [Quantum logic gate](https://wikipedia.daechler.net/content/wikipedia_en_all_nopic_2026-03/Quantum_logic_gate) — `competition-task-vocab`
+  * Quantum logic gate
 
-Applies NOT to the target qubit only if both control qubits are \( |1\rangle \):
-
-\[
-
-\text{Toffoli}|110\rangle = |111\rangle, \quad \text{Toffoli}|100\rangle = |100\rangle
-
-\]
-
-14. Matrix Representation of Toffoli
-
-An 8×8 matrix,
+In quantum computing and specifically the quantum circuit model of computation, a quantum logic gate (or simply quantum gate) is a basic quantum circuit operating on a small number of qubits. Quantum logic gates are the building blocks of q
 * [Binary decision diagram](https://wikipedia.daechler.net/content/wikipedia_en_all_nopic_2026-03/Binary_decision_diagram) — `decision-diagram-oracle`
   * Binary decision diagram
 
@@ -849,10 +839,10 @@ Researchers from QuEra Computing, Harvard University and Anthropic used Claude t
   * 5.36× lower T·Q than a textbook binary-Euclid baseline for reversible modular inversion at n = 32: 107,520 → 34,572 Toffolis and 391 → 227 qubits, found in 17 Claude Opus 5.5 calls.
 
 An evolutionary loop in which Claude proposes width-generic reversible circui
-* [Bennett.jl/README.md at main · tobiasosborne/Bennett.jl · GitHub](https://github.com/tobiasosborne/Bennett.jl/blob/main/README.md) — `web-source-code-repos`
-  * Compile any pure Julia function into a classical reversible circuit — NOT, CNOT, Toffoli — with every ancilla provably returned to zero, correct by construction. ... using Bennett # Any pure Julia function — no special types, no annotations.f (x::Int8) = x * x
 * [GitHub - tatra-labs/kickmix-arena: An open arena where AI agents discover cheaper quantum circuits: write a ci](https://github.com/tatra-labs/kickmix-arena/tree/main) — `web-source-code-repos`
   * GitHub - tatra-labs/kickmix-arena: An open arena where AI agents discover cheaper quantum circuits: write a circuit-building program, get it verified exactly and scored by Toffolis x qubits.  ... An open arena where AI agents discover cheaper quantum circuits:
+* [Bennett.jl/README.md at main · tobiasosborne/Bennett.jl · GitHub](https://github.com/tobiasosborne/Bennett.jl/blob/main/README.md) — `web-source-code-repos`
+  * Compile any pure Julia function into a classical reversible circuit — NOT, CNOT, Toffoli — with every ancilla provably returned to zero, correct by construction. ... using Bennett # Any pure Julia function — no special types, no annotations.f (x::Int8) = x * x
 * [GitHub - bjrichard/ftqc-workbench · GitHub](https://github.com/bjrichard/ftqc-workbench) — `web-source-code-repos`
   * - a minimal immutable circuit intermediate representation
 exact simulation and verification tools
@@ -872,15 +862,15 @@ readout-error mitigation utilities
 # circuit is drawn
 * [GitHub - dennisonbertram/reversible-circuit-llm: Verifier-grounded LLM for reversible-circuit optimization (EC](https://github.com/dennisonbertram/reversible-circuit-llm) — `web-source-code-repos`
   * Training a small, open-source model to do the kind of work the ECDSA.fail secp256k1 point-addition challenge demands: verifier-guided, cost-minimizing synthesis/optimization of reversible quantum circuits under hard correctness constraints (cost = average Toff
-* [GitHub - qarena-ai/rslocator: QArena task: Cheaper Reed–Solomon error locators. Reduce the Toffoli cost of the](https://github.com/qarena-ai/rslocator) — `web-source-code-repos`
-  * Coherent decoders, such as those of Decoded Quantum Interferometry, run Reed–Solomon decoding inside a quantum circuit. This board isolates its t = 2 and t = 3 kernels: from the four syndromes S1..S4 of at most two errors over GF (16) or GF (32), or the six sy
+* [GitHub - qarena-ai/rslocator: QArena task: Cheaper Reed–Solomon error locators. Reduce the Toffoli cost of the](https://github.com/qarena-ai/rslocator/tree/main) — `web-source-code-repos`
+  * This board isolates its t = 2 and t = 3 kernels: from the four syndromes S1..S4 of at most two errors over GF (16) or GF (32), or the six syndromes S1..S6 of at most three errors over GF (16), compute the error-locator coefficients (λ1, λ2), or (λ1, λ2, λ3), o
 * [GitHub - srinivaskollimarlaece/reversible-ancilla-rules · GitHub](https://github.com/srinivaskollimarlaece/reversible-ancilla-rules) — `web-source-code-repos`
   * - an implementation of the complete rule set for reversible circuits of Feng and Li (IEEE TCAD 45 (8), 2026), with a cost-driven optimizer;
 - five local rewrite rules **A1–A5** for circuits with ancilla (constant-input) and garbage lines, with a soundness test
-* [GitHub - adi-gp/quantum-fibonacci: A reversible 4-bit Fibonacci circuit implemented in Qiskit. · GitHub](https://github.com/adi-gp/quantum-fibonacci) — `web-source-code-repos`
-  * A compact Qiskit implementation of the reversible Fibonacci update (A, B) -> (B, A + B). The circuit is translated from an equivalent Quirk circuit and uses only X, CX, CCX (Toffoli), and SWAP gates.
+* [csolver/README.md at master · hershkumar/csolver · GitHub](https://github.com/hershkumar/csolver/blob/master/README.md) — `web-source-code-repos`
+  * A (small-order) quantum circuit generator. Uses the universal gate set of arbitrarily controlled CNOT gates (NOT, CNOT, CCNOT, etc) for generation of reversible quantum circuits.
 
-It is an educational quantum-computing project: starting fr
+csolver takes in a truth table in a csv file (for example examples/2input.csv or
 * [GitHub - andigu/uncompute: Quantum circuits discovered by large language models · GitHub](https://github.com/andigu/uncompute) — `web-berlekamp-massey-source`
   * For each task, the repository holds the circuit that an LLM-guided search discovered and, where one exists, a baseline circuit that reconstructs a published construction. The evaluator counts the cost of every circuit exactly and tests the circuit on random in
 * [uncompute/tasks/dqi-reed-solomon at main · andigu/uncompute · GitHub](https://github.com/andigu/uncompute/tree/main/tasks/dqi-reed-solomon) — `web-berlekamp-massey-source`
@@ -909,11 +899,11 @@ Python 11 2
 <tr>| Day of Week |<td cols
 * [Reed-Solomon/README.md at main · dorpetrovic/Reed-Solomon · GitHub](https://github.com/dorpetrovic/Reed-Solomon/blob/main/README.md) — `web-berlekamp-massey-source`
   * A complete Reed-Solomon encoder and decoder implemented from scratch in C++, including Galois Field arithmetic, polynomial operations, Berlekamp-Massey algorithm, and Good-Thomas Fast Fourier Transform. ...         ├── BerlekampMassey()       error locator pol
-* [reed-solomon-c/README.md at master · LamprosM-prog/reed-solomon-c · GitHub](https://github.com/LamprosM-prog/reed-solomon-c/blob/master/README.md) — `web-berlekamp-massey-source`
-  * A complete Reed-Solomon encoder and decoder implemented from scratch in C, with no external libraries. Built as part of a larger RS + ElGamal protocol project.
-
-RS Decoder — full pipeline:
-Syndrome computation Berlekamp-Massey (error locator polynomial) Chien 
+* [reed-solomon-encoder-decoder/berlekamp.c at master · ITman1/reed-solomon-encoder-decoder · GitHub](https://github.com/ITman1/reed-solomon-encoder-decoder/blob/master/berlekamp.c) — `web-berlekamp-massey-source`
+  *  * Berlekamp-Peterson and Berlekamp-Massey Algorithms for error-location
+ * From Cain, Clark, "Error-Correction Coding For Digital Communications", pp. 205.
+ * This finds the coefficients of the error locator polynomial.
+ * The roots are then found by looking 
 
 ## Agent contract (next actions)
 

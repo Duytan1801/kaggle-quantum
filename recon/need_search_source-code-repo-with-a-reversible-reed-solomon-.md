@@ -1,6 +1,6 @@
 # Model-driven search: source-code repo with a reversible Reed-Solomon decoder generator and exact evaluator to turn into a DQI circuit candidate
 
-run 2026-12-16 04:27:07 (UTC) — `harness/need_search.py`
+run 2026-12-16 05:00:55 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -11,11 +11,11 @@ run 2026-12-16 04:27:07 (UTC) — `harness/need_search.py`
 * [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   This task applies the phase that a Reed–Solomon decoder supplies inside decoded quantum interferometry (DQI). The instance is the optimal polynomial intersection (OPI) instance of Khattar et al. (2025), arXiv:2510.10967. The circuit acts on the 840-qubit syndrome register: 70 field symbols
 
-* [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  This repository provides an implementation of the Decoded Quantum Interferometry (DQI) algorithm originally introduced in arXiv:2408.08292. Detailed implementation choices, performance benchmarks, and extensions are described in our paper "Quantum Circuit Design for Decoded Quantum Interferometry" (
-
 * [MaricelPS/verifiable-quantum-compilation](https://github.com/MaricelPS/verifiable-quantum-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   GitHub - MaricelPS/verifiable-quantum-compilation: Own circuits for the Google Quantum AI verifiable compilation challenge: FeMoCo Hamiltonian compression, 1/√x phasing and a tower-field Reed–Solomon decoder for DQI. Score 2.27.  ... Own circuits for the Google Quantum AI verifiable compilation chal
+
+* [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  This repository provides an implementation of the Decoded Quantum Interferometry (DQI) algorithm originally introduced in arXiv:2408.08292. Detailed implementation choices, performance benchmarks, and extensions are described in our paper "Quantum Circuit Design for Decoded Quantum Interferometry" (
 
 * [xizhuwang/Reed-Solomon-decoder](https://github.com/xizhuwang/Reed-Solomon-decoder) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   This repository contains a de-identified public RTL and software model for a Reed-Solomon protected HBMPIM data path. The public tree intentionally excludes all foundry collateral, memory compiler models, physical-design scripts, signoff decks, generated layout databases, and personal
@@ -29,6 +29,8 @@ run 2026-12-16 04:27:07 (UTC) — `harness/need_search.py`
 
 ### datasets (20)
 
+* `joelprince1/tetrascribe-data` (, 246009444 B, 2026-12-16T04:26:56.807000)
+  TetraScribe: intent to Tetragon policy
 * `aslanahmedov/self-driving-carbehavioural-cloning` (, 18420532 B, 2026-12-16T03:24:41.470000)
   Self Driving Car
 * `haileycheng/llm-evaluation-results-every-eval-ever` (, 1975960 B, 2026-12-16T01:29:56.413000)
@@ -37,8 +39,6 @@ run 2026-12-16 04:27:07 (UTC) — `harness/need_search.py`
   Done Check adapted dataset
 * `artafather/tedx-talks-speaking-pace` (, 300109010 B, 2026-12-15T15:09:09.480000)
   TEDx Talks Speaking Pace (WPM per 10 s)
-* `joelprince1/tetrascribe-data` (, 240974223 B, 2026-12-15T13:13:23.453000)
-  TetraScribe: intent to Tetragon policy
 * `sudheervallandas/policyswapbench` (, 124410 B, 2026-12-15T01:53:10.487000)
   PolicySwapBench: Guardrail Policy-Swap Benchmark
 * `plastictime/open-source-ai-github-weekly-tracker` (, 22872992 B, 2026-12-14T17:29:06.183000)

@@ -4572,3 +4572,81 @@ choice vs 0.051 GM draw noise) is the priced substitute. LIT_CACHE row 95.
 - **H-SYN-2612.200-6934** [0.0016 GM] bridge 2612.20052 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
 - **H-SYN-2502.045-3891** [0.0002 GM] bridge 2502.04514 → 'GF(2) bilinear-rank reduction of the chemistry loader product set (H57)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
 - **H-SYN-2612.200-8545** [0.0002 GM] bridge 2612.20052 → 'GF(2) bilinear-rank reduction of the chemistry loader product set (H57)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+
+## 2026-12-16 05:0x — FRONTIER JUMP (36.4) reopens the loader lane at +2 GM
+Board (MCP): #4 = 35.95799; we bank 33.63532 (rank 855). Gap +2.32 GM.
+No public 36+ tree exists (183 PENDING rows swept; all public kernels/datasets
+cluster at 33.63-33.64). The jump is a PRIVATE method. Mechanism (line 1458
+table): public chemistry loaders nP 123-132 -> GM 33.21; nP 80 -> ~34.8;
+nP 50 -> ~36.0; nP 23 (rank bound) -> ~37.9. So the 36 tier IS a loader with
+nP ~ 50, achieved privately by the top teams. This FALSIFIES the 2026-12-03
+"public ceiling is fixed / all priced lanes closed" conclusion: the loader
+problem is solvable, just not with our broken tool.
+
+### H48/H72 REOPENED — top lane, +2 GM target
+Status: LIVE (was capability-closed). Pre-registered success: a chemistry
+loader family with nP <= 80 on any batch, verified by OUR official local
+verifier at cost < 244,110,464.141 (=> >= +0.05 GM build lane); target nP<=50
+(+2 GM). Kill: a CORRECT bilinear-rank tool (see below) cannot reach nP<=157
+on k11 within one build day.
+
+Concrete blocker fixed in principle (2026-12-01 note): `chem_h48.py` is BROKEN —
+it enumerates only pairwise basis ANDs f_a & f_b and tests single images, but
+real products are general u & v with u,v arbitrary GF(2) combinations of F,
+whose images are rank-1 combinations sum_{a,b} alpha_a beta_b M_{ab}. Next build:
+implement the BILINEAR-RANK greedy. Tractable core (do NOT use alternating):
+  - M[a][b] = reduce_v(F, f_a & f_b)  for the 99 wired-feature basis vectors;
+  - for a fixed random beta, N[a] = XOR_{b in beta} M[a][b] (linear in alpha);
+  - solve GF(2) sum_a alpha_a N[a] = target residual r -> a product image = r;
+  - add that product to the span A, recompute residuals, repeat.
+SUB-PROBE KILLED 2026-12-16: `work/tools/chem_h48_bilinear.py` (random-beta
+rank-1 greedy) also reports 0 products on the k2 control — a fixed beta's image
+span is only dim(F)=99 in a 1219-bit space, so random beta almost surely misses
+the residual. Do NOT re-run random-beta. The general rank-1 product exists but
+needs a STRUCTURED beta search (alternating exact solves / flip-graph rank walks
+/ matroid parity), which is the actual next build. Original pairwise-vs-general
+diagnosis was incomplete, not wrong.
+NEXT BUILD (not a re-run): implement a STRUCTURED beta search — alternating exact
+GF(2) solves (fix alpha -> solve beta; fix beta -> solve alpha), or the flip-graph
+rank walks of 2502.04514 on the tensor M[a][b][i], or matroid-parity planting
+(goodpjw2008's public prose). Validate on the k2 control: the structured tool
+MUST report <= ~131 (published plan) before any k11 number is cited. Do not cite
+any number from the broken chem_h48.py or the killed random-beta tool.
+
+### SYNTHESIS 2026-12-16 05:01 UTC — pre-registered cross-paper hypotheses
+
+- **H-SYN-2603.214-7122** [1.66 GM] bridge 2603.21499 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.298-2480** [1.66 GM] bridge 2603.29894 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2609.403-4186** [1.66 GM] bridge 2609.40319 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2610.223-1883** [1.66 GM] bridge 2610.22367 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2611.127-9476** [1.66 GM] bridge 2611.12718 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-4311** [1.66 GM] bridge 2612.20052 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.214-7223** [0.0016 GM] bridge 2603.21499 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.298-2581** [0.0016 GM] bridge 2603.29894 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2609.403-7678** [0.0016 GM] bridge 2609.40319 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2610.223-1782** [0.0016 GM] bridge 2610.22367 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2611.127-9577** [0.0016 GM] bridge 2611.12718 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-4210** [0.0016 GM] bridge 2612.20052 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2502.045-6103** [0.0002 GM] bridge 2502.04514 → 'GF(2) bilinear-rank reduction of the chemistry loader product set (H57)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-5513** [0.0002 GM] bridge 2612.20052 → 'GF(2) bilinear-rank reduction of the chemistry loader product set (H57)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+
+### 2026-12-16 05:2x — strategy pass after the 36.4 jump: loader lane honestly re-priced
+Fan-out recon results (all durably written):
+- R6 forum (work/recon/recon_forum_frontier_2026-12-16.md): NO mechanism for >=34
+  anywhere in un-adjudicated topics. Best number: 1,062,266 T/shot @ Q=1832
+  (topic 768118, negative). 4 topics adjudicated (2 research-ledger, 2 out-of-scope).
+- R7 literature (work/recon/lit_reversible_decoder_synthesis_2026-12-16.md): NO
+  public construction <=80 products on a 1,219-address/35-bit loader. Closest
+  AncillaQ matroid-parity 3,357 T/pass (worse than ours).
+- BLTC kit 2.3 acquired (work/scratch_bltc/): the strongest public search machinery
+  for these loaders (exact class fits, 2,000 cache frames/slot, C GF(2) eliminator,
+  staircase) reports "no loader below a published count"; staircase stops at 218 vs
+  200 published on slot 3. Published loaders MEET exact cache floors (Lean-checked)
+  and sit on product-threshold sketches.
+- R8 subagent died on a free-usage limit; R1 (74 chemistry components in the public
+  apache circuits refresh) still being verified locally.
+=> The +2 GM loader lane (nP<=50) is HARD-BLOCKED on an unknown architecture, not on
+search effort: the best public exact tools cannot beat published loaders at all.
+The 36+ tier's architecture is private and not reconstructible from any public
+source found today (forum, literature, kernels, datasets, BLTC). Rank-1 products
+exist in principle but need a structured beta search the public kits do not ship.

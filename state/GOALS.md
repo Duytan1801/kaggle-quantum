@@ -112,3 +112,31 @@ the objective. Only a measured (Q, T) point under the break-even curve counts.
 4. **[HOLD] in-place RS decoder Q≤865** — unchanged blocker (no source in any corpus).
 5. **[ENDGAME] Selection anchor** — v175-class 7bfa-margin tree; private board zeroes failed
    tasks (alexchilton). Do NOT let fragile highs become the only selection.
+
+## 2026-12-16 05:2x — leverage re-rank (post 36.4-jump strategy pass)
+# Operating point: banked 33.63532 (v194, ref 59941204), rank 855/4952;
+# #4 = Qitsune 35.95799; gap +2.32 GM. Top entries 2026-12-14..16.
+# The 36 tier's mechanism is a chemistry loader at nP<=50 (RESEARCH_STATE line 1458);
+# NO public source for it (forum/lit/kernels/datasets/BLTC all negative this wake).
+
+1. **[TOP — reliability] Salt-robust anchor tickets every reset.** v200 gated
+   (7bfa + e7528f56 + 3d772260, zip 0e4b1fee29400578) = guaranteed 33.63533,
+   submit first at 00:00 UTC Dec-17. Fragile Aldemir-family DQIs are draw
+   lotteries (5/5 fragile tickets drew errors in the Dec-16 window).
+2. **[HIGH — watch] New DQI lineage drops** (Aldemir/kalidenaiarys/ozertuu
+   iterate daily; kalidenaiarys 46b9->de246c proved the lever). Any new public
+   component -> local official verifier -> two-receipt gate.
+3. **[HIGH — watch] The 36+ teams' eventual release.** Forum topics 768065/
+   768412 show top teams run *generators with pinned parameters*; prize rules
+   (760790) force generating logic to be public eventually. Watch manwithacat
+   BLTC descendants + any generator dataset for nP<=80 loaders or a sub-318k DQI.
+4. **[MEDIUM] BLTC kit as a base** (work/scratch_bltc/, Apache-2.0): exact cache
+   floors + C eliminator + staircase. Cannot beat published loaders today, but is
+   the only public machinery for the leg if a new architecture idea appears.
+5. **[BLOCKED — measured] In-place RS decoder Q<=865** — no source in any corpus
+   (LIT rows 100-137); QArena boards are GF(16)/GF(32) t<=3, not portable.
+6. **[BLOCKED — measured] Rank-1 beta search for loader products** — random-beta
+   probe killed (0 on k2 control); needs structured search beyond public kits.
+
+**Binding lesson (unchanged):** only a measured (Q,T) point under the break-even
+curve counts. The 36.4 tier proves such points exist; none is public yet.

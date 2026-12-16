@@ -1,6 +1,6 @@
 # Competition-discussion radar — Kaggle forum topics
 
-Generated 2026-12-16 04:46 UTC by `harness/topics_search.py`. 205 topic(s) exist; **4 NEW**, **74 still un-adjudicated**.
+Generated 2026-12-16 05:09 UTC by `harness/topics_search.py`. 205 topic(s) exist; **4 NEW**, **78 still un-adjudicated**.
 
 ## NEW this wake
 
@@ -34,33 +34,19 @@ I like this post^^ lol
 **768379 — Will submissions that finish evaluation after the deadline count? The NeuroGolf case**
 
 ```
-Hey everyone, a new joiner here.
+(body unavailable: rc=1: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/competitions.CompetitionApiService/ListTopicMessages
 
-A similar competition with a similar evaluation setup took place a while ago. We lost our gold spot because a submission that finished evaluation after the deadline passed us. It turned out that this was a specific type of competition in which that submission counted as valid. I raised the issue here for that competition.
-
-Do we know if this competition also counts like that?
+You have been rate limited. Wait a little while before retrying.
+)
 ```
 
 **768412 — Clarification regarding AI coding agents and competition data**
 
 ```
-The competition rules contemplate the use of large language models and external tools.
+(body unavailable: rc=1: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/competitions.CompetitionApiService/ListTopicMessages
 
-I intend to use a locally running AI coding agent (OpenCode) connected to a cloud-hosted language model for mathematical research, circuit generation, optimization, debugging and testing.
-
-Could you please clarify:
-
-Is using a cloud-hosted LLM through an AI coding agent permitted?
-
-May the agent read the supplied competition files, including verifier source code and reference circuit generators, when relevant content may be transmitted to the model provider?
-
-Are there specific requirements concerning provider data retention, model training, privacy or confidentiality?
-
-Are participants permitted to share their own generated circuit code and experiment results with such a model?
-
-All official verification procedures would remain unmodified, and the resulting submissions would be fully reproducible.
-
-Thank you.
+You have been rate limited. Wait a little while before retrying.
+)
 ```
 
 ## Still un-adjudicated
@@ -88,56 +74,60 @@ Thank you.
 | 768118 | 2026-12-15T03:20:37 | One Free Slot: fixed sweeps in a reversible DQI decoder | The write-up is One Free Slot, in case the layout is useful to anyone building a reversible decoder. |
 | 768323 | 2026-12-15T17:17:43 | RezOps Briefing: hosts clarify prizes versus medals, silver climbs to  |  |
 | 768379 | 2026-12-15T19:28:42 | Will submissions that finish evaluation after the deadline count? The  |  |
-| 768412 | 2026-12-15T21:15:34 | Clarification regarding AI coding agents and competition data | Is using a cloud-hosted LLM through an AI coding agent permitted? May the agent read the supplied competition files, including verifier source code and reference circuit generators, when relevant content may be transmitt |
+| 768412 | 2026-12-15T21:15:34 | Clarification regarding AI coding agents and competition data |  |
 | 768118 | 2026-12-15T03:20:37 | One Free Slot: fixed sweeps in a reversible DQI decoder | The write-up is One Free Slot, in case the layout is useful to anyone building a reversible decoder. |
 | 768323 | 2026-12-15T17:17:43 | RezOps Briefing: hosts clarify prizes versus medals, silver climbs to  |  |
 | 768379 | 2026-12-15T19:28:42 | Will submissions that finish evaluation after the deadline count? The  |  |
-| 768412 | 2026-12-15T21:15:34 | Clarification regarding AI coding agents and competition data | Is using a cloud-hosted LLM through an AI coding agent permitted? May the agent read the supplied competition files, including verifier source code and reference circuit generators, when relevant content may be transmitt |
+| 768412 | 2026-12-15T21:15:34 | Clarification regarding AI coding agents and competition data |  |
 | 768118 | 2026-12-15T03:20:37 | One Free Slot: fixed sweeps in a reversible DQI decoder | The write-up is One Free Slot, in case the layout is useful to anyone building a reversible decoder. |
 | 768323 | 2026-12-15T17:17:43 | RezOps Briefing: hosts clarify prizes versus medals, silver climbs to  |  |
 | 768379 | 2026-12-15T19:28:42 | Will submissions that finish evaluation after the deadline count? The  |  |
-| 768412 | 2026-12-15T21:15:34 | Clarification regarding AI coding agents and competition data | Is using a cloud-hosted LLM through an AI coding agent permitted? May the agent read the supplied competition files, including verifier source code and reference circuit generators, when relevant content may be transmitt |
+| 768412 | 2026-12-15T21:15:34 | Clarification regarding AI coding agents and competition data |  |
 | 768118 | 2026-12-15T03:20:37 | One Free Slot: fixed sweeps in a reversible DQI decoder | The write-up is One Free Slot, in case the layout is useful to anyone building a reversible decoder. |
 | 768323 | 2026-12-15T17:17:43 | RezOps Briefing: hosts clarify prizes versus medals, silver climbs to  |  |
 | 768379 | 2026-12-15T19:28:42 | Will submissions that finish evaluation after the deadline count? The  |  |
-| 768412 | 2026-12-15T21:15:34 | Clarification regarding AI coding agents and competition data | Is using a cloud-hosted LLM through an AI coding agent permitted? May the agent read the supplied competition files, including verifier source code and reference circuit generators, when relevant content may be transmitt |
+| 768412 | 2026-12-15T21:15:34 | Clarification regarding AI coding agents and competition data |  |
 | 768118 | 2026-12-15T03:20:37 | One Free Slot: fixed sweeps in a reversible DQI decoder | The write-up is One Free Slot, in case the layout is useful to anyone building a reversible decoder. |
 | 768323 | 2026-12-15T17:17:43 | RezOps Briefing: hosts clarify prizes versus medals, silver climbs to  |  |
 | 768379 | 2026-12-15T19:28:42 | Will submissions that finish evaluation after the deadline count? The  |  |
-| 768412 | 2026-12-15T21:15:34 | Clarification regarding AI coding agents and competition data | Is using a cloud-hosted LLM through an AI coding agent permitted? May the agent read the supplied competition files, including verifier source code and reference circuit generators, when relevant content may be transmitt |
+| 768412 | 2026-12-15T21:15:34 | Clarification regarding AI coding agents and competition data |  |
 | 768118 | 2026-12-15T03:20:37 | One Free Slot: fixed sweeps in a reversible DQI decoder | The write-up is One Free Slot, in case the layout is useful to anyone building a reversible decoder. |
 | 768323 | 2026-12-15T17:17:43 | RezOps Briefing: hosts clarify prizes versus medals, silver climbs to  |  |
 | 768379 | 2026-12-15T19:28:42 | Will submissions that finish evaluation after the deadline count? The  |  |
-| 768412 | 2026-12-15T21:15:34 | Clarification regarding AI coding agents and competition data | Is using a cloud-hosted LLM through an AI coding agent permitted? May the agent read the supplied competition files, including verifier source code and reference circuit generators, when relevant content may be transmitt |
+| 768412 | 2026-12-15T21:15:34 | Clarification regarding AI coding agents and competition data |  |
 | 768118 | 2026-12-15T03:20:37 | One Free Slot: fixed sweeps in a reversible DQI decoder | The write-up is One Free Slot, in case the layout is useful to anyone building a reversible decoder. |
 | 768323 | 2026-12-15T17:17:43 | RezOps Briefing: hosts clarify prizes versus medals, silver climbs to  |  |
 | 768379 | 2026-12-15T19:28:42 | Will submissions that finish evaluation after the deadline count? The  |  |
-| 768412 | 2026-12-15T21:15:34 | Clarification regarding AI coding agents and competition data | Is using a cloud-hosted LLM through an AI coding agent permitted? May the agent read the supplied competition files, including verifier source code and reference circuit generators, when relevant content may be transmitt |
+| 768412 | 2026-12-15T21:15:34 | Clarification regarding AI coding agents and competition data |  |
 | 768118 | 2026-12-15T03:20:37 | One Free Slot: fixed sweeps in a reversible DQI decoder | The write-up is One Free Slot, in case the layout is useful to anyone building a reversible decoder. |
 | 768323 | 2026-12-15T17:17:43 | RezOps Briefing: hosts clarify prizes versus medals, silver climbs to  |  |
 | 768379 | 2026-12-15T19:28:42 | Will submissions that finish evaluation after the deadline count? The  |  |
-| 768412 | 2026-12-15T21:15:34 | Clarification regarding AI coding agents and competition data | Is using a cloud-hosted LLM through an AI coding agent permitted? May the agent read the supplied competition files, including verifier source code and reference circuit generators, when relevant content may be transmitt |
+| 768412 | 2026-12-15T21:15:34 | Clarification regarding AI coding agents and competition data |  |
 | 768118 | 2026-12-15T03:20:37 | One Free Slot: fixed sweeps in a reversible DQI decoder | The write-up is One Free Slot, in case the layout is useful to anyone building a reversible decoder. |
 | 768323 | 2026-12-15T17:17:43 | RezOps Briefing: hosts clarify prizes versus medals, silver climbs to  |  |
 | 768379 | 2026-12-15T19:28:42 | Will submissions that finish evaluation after the deadline count? The  |  |
-| 768412 | 2026-12-15T21:15:34 | Clarification regarding AI coding agents and competition data | Is using a cloud-hosted LLM through an AI coding agent permitted? May the agent read the supplied competition files, including verifier source code and reference circuit generators, when relevant content may be transmitt |
+| 768412 | 2026-12-15T21:15:34 | Clarification regarding AI coding agents and competition data |  |
 | 768118 | 2026-12-15T03:20:37 | One Free Slot: fixed sweeps in a reversible DQI decoder | The write-up is One Free Slot, in case the layout is useful to anyone building a reversible decoder. |
 | 768323 | 2026-12-15T17:17:43 | RezOps Briefing: hosts clarify prizes versus medals, silver climbs to  |  |
 | 768379 | 2026-12-15T19:28:42 | Will submissions that finish evaluation after the deadline count? The  |  |
-| 768412 | 2026-12-15T21:15:34 | Clarification regarding AI coding agents and competition data | Is using a cloud-hosted LLM through an AI coding agent permitted? May the agent read the supplied competition files, including verifier source code and reference circuit generators, when relevant content may be transmitt |
+| 768412 | 2026-12-15T21:15:34 | Clarification regarding AI coding agents and competition data |  |
 | 768118 | 2026-12-15T03:20:37 | One Free Slot: fixed sweeps in a reversible DQI decoder | The write-up is One Free Slot, in case the layout is useful to anyone building a reversible decoder. |
 | 768323 | 2026-12-15T17:17:43 | RezOps Briefing: hosts clarify prizes versus medals, silver climbs to  |  |
 | 768379 | 2026-12-15T19:28:42 | Will submissions that finish evaluation after the deadline count? The  |  |
-| 768412 | 2026-12-15T21:15:34 | Clarification regarding AI coding agents and competition data | Is using a cloud-hosted LLM through an AI coding agent permitted? May the agent read the supplied competition files, including verifier source code and reference circuit generators, when relevant content may be transmitt |
+| 768412 | 2026-12-15T21:15:34 | Clarification regarding AI coding agents and competition data |  |
 | 768118 | 2026-12-15T03:20:37 | One Free Slot: fixed sweeps in a reversible DQI decoder | The write-up is One Free Slot, in case the layout is useful to anyone building a reversible decoder. |
 | 768323 | 2026-12-15T17:17:43 | RezOps Briefing: hosts clarify prizes versus medals, silver climbs to  |  |
 | 768379 | 2026-12-15T19:28:42 | Will submissions that finish evaluation after the deadline count? The  |  |
-| 768412 | 2026-12-15T21:15:34 | Clarification regarding AI coding agents and competition data | Is using a cloud-hosted LLM through an AI coding agent permitted? May the agent read the supplied competition files, including verifier source code and reference circuit generators, when relevant content may be transmitt |
+| 768412 | 2026-12-15T21:15:34 | Clarification regarding AI coding agents and competition data |  |
 | 768118 | 2026-12-15T03:20:37 | One Free Slot: fixed sweeps in a reversible DQI decoder | The write-up is One Free Slot, in case the layout is useful to anyone building a reversible decoder. |
 | 768323 | 2026-12-15T17:17:43 | RezOps Briefing: hosts clarify prizes versus medals, silver climbs to  |  |
 | 768379 | 2026-12-15T19:28:42 | Will submissions that finish evaluation after the deadline count? The  |  |
-| 768412 | 2026-12-15T21:15:34 | Clarification regarding AI coding agents and competition data | Is using a cloud-hosted LLM through an AI coding agent permitted? May the agent read the supplied competition files, including verifier source code and reference circuit generators, when relevant content may be transmitt |
+| 768412 | 2026-12-15T21:15:34 | Clarification regarding AI coding agents and competition data |  |
 | 768118 | 2026-12-15T03:20:37 | One Free Slot: fixed sweeps in a reversible DQI decoder | The write-up is One Free Slot, in case the layout is useful to anyone building a reversible decoder. |
 | 768323 | 2026-12-15T17:17:43 | RezOps Briefing: hosts clarify prizes versus medals, silver climbs to  |  |
 | 768379 | 2026-12-15T19:28:42 | Will submissions that finish evaluation after the deadline count? The  |  |
-| 768412 | 2026-12-15T21:15:34 | Clarification regarding AI coding agents and competition data | Is using a cloud-hosted LLM through an AI coding agent permitted? May the agent read the supplied competition files, including verifier source code and reference circuit generators, when relevant content may be transmitt |
+| 768412 | 2026-12-15T21:15:34 | Clarification regarding AI coding agents and competition data |  |
+| 768118 | 2026-12-15T03:20:37 | One Free Slot: fixed sweeps in a reversible DQI decoder | The write-up is One Free Slot, in case the layout is useful to anyone building a reversible decoder. |
+| 768323 | 2026-12-15T17:17:43 | RezOps Briefing: hosts clarify prizes versus medals, silver climbs to  |  |
+| 768379 | 2026-12-15T19:28:42 | Will submissions that finish evaluation after the deadline count? The  |  |
+| 768412 | 2026-12-15T21:15:34 | Clarification regarding AI coding agents and competition data |  |
