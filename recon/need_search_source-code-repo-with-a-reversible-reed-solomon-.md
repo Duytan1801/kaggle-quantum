@@ -1,6 +1,6 @@
 # Model-driven search: source-code repo with a reversible Reed-Solomon decoder generator and exact evaluator to turn into a DQI circuit candidate
 
-run 2026-12-16 07:09:47 (UTC) — `harness/need_search.py`
+run 2026-12-16 07:37:21 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 

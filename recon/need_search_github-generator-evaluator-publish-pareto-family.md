@@ -1,6 +1,6 @@
 # Model-driven search: github generator evaluator publish Pareto family of DQI decoder circuits trading qubits for Toffolis
 
-run 2026-12-16 07:09:54 (UTC) — `harness/need_search.py`
+run 2026-12-16 07:37:28 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -8,30 +8,26 @@ run 2026-12-16 07:09:54 (UTC) — `harness/need_search.py`
 
 ## Source repos (github) — generator + evaluator leads
 
-* [quantumlib/Cirq](https://github.com/quantumlib/Cirq) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  Cirq is a Python library for writing, manipulating, and optimizing quantum circuits and running them against quantum computers and simulators.
+* [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  The cost of a circuit is its TQ-cost: the executed Toffoli count times the peak number of live qubits. A gate controlled on a classical bit counts at its promoted arity. Clifford gates are free. The evaluator measures both numbers from the op stream. results.jsonl holds the certified values.
 
-Cirq documentation is available at quantumai.google/cirq.
+|
 
-Documentation for the latest pre-release version of cirq (tracks the repository's master branch; 
+* [cotrum/BFWHT-DQI](https://github.com/cotrum/BFWHT-DQI) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  The repository contains the complete seven-stage DQI circuit, backend-free exact state calculations, gate-level Qiskit construction, decoder resource accounting, one deterministic example, and focused tests. ... As a representative operation-count estimate, for $n=64$ $n=64$, $m=2^{21}$ $m=2^ {21}$,
 
-* [diku-dk/atpl-sml-quantum](https://github.com/diku-dk/atpl-sml-quantum) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  This repository demonstrates the design and development of a simple quantum circuit simulation framework in Standard ML. The source code is structured to separate the concerns of specifying and drawing circuits from providing a semantics and an evaluation framework for the circuits.
+* [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  This repository provides an implementation of the Decoded Quantum Interferometry (DQI) algorithm originally introduced in arXiv:2408.08292.  ... # Advanced Qiskit circuit generationcircuit, properties=generate_dqi_circuit ( H=None, # Use None for random matrix generationn=12, m=8, #
 
-The framework b
+* [BCG-X-Official/dqi](https://github.com/BCG-X-Official/dqi) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  Develop a detailed **quantum circuit implementation** of the Decoded Quantum Interferometry (DQI) algorithm using a **quantum version of belief propagation**, a heuristic algorithm for decoding LDPC codes.
 
-* [sujeet-bhalerao/perm-inv-codes](https://github.com/sujeet-bhalerao/perm-inv-codes) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  Run the script single_code_ci.m with the desired parameters and input density matrices. The current parameters are set for
+- Implements a **full quantum-circuit realization of DQI**, including a **quantum binary beli
 
-Using purifications: For qubit channels, this can compute the coherent information for a single code for up to $100$ channel qubits. For channels with qutrit output (e.g. the d
+* [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  Write a Python program that builds a reversible circuit; the arena proves it correct on thousands of random inputs and scores it by Toffolis × qubits. No quantum computer, no dependencies.
 
-* [BryceFuller/qiskit-addon-obp](https://github.com/BryceFuller/qiskit-addon-obp) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  Qiskit addons are a collection of modular tools for building utility-scale workloads powered by Qiskit.
-
-This package contains the Qiskit addon for operator backpropagation (OBP). Experimental errors limit the depth of quantum circuits that can be executed on near-term devices. OBP is a technique to
-
-* [artiste-qb-net/qubiter](https://github.com/artiste-qb-net/qubiter) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  We've included classes for reading and writing quantum circuit files. Also for expanding circuits with gates that have multiple controls into circuits with only CNOTs and single qubit rotation gates. Also for embedding a circuit inside a larger one. And, last but not least, we've included a simulato
+Discovering state-of-the-art quantum circuits with large language models (Gu, Kemeny, Yelin and Lukin; Harvard
 
 ## Kaggle
 

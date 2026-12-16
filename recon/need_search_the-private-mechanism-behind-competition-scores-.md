@@ -1,6 +1,6 @@
 # Model-driven search: the private mechanism behind competition scores above 34.16 on google-verifiable-quantum-circuit-compilation
 
-run 2026-12-16 07:09:39 (UTC) — `harness/need_search.py`
+run 2026-12-16 07:37:14 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 

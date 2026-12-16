@@ -1459,3 +1459,24 @@ the full gap to #4 (35.96-36.4). The mechanism is a PRIVATE DECODER, not chemist
 Verdict: the campaign's remaining research problem is now precisely posed — an
 independently authored RS decoder ~17% below the public family. Acceleratorer
 explicitly reopened-then-closed on exactly this gate ("no new public source clears it").
+
+### 2026-12-16 08:5x — score formula decomposed; decoder gate sharpened to 262.6-268.6k toffoli/shot
+Built work/recon/dqi_weight_cost_probe.py (research-only): runs the official
+sampler with the error weight PINNED per batch, k=20..35, on 7bfa.
+MEASURED: cost(k) is FLAT — 316,049..316,200 toffoli/shot (spread 0.05%);
+projected natural mean 316,115 vs official receipt 316,100.66 (0.004% apart).
+Score identity verified exactly: 1.1912604648 (R at eps_plus=8.66e-4 for 0/102,400)
+x 810,000 x 316,100.66 = 305,012,153,052 ✓.
+Two structural facts fall out:
+1. R(eps_plus)=1.19126 is the SAME for every zero-failure decoder at the official
+   102,400 shots (it depends only on the shot count and 0 errors) — no R games.
+2. Our decoder has ZERO weight-adaptivity (flat in k, and P(k>=20)=1, E[k]=31.05
+   of l=35 — the input distribution never gives cheap shots anyway).
+=> The top-tier gate 253.39-259.23e9 = 1.19126 x 810,000 x T' gives
+   T' = 262,569..268,594 toffoli/shot vs our 316,101: **a 15.1-17.0% arithmetic
+   cut (~47.5-53.5k CCX/shot) in the decoder stream itself**. Static stream:
+   318,933 Toffoli (311,784 CCX ops + ~7,149 bit-conditioned/promoted).
+Prediction registered: any decoder candidate we build must show mean per-shot
+toffoli <= 268,594 at 0/102,400 on the official verifier to reach #4's tier;
+cost(k) flatness means adaptive decoding is NOT the mechanism; the cut is in the
+field-arithmetic structure (multiplier towers / inversion chain / chart sharing).

@@ -1,4 +1,5 @@
-kernel	liuzewen123/qcc-frontier-33-63905-fork-areebbb-v24	2026-12-16 07:21:33	QCC Frontier 33.63905 (fork areebbb V24)	liuzewen123	2026-12-16T07:20:18.983000	user:liuzewen123
+kernel	sabreenelkamash/vqcc-slack-step-kink-audit-upstream-ops	2026-12-16 07:53:49	VQCC | Slack Step + Kink Audit (Upstream + Ops)	Sabreen Elkamash	2026-12-16T07:53:46.960000	comp-kernels
+kernel	liuzewen123/qcc-frontier-33-63905-fork-areebbb-v24	2026-12-16 07:53:49	QCC Frontier 33.63905 (fork areebbb V24)	liuzewen123	2026-12-16T07:48:15.307000	comp-kernels
 dataset	suman12345677/quantum-kernel-methods-for-drug-discovery	2026-12-16 05:51:08	Quantum Kernel Methods for Drug Discovery	suman12345677	2026-12-16T05:45:59.783000	global-updated
 kernel	ramprasadatluri/vqcc-verifier-audited-sota-portfolio	2026-12-16 04:44:28	VQCC: Verifier-Audited SOTA Portfolio	Ramprasad Atluri	2026-12-16T04:40:47.220000	comp-kernels
 kernel	manwithacat/the-real-150k-was-the-friends-we-made	2026-12-16 03:59:09	The Real $150K Was the Friends We Made	manwithacat	2026-12-16T03:52:06.287000	comp-kernels
@@ -6,7 +7,6 @@ kernel	alexchilton/33-64-lb-which-circuits-survive-private-salt	2026-12-16 02:52
 kernel	cosmorin/how-to-analyze-why-1-wins-across-6-competitions	2026-12-16 02:42:43	How to Analyze Why #1 Wins Across 6 Competitions	cosmorin	2026-12-16T02:36:57.830000	comp-kernels
 kernel	ozertuu/google-quantum-ai-vqcc-apex-margin-search	2026-12-15 23:49:39	Google Quantum AI VQCC Apex Margin Search	Ertuğrul Özer	2026-12-15T22:47:55.990000	comp-kernels
 kernel	mzishran/google-quantum-ai-chemistry-loader-fusion	2026-12-15 23:49:39	Google Quantum AI | Chemistry Loader Fusion	Mirza Ishran	2026-12-15T19:10:32.383000	comp-kernels
-kernel	sabreenelkamash/vqcc-slack-step-kink-audit-upstream-ops	2026-12-15 23:49:39	VQCC | Slack Step + Kink Audit (Upstream + Ops)	Sabreen Elkamash	2026-12-15T18:45:56.523000	comp-kernels
 kernel	mizeroluckygall/quantum-circuits-33-63898-l1-kink-refine	2026-12-15 23:49:39	Quantum Circuits | 33.63898 L1 Kink Refine	Mizero Lucky Gall	2026-12-15T18:43:41.620000	comp-kernels
 kernel	areebbb/qai-beyond-the-quantum-frontier-33-63898	2026-12-15 23:49:39	QAI | Beyond the Quantum Frontier | 33.63898	Areeb Ali	2026-12-15T18:00:32.153000	comp-kernels
 dataset	prvsiyan/vqcc-frontier-components	2026-12-15 23:49:44	VQCC verified components, V60 and tables	prvsiyan	2026-12-15T17:55:43.110000	search:vqcc

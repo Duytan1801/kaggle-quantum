@@ -1,6 +1,6 @@
 # Model-driven search: chemistry loader product set with nP<=50 products (GM~36.0) on 1219-address/35-bit loader; proven achievable privately (board #1=36.4) but no public construction
 
-run 2026-12-16 07:10:31 (UTC) — `harness/need_search.py`
+run 2026-12-16 07:38:04 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -35,7 +35,7 @@ Encoder and decoder, located at the src/onehot directory, implement the method o
   33 QCC V8 members
 * `michaelrustad/vqcc-dfthc-r10-merged-groups` (, 6039510 B, 2026-10-28T08:28:05.167000)
   VQCC DF-THC R10 merged-group factorization
-* `manwithacat/vqcc-apache-public-circuits` (,  B, 2026-12-16T04:52:10.200000)
+* `manwithacat/vqcc-apache-public-circuits` (, 14019006283 B, 2026-12-16T04:52:10.200000)
   VQCC public circuits (Apache-2.0)
 * `rdaccel/qcc-33-63341-bundle-ozertuu` (, 159287209 B, 2026-12-14T07:02:50.987000)
   QCC 33.63341 bundle (ozertuu)

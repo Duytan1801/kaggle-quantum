@@ -1,4 +1,4 @@
-# Need-driven search sweep — 2026-12-16 07:09 UTC
+# Need-driven search sweep — 2026-12-16 07:37 UTC
 
 `harness/need_sweep.py` · **6 needs** (0 duplicates dropped)
 
@@ -37,11 +37,11 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 
 **FOUND — 8 fresh hits (`/home/bandoc/Downloads/opencode/work/recon/need_search_github-generator-evaluator-publish-pareto-family.md`):**
 
-* [quantumlib/Cirq](https://github.com/quantumlib/Cirq) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [diku-dk/atpl-sml-quantum](https://github.com/diku-dk/atpl-sml-quantum) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [sujeet-bhalerao/perm-inv-codes](https://github.com/sujeet-bhalerao/perm-inv-codes) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [BryceFuller/qiskit-addon-obp](https://github.com/BryceFuller/qiskit-addon-obp) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [artiste-qb-net/qubiter](https://github.com/artiste-qb-net/qubiter) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [cotrum/BFWHT-DQI](https://github.com/cotrum/BFWHT-DQI) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [BCG-X-Official/dqi](https://github.com/BCG-X-Official/dqi) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * `joelprince1/tetrascribe-data` (, 246606857 B, 2026-12-16T06:17:04.043000)
 * `theflatratemovers/ai-authority-estate` (, 28067553 B, 2026-12-15T23:12:18.463000)
 * `theflatratemovers/intent-coverage` (, 35756 B, 2026-12-15T23:06:55.600000)
@@ -56,7 +56,7 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 * [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [MaricelPS/verifiable-quantum-compilation](https://github.com/MaricelPS/verifiable-quantum-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [manwithacat/vqcc-tools](https://github.com/manwithacat/vqcc-tools) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* `manwithacat/vqcc-apache-public-circuits` (,  B, 2026-12-16T04:52:10.200000)
+* `manwithacat/vqcc-apache-public-circuits` (, 14019006283 B, 2026-12-16T04:52:10.200000)
 * `manwithacat/vqcc-apache-public-picks` (, 173945485 B, 2026-12-16T03:50:56.133000)
 * `prvsiyan/vqcc-frontier-components` (, 159305218 B, 2026-12-15T17:55:43.110000)
 
