@@ -73,7 +73,7 @@ from pathlib import Path
 import numpy as np
 
 ROOT = Path('/home/bandoc/Downloads/opencode')
-WORDS = ROOT / 'work/trees/v158_invsqrt36/dfthcsos/submission.npz'
+WORDS = ROOT / 'work/trees/v202/dfthcsos/submission.npz'  # updated 2026-12-16: v158 tree pruned; v202 is the live anchor with the same family table
 OUT = ROOT / 'work/recon/chem_loader_rank.json'
 OUTS = [o for o in range(35) if o % 7 != 6]      # 30 live output bits
 N_CACHE = 82                                     # 128 - 11 selection - 35 output

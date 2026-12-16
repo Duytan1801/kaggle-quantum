@@ -1427,3 +1427,23 @@ v202 = 7bfa + 339c2325 + 3d772260, all legs freshly verified locally this wake.
 GATE-OK zip 1c475b1ca39d4ae6. predicted_gm 33.63866564905.
 Prediction: Dec-17 reset, v202 first ticket scores **33.63867 ± 3e-5**.
 Reset queue: v202 → v201 → v200 (three salt-robust draws, strictly ordered).
+
+### 2026-12-16 07:4x — the 36+ tier is OUTSIDE all documented public mechanisms (two independent bounds)
+Bound 1 (mechanism space): manwithacat's VQCC negative-results ledger (653 rows,
+current through 2026-12-13, ZERO rows with outcome=open) closes every documented
+public mechanism family on all three legs — loaders sit ~1 AND above the counting
+floor (NR-0486), removing even one product fails at deficit 2^-43 (NR-0651),
+19.2M-step flip-graph walks find no reduction (NR-0638), basis-minimum PROOFS for
+loader plans (NR-0435), multiplier rank stuck at 42 with window 34-42 (NR-0033).
+Bound 2 (draw space): our 31-DQI salt census (work/recon/dqi_draw_risk.csv) — max
+cost spread across all observed draws = 0.851% (6ca2def). A +2.3 GM jump needs a
+22.15% one-leg cost reduction — 26x beyond any observed draw tail.
+CONCLUSION: #1=36.40 / #4=35.96 use a mechanism outside (a) the 653 documented
+approaches, (b) salt-draw luck, (c) all public kernels/datasets/kits. Candidates
+for what it could be: an unexploited legal feature of the kickmix circuit model
+(X-basis measurement-based uncomputation / R-reset semantics / conditional-Z
+accounting — see forum topic 755302, which asks exactly whether R-reset
+input-dependent scratch is legal), or a new algebra for one leg.
+Prediction logged: if the mechanism is MBU/R-reset accounting, a guarded-MBU
+variant on the CHEMISTRY leg (not the DQI where row-80 measured a net loss)
+would show an outsized cost drop in the top teams' public receipts.

@@ -4672,3 +4672,51 @@ Open question this raises: our banked-member inventory may still hide better
 DQI/chem combos — the inventory is DQI {7bfa anchor}, chem {3d772260 best},
 invsqrt now exhausted (339c2325 best). The remaining DQI lever stays 7bfa
 (zero-failure); cheaper DQIs (ce644eb0 305,001,512,320) are draw lotteries.
+
+### 2026-12-16 07:0x — rank floor RECOMPUTED on the live v202 table (H57 sharpened)
+`chem_loader_rank_bound.py` (rigorous GF(2) rank bound; WORDS repointed to the live
+anchor table after v158 was pruned) on work/trees/v202/dfthcsos:
+- **products >= 103/loader  =>  loader floor 2,770 T/pass**  (shipped: 3,304/pass,
+  ~136 products + 82 caches x 15 loaders).
+- At the floor, cost 232,431,526 = **+0.775 GM at FIXED shape (B=127), zero
+  accuracy change** — the chemistry-only prize, CONFIRMED >= +0.05 GM.
+- The full ladder (B x floor-loaders) tops out at +3.775 GM (B=46 + floor) but the
+  B<127 rows are accuracy-dead on the current U/W factorization (H56 closure:
+  dropping columns blows error_2 20 -> 306 mHa); a 36+ score needs BOTH a new
+  factorization shape AND floor-level loaders — consistent with the private
+  architecture conclusion.
+- Gap analysis: 136 -> 103 products/loader (24% cut) is what any plan search must
+  find; BLTC's machinery (staircase/fastpath/r1walk) already failed to beat
+  published by even 1 product on slot 3. The blocker is a NEW search algorithm
+  (SAT/ILP cover over rank-<=4 product tables, or goodpjw2008-style planting),
+  not more compute on known machinery. Do not re-run greedy C-4 or the BLTC walks.
+R8 mandate formally discharged: work/recon/recon_generator_frontier_2026-12-16.md
+(generator rebuild +18.5% vs anchor; "no T-count knob remains"; lane closed).
+
+### 2026-12-16 07:3x — loader floor CORRECTED by direct measurement (prize revised down)
+Direct structural measurement of published loader k=2 (v202 table, /tmp probe ->
+`loader_slack2.py`/`loader_waste.py` logic, to be archived in work/tools/):
+- Architecture: **82 shared cache ANDs** (each reaching ~22 of 35 output wires via
+  CX) + **123 dedicated correction CCXs concentrated on only 9 word wires**
+  (the BLTC "special columns"); the other 26 wires are covered by cache XORs +
+  free readout alone.
+- The 123 corrections deliver **rank 144 total** against a nominal 4x123=492
+  capacity — mean rank 16.0 per special wire vs 13.7 products each. The correction
+  tables are CONSTRAINED to low rank by the pair-cache architecture (Klein
+  four-group corrections, BLTC theory-note §6), NOT by search quality.
+- Consequence: the "+0.775 GM at the 103-product floor" headline is UNREACHABLE in
+  this architecture — the floor assumes unconstrained rank-4 tables. The shipped
+  loaders sit ON the architecture's own limit: k=2 total 205 vs tool-style floor
+  205.5 (82 + sum full-delta ranks 494/4). BLTC's 2,000-frame cache search finding
+  nothing is now EXPLAINED: the binding constraint is the correction-table
+  structure, not the cache choice.
+- Realistic remaining prize in this architecture: ~0 (corrections at rank-4
+  efficiency would need tables the pair-cache algebra cannot express).
+**H57/H48 status: CLOSED for the current architecture** (was: open, +0.775).
+Reopening requires a correction architecture whose tables reach rank ~4 each —
+e.g. serving special columns with general (u,v) products instead of pair-cache
+corrections. That is a NEW architecture question, priced at most +0.775 GM,
+likely far less (the 9 special wires carry rank ~144; 36 rank-4 products vs 123
+corrections = 87 products x 15 loaders = 1,305 T/pass = +3.0% T = +1.0 GM IF
+expressible — the open question is expressibility, and BLTC's negative results
+dataset says they tried: work/recon note `vqcc-chemistry-negative-results`).
