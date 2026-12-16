@@ -4662,3 +4662,13 @@ reset prediction is now **33.63825 ± 3e-5** (7bfa anchor, no fallback expected)
 R1 recon note: the 74-component manwithacat chemistry refresh was swept; no
 component can beat 3d772260 within the family (all same shape; costs cluster
 244,110,462-468); R1 verdict recorded in the next ADOPTED row.
+
+### 2026-12-16 06:4x — v202 (33.63867) supersedes v201 as the reset anchor
+Exhaustive member enumeration: invsqrt 339c2325 = 60,094.0218 is the best banked
+(beats c9d357ce by 2.24; e2bf8eb6 = the reference circuit itself, score == REF).
+v202 = 7bfa + 339c2325 + 3d772260 GATED (zip 1c475b1ca39d4ae6), predicted
+**33.63866565 ± 3e-5** at the Dec-17 reset. Queue: v202 → v201 → v200.
+Open question this raises: our banked-member inventory may still hide better
+DQI/chem combos — the inventory is DQI {7bfa anchor}, chem {3d772260 best},
+invsqrt now exhausted (339c2325 best). The remaining DQI lever stays 7bfa
+(zero-failure); cheaper DQIs (ce644eb0 305,001,512,320) are draw lotteries.

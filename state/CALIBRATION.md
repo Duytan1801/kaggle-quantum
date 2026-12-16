@@ -1406,3 +1406,24 @@ DQI-failure fallback expected; invsqrt draw spread ±0.03 on 60,096 = ±1.7e-8 G
 Also fixed: harness/disk_budget.sh KEEP_TREES now includes v201 (the 2-min guard
 was silently deleting the ungated tree); reset_submit.sh queue re-ordered to
 v201 → v200 with the consumed fragile tickets removed.
+
+### 2026-12-16 06:2x — R1 chemistry sweep verdict (73 public components, prescreened)
+chem_npz_scan (verifier's own formulas) on 73/74 manwithacat apache-circuits
+components + our 5 best members. Best public proxy 361,990,932.5; ours:
+3d772260 = 361,990,737.9, f5b8a777 = 361,990,733.7. No public component beats
+our chemistry (family saturated at shape 127/9/45-46/76, T 13,030-13,108).
+VERDICT: R1 NEGATIVE — 3d772260 (244,110,462.714) remains the best known
+chemistry. Proxy resolution ~200 units vs official ~1-5 units, so the proxy
+ranks but the official verifier stays the arbiter for any near-tie.
+
+### 2026-12-16 06:4x — v202 ANCHOR (best-member enumeration) built + gated
+Applied the v201 lesson exhaustively: enumerated ALL banked invsqrt members with
+the official verifier. 339c2325 = 60,094.0218 (BEST; beats c9d357ce 60,096.2644
+by 2.24); e2bf8eb6 = 2,076,774.2337 = exactly REF (it IS the reference circuit —
+worst possible, never a candidate); 4b5b3f86 = 60,114.2; eea0b104 = 60,094.0418
+(2nd best public, still worse than 339c2325). Salt screen: 339c2325 PASS
+default+salts 1,2,3 (60,094.0218/0090/9660/0214) + board pass in v198.
+v202 = 7bfa + 339c2325 + 3d772260, all legs freshly verified locally this wake.
+GATE-OK zip 1c475b1ca39d4ae6. predicted_gm 33.63866564905.
+Prediction: Dec-17 reset, v202 first ticket scores **33.63867 ± 3e-5**.
+Reset queue: v202 → v201 → v200 (three salt-robust draws, strictly ordered).
