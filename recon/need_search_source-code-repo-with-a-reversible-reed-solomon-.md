@@ -1,6 +1,6 @@
 # Model-driven search: source-code repo with a reversible Reed-Solomon decoder generator and exact evaluator to turn into a DQI circuit candidate
 
-run 2026-12-16 09:03:55 (UTC) — `harness/need_search.py`
+run 2026-12-16 09:42:25 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -20,16 +20,16 @@ run 2026-12-16 09:03:55 (UTC) — `harness/need_search.py`
 * [xizhuwang/Reed-Solomon-decoder](https://github.com/xizhuwang/Reed-Solomon-decoder) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   This repository contains a de-identified public RTL and software model for a Reed-Solomon protected HBMPIM data path. The public tree intentionally excludes all foundry collateral, memory compiler models, physical-design scripts, signoff decks, generated layout databases, and personal
 
-* [fnazmul/Decoder_Reed_Solomon](https://github.com/fnazmul/Decoder_Reed_Solomon) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  <tr><td colspan="2">RSdecoder.m</td><td>RSdecoder.m</td></tr>
-<td></td><td></td><tr><td colspan="2">RSencoder.m</td><td>RSencoder.m</td></tr>
-<td></td><td></td><tr><td colspan="2">evaluatePerformance.m</td><td>evaluatePerformance.m</td></tr>
+* [egorman44/Reed-Solomon](https://github.com/egorman44/Reed-Solomon) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  GitHub - egorman44/Reed-Solomon: Highly Customizable Reed-Solomon Decoder Generator in Chisel HDL for Synthesizable SystemVerilog · GitHub ... I chose Ubuntu 22.04 as the OS because all the tools below work perfectly on it. These are the required tools to build the decoder:
+
+- **Chisel tools**: JDK,
 
 ## Kaggle
 
 ### datasets (20)
 
-* `joelprince1/tetrascribe-data` (,  B, 2026-12-16T08:48:27.613000)
+* `joelprince1/tetrascribe-data` (, 246712859 B, 2026-12-16T08:48:27.613000)
   TetraScribe: intent to Tetragon policy
 * `aslanahmedov/self-driving-carbehavioural-cloning` (, 18420532 B, 2026-12-16T03:24:41.470000)
   Self Driving Car

@@ -1,4 +1,4 @@
-# Need-driven search sweep — 2026-12-16 09:03 UTC
+# Need-driven search sweep — 2026-12-16 09:42 UTC
 
 `harness/need_sweep.py` · **6 needs** (0 duplicates dropped)
 
@@ -27,8 +27,8 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 * [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [MaricelPS/verifiable-quantum-compilation](https://github.com/MaricelPS/verifiable-quantum-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [xizhuwang/Reed-Solomon-decoder](https://github.com/xizhuwang/Reed-Solomon-decoder) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [fnazmul/Decoder_Reed_Solomon](https://github.com/fnazmul/Decoder_Reed_Solomon) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* `joelprince1/tetrascribe-data` (,  B, 2026-12-16T08:48:27.613000)
+* [egorman44/Reed-Solomon](https://github.com/egorman44/Reed-Solomon) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* `joelprince1/tetrascribe-data` (, 246712859 B, 2026-12-16T08:48:27.613000)
 * `aslanahmedov/self-driving-carbehavioural-cloning` (, 18420532 B, 2026-12-16T03:24:41.470000)
 * `haileycheng/llm-evaluation-results-every-eval-ever` (, 1975960 B, 2026-12-16T01:29:56.413000)
 
@@ -42,7 +42,7 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 * [cotrum/BFWHT-DQI](https://github.com/cotrum/BFWHT-DQI) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [BCG-X-Official/dqi](https://github.com/BCG-X-Official/dqi) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [corcondor/gvqcc](https://github.com/corcondor/gvqcc) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* `joelprince1/tetrascribe-data` (,  B, 2026-12-16T08:48:27.613000)
+* `joelprince1/tetrascribe-data` (, 246712859 B, 2026-12-16T08:48:27.613000)
 * `theflatratemovers/ai-authority-estate` (, 28067553 B, 2026-12-15T23:12:18.463000)
 * `theflatratemovers/intent-coverage` (, 35756 B, 2026-12-15T23:06:55.600000)
 

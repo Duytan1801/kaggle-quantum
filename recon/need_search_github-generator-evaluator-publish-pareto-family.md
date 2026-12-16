@@ -1,6 +1,6 @@
 # Model-driven search: github generator evaluator publish Pareto family of DQI decoder circuits trading qubits for Toffolis
 
-run 2026-12-16 09:04:03 (UTC) — `harness/need_search.py`
+run 2026-12-16 09:42:32 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -34,7 +34,7 @@ run 2026-12-16 09:04:03 (UTC) — `harness/need_search.py`
 
 ### datasets (20)
 
-* `joelprince1/tetrascribe-data` (,  B, 2026-12-16T08:48:27.613000)
+* `joelprince1/tetrascribe-data` (, 246712859 B, 2026-12-16T08:48:27.613000)
   TetraScribe: intent to Tetragon policy
 * `theflatratemovers/ai-authority-estate` (, 28067553 B, 2026-12-15T23:12:18.463000)
   The Flat Rate Movers — AI Authority Estate

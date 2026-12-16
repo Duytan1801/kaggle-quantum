@@ -9,6 +9,7 @@ rank-9 GF(2^4) bilinear scheme. Interpolation + reduction are F_2-linear
 Exact check over all 16.7M inputs before saving.
 """
 import json
+import os
 import numpy as np
 
 M4 = 0b10011  # x^4 + x + 1
@@ -67,6 +68,72 @@ def t_mul(u, v):
     return d[0] | (d[1] << 4) | (d[2] << 8)
 
 
+def _pow_theta(theta, i):
+    v = 1
+    for _ in range(i):
+        v = t_mul(v, theta)
+    return v
+
+
+def _gf2_rank(vecs):
+    import numpy as _np
+    mat = _np.array(vecs, dtype=np.int64) % 2
+    rk = 0
+    col = 0
+    rows = mat.copy()
+    for r in range(rows.shape[0]):
+        piv = None
+        for c in range(col, rows.shape[1]):
+            if rows[r][c]:
+                piv = c
+                break
+        if piv is None:
+            continue
+        rk += 1
+        col = piv + 1
+    return rk
+
+
+def _solve_dep(vecs, dep_vec, dep):
+    """c with sum c_i vecs_i = dep_vec, c_dep = 1 (vec dep is dependent on 0..dep-1)."""
+    import numpy as _np
+    A = _np.array(vecs[:dep], dtype=np.int64) % 2      # dep x 12
+    target = _np.array(dep_vec, dtype=np.int64) % 2
+    # solve A^T c = target for c in F2^dep, c has dep unknowns (rows of A^T)
+    M = A.T.copy()                                     # 12 x dep
+    b = target.copy()
+    piv_cols = []
+    r = 0
+    for col in range(dep):
+        piv = None
+        for rr in range(r, M.shape[0]):
+            if M[rr][col]:
+                piv = rr
+                break
+        if piv is None:
+            continue
+        M[[r, piv]] = M[[piv, r]]
+        b[r], b[piv] = b[piv], b[r]
+        for rr in range(M.shape[0]):
+            if rr != r and M[rr][col]:
+                M[rr] ^= M[r]
+                b[rr] ^= b[r]
+        piv_cols.append(col)
+        r += 1
+    c = [0] * (dep + 1)
+    for i, col in enumerate(piv_cols):
+        c[col] = b[i]
+    c[dep] = 1
+    return c
+
+
+def k_pow(x, k, k_mul):
+    v = 1
+    for _ in range(k):
+        v = k_mul(x, v)
+    return v
+
+
 def build_iso():
     """phi: tower 12-bit encoding -> kickmix 12-bit encoding."""
     theta = None
@@ -99,10 +166,65 @@ def build_iso():
                 a ^= MK
         return r & 0xFFF
 
+    # theta_k must be a ROOT OF THE SAME MINIMAL POLYNOMIAL as theta_t,
+    # else the log-map is multiplicative but not F2-linear.
+    # minpoly of theta_t over F2: smallest i with {1,th,..,th^i} dependent.
+    import numpy as _np
+    def _tower_bit(e):
+        return [(e >> j) & 1 for j in range(12)]
+    vecs = [_tower_bit(1)]
+    dep = None
+    piv = {}
+    for e_vec in vecs:
+        v = 0
+        for j in range(12):
+            if e_vec[j]:
+                v ^= 1 << j
+        vv = v
+        while vv:
+            b = vv.bit_length() - 1
+            if b in piv:
+                vv ^= piv[b]
+            else:
+                piv[b] = vv
+                break
+    for i in range(1, 13):
+        e_vec = _tower_bit(_pow_theta(theta, i))
+        v = 0
+        for j in range(12):
+            if e_vec[j]:
+                v ^= 1 << j
+        vv = v
+        while vv:
+            b = vv.bit_length() - 1
+            if b in piv:
+                vv ^= piv[b]
+            else:
+                piv[b] = vv
+                break
+        else:
+            dep = i
+            break
+        vecs.append(e_vec)
+    assert dep is not None, 'theta does not generate degree-12'
+    # dependency: sum c_i theta^i = 0 with c_dep = 1; recover c from vectors
+    dep_vec = _tower_bit(_pow_theta(theta, dep))
+    c = _solve_dep(vecs, dep_vec, dep)
+    # find root of the same minpoly in the kickmix field
+    root = None
+    for x in range(2, 4096):
+        acc = 0
+        for i, ci in enumerate(c):
+            if ci:
+                acc ^= k_pow(x, i, k_mul)
+        if acc == 0:
+            root = x
+            break
+    assert root is not None, 'no conjugate root found'
     phi = np.zeros(4096, dtype=np.int32)
     v = 1
     for k in range(4095):
-        phi[v] = kexp_get(k, k_mul)
+        phi[v] = k_pow(root, k, k_mul)
         v = t_mul(v, theta)
     return phi, theta
 
@@ -182,11 +304,15 @@ def build_seed45():
     for p in range(5):
         for s in range(9):
             us, vs, ws = S9[s]
+            # composite F_2 form: u_s . (X_p[i] * a_i) for each coefficient i:
+            # bit r of the form = <u_s, X_p[i]*2^r> (inner product over the 4 bits)
             for i in range(3):
                 for r in range(4):
-                    if Xp[p][i] and (us >> r) & 1:
+                    ei = g4_mul(Xp[p][i], 1 << r) if Xp[p][i] else 0
+                    if ei and sum(((us >> t) & 1) & ((ei >> t) & 1) for t in range(4)) & 1:
                         U[term][4 * i + r] = 1
-                    if Xp[p][i] and (vs >> r) & 1:
+                    ei2 = g4_mul(Xp[p][i], 1 << r) if Xp[p][i] else 0
+                    if ei2 and sum(((vs >> t) & 1) & ((ei2 >> t) & 1) for t in range(4)) & 1:
                         V[term][4 * i + r] = 1
             for k in range(5):
                 ik = INT[k][p]
@@ -221,6 +347,15 @@ def build_seed45():
     U_k = ((U.astype(np.int64) @ Minv.T) % 2).astype(np.uint8)
     V_k = ((V.astype(np.int64) @ Minv.T) % 2).astype(np.uint8)
     W_k = ((W.astype(np.int64) @ M.T) % 2).astype(np.uint8)
+    if os.environ.get('GF12_DEBUG'):
+        import json as _j
+        dbg = {'INT': INT, 'rmul': rmul, 'S9': S9,
+               'Xp': Xp, 'U_tower': U.tolist(), 'V_tower': V.tolist(),
+               'W_tower': W.tolist(), 'M': M.tolist(),
+               'G': [G_A, G_B, G_C], 'w': w}
+        with open('/tmp/opencode/gf12_debug.json', 'w') as f:
+            _j.dump(dbg, f)
+        print('debug dump written')
     return (U, V, W), (U_k, V_k, W_k)
 
 
