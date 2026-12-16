@@ -1331,3 +1331,23 @@ Submit order at reset: v195 (new best tier) → v194 (guaranteed 33.63533) → v
 NEW BEST INVSQRT c9d357ce = 60,096.2644 (ozertuu linalg-cache 05:49 refresh, our official local run;
 -15.73 vs e7528f56). v196 = ce644eb0 + c9d357ce + 2aa24095 PRE-REGISTERED: **33.63866** at a
 zero-error board draw, ~33.58 fallback. Reset order: v196 → v195 → v194 → v193.
+
+### 2026-12-16 00:5x — Day-3 reset results (5/5 slots)
+| ref | tree | predicted | MEASURED |
+|---|---|---|---|
+| 59941051 | v198 (ce644eb0 + 339c2325 + 18cf9188) | 33.63908 / fallback | **33.58766** ✗ (board salt errors) |
+| 59941093 | v197 (ce644eb0 + c9d357ce + 18cf9188) | 33.63866 / fallback | **33.58724** ✗ |
+| 59941130 | v196 (ce644eb0 + c9d357ce + 2aa24095) | 33.63866 / fallback | **33.58724** ✗ |
+| 59941162 | v195 (ce644eb0 + c9d357ce + 2aa24095) | 33.63572 / fallback | **33.58430** ✗ |
+| 59941204 | v194 (7bfa SALT-ROBUST + c9d357ce + 18cf9188) | **33.63533 GUARANTEED** | **33.63532** ✓ (error −0.00001) |
+
+**NEW BANKED BEST: 33.63532 (v194, ref 59941204)** — the salt-robust anchor delivered exactly
+as designed. Key findings:
+1. ce644eb0 is 0/1 on the board (like our other fragile variants) — default-salt cleanliness
+   does NOT transfer (consistent with the salt model).
+2. 7bfa remains the ONLY DQI with a deterministic zero-error board draw — the endgame anchor
+   strategy is validated.
+3. All five ce644eb0-family variants failed together in the same period → the board salt in
+   that window was hostile to the whole Aldemir lineage.
+4. Board draw ledger update: de246c 3/3, 7bfa 4/4 (v175 33.63281 + v194 33.63532), e24f98be 1/1,
+   ce644eb0 0/1, private variants 0/4, 6ca2def 0/1.

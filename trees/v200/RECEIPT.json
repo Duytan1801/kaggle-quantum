@@ -1,0 +1,68 @@
+{
+ "verdict": "V200-RECEIPT-PASS (SALT-ROBUST: DQI 7bfa \u2014 same bytes and official 0/0 receipt from V175 305,012,153,052.14, zero board failures across every observed period; invsqrt e7528f5 = 60,111.9968; NEW BEST chemistry 3d772260 = 244,110,462.714 (our official local run, -0.83 vs f5b8a777, -31.8 vs baseline). GUARANTEED 33.63533 with the best hidden exact \u2014 first ticket for the Dec-17 reset.)",
+ "shas_ok": true,
+ "measured_utc": "2026-12-16T03:38:24Z",
+ "portfolio": {
+  "dqi.kmb": "7bfa5695b5829c31d1b16bd0d6a098b5c28139ced9e386c85ef0e2a5852581c0",
+  "invsqrt.kmb": "e7528f5df418e43af5d96ec6ec9d5ce75d55db99e742542df5db71f0e0e28e40",
+  "dfthcsos/submission.npz": "3d772260f024a156a78cb2aa8104729484e396e6ab94fce2d192ed735b53d9cd"
+ },
+ "verifies": {
+  "dfthcsos": {
+   "status": "PASS",
+   "score": 244110462.7139651,
+   "num_qubits": 405,
+   "note": "npz 3d772260 \u2014 our official local run"
+  },
+  "dqi": {
+   "status": "PASS",
+   "score": 305012153052.13837,
+   "m": 4095,
+   "n": 70,
+   "degree": 12,
+   "r": 2016,
+   "verified_shots": 102400,
+   "value_errors": 0,
+   "phase_errors": 0,
+   "empirical_error_rate": 0.0,
+   "effective_error_rate": 0.0008660587301657926,
+   "log2_delta": -128.0,
+   "repetition_factor": 1.1912604648115832,
+   "mean_error_weight": 31.046737331746634,
+   "toffoli_count": 316100.6553710938,
+   "max_toffoli_count": 318933,
+   "reaction_depth": 40890,
+   "num_ops": 132045839,
+   "shot_operation_counts": {
+    "NEG": 11909410,
+    "BIT_INVERT": 1892726156857,
+    "BIT_STORE0": 563655454935,
+    "BIT_STORE1": 11884759673,
+    "X": 20380449660,
+    "Z": 13958930209,
+    "R": 4166274088,
+    "HMR": 8192171747,
+    "CX": 3758185625749,
+    "CZ": 90848002707,
+    "SWAP": 16601443873,
+    "CCX": 31692830961,
+    "CCZ": 675876149,
+    "POP_CONDITION": 1155798835200,
+    "PUSH_CONDITION": 1155798835200
+   },
+   "num_qubits": 900,
+   "num_bits": 691947,
+   "circuit_sha256": "7bfa5695b5829c31d1b16bd0d6a098b5c28139ced9e386c85ef0e2a5852581c0",
+   "sha256": "7bfa5695b5829c31d1b16bd0d6a098b5c28139ced9e386c85ef0e2a5852581c0",
+   "rc": 0,
+   "stderr_tail": ""
+  },
+  "invsqrt": {
+   "status": "PASS",
+   "score": 60111.996809323355,
+   "num_qubits": 36
+  }
+ },
+ "predicted_gm": "33.63533 GUARANTEED (7bfa salt margin), best hidden exact",
+ "provenance": "kalidenaiarys/vqcc-33-63281-lb-apex-adaptive-invsqrt-dqi (Apache-2.0), all three members re-verified locally; DQI identical to v174 with its official receipt"
+}
