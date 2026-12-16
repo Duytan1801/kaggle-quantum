@@ -1,6 +1,6 @@
 # Model-driven search: automated DQI window-rewrite tool that trims Toffolis and re-verifies at multiple salts
 
-run 2026-12-16 05:01:12 (UTC) — `harness/need_search.py`
+run 2026-12-16 07:10:08 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -21,22 +21,22 @@ run 2026-12-16 05:01:12 (UTC) — `harness/need_search.py`
 
 In seven of eight tasks the discovered circuits beat the state of the art in both Toffoli count and qubit coun
 
+* [MaricelPS/verifiable-quantum-compilation](https://github.com/MaricelPS/verifiable-quantum-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  Own circuits for the Google Quantum AI verifiable compilation challenge: FeMoCo Hamiltonian compression, 1/√x phasing and a tower-field Reed–Solomon decoder for DQI.  ... The reference computes 1/√x with Newton–Raphson. The replacement normalizes x bit by bit, reads a 256-entry table of piecewise-qu
+
 * [manwithacat/vqcc-tools](https://github.com/manwithacat/vqcc-tools) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   The competition scores three fixed tasks compiled to kickmix circuits: invsqrt, dqi and dfthcsos (FeMoCo chemistry). 
 
 - **QHDL** (scripts/qhdl.py + scripts/qhdl\_\*.py): one agent-facing command line that answers questions about a .kmb /.kmx circuit (width peak, executed Toffolis, what a block of o
 
-* [MaricelPS/verifiable-quantum-compilation](https://github.com/MaricelPS/verifiable-quantum-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  Own circuits for the Google Quantum AI verifiable compilation challenge: FeMoCo Hamiltonian compression, 1/√x phasing and a tower-field Reed–Solomon decoder for DQI.  ... The reference computes 1/√x with Newton–Raphson. The replacement normalizes x bit by bit, reads a 256-entry table of piecewise-qu
-
 ## Kaggle
 
 ### datasets (20)
 
+* `manwithacat/vqcc-apache-public-circuits` (,  B, 2026-12-16T04:52:10.200000)
+  VQCC public circuits (Apache-2.0)
 * `manwithacat/vqcc-apache-public-picks` (, 173945485 B, 2026-12-16T03:50:56.133000)
   VQCC Apache Public Circuits: Current Picks
-* `manwithacat/vqcc-apache-public-circuits` (,  B, 2026-12-16T03:43:54.677000)
-  VQCC public circuits (Apache-2.0)
 * `prvsiyan/vqcc-frontier-components` (, 159305218 B, 2026-12-15T17:55:43.110000)
   VQCC verified components, V60 and tables
 * `hendrichscullen/google-qcc-verifier-atlas-salt-ledger` (, 438721 B, 2026-12-15T17:49:01.440000)

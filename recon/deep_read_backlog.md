@@ -1,7 +1,7 @@
 # DEEP-READ COVERAGE
 
-- ledger rows: 148; deep-read: 47/148 deep-read (31%)
-- abstract-closed on-lane backlog: 26 (ranked below)
+- ledger rows: 152; deep-read: 47/152 deep-read (30%)
+- abstract-closed on-lane backlog: 27 (ranked below)
 
 - 6 [GEN] 1206.5236 — Exact synthesis of single-qubit unitaries (KMM) | ABS
 - 7 [GEN] 1212.0506 — Exact synthesis of multiqubit Clifford+T circuits (Giles–Selinger) | ABS

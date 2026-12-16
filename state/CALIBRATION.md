@@ -1447,3 +1447,15 @@ input-dependent scratch is legal), or a new algebra for one leg.
 Prediction logged: if the mechanism is MBU/R-reset accounting, a guarded-MBU
 variant on the CHEMISTRY leg (not the DQI where row-80 measured a net loss)
 would show an outsized cost drop in the top teams' public receipts.
+
+### 2026-12-16 08:0x — 36+ tier decoded: private DQI at 253-259e9 (Acceleratorer exp-161/149)
+Prediction state (2026-12-16 07:4x): 36+ tier outside all documented mechanisms AND
+outside draw space; mechanism unknown.
+MEASURED via Acceleratorer's public research log: the live leader implies a DQI bill
+of 259.226B (exp-161, Dec-8) / "live source-owned gate 253.390B" (exp-149, Dec-3) —
+15-17% below our 305.012e9. GM arithmetic: a 15-17% DQI-only cut = +2.13-2.3 GM =
+the full gap to #4 (35.96-36.4). The mechanism is a PRIVATE DECODER, not chemistry
+(ledger-closed), not draws (0.85% max spread), not Q-reduction alone (840-qubit floor).
+Verdict: the campaign's remaining research problem is now precisely posed — an
+independently authored RS decoder ~17% below the public family. Acceleratorer
+explicitly reopened-then-closed on exactly this gate ("no new public source clears it").

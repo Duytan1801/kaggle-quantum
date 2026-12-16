@@ -1,44 +1,29 @@
 # Model-driven search: chemistry loader product set with nP<=50 products (GM~36.0) on 1219-address/35-bit loader; proven achievable privately (board #1=36.4) but no public construction
 
-run 2026-12-16 05:01:39 (UTC) — `harness/need_search.py`
+run 2026-12-16 07:10:31 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
-* **2610.06076** — Quantum data loading from the learned shared structure of real signals
-  *Preparing quantum states from classical data can cost more than the computation they serve; most loaders tailor a circuit to each input. Here we show that the signals of a real dataset share structure that can be learned once and reused. Our quantum-native loader learns a low-dim… [truncated]*
-
-* **2602.02165** — AQER: a scalable and efficient data loader for digital quantum computers
-  *Digital quantum computing promises to offer computational capabilities beyond the reach of classical systems, yet its capabilities are often challenged by scarce quantum resources. A critical bottleneck in this context is how to load classical or quantum data into quantum circuit… [truncated]*
-
-* **2305.05993** — Private Product Computation using Quantum Entanglement
-  *In this work, we show that a pair of entangled qubits can be used to compute a product privately. More precisely, two participants with a private input from a finite field can perform local operations on a shared, Bell-like quantum state, and when these qubits are later sent to a… [truncated]*
-
-* **2003.08291** — Novel methods to construct nonlocal sets of orthogonal product states in arbitrary bipartite high-dimensional system
-  *Nonlocal sets of orthogonal product states (OPSs) are widely used in quantum protocols owing to their good property. Thus a lot of attention are paid to how to construct a nonlocal set of orthogonal product states though it is a difficult problem. In this paper, we propose a nove… [truncated]*
-
-* **0903.3920** — Public and private communication with a quantum channel and a secret key
-  *We consider using a secret key and a noisy quantum channel to generate noiseless public communication and noiseless private communication. The optimal protocol for this setting is the publicly-enhanced private father protocol. This protocol exploits random coding techniques and "… [truncated]*
+*nothing new — every hit is already in `work/LIT_CACHE.md` or the seen-state.*
 
 ## Source repos (github) — generator + evaluator leads
 
 * [automatedchemistry/chemunited-core](https://github.com/automatedchemistry/chemunited-core) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   chemunited-core is the shared schema and runtime-model layer for the ChemUnited stack. It gives downstream packages a consistent way to describe equipment, inter-component connections, internal topology, and unit-aware physical quantities. ... | ComponentMode / ComponentData | Base component contrac
 
-* [12zys/NoP-Generator](https://github.com/12zys/NoP-Generator) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  NoP Generator uses functional blocks, traffic requirements and a technology library to synthesize chiplet partitions, process assignments, routed topologies and package floorplans. It supports 2.5D interconnects and 3D stacking.
-
-| Build the CLI | Bash, CMake 3.18+, Make or Ninja, a C++17 compiler, 
+* [WEIwjr/FactorEQ](https://github.com/WEIwjr/FactorEQ) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  factoreq.sv implements a single equality context with N variables and B variables per factor table. The defaults are N=24, B=5 and the 255-bit BLS12-381 scalar field. Set MODULUS explicitly when changing fields. Inputs are canonical residues in [0, MODULUS). The controller uses 32-bit table indices 
 
 * [Laboratoire-de-Chemoinformatique/ChemographyKit](https://github.com/Laboratoire-de-Chemoinformatique/ChemographyKit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   ChemographyKit is a comprehensive Python library for exploring chemical space and high-dimensional data using Generative Topographic Mapping (GTM). GTM is a probabilistic dimensionality reduction technique that creates non-linear mappings from high-dimensional data spaces to interpretable low-dimens
+
+* [mbzuai-nlp/ChemLab-Assets](https://github.com/mbzuai-nlp/ChemLab-Assets) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  Each asset is one specific commercial instrument, chosen from a survey of 200 instruments and modules used in university chemistry teaching and research, and built from published brochures, manuals and papers. The models reproduce documented behaviour; they are not manufacturer CAD and have not been
 
 * [tsudalab/CRYSIM](https://github.com/tsudalab/CRYSIM) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   The package comprises four parts: encoder and decoder for integer encoding, regressor, solver and evaluator.
 
 Encoder and decoder, located at the src/onehot directory, implement the method of encoding crystal information (lattice parameters, symmetry information, fractional coordinates) using binary
-
-* [mbzuai-nlp/ChemLab-Assets](https://github.com/mbzuai-nlp/ChemLab-Assets) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  Each asset is one specific commercial instrument, chosen from a survey of 200 instruments and modules used in university chemistry teaching and research, and built from published brochures, manuals and papers. The models reproduce documented behaviour; they are not manufacturer CAD and have not been
 
 ## Kaggle
 
@@ -50,7 +35,7 @@ Encoder and decoder, located at the src/onehot directory, implement the method o
   33 QCC V8 members
 * `michaelrustad/vqcc-dfthc-r10-merged-groups` (, 6039510 B, 2026-10-28T08:28:05.167000)
   VQCC DF-THC R10 merged-group factorization
-* `manwithacat/vqcc-apache-public-circuits` (,  B, 2026-12-16T03:43:54.677000)
+* `manwithacat/vqcc-apache-public-circuits` (,  B, 2026-12-16T04:52:10.200000)
   VQCC public circuits (Apache-2.0)
 * `rdaccel/qcc-33-63341-bundle-ozertuu` (, 159287209 B, 2026-12-14T07:02:50.987000)
   QCC 33.63341 bundle (ozertuu)

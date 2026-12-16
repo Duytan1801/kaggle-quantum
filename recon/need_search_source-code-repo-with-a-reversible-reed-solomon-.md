@@ -1,6 +1,6 @@
 # Model-driven search: source-code repo with a reversible Reed-Solomon decoder generator and exact evaluator to turn into a DQI circuit candidate
 
-run 2026-12-16 05:00:55 (UTC) — `harness/need_search.py`
+run 2026-12-16 07:09:47 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -11,25 +11,25 @@ run 2026-12-16 05:00:55 (UTC) — `harness/need_search.py`
 * [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   This task applies the phase that a Reed–Solomon decoder supplies inside decoded quantum interferometry (DQI). The instance is the optimal polynomial intersection (OPI) instance of Khattar et al. (2025), arXiv:2510.10967. The circuit acts on the 840-qubit syndrome register: 70 field symbols
 
-* [MaricelPS/verifiable-quantum-compilation](https://github.com/MaricelPS/verifiable-quantum-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  GitHub - MaricelPS/verifiable-quantum-compilation: Own circuits for the Google Quantum AI verifiable compilation challenge: FeMoCo Hamiltonian compression, 1/√x phasing and a tower-field Reed–Solomon decoder for DQI. Score 2.27.  ... Own circuits for the Google Quantum AI verifiable compilation chal
-
 * [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   This repository provides an implementation of the Decoded Quantum Interferometry (DQI) algorithm originally introduced in arXiv:2408.08292. Detailed implementation choices, performance benchmarks, and extensions are described in our paper "Quantum Circuit Design for Decoded Quantum Interferometry" (
+
+* [MaricelPS/verifiable-quantum-compilation](https://github.com/MaricelPS/verifiable-quantum-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  GitHub - MaricelPS/verifiable-quantum-compilation: Own circuits for the Google Quantum AI verifiable compilation challenge: FeMoCo Hamiltonian compression, 1/√x phasing and a tower-field Reed–Solomon decoder for DQI. Score 2.27.  ... Own circuits for the Google Quantum AI verifiable compilation chal
 
 * [xizhuwang/Reed-Solomon-decoder](https://github.com/xizhuwang/Reed-Solomon-decoder) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   This repository contains a de-identified public RTL and software model for a Reed-Solomon protected HBMPIM data path. The public tree intentionally excludes all foundry collateral, memory compiler models, physical-design scripts, signoff decks, generated layout databases, and personal
 
-* [fnazmul/Decoder_Reed_Solomon](https://github.com/fnazmul/Decoder_Reed_Solomon) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  <tr><td colspan="2">RSdecoder.m</td><td>RSdecoder.m</td></tr>
-<td></td><td></td><tr><td colspan="2">RSencoder.m</td><td>RSencoder.m</td></tr>
-<td></td><td></td><tr><td colspan="2">evaluatePerformance.m</td><td>evaluatePerformance.m</td></tr>
+* [egorman44/Reed-Solomon](https://github.com/egorman44/Reed-Solomon) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  GitHub - egorman44/Reed-Solomon: Highly Customizable Reed-Solomon Decoder Generator in Chisel HDL for Synthesizable SystemVerilog · GitHub ... I chose Ubuntu 22.04 as the OS because all the tools below work perfectly on it. These are the required tools to build the decoder:
+
+- **Chisel tools**: JDK,
 
 ## Kaggle
 
 ### datasets (20)
 
-* `joelprince1/tetrascribe-data` (, 246009444 B, 2026-12-16T04:26:56.807000)
+* `joelprince1/tetrascribe-data` (, 246606857 B, 2026-12-16T06:17:04.043000)
   TetraScribe: intent to Tetragon policy
 * `aslanahmedov/self-driving-carbehavioural-cloning` (, 18420532 B, 2026-12-16T03:24:41.470000)
   Self Driving Car
