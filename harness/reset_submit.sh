@@ -15,13 +15,12 @@ DRY=0
 [ "${1:-}" = "--dry" ] && DRY=1
 
 # Ordered by predicted board score / hidden-exact quality.
+# Dec-17 queue: salt-robust anchors first (7bfa DQI zero-failure across all
+# observed salts); the Dec-16 fragile tickets (v195-v198, ce644eb0 family) all
+# drew errors (33.58x) and their bytes were already consumed — never resubmit.
 TICKETS=(
-  "v198|all-best ceiling: ce644eb0 (clean 0/0) + NEW invsqrt 339c2325 (60,094.022) + 18cf9188. Predicted 33.63908, best hidden exact"
-  "v197|ce644eb0 + c9d357ce (60,096.264) + 18cf9188. Predicted 33.63866"
-  "v196|ce644eb0 + c9d357ce + 2aa24095. Predicted 33.63866"
-  "v195|cheapest clean DQI ce644eb0 + c9d357ce + 2aa24095. Predicted 33.63572"
-  "v194|salt-robust 7bfa (guaranteed 33.63533) + c9d357ce + 18cf9188"
-  "v193|e24f98be + c9d357ce + 18cf9188. Predicted 33.63560"
+  "v201|salt-robust anchor upgrade: 7bfa + c9d357ce (60,096.264, 4/4 local salts + 3 board passes) + 3d772260. GUARANTEED 33.63825"
+  "v200|previous anchor: 7bfa + e7528f56 + 3d772260. Guaranteed 33.63533 (second period draw of the same salt-robust legs)"
 )
 
 # Preflight: clear /tmp scratch so the gate's temp zip cannot be pruned mid-build.

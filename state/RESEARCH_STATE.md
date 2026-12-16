@@ -4650,3 +4650,15 @@ search effort: the best public exact tools cannot beat published loaders at all.
 The 36+ tier's architecture is private and not reconstructible from any public
 source found today (forum, literature, kernels, datasets, BLTC). Rank-1 products
 exist in principle but need a structured beta search the public kits do not ship.
+
+### 2026-12-16 05:4x — v201 anchor upgrade (guaranteed 33.63825) — new best bankable tree
+Built and gated work/trees/v201 = 7bfa DQI (unchanged) + invsqrt c9d357ce
+(60,096.2644, fresh local official verifier PASS x4 salts) + chem 3d772260
+(244,110,462.714, fresh local PASS). Composite with official REF constants:
+33.63824722 (+0.00293 over v200's 33.63531238). zip 444dd371c5736ccb.
+reset_submit.sh queue for Dec-17: v201 first, v200 second.
+This also retires the "v200 guaranteed 33.63533" as the reset prediction: the
+reset prediction is now **33.63825 ± 3e-5** (7bfa anchor, no fallback expected).
+R1 recon note: the 74-component manwithacat chemistry refresh was swept; no
+component can beat 3d772260 within the family (all same shape; costs cluster
+244,110,462-468); R1 verdict recorded in the next ADOPTED row.

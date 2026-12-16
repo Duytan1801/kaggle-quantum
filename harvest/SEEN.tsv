@@ -634,6 +634,7 @@ dataset|manwithacat/vqcc-apache-public-circuits|2026-12-15T07:15:32.417000
 dataset|manwithacat/vqcc-apache-public-circuits|2026-12-15T10:34:26.777000
 dataset|manwithacat/vqcc-apache-public-circuits|2026-12-15T18:01:52.197000
 dataset|manwithacat/vqcc-apache-public-circuits|2026-12-16T03:43:54.677000
+dataset|manwithacat/vqcc-apache-public-circuits|2026-12-16T04:52:10.200000
 dataset|manwithacat/vqcc-apache-public-picks|2026-12-11T21:24:30.953000
 dataset|manwithacat/vqcc-apache-public-picks|2026-12-12T06:56:10.443000
 dataset|manwithacat/vqcc-apache-public-picks|2026-12-12T22:44:45.757000
@@ -985,6 +986,10 @@ dataset|specstream/web-infrastructure-papers-2026|2026-12-01T07:52:31.747000
 dataset|srinath2495/vqcc-portfolio-v23-artifacts|2026-11-17T15:43:38.030000
 dataset|srinath2495/vqcc-portfolio-v26-artifacts|2026-11-18T08:35:28.053000
 dataset|starfallhour/squares-atlas-tight-bank|2026-11-30T06:08:24.173000
+dataset|suman12345677/a-minimal-quantum-circuit-decoherence|2026-07-30T03:52:44.207000
+dataset|suman12345677/from-qubits-to-circuits-quantum-simulation|2026-07-29T08:21:20.633000
+dataset|suman12345677/quantum-kernel-methods-for-drug-discovery|2026-12-16T05:45:59.783000
+dataset|suman12345677/quantum-noise-modelling|2026-07-31T09:25:54.093000
 dataset|suravimandalgmail/vqcc-chem-kit|2026-11-27T08:34:07.953000
 dataset|syed3000/vqcc-2443-portfolio|2026-11-03T17:34:01.083000
 dataset|syed3000/vqcc-own-circuit-portfolio|2026-11-15T12:54:20.647000
@@ -2046,6 +2051,7 @@ kernel|liuzewen123/casmi-np-spec-v18-loss-fallback|2026-11-26T01:08:57.200000
 kernel|liuzewen123/casmi-np-spec-v18|2026-11-26T03:50:42.597000
 kernel|liuzewen123/qcc-3357-loaders-stock-dqi|2026-11-23T05:25:56
 kernel|liuzewen123/qcc-dqi-zero-test-cuts-verbatim-33-17067|2026-11-23T04:35:45.227000
+kernel|liuzewen123/qcc-frontier-33-63905-fork-areebbb-v24|2026-12-16T05:56:58.870000
 kernel|liuzewen123/qcc-frontier-s|2026-11-17T20:56:24.213000
 kernel|liuzewen123/vqcc-31-68312-grg-and-gauge-chemistry|2026-11-20T21:16:05.780000
 kernel|liuzewen123/vqcc-31-69054-almond-release-reverified|2026-11-20T22:05:17.723000

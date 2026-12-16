@@ -1389,3 +1389,20 @@ the ~35-dim residual target. A general rank-1 product EXISTS but beta must be
 found by a STRUCTURED search (alternating exact solves / flip-graph rank walks /
 matroid-parity), not random sampling. The tool stays as a verified negative;
 next build must implement the structured beta search. No bytes changed.
+
+### 2026-12-16 05:4x — v201 ANCHOR UPGRADE built + gated (found by recomputing composites)
+Discovery: the v194/v200 salt-robust anchor trees shipped invsqrt e7528f5d
+(60,111.9968) although c9d357ce (60,096.2644, −15.73) was already banked in the
+FRAGILE trees. Composite recomputation with the verifier's own REF constants:
+v200 bytes = 33.63531238; 7bfa + c9d357ce + 3d772260 = **33.63824722** (+0.00293).
+Salt-robustness evidence for the swap: invsqrt c9d357ce PASS at default+salts 1,2,3
+locally (60096.2644/23582/24813/26361 — spread 3e-6 relative) AND its leg passed on
+the BOARD in all three v195/v196/v197 submissions (their ~33.58 fallbacks are the
+ce644eb0 DQI failing, invsqrt+chem legs intact). DQI + chemistry bytes unchanged
+from v200 (cmp-verified). All three legs freshly verified locally 2026-12-16.
+GATE-OK: zip sha12 444dd371c5736ccb; 18 members; predicted_gm 33.63824721629.
+Prediction: v201 at the Dec-17 reset scores **33.63825 ± 3e-5** (7bfa anchor ⇒ no
+DQI-failure fallback expected; invsqrt draw spread ±0.03 on 60,096 = ±1.7e-8 GM).
+Also fixed: harness/disk_budget.sh KEEP_TREES now includes v201 (the 2-min guard
+was silently deleting the ungated tree); reset_submit.sh queue re-ordered to
+v201 → v200 with the consumed fragile tickets removed.
