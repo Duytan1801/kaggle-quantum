@@ -1,6 +1,6 @@
 # Model-driven search: the private mechanism behind competition scores above 34.16 on google-verifiable-quantum-circuit-compilation
 
-run 2026-12-16 08:39:06 (UTC) — `harness/need_search.py`
+run 2026-12-16 09:03:46 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -12,11 +12,11 @@ run 2026-12-16 08:39:06 (UTC) — `harness/need_search.py`
   Google Quantum AI 举办的比赛,总奖金 $150,000。目标:优化 容错量子算法中占主导成本的子程序电路,降低 空间-时间成本 (qubits × Toffoli)。核心工具是 kickmix —— 一个 C++20/Python 的电路构建与经典模拟库 (Qualtran 的一部分)。 ... - 每个 x 模拟 64 shots (共 200,540,928 shots),必须 **0 失败**,容差 tol (x) = 2⁻²⁴·β/√x turns (64-bit 定点相位)。
 - 评分: S = Q × C,Q = 总 qubit 数,C = 每 shot 平均 T
 
-* [manas-vamsi/quantum-circuit-compilation](https://github.com/manas-vamsi/quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  Working repository for the Kaggle competition Google Quantum AI - Verifiable Quantum Circuit Compilation. Goal: make three fault-tolerant quantum subroutines cheaper (fewer qubits and Toffoli gates) while a classical verifier still accepts them. Final submission deadline: 2027-01-20, 23:59 UTC. ... 
-
 * [leejianrong/quantum-circuit-compilation](https://github.com/leejianrong/quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   Our work on Google Quantum AI's Verifiable Quantum Circuit Compilation Kaggle competition: make three fault-tolerant quantum subroutines cheaper, with every circuit checked by the official classical verifiers. It has a verification harness with a results ledger, and a learning site that takes a Pyth
+
+* [manas-vamsi/quantum-circuit-compilation](https://github.com/manas-vamsi/quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  Working repository for the Kaggle competition Google Quantum AI - Verifiable Quantum Circuit Compilation. Goal: make three fault-tolerant quantum subroutines cheaper (fewer qubits and Toffoli gates) while a classical verifier still accepts them. Final submission deadline: 2027-01-20, 23:59 UTC. ... 
 
 * [Inzainos/quantum-circuit-compilation](https://github.com/Inzainos/quantum-circuit-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   Esta es una competición de compilación verificable de circuitos cuánticos organizada por Google Quantum AI (Kaggle, 2026). El objetivo es encontrar compilaciones más pequeñas y rápidas de subrutinas críticas (kickmix circuits) usando agentes de programación AI, optimización clásica y conocimientos a

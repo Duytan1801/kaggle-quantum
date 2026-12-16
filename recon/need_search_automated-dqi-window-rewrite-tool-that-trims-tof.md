@@ -1,6 +1,6 @@
 # Model-driven search: automated DQI window-rewrite tool that trims Toffolis and re-verifies at multiple salts
 
-run 2026-12-16 08:39:28 (UTC) — `harness/need_search.py`
+run 2026-12-16 09:04:10 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 

@@ -1,12 +1,15 @@
 # Model-driven search: chemistry loader product set with nP<=50 products (GM~36.0) on 1219-address/35-bit loader; proven achievable privately (board #1=36.4) but no public construction
 
-run 2026-12-16 08:39:51 (UTC) — `harness/need_search.py`
+run 2026-12-16 09:04:28 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
 *nothing new — every hit is already in `work/LIT_CACHE.md` or the seen-state.*
 
 ## Source repos (github) — generator + evaluator leads
+
+* [automatedchemistry/chemunited-core](https://github.com/automatedchemistry/chemunited-core) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  chemunited-core is the shared schema and runtime-model layer for the ChemUnited stack. It gives downstream packages a consistent way to describe equipment, inter-component connections, internal topology, and unit-aware physical quantities. ... | ComponentMode / ComponentData | Base component contrac
 
 * [simonbowly/lp-generators](https://github.com/simonbowly/lp-generators) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
       ''' Generating function taking a seed value and producing an instance
@@ -15,19 +18,14 @@ run 2026-12-16 08:39:51 (UTC) — `harness/need_search.py`
     instance, write each instance to a .tar file so they can be loaded
     later t
 
-* [automatedchemistry/chemunited-core](https://github.com/automatedchemistry/chemunited-core) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  chemunited-core is the shared schema and runtime-model layer for the ChemUnited stack. It gives downstream packages a consistent way to describe equipment, inter-component connections, internal topology, and unit-aware physical quantities. ... | ComponentMode / ComponentData | Base component contrac
-
 * [WEIwjr/FactorEQ](https://github.com/WEIwjr/FactorEQ) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   factoreq.sv implements a single equality context with N variables and B variables per factor table. The defaults are N=24, B=5 and the 255-bit BLS12-381 scalar field. Set MODULUS explicitly when changing fields. Inputs are canonical residues in [0, MODULUS). The controller uses 32-bit table indices 
 
-* [tsudalab/CRYSIM](https://github.com/tsudalab/CRYSIM) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  The package comprises four parts: encoder and decoder for integer encoding, regressor, solver and evaluator.
-
-Encoder and decoder, located at the src/onehot directory, implement the method of encoding crystal information (lattice parameters, symmetry information, fractional coordinates) using binary
-
 * [Laboratoire-de-Chemoinformatique/ChemographyKit](https://github.com/Laboratoire-de-Chemoinformatique/ChemographyKit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   ChemographyKit is a comprehensive Python library for exploring chemical space and high-dimensional data using Generative Topographic Mapping (GTM). GTM is a probabilistic dimensionality reduction technique that creates non-linear mappings from high-dimensional data spaces to interpretable low-dimens
+
+* [mbzuai-nlp/ChemLab-Assets](https://github.com/mbzuai-nlp/ChemLab-Assets) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  Each asset is one specific commercial instrument, chosen from a survey of 200 instruments and modules used in university chemistry teaching and research, and built from published brochures, manuals and papers. The models reproduce documented behaviour; they are not manufacturer CAD and have not been
 
 ## Kaggle
 

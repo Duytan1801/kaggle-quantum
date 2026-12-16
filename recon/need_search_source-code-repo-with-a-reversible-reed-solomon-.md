@@ -1,6 +1,6 @@
 # Model-driven search: source-code repo with a reversible Reed-Solomon decoder generator and exact evaluator to turn into a DQI circuit candidate
 
-run 2026-12-16 08:39:13 (UTC) — `harness/need_search.py`
+run 2026-12-16 09:03:55 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -17,19 +17,19 @@ run 2026-12-16 08:39:13 (UTC) — `harness/need_search.py`
 * [MaricelPS/verifiable-quantum-compilation](https://github.com/MaricelPS/verifiable-quantum-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   GitHub - MaricelPS/verifiable-quantum-compilation: Own circuits for the Google Quantum AI verifiable compilation challenge: FeMoCo Hamiltonian compression, 1/√x phasing and a tower-field Reed–Solomon decoder for DQI. Score 2.27.  ... Own circuits for the Google Quantum AI verifiable compilation chal
 
+* [xizhuwang/Reed-Solomon-decoder](https://github.com/xizhuwang/Reed-Solomon-decoder) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  This repository contains a de-identified public RTL and software model for a Reed-Solomon protected HBMPIM data path. The public tree intentionally excludes all foundry collateral, memory compiler models, physical-design scripts, signoff decks, generated layout databases, and personal
+
 * [fnazmul/Decoder_Reed_Solomon](https://github.com/fnazmul/Decoder_Reed_Solomon) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   <tr><td colspan="2">RSdecoder.m</td><td>RSdecoder.m</td></tr>
 <td></td><td></td><tr><td colspan="2">RSencoder.m</td><td>RSencoder.m</td></tr>
 <td></td><td></td><tr><td colspan="2">evaluatePerformance.m</td><td>evaluatePerformance.m</td></tr>
 
-* [xizhuwang/Reed-Solomon-decoder](https://github.com/xizhuwang/Reed-Solomon-decoder) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  This repository contains a de-identified public RTL and software model for a Reed-Solomon protected HBMPIM data path. The public tree intentionally excludes all foundry collateral, memory compiler models, physical-design scripts, signoff decks, generated layout databases, and personal
-
 ## Kaggle
 
 ### datasets (20)
 
-* `joelprince1/tetrascribe-data` (, 246606857 B, 2026-12-16T06:17:04.043000)
+* `joelprince1/tetrascribe-data` (,  B, 2026-12-16T08:48:27.613000)
   TetraScribe: intent to Tetragon policy
 * `aslanahmedov/self-driving-carbehavioural-cloning` (, 18420532 B, 2026-12-16T03:24:41.470000)
   Self Driving Car
