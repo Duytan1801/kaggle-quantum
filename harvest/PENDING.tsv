@@ -1,7 +1,3 @@
-kernel	ayman0al0araishi/notebook3639cceb7f	2026-12-16 09:29:40	notebook3639cceb7f	Ayman Al-Araishi	2026-12-16T09:23:06.870000	comp-kernels
-kernel	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-6390	2026-12-16 08:48:57	QCC | Past the One-Norm Kink | LB 33.6390	goodpjw2008	2026-12-16T08:38:57.017000	comp-kernels
-dataset	suman12345677/quantum-kernel-methods-for-drug-discovery	2026-12-16 05:51:08	Quantum Kernel Methods for Drug Discovery	suman12345677	2026-12-16T05:45:59.783000	global-updated
-kernel	ramprasadatluri/vqcc-verifier-audited-sota-portfolio	2026-12-16 04:44:28	VQCC: Verifier-Audited SOTA Portfolio	Ramprasad Atluri	2026-12-16T04:40:47.220000	comp-kernels
 kernel	manwithacat/the-real-150k-was-the-friends-we-made	2026-12-16 03:59:09	The Real $150K Was the Friends We Made	manwithacat	2026-12-16T03:52:06.287000	comp-kernels
 kernel	alexchilton/33-64-lb-which-circuits-survive-private-salt	2026-12-16 02:52:59	33.64 LB | Which Circuits Survive Private Salt?	alex chilton	2026-12-16T02:47:05.673000	comp-kernels
 kernel	cosmorin/how-to-analyze-why-1-wins-across-6-competitions	2026-12-16 02:42:43	How to Analyze Why #1 Wins Across 6 Competitions	cosmorin	2026-12-16T02:36:57.830000	comp-kernels
@@ -179,5 +175,3 @@ kernel	ranjeet258/qcc-final-verified-v31	2026-12-08 10:38:35	QCC Final Verified 
 kernel	areebbb/qai-trim-the-loader-tune-the-circuit-33-62524	2026-12-08 10:38:35	QAI | Trim the Loader, Tune the Circuit | 33.62524	Areeb Ali	2026-12-08T10:24:08.300000	comp-kernels
 kernel	mos3santos/quantum-ai-vqcc-33-62524	2026-12-10 00:50:30	Quantum AI VQCC -33.62524	mos3santos	2026-12-06T12:16:43.873000	user:mos3santos
 kernel	practricia/qcc-v5-frontier-assembly	2026-12-15 00:54:34	QCC v5 frontier assembly	practricia	2026-11-20T06:57:27.733000	user:practricia
-dataset	suman12345677/a-minimal-quantum-circuit-decoherence	2026-12-16 06:17:21	A Minimal Quantum Circuit + Decoherence	suman12345677	2026-07-30T03:52:44.207000	user:suman12345677
-dataset	suman12345677/from-qubits-to-circuits-quantum-simulation	2026-12-16 06:17:21	From Qubits to Circuits: Quantum Simulation	suman12345677	2026-07-29T08:21:20.633000	user:suman12345677

@@ -2577,3 +2577,9 @@ To search for one, try 'kaggle search <query>'.
 2026-12-16 08:16:21	sabreenelkamash/vqcc-slack-step-kink-audit-upstream-ops	research-ledger	slack-step/kink audit of the known 33.63898-33.63905 family (no new component bytes; benchmark framing only); same conclusions as jinusun 33.63898 audit
 2026-12-16 08:16:21	liuzewen123/qcc-frontier-33-63905-fork-areebbb-v24	research-ledger	already adjudicated earlier this day (lucky-swap fork, no new bytes); re-listed by radar refresh
 2026-12-16 08:16:21	suman12345677/quantum-noise-modelling	out-of-scope	generic quantum noise tutorial kernels, no competition components
+2026-12-16 10:29:46	ayman0al0araishi/notebook3639cceb7f	out-of-scope	auto-packaging notebook (SHAHEEN APEX AI): locates and zips existing input files, no new components, no verifier
+2026-12-16 10:29:46	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-6390	research-ledger	re-listed refresh of the known 33.6390 lucky-swap family (adjudicated 2026-12-16 04:2x via mizeroluckygall analysis); no new bytes
+2026-12-16 10:50:20	suman12345677/from-qubits-to-circuits-quantum-simulation	out-of-scope	radar re-list; adjudicated earlier this day (no new bytes / generic quantum tutorial kernels)
+2026-12-16 10:50:20	suman12345677/a-minimal-quantum-circuit-decoherence	out-of-scope	radar re-list; adjudicated earlier this day (no new bytes / generic quantum tutorial kernels)
+2026-12-16 10:50:20	suman12345677/quantum-kernel-methods-for-drug-discovery	out-of-scope	radar re-list; adjudicated earlier this day (no new bytes / generic quantum tutorial kernels)
+2026-12-16 10:50:20	ramprasadatluri/vqcc-verifier-audited-sota-portfolio	research-ledger	radar re-list; adjudicated earlier this day (no new bytes / generic quantum tutorial kernels)
