@@ -105,6 +105,7 @@ dataset|cosmorin/quantum-sim-linalg-cache-v113|2026-12-17T08:58:03.713000
 dataset|cosmorin/quantum-sim-linalg-cache-v113|2026-12-17T09:06:24.427000
 dataset|cosmorin/quantum-sim-linalg-cache-v113|2026-12-17T09:26:22.503000
 dataset|cosmorin/quantum-sim-linalg-cache-v113|2026-12-17T09:35:40.043000
+dataset|cosmorin/quantum-sim-linalg-cache-v113|2026-12-17T09:48:12.787000
 dataset|danielaijdkx/movie-metadata-genre-crew-color-tech-specs|2026-11-23T09:30:36.410000
 dataset|danielaijdkx/movie-metadata-genre-crew-color-tech-specs|2026-11-30T10:46:32.370000
 dataset|danielvking/dqi-submitted-27-11042|2026-11-13T08:59:11.220000
@@ -665,6 +666,7 @@ dataset|manwithacat/vqcc-apache-public-picks|2026-12-15T17:01:57.947000
 dataset|manwithacat/vqcc-apache-public-picks|2026-12-16T02:42:39.113000
 dataset|manwithacat/vqcc-apache-public-picks|2026-12-16T03:50:56.133000
 dataset|manwithacat/vqcc-apache-public-picks|2026-12-16T23:01:40.963000
+dataset|manwithacat/vqcc-apache-public-picks|2026-12-17T10:03:18.280000
 dataset|manwithacat/vqcc-bilinear-agent-evaluation|2026-10-31T23:15:32.900000
 dataset|manwithacat/vqcc-chemistry-negative-results|2026-11-18T18:09:14.117000
 dataset|manwithacat/vqcc-chemistry-negative-results|2026-11-20T17:26:20
@@ -847,6 +849,7 @@ dataset|prvsiyan/vqcc-frontier-components|2026-12-15T10:29:33.040000
 dataset|prvsiyan/vqcc-frontier-components|2026-12-15T17:55:43.110000
 dataset|prvsiyan/vqcc-frontier-components|2026-12-16T21:34:18.887000
 dataset|prvsiyan/vqcc-frontier-components|2026-12-17T03:37:01.610000
+dataset|prvsiyan/vqcc-frontier-components|2026-12-17T09:56:21.200000
 dataset|prvsiyan/vqcc-hw12-chemistry-circuits-snapshot|2026-11-02T23:47:05.680000
 dataset|prvsiyan/vqcc-measured-cswap-rewrite|2026-11-08T19:17:20.367000
 dataset|prvsiyan/vqcc-verified-best-of-circuits-1104|2026-11-04T19:51:46.537000
@@ -1349,6 +1352,7 @@ kernel|avazaku/gauge-prox-sign-copy-qrom|2026-12-13T22:06:35.140000
 kernel|avazaku/gauge-prox-sign-copy-qrom|2026-12-14T16:23:04.883000
 kernel|avazaku/gauge-prox-sign-copy-qrom|2026-12-15T12:16:13.730000
 kernel|avazaku/gauge-prox-sign-copy-qrom|2026-12-16T22:37:37.033000
+kernel|avazaku/gauge-prox-sign-copy-qrom|2026-12-17T09:50:41.760000
 kernel|aviral342/quantum-circuit-verified-search|2026-11-16T18:32:23.513000
 kernel|aviral342/quantum-optimized-public-portfolio-v2|2026-11-18T11:06:46.517000
 kernel|aviral342/quantum-v3-kaggle-import|2026-11-19T07:17:32.667000
@@ -1446,6 +1450,7 @@ kernel|cosmorin/how-to-reach-33-63898-in-quantum-verified|2026-12-16T12:53:18.97
 kernel|cosmorin/how-to-reach-33-63898-qcc-reproduction-ladder|2026-12-16T16:21:04.630000
 kernel|cosmorin/how-to-reach-33-63898-quantum-circuits-refits|2026-12-16T16:20:40.267000
 kernel|cosmorin/how-to-reach-33-63926-in-quantum-direct-dqi|2026-12-17T09:07:23.070000
+kernel|cosmorin/how-to-reach-33-63926-in-quantum-direct-dqi|2026-12-17T10:09:29.427000
 kernel|cosmorin/how-to-reach-silver-quantum-circuits-33-63202|2026-12-10T12:22:36.063000
 kernel|cosmorin/how-to-reproduce-11-38438-in-quantum-seshuraju|2026-12-14T11:07:06.820000
 kernel|cosmorin/how-to-reproduce-11-66988-in-quantum-r113|2026-12-14T11:06:23.167000
@@ -2026,6 +2031,7 @@ kernel|kozykappa/vqcc-33-62521-sota-apex-tightness-audit|2026-12-06T16:02:37.567
 kernel|kozykappa/vqcc-33-63554-lb-8-83-10-triple-rotation-op|2026-12-14T19:09:33.170000
 kernel|kozykappa/vqcc-33-63898-lb-l1-kink-refinement-6-83e-11|2026-12-15T15:24:43.013000
 kernel|kozykappa/vqcc-33-63900-lb-chemistry-refit-1-073e-6|2026-12-16T19:19:32.270000
+kernel|kozykappa/vqcc-33-63922-lb-chemistry-refit-5-025e-6|2026-12-17T10:09:36.363000
 kernel|kozykappa/vqcc-crossfit-v2-adaptive-dqi-l-bfgs|2026-12-14T01:29:47.723000
 kernel|kozykappa/vqcc-crossfit-v2-adaptive-dqi-l-bfgs|2026-12-14T03:01:35.143000
 kernel|kozykappa/vqcc-crossfit-v2-adaptive-dqi-l-bfgs|2026-12-14T03:15:47.237000
@@ -2273,6 +2279,7 @@ kernel|manwithacat/the-real-150k-was-the-friends-we-made|2026-12-15T17:03:07.270
 kernel|manwithacat/the-real-150k-was-the-friends-we-made|2026-12-16T02:43:49.490000
 kernel|manwithacat/the-real-150k-was-the-friends-we-made|2026-12-16T03:52:06.287000
 kernel|manwithacat/the-real-150k-was-the-friends-we-made|2026-12-16T23:02:51.353000
+kernel|manwithacat/the-real-150k-was-the-friends-we-made|2026-12-17T10:03:57.507000
 kernel|manwithacat/vqcc-agent-toolkit-tour|2026-11-15T19:03:15.273000
 kernel|manwithacat/vqcc-hedge-wizardry-notebook|2026-11-18T12:30:22.747000
 kernel|manwithacat/vqcc-hedge-wizardry-notebook|2026-11-19T20:25:07.780000

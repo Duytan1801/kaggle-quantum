@@ -1,9 +1,11 @@
-dataset	cosmorin/quantum-sim-linalg-cache-v113	2026-12-17 09:38:07	Quantum Sim Linalg Cache v113 (pinned mirror)	cosmorin	2026-12-17T09:35:40.043000	user:cosmorin
-kernel	cosmorin/how-to-reach-33-63926-in-quantum-direct-dqi	2026-12-17 09:38:08	How to Reach 33.63926 in Quantum: Direct DQI	cosmorin	2026-12-17T09:07:23.070000	user:cosmorin
+kernel	manwithacat/the-real-150k-was-the-friends-we-made	2026-12-17 10:04:36	The Real $150K Was the Friends We Made	manwithacat	2026-12-17T10:03:57.507000	comp-kernels
+dataset	manwithacat/vqcc-apache-public-picks	2026-12-17 10:04:38	VQCC Apache Public Circuits: Current Picks	manwithacat	2026-12-17T10:03:18.280000	global-updated
+dataset	prvsiyan/vqcc-frontier-components	2026-12-17 10:04:38	VQCC verified components, V60 and tables	prvsiyan	2026-12-17T09:56:21.200000	global-updated
+kernel	avazaku/gauge-prox-sign-copy-qrom	2026-12-17 09:54:26	Gauge-Prox + Sign-Copy QROM	Sargis Khachatryan	2026-12-17T09:50:41.760000	comp-kernels
+dataset	cosmorin/quantum-sim-linalg-cache-v113	2026-12-17 09:54:27	Quantum Sim Linalg Cache v113 (pinned mirror)	cosmorin	2026-12-17T09:48:12.787000	global-updated
 kernel	atakanaldemir/qcc-cost-surface-and-phase-checks	2026-12-17 09:14:57	QCC: Cost Surface and Phase Checks	Atakan Aldemir	2026-12-17T09:06:57.257000	comp-kernels
 kernel	caseyjpn20261126/qcc-33-63900-reproduction-with-credits	2026-12-17 09:04:28	QCC 33.63900 Reproduction with Credits	JAZZ	2026-12-17T08:41:56.340000	comp-kernels
 kernel	kalidenaiarys/vqcc-33-63922-lb-seven-controls-direct-dqi	2026-12-17 08:44:01	VQCC 33.63922 LB | Seven Controls + Direct DQI	Kaliden Aiarys	2026-12-17T08:37:31.757000	comp-kernels
-dataset	manwithacat/vqcc-apache-public-picks	2026-12-16 23:44:56	VQCC Apache Public Circuits: Current Picks	manwithacat	2026-12-16T23:01:40.963000	user:manwithacat
 kernel	sabreenelkamash/vqcc-slack-step-kink-audit-upstream-ops	2026-12-16 23:46:12	VQCC | Slack Step + Kink Audit (Upstream + Ops)	sabreenelkamash	2026-12-16T19:07:04.307000	user:sabreenelkamash
 kernel	cosmorin/how-to-analyze-why-1-wins-across-6-competitions	2026-12-16 02:42:43	How to Analyze Why #1 Wins Across 6 Competitions	cosmorin	2026-12-16T02:36:57.830000	comp-kernels
 kernel	ozertuu/google-quantum-ai-vqcc-apex-margin-search	2026-12-15 23:49:39	Google Quantum AI VQCC Apex Margin Search	Ertuğrul Özer	2026-12-15T22:47:55.990000	comp-kernels

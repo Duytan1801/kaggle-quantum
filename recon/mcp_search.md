@@ -1,6 +1,6 @@
 # MCP ACTIVE SEARCH — paper candidate pool
 
-Generated 2026-12-17 09:36 UTC by `harness/mcp_search.py` (run 138).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
+Generated 2026-12-17 10:20 UTC by `harness/mcp_search.py` (run 140).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
 
 **0 NEW candidate(s)** (never surfaced before) and **122 still-un-adjudicated** candidate(s) from earlier wakes.
 A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.md`.
@@ -816,9 +816,9 @@ readout-error mitigation utilities
 # The finder uses the Microsoft Z3 SMT solver to solve the SAT
 # problem.
 # circuit is drawn
-* [GitHub - dennisonbertram/reversible-circuit-llm: Verifier-grounded LLM for reversible-circuit optimization (EC](https://github.com/dennisonbertram/reversible-circuit-llm) — `web-source-code-repos`
-  * Training a small, open-source model to do the kind of work the ECDSA.fail secp256k1 point-addition challenge demands: verifier-guided, cost-minimizing synthesis/optimization of reversible quantum circuits under hard correctness constraints (cost = average Toff
 * [reversible-circuit-llm/README.md at main · dennisonbertram/reversible-circuit-llm · GitHub](https://github.com/dennisonbertram/reversible-circuit-llm/blob/main/README.md) — `web-source-code-repos`
+  * Training a small, open-source model to do the kind of work the ECDSA.fail secp256k1 point-addition challenge demands: verifier-guided, cost-minimizing synthesis/optimization of reversible quantum circuits under hard correctness constraints (cost = average Toff
+* [GitHub - dennisonbertram/reversible-circuit-llm: Verifier-grounded LLM for reversible-circuit optimization (EC](https://github.com/dennisonbertram/reversible-circuit-llm) — `web-source-code-repos`
   * Training a small, open-source model to do the kind of work the ECDSA.fail secp256k1 point-addition challenge demands: verifier-guided, cost-minimizing synthesis/optimization of reversible quantum circuits under hard correctness constraints (cost = average Toff
 * [GitHub - qarena-ai/rslocator: QArena task: Cheaper Reed–Solomon error locators. Reduce the Toffoli cost of the](https://github.com/qarena-ai/rslocator/tree/main) — `web-source-code-repos`
   * Coherent decoders, such as those of Decoded Quantum Interferometry, run Reed–Solomon decoding inside a quantum circuit. This board isolates its t = 2 and t = 3 kernels: from the four syndromes S1..S4 of at most two errors over GF (16) or GF (32), or the six sy
@@ -872,11 +872,12 @@ SEG_FLAT = 0x03
 SEG_LOOP = 0x
 * [Hermitian DQI decoder · uncompute](https://andigu.github.io/projects/uncompute/dqi-hermitian.html) — `web-berlekamp-massey-source`
   * No reversible decoder for this code exists in the literature. The baseline is a direct translation of the Feng–Rao decoder (Sakata et al., 1995). It keeps every intermediate state until it runs backward, which drives its peak to 194,053 qubits. The paper repor
-* [uncompute/uncompute/evalcore/executor.py at main · andigu/uncompute · GitHub](https://github.com/andigu/uncompute/blob/main/uncompute/evalcore/executor.py) — `web-berlekamp-massey-source`
-  *     (an ``expected`` entry that is not ``None``) — the only registers whose
-    end-state values the verdicts consume. Shared by the kernel path's bulk
-    pre-read (which must not read back every declared register) and
-    :func:`extract_batch_state`, so the 
+* [GitHub - LamprosM-prog/reed-solomon-c: Reed Solomon Error-Correction , using Berlekamp-Massey in C · GitHub](https://github.com/LamprosM-prog/reed-solomon-c) — `web-berlekamp-massey-source`
+  * A complete Reed-Solomon encoder and decoder implemented from scratch in C, with no external libraries. Built as part of a larger RS + ElGamal protocol project.
+
+  - Syndrome computation
+  - Berlekamp-Massey (error locator polynomial)
+  - Chien Search (error po
 
 ## Agent contract (next actions)
 

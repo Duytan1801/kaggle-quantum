@@ -14876,3 +14876,6 @@ You have been rate limited. Wait a little while before retrying.
 2026-12-17 09:25:29 pass done: pending=166 (new 0) authors=134
 2026-12-17 09:37:33 POLL-FAILED (rc=1): kaggle kernels list --user banany338 --sort-by dateRun --page-size 10 --format json :: 499 Client Error: unknown for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernels
 2026-12-17 09:44:24 pass done: pending=169 (new 3) authors=134
+2026-12-17 09:54:35 pass done: pending=169 (new 2) authors=134
+2026-12-17 10:04:46 pass done: pending=171 (new 3) authors=134
+2026-12-17 10:14:58 pass done: pending=172 (new 2) authors=134

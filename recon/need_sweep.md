@@ -1,4 +1,4 @@
-# Need-driven search sweep — 2026-12-17 09:24 UTC
+# Need-driven search sweep — 2026-12-17 09:58 UTC
 
 `harness/need_sweep.py` · **6 needs** (0 duplicates dropped)
 
@@ -56,8 +56,8 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 * [manwithacat/vqcc-tools](https://github.com/manwithacat/vqcc-tools) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [MaricelPS/verifiable-quantum-compilation](https://github.com/MaricelPS/verifiable-quantum-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* `prvsiyan/vqcc-frontier-components` (, 318322963 B, 2026-12-17T09:56:21.200000)
 * `evgendvorkin/proba-2` (, 159377255 B, 2026-12-17T05:48:34.873000)
-* `prvsiyan/vqcc-frontier-components` (, 160998236 B, 2026-12-17T03:37:01.610000)
 * `manwithacat/vqcc-apache-public-circuits` (,  B, 2026-12-17T00:07:20.590000)
 
 ## 5. [NEEDS.tsv] a concrete reversible-circuit synthesis tool (e-graph/SMT/ANF) that can build an in-place GF(256) syndrome/BM block at Q<=865, T<=317k
@@ -80,10 +80,10 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 **FOUND — 8 fresh hits (`/home/bandoc/Downloads/opencode/work/recon/need_search_chemistry-loader-product-set-with-np-50-products.md`):**
 
 * [Manikeshmk/NP-Hard-Hardware-Solver](https://github.com/Manikeshmk/NP-Hard-Hardware-Solver) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
-* [maxostuzzi/MQ_chemistry](https://github.com/maxostuzzi/MQ_chemistry) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [simonbowly/lp-generators](https://github.com/simonbowly/lp-generators) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [automatedchemistry/chemunited-core](https://github.com/automatedchemistry/chemunited-core) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [CORE-Research-Group/Autocatalytic-Sets-and-Assembly-Theory](https://github.com/CORE-Research-Group/Autocatalytic-Sets-and-Assembly-Theory) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* [xiaoyuechen/synth](https://github.com/xiaoyuechen/synth) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * `asteriospanoras/qcc-circuit-atlas` (, 1198676136 B, 2026-12-04T22:31:18.880000)
 * `busyaprime/33-qcc-v8-members` (, 42295487 B, 2026-11-11T10:42:58.523000)
 * `michaelrustad/vqcc-dfthc-r10-merged-groups` (, 6039510 B, 2026-10-28T08:28:05.167000)
