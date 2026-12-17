@@ -170,6 +170,19 @@ if [ -f "$PROJ/harness/deep_read_queue.py" ]; then
     || log "deep-read queue FAILED (see $LOG)"
 fi
 
+# ---- Stage 0.74c: FRONTIER CHASE — adopt the highest public score instantly ---
+# User request 2026-12-17: never fall behind. When a public kernel claims a
+# score above our banked best, pull its output, verify all 3 legs locally, and
+# gate+submit the same wake. Fragile draws that fail local verification are
+# logged and skipped — only genuinely better static trees get submitted.
+if [ -f "$PROJ/harness/frontier_chase.py" ]; then
+  FC_START=$(date +%s)
+  timeout "${FC_TIMEOUT:-3600}" "$PROJ/work/toolchain/venv/bin/python" \
+    "$PROJ/harness/frontier_chase.py" --dry >>"$LOG" 2>&1 \
+    && log "frontier chase (dry) done in $(( $(date +%s) - FC_START ))s -> work/recon/frontier_chase.log" \
+    || log "frontier chase FAILED (see $LOG)"
+fi
+
 # ---- Stage 0.75: DENSE STATE DIGEST + FRESHNESS-AWARE RECON FAN-OUT -----------
 # Pattern ported from Mirendil's Lor (https://mirendil.com/lor/): dozens of narrow
 # agents in parallel, while a dense operational context tells each one what the

@@ -79,7 +79,8 @@ def main() -> int:
         if len(p) < 6:
             continue
         rid, pid, title, verdict = p[1], p[2], p[3], (p[5] if len(p) > 5 else p[4])
-        v = verdict.strip('* ').upper()   # the verdict column alone decides closure
+        # Verdict may spill into later cells; scan all trailing cells for closure.
+        v = ' '.join(x.strip('* ') for x in p[5:]).upper()
         # Anti-rediscovery: any SUBSTANTIVE verdict (>20 chars) is CLOSED — the
         # paper was triaged to a number/verdict. The true un-read backlog is a
         # BARE "ABS"/"same" verdict with no linked technique card/lit note.

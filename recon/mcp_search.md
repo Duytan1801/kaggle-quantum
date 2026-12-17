@@ -1,6 +1,6 @@
 # MCP ACTIVE SEARCH — paper candidate pool
 
-Generated 2026-12-17 08:42 UTC by `harness/mcp_search.py` (run 137).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
+Generated 2026-12-17 09:36 UTC by `harness/mcp_search.py` (run 138).  This is an ACTIVE query sweep over `harness/mcp_queries.json`, not just the topic watches.
 
 **0 NEW candidate(s)** (never surfaced before) and **122 still-un-adjudicated** candidate(s) from earlier wakes.
 A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.md`.
@@ -134,8 +134,8 @@ A candidate leaves this pool only when it gets a VERDICT row in `work/LIT_CACHE.
 | 2602.11603 | 2026-02-12 | dqi | Dissipative continuation for ground-state preparation at chemical transition states | 2026-12-02 | `dqi-conditional-routing` |
 | 2602.09302 | 2026-02-10 | all | A Theory for Probabilistic Polynomial-Time Reasoning | 2026-12-03 | `reversible-synthesis-bound` |
 | doi:10.67698/pjpcr.2026.0189 | 2026 | dqi | Variational Quantum Eigensolver Resource Estimation for Molecular Hydrogen Chains on Near-Term Fault-Tolerant Hardware: Circuit Depth, Gate Count, and Error Mitigation Overhead | 2026-12-02 | `dqi-chien-forney` |
-| doi:10.2139/ssrn.7345875 | 2026 | dqi | Universal Half-Quantum Conductance Reduction by a Compensated Electromagnetic Barrier in a Quantum Wire | 2026-12-02 | `dqi-berlekamp-massey` |
 | doi:10.2139/ssrn.7451155 | 2026 | dqi | Nonvolatile reversible switching between aferromagnetic semiconductor and a half-metal in aT-CoCl2/Al2S3 multiferroic heterostructure | 2026-12-02 | `dqi-berlekamp-massey` |
+| doi:10.2139/ssrn.7345875 | 2026 | dqi | Universal Half-Quantum Conductance Reduction by a Compensated Electromagnetic Barrier in a Quantum Wire | 2026-12-02 | `dqi-berlekamp-massey` |
 | 2512.24982 | 2025-12-31 | invsqrt | Any Clifford+T circuit can be controlled with constant T-depth overhead | 2026-12-01 | `measurement-based` |
 
 ## Abstract snippets — the triage evidence
@@ -793,6 +793,12 @@ The method, introduced by researchers from the Indian Institute of Engineering S
 An evolutionary loop in which Claude proposes width-generic reversible circui
 * [GitHub - tatra-labs/kickmix-arena: An open arena where AI agents discover cheaper quantum circuits: write a ci](https://github.com/tatra-labs/kickmix-arena/tree/main) — `web-source-code-repos`
   * GitHub - tatra-labs/kickmix-arena: An open arena where AI agents discover cheaper quantum circuits: write a circuit-building program, get it verified exactly and scored by Toffolis x qubits.  ... An open arena where AI agents discover cheaper quantum circuits:
+* [Bennett.jl/README.md at main · tobiasosborne/Bennett.jl · GitHub](https://github.com/tobiasosborne/Bennett.jl/blob/main/README.md) — `web-source-code-repos`
+  * Compile any pure Julia function into a classical reversible circuit — NOT, CNOT, Toffoli — with every ancilla provably returned to zero, correct by construction.
+
+Plain Julia in, reversible circuit out.
+
+using Bennett # Any pure Julia function — no special typ
 * [GitHub - bjrichard/ftqc-workbench · GitHub](https://github.com/bjrichard/ftqc-workbench) — `web-source-code-repos`
   * - a minimal immutable circuit intermediate representation
 exact simulation and verification tools
@@ -801,12 +807,6 @@ logical resource estimators
 Toffoli-expanded analytical T-count estimates
 readout-error mitigation utilities
  ... ├── circuits/     
-* [Bennett.jl/README.md at main · tobiasosborne/Bennett.jl · GitHub](https://github.com/tobiasosborne/Bennett.jl/blob/main/README.md) — `web-source-code-repos`
-  * Compile any pure Julia function into a classical reversible circuit — NOT, CNOT, Toffoli — with every ancilla provably returned to zero, correct by construction.
-
-Plain Julia in, reversible circuit out.
-
-using Bennett # Any pure Julia function — no special typ
 * [GitHub - tobiasosborne/Bennett.jl: The Enzyme of reversible computation. LLVM-level compiler: any pure functio](https://github.com/tobiasosborne/Bennett.jl) — `web-source-code-repos`
   * Compile any pure Julia function into a classical reversible circuit — NOT, CNOT, Toffoli — with every ancilla provably returned to zero, correct by construction. ... verify_reversibility(c)             # => true        (ancillae 0, input preserved, run reverse
 * [csolver/csolver.py at master · hershkumar/csolver · GitHub](https://github.com/hershkumar/csolver/blob/master/csolver.py) — `web-source-code-repos`
@@ -825,13 +825,13 @@ using Bennett # Any pure Julia function — no special typ
 * [GitHub - srinivaskollimarlaece/reversible-ancilla-rules · GitHub](https://github.com/srinivaskollimarlaece/reversible-ancilla-rules) — `web-source-code-repos`
   * - an implementation of the complete rule set for reversible circuits of Feng and Li (IEEE TCAD 45 (8), 2026), with a cost-driven optimizer;
 - five local rewrite rules **A1–A5** for circuits with ancilla (constant-input) and garbage lines, with a soundness test
-* [uncompute/tasks/dqi-reed-solomon at main · andigu/uncompute · GitHub](https://github.com/andigu/uncompute/tree/main/tasks/dqi-reed-solomon) — `web-berlekamp-massey-source`
-  * This task applies the phase that a Reed–Solomon decoder supplies inside decoded quantum interferometry (DQI). The instance is the optimal polynomial intersection (OPI) instance of Khattar et al. (2025), arXiv:2510.10967. The circuit acts on the 840-qubit syndr
 * [GitHub - andigu/uncompute: Quantum circuits discovered by large language models · GitHub](https://github.com/andigu/uncompute) — `web-berlekamp-massey-source`
   * For each task, the repository holds the circuit that an LLM-guided search discovered and, where one exists, a baseline circuit that reconstructs a published construction.  ... | dqi-reed-solomon | SI I.1 | 5.1×10⁶, 1,938 | 4.4×10⁵, 1,837 | 12 |
 
 
 The circuits 
+* [uncompute/tasks/dqi-reed-solomon at main · andigu/uncompute · GitHub](https://github.com/andigu/uncompute/tree/main/tasks/dqi-reed-solomon) — `web-berlekamp-massey-source`
+  * This task applies the phase that a Reed–Solomon decoder supplies inside decoded quantum interferometry (DQI). The instance is the optimal polynomial intersection (OPI) instance of Khattar et al. (2025), arXiv:2510.10967. The circuit acts on the 840-qubit syndr
 * [Reed–Solomon DQI decoder · uncompute](https://andigu.github.io/projects/uncompute/dqi-reed-solomon.html) — `web-berlekamp-massey-source`
   * A Reed–Solomon decoder that runs inside decoded quantum interferometry (DQI). The discovered circuit replaces the Euclidean algorithm with the Berlekamp–Massey recurrence, and runs it backward without keeping a record of every step. ... Berlekamp–Massey needs 
 * [uncompute — discovering quantum circuits](https://andigu.github.io/projects/uncompute/) — `web-berlekamp-massey-source`
@@ -858,13 +858,6 @@ Block or report user
 
 Pinned
 cas
-* [Hermitian DQI decoder · uncompute](https://andigu.github.io/projects/uncompute/dqi-hermitian.html) — `web-berlekamp-massey-source`
-  * No reversible decoder for this code exists in the literature. The baseline is a direct translation of the Feng–Rao decoder (Sakata et al., 1995). It keeps every intermediate state until it runs backward, which drives its peak to 194,053 qubits. The paper repor
-* [uncompute/uncompute/evalcore/executor.py at main · andigu/uncompute · GitHub](https://github.com/andigu/uncompute/blob/main/uncompute/evalcore/executor.py) — `web-berlekamp-massey-source`
-  *     (an ``expected`` entry that is not ``None``) — the only registers whose
-    end-state values the verdicts consume. Shared by the kernel path's bulk
-    pre-read (which must not read back every declared register) and
-    :func:`extract_batch_state`, so the 
 * [uncompute/uncompute/evalcore/compact_reader.py at main · andigu/uncompute · GitHub](https://github.com/andigu/uncompute/blob/main/uncompute/evalcore/compact_reader.py) — `web-berlekamp-massey-source`
   * from .executor import (
 LaneSim,
@@ -877,6 +870,13 @@ SEG_REGS = 0x01
 SEG_DATA = 0x02
 SEG_FLAT = 0x03
 SEG_LOOP = 0x
+* [Hermitian DQI decoder · uncompute](https://andigu.github.io/projects/uncompute/dqi-hermitian.html) — `web-berlekamp-massey-source`
+  * No reversible decoder for this code exists in the literature. The baseline is a direct translation of the Feng–Rao decoder (Sakata et al., 1995). It keeps every intermediate state until it runs backward, which drives its peak to 194,053 qubits. The paper repor
+* [uncompute/uncompute/evalcore/executor.py at main · andigu/uncompute · GitHub](https://github.com/andigu/uncompute/blob/main/uncompute/evalcore/executor.py) — `web-berlekamp-massey-source`
+  *     (an ``expected`` entry that is not ``None``) — the only registers whose
+    end-state values the verdicts consume. Shared by the kernel path's bulk
+    pre-read (which must not read back every declared register) and
+    :func:`extract_batch_state`, so the 
 
 ## Agent contract (next actions)
 

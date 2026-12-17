@@ -16,6 +16,7 @@ cat work/recon/mcp_topics.md        # COMPETITION-FORUM radar — new discussion
 cat work/recon/need_sweep.md        # NEED-DRIVEN search: what YOUR queue asked for and what was found
 cat work/recon/deep_read_queue.md   # RANKED deep-read list: claim -> quote -> verifier-contract gate
 cat work/recon/link_graph.md        # CROSS-RESOURCE links: paper <-> component <-> tree <-> score <-> hypothesis
+cat work/recon/frontier_chase.log   # frontier chase: adopt the highest public score the moment it exists
 cat work/harvest/PENDING.tsv          # PUBLIC RELEASES — a SENSOR feeding lanes, capped at 10 rows/wake
 cat work/harvest/TOPICS.tsv            # discussion topics not yet adjudicated (see below)
 cat work/harvest/NEEDS.tsv             # the needs YOU registered for model-driven search
@@ -228,3 +229,12 @@ narration, never tree/gate/tool edits. A negative result with numbers IS a resul
 Regenerate the digest with `python3 work/tools/state_digest.py` before fan-out.
 
 **NEVER END THE TURN EARLY. NEVER IDLE. The loop is continuous — keep working.** If the user is present, defer to them.
+
+## Frontier chase (automatic)
+`harness/frontier_chase.py` scans PENDING.tsv for kernels claiming a score above
+our banked best, pulls their outputs, runs all 3 official verifiers locally, and
+gates+submits if the composite beats us. It runs (dry) every wake in the
+pipeline; trigger a REAL submission with:
+  python3 harness/frontier_chase.py  # (without --dry)
+Fragile draws that fail local verification are logged and skipped — the private
+board re-rolls draws, so only genuinely better static trees get submitted.

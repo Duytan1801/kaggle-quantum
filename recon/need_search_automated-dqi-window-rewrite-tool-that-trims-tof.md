@@ -1,6 +1,6 @@
 # Model-driven search: automated DQI window-rewrite tool that trims Toffolis and re-verifies at multiple salts
 
-run 2026-12-17 08:32:44 (UTC) — `harness/need_search.py`
+run 2026-12-17 09:24:58 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -31,8 +31,58 @@ In seven of eight tasks the discovered circuits beat the state of the art in bot
 
 ## Kaggle
 
-### datasets (0)
+### datasets (20)
 
-### kernels (0)
+* `evgendvorkin/proba-2` (, 159377255 B, 2026-12-17T05:48:34.873000)
+  SOL | Quantum Circuit Atlas
+* `prvsiyan/vqcc-frontier-components` (, 160998236 B, 2026-12-17T03:37:01.610000)
+  VQCC verified components, V60 and tables
+* `manwithacat/vqcc-apache-public-circuits` (,  B, 2026-12-17T00:07:20.590000)
+  VQCC public circuits (Apache-2.0)
+* `manwithacat/vqcc-apache-public-picks` (, 174038587 B, 2026-12-16T23:01:40.963000)
+  VQCC Apache Public Circuits: Current Picks
+* `hendrichscullen/google-qcc-verifier-atlas-salt-ledger` (, 438721 B, 2026-12-15T17:49:01.440000)
+  Google QCC — Verifier Atlas & Salt Ledger
+* `ozertuu/quantum-sim-linalg-cache` (, 159348195 B, 2026-12-15T05:49:33.183000)
+  Quantum Sim Linalg Cache
+* `manwithacat/kickmix-engine-wheels` (, 1283183 B, 2026-12-14T08:02:08.137000)
+  kickmix-engine wheels (offline install)
+* `ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation` (, 2553855294 B, 2026-12-14T06:07:52.327000)
+  VQCC 33.29009 portfolio and ablation parts
+* `manwithacat/vqcc-chemistry-negative-results` (, 489219 B, 2026-12-13T17:12:47.337000)
+  VQCC Negative Results
+* `rdaccel/qcc-33-63239-bundle-areebbb` (, 159349897 B, 2026-12-13T13:51:13.260000)
+  QCC 33.63239 bundle (areebbb)
+* `kutomiy/vqcc-parent-dqi-apex-chemistry-archive` (, 159352387 B, 2026-12-13T00:45:09.993000)
+  VQCC parent DQI + Apex V5 chemistry archive
+* `franciscoangulo/fran-quantum-lab-blender-and-slides` (, 6273287 B, 2026-12-11T12:51:58.860000)
+  Fran Quantum Lab - Blender and Slides
+* `rdaccel/qcc-33-62699-bundle-areebbb` (, 159330365 B, 2026-12-10T05:54:13.197000)
+  QCC 33.62699 bundle (areebbb)
+* `manwithacat/vqcc-own-circuit-generators` (, 178448188 B, 2026-12-09T03:17:39.270000)
+  VQCC public circuit generators
+* `manvenderraparia/vqcc-33-62344-submission-and-negative-results` (, 123669792 B, 2026-12-06T19:59:19.877000)
+  VQCC 33.62344 submission + negative results
+* `rdaccel/qcc-33-62343-bundle-ozertuu` (, 159246735 B, 2026-12-05T02:39:46.187000)
+  QCC 33.62343 bundle (ozertuu)
+* `asteriospanoras/qcc-circuit-atlas` (, 1198676136 B, 2026-12-04T22:31:18.880000)
+  QCC Circuit Atlas + Verified Refit Toolkit
+* `manwithacat/vqcc-hedge-wizardry` (, 542182245 B, 2026-12-03T01:07:02.540000)
+  VQCC Hedge Wizardry
+* `konradbhopenottaken/qcc-light-mu-selector-dqi` (, 85887684 B, 2026-12-02T15:03:01.270000)
+  QCC light MU selector DQI
+* `rdaccel/qcc-33-40543-bundle-areebbb` (, 159300423 B, 2026-12-02T12:17:39.620000)
+  QCC 33.40543 bundle (areebbb)
+### kernels (5)
 
+* `ozertuu/25-295-i-m-better-verified-sota-portfolio` (Ertuğrul Özer,  B, 2026-11-10T23:39:53.150000)
+  25.295+ I'M BETTER! | Verified SOTA Portfolio
+* `syed3000/vqcc-24-43-portfolio` (Syed Asad Ali,  B, 2026-11-03T17:34:47.623000)
+  VQCC 24.43 Portfolio
+* `anglolodorf/qcc-agentic-qwen-sota-portfolio` (ANGOUAH,  B, 2026-11-03T12:45:11.470000)
+  QCC Agentic Qwen SOTA Portfolio
+* `jeffemerson/28-071-44-qubit-stack-our-and-merge-cut` (jeff emerson,  B, 2026-11-15T19:34:03.920000)
+  28.071: 44-Qubit Stack + Our AND-Merge Cut
+* `avikdas567/fiat-shamir-quantum-subroutine-spacetime-co-design` (Avik Das,  B, 2026-11-15T18:46:02.507000)
+  Fiat-Shamir Quantum Subroutine Spacetime Co-Design
 
