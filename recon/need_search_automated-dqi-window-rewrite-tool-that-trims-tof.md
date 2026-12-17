@@ -1,6 +1,6 @@
 # Model-driven search: automated DQI window-rewrite tool that trims Toffolis and re-verifies at multiple salts
 
-run 2026-12-17 09:58:31 (UTC) — `harness/need_search.py`
+run 2026-12-17 10:24:51 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -33,14 +33,14 @@ In seven of eight tasks the discovered circuits beat the state of the art in bot
 
 ### datasets (20)
 
+* `manwithacat/vqcc-apache-public-picks` (, 174061014 B, 2026-12-17T10:03:18.280000)
+  VQCC Apache Public Circuits: Current Picks
 * `prvsiyan/vqcc-frontier-components` (, 318322963 B, 2026-12-17T09:56:21.200000)
   VQCC verified components, V60 and tables
 * `evgendvorkin/proba-2` (, 159377255 B, 2026-12-17T05:48:34.873000)
   SOL | Quantum Circuit Atlas
 * `manwithacat/vqcc-apache-public-circuits` (,  B, 2026-12-17T00:07:20.590000)
   VQCC public circuits (Apache-2.0)
-* `manwithacat/vqcc-apache-public-picks` (, 174038587 B, 2026-12-16T23:01:40.963000)
-  VQCC Apache Public Circuits: Current Picks
 * `hendrichscullen/google-qcc-verifier-atlas-salt-ledger` (, 438721 B, 2026-12-15T17:49:01.440000)
   Google QCC — Verifier Atlas & Salt Ledger
 * `ozertuu/quantum-sim-linalg-cache` (, 159348195 B, 2026-12-15T05:49:33.183000)

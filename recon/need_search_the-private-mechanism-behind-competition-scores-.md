@@ -1,6 +1,6 @@
 # Model-driven search: the private mechanism behind competition scores above 34.16 on google-verifiable-quantum-circuit-compilation
 
-run 2026-12-17 09:58:08 (UTC) — `harness/need_search.py`
+run 2026-12-17 10:24:30 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -71,7 +71,7 @@ run 2026-12-17 09:58:08 (UTC) — `harness/need_search.py`
   Freedom Economic Index
 ### kernels (6)
 
-* `manwithacat/the-real-150k-was-the-friends-we-made` (manwithacat,  B, 2026-12-16T23:02:51.353000)
+* `manwithacat/the-real-150k-was-the-friends-we-made` (manwithacat,  B, 2026-12-17T10:03:57.507000)
   The Real $150K Was the Friends We Made
 * `manwithacat/dqi-salt-check-public-frontier` (manwithacat,  B, 2026-10-31T13:40:08.343000)
   DQI Salt Check: Public Frontier

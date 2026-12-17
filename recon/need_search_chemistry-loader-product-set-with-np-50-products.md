@@ -1,6 +1,6 @@
 # Model-driven search: chemistry loader product set with nP<=50 products (GM~36.0) on 1219-address/35-bit loader; proven achievable privately (board #1=36.4) but no public construction
 
-run 2026-12-17 09:58:49 (UTC) — `harness/need_search.py`
+run 2026-12-17 10:25:12 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -90,6 +90,6 @@ We
   Verifier-Guided Quantum Circuit Optimization
 * `evgendvorkin/google-quantum-ai-deep-eda-with-analogies` (Дворкин Евгений Владимирович,  B, 2026-12-17T05:53:54.817000)
   🧠 Google Quantum AI | Deep EDA with Analogies
-* `manwithacat/the-real-150k-was-the-friends-we-made` (manwithacat,  B, 2026-12-16T23:02:51.353000)
+* `manwithacat/the-real-150k-was-the-friends-we-made` (manwithacat,  B, 2026-12-17T10:03:57.507000)
   The Real $150K Was the Friends We Made
 

@@ -1,4 +1,4 @@
-# Need-driven search sweep — 2026-12-17 09:58 UTC
+# Need-driven search sweep — 2026-12-17 10:24 UTC
 
 `harness/need_sweep.py` · **6 needs** (0 duplicates dropped)
 
@@ -42,9 +42,9 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 * [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [BCG-X-Official/dqi](https://github.com/BCG-X-Official/dqi) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* `theflatratemovers/ai-authority-estate` (, 28614375 B, 2026-12-17T10:09:20.853000)
+* `theflatratemovers/intent-coverage` (, 35925 B, 2026-12-17T10:01:07.677000)
 * `maksymshkliarevskyi/plantstat-package-statistics-and-automl` (, 138793 B, 2026-12-17T06:24:26.903000)
-* `theflatratemovers/ai-authority-estate` (, 28563986 B, 2026-12-16T22:04:49.530000)
-* `theflatratemovers/intent-coverage` (, 35996 B, 2026-12-16T21:55:03.860000)
 
 ## 4. [NEEDS.tsv] automated DQI window-rewrite tool that trims Toffolis and re-verifies at multiple salts
 *why:* lane: salt-robust cheaper DQI (row 109); kalidenaiarys 46b9->de246c lineage proves the lever
@@ -56,9 +56,9 @@ Needs come from `work/harvest/NEEDS.tsv` (what the model itself registered) and 
 * [manwithacat/vqcc-tools](https://github.com/manwithacat/vqcc-tools) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [MaricelPS/verifiable-quantum-compilation](https://github.com/MaricelPS/verifiable-quantum-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
 * [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE
+* `manwithacat/vqcc-apache-public-picks` (, 174061014 B, 2026-12-17T10:03:18.280000)
 * `prvsiyan/vqcc-frontier-components` (, 318322963 B, 2026-12-17T09:56:21.200000)
 * `evgendvorkin/proba-2` (, 159377255 B, 2026-12-17T05:48:34.873000)
-* `manwithacat/vqcc-apache-public-circuits` (,  B, 2026-12-17T00:07:20.590000)
 
 ## 5. [NEEDS.tsv] a concrete reversible-circuit synthesis tool (e-graph/SMT/ANF) that can build an in-place GF(256) syndrome/BM block at Q<=865, T<=317k
 *why:* ALL public components measured and closed; harness can find/verify but cannot GENERATE a decoder — rows 16/26 measured N
