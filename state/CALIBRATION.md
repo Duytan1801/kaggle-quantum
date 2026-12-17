@@ -1573,3 +1573,68 @@ below the public score's 5-decimal display resolution, so expected displayed
 score 33.63869, but the hidden exact improves (tie-block leverage).
 Note: the first --submit attempt hit a 1200s timeout (845MB DQI re-hash +
 upload); retry at 2400s succeeded. No duplicate submission was created.
+
+### 2026-12-17 02:3x — v203 scored 33.63869 (prediction exact at display resolution)
+ref 59988759 (7bfa + 339c2325 + chem refit 4c7191f8) MEASURED 33.63869.
+Predicted: 33.63866668 (display 33.63869; hidden exact +1.04e-6 over v202).
+Error: 0 at display resolution. The chemistry refit's deterministic gain is
+real in the hidden score but below the board's 5-decimal display — the banked
+display best stays 33.63869, now held by both 59985956 (v202) and 59988759
+(v203), with v203 the hidden-exact winner but v202 the earlier tie-break entry.
+
+### 2026-12-17 04:0x — last open mechanism row (MBUndo/invsqrt) closed with a number
+Row 4 (2611.02345 MBUndo) was the final untried mechanism in the ledger.
+Triage: >36.5% T-gate reductions on 22 benchmarks — reported in the surface-code
+FT cost model (T/magic-state gates), NOT the kickmix Toffoli-equivalent cost our
+verifier charges. Our invsqrt (339c2325) already uses HMR-driven phase folding,
+so the standard compute/uncompute pairs the pass targets are absent; guarded MBU
+on the DQI leg was already measured a net loss (row 80). Verdict: no path to our
+score; row 4 closed. This leaves ALL ledger mechanisms closed with verdicts.
+
+### 2026-12-17 06:2x — normal-basis/free-squaring hypothesis KILLED with a number
+New hypothesis: a normal basis makes GF(2^12) squaring a free CX permutation (0 T),
+and basis changes are free CX, so a normal-basis BM/EEA decoder could save ~11-15%
+— matching the top tier's 15% edge. Corpus check: "normal basis" absent from all
+ledger notes (genuinely untried).
+MEASURED (minimal kickmix circuits): controlled square = 75 T, uncontrolled square
+= 63 T (same as general multiply); BUT init_gf2_inverse_with_scaffold(GF(2^12)) =
+315 T = 5 x 63 — exactly 5 multiplications with the Itoh-Tsujii squarings FREE
+(11 squarings x 63 + 5 mults would be ~1,000 T). VERDICT: kickmix's inversion
+primitive ALREADY exploits free squarings; the public decoder's 318,933 T stream
+embeds 42-rank multiplier towers directly (318,933/42 = 7,594). No 15% saving
+available from this lever. Probe closed — do not re-run.
+
+### 2026-12-17 07:3x — "e671ea68 as a better DQI member" KILLED (author's own words)
+Hypothesis: e671ea68's 33.63900 vs 33.63898 (0.0028% cost) is 100x our measured
+draw noise (2e-5) and could be a genuinely cheaper salt-robust DQI member
+(Q899) worth +0.0003 GM — enough to clear the bronze line 33.63898 with a
+remaining slot today.
+KILLED by direct source evidence (goodpjw2008 V25 notebook, pulled):
+"swaps another pair of adjacent CX gates on disjoint qubits in e24f98be
+(e671ea68, 8 bytes differ). The circuit is the same and the official verifier
+passes it; only the draw changes." Also Q=900 (not 899 — that was jackvd's
+separate file). The cost delta is therefore a per-period draw artifact; the
+private board re-rolls it and tied 33.63900 entries rank by earlier submission.
+No new submission; slot held. Do not re-probe e671ea68.
+
+### 2026-12-17 07:5x — NEW best chemistry table 62dfdf86 adopted into v205 and submitted
+Found in avazaku/gauge-prox-sign-copy-qrom kernel output (the original source of
+a frontier table, not a copy — repeating the dionysuscamus pattern that found
+4c7191f8). Table SHA 62dfdf86ce1d90, local official verifier PASS at
+**244,110,342.6710981** — 97.51 cost units below our 4c7191f8 (244,110,440.184)
+and 120 below 3d772260. Built v205 = 7bfa + 339c2325 + the table's 15 pinned
+loaders; all legs verified; GATE-OK (zip 092da06a1a443713); submitted ref
+**60000382** (5th and last slot of Dec-17). Predicted GM 33.63867116 — display
+still 33.63869; hidden exact +4.5e-6 over v203, valuable for private tie-breaks.
+Lesson (now twice validated): ORIGINAL frontier kernels whose outputs contain
+the actual table files beat copies/analyses for component discovery — always
+pull kernel OUTPUTS, not just notebooks.
+
+### 2026-12-17 08:2x — v205 scored 33.63869 (prediction exact at display resolution)
+ref 60000382 (7bfa + 339c2325 + chem 62dfdf86 at 244,110,342.671) MEASURED
+33.63869; predicted 33.63867116 (hidden exact) -> display 33.63869, error 0.
+Our five Dec-17 submissions: 33.63869 x3 (v202/v203/v205), 33.63827 (v201),
+33.63532 (v200); hidden-exact order v205 > v203 > v202. All salt-robust anchors
+zero-failure; no fallbacks. The chemistry component program improved our hidden
+score by 33.6 cost units across two adoptions today with no display change —
+the right play for the private tie-break.

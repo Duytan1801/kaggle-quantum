@@ -1,6 +1,6 @@
 # Model-driven search: github generator evaluator publish Pareto family of DQI decoder circuits trading qubits for Toffolis
 
-run 2026-12-17 01:28:53 (UTC) — `harness/need_search.py`
+run 2026-12-17 08:32:37 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -20,19 +20,22 @@ run 2026-12-17 01:28:53 (UTC) — `harness/need_search.py`
 |
 
 * [BCG-X-Official/dqi](https://github.com/BCG-X-Official/dqi) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  - Implements a **full quantum-circuit realization of DQI**, including a **quantum binary belief-propagation decoder**.
-- Provides a **pipeline from industrial ILPs to max-XORSAT instances**, enabling DQI to tackle real-world optimization tasks.
-- Benchmarks DQI performance against **classical Gurobi
+  Develop a detailed **quantum circuit implementation** of the Decoded Quantum Interferometry (DQI) algorithm using a **quantum version of belief propagation**, a heuristic algorithm for decoding LDPC codes.
 
-* [francescsabater/towards_dqi](https://github.com/francescsabater/towards_dqi) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  3. Develop a detailed **quantum circuit implementation** of the Decoded Quantum Interferometry (DQI) algorithm using a **quantum version of belief propagation**, a heuristic algorithm for decoding LDPC codes.
+- Implements a **full quantum-circuit realization of DQI**, including a **quantum binary beli
 
-- Implements a **full quantum-circuit realization of DQI**, including a **quantum binary b
+* [corcondor/gvqcc](https://github.com/corcondor/gvqcc) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  2026-11-14には、実際の公開 821bf8d157c0 回路を改良し、公式DQI検証コードの102,400ショット検証まで実施しました。大きい回路ファイルは再現スクリプトで取得・生成します。 ... | 平均Toffoli数 | 382115.5671582031 |
+| 反復係数 R | 1.1912604648115832 |
+| ローカルDQIコスト | 359753461767.22644 |
+ ... 元回路の平均Toffoli数382599.9932617188に対し、v2は382115.5671582031で、平均 484.426103515625 Toffoli削減、D
 
 ## Kaggle
 
 ### datasets (20)
 
+* `maksymshkliarevskyi/plantstat-package-statistics-and-automl` (, 138793 B, 2026-12-17T06:24:26.903000)
+  PlantStat
 * `theflatratemovers/ai-authority-estate` (, 28563986 B, 2026-12-16T22:04:49.530000)
   The Flat Rate Movers — AI Authority Estate
 * `theflatratemovers/intent-coverage` (, 35996 B, 2026-12-16T21:55:03.860000)
@@ -71,8 +74,6 @@ run 2026-12-17 01:28:53 (UTC) — `harness/need_search.py`
   Haishoku: Sanzo Wada Color Combinations
 * `generaterealdata/customer-churn-benchmark-known-truth` (, 19964518 B, 2026-11-26T14:25:06.447000)
   Customer Churn Benchmark with Known Ground Truth
-* `zubairhussain786/agentpulse-5g-ai-agent-failure-prediction` (, 2906230 B, 2026-11-26T12:17:04.883000)
-  AgentPulse-5G: AI Agent Failure Prediction
 ### kernels (5)
 
 * `malachiwmoody/vqcc-open-notes` (malachi w moody,  B, 2026-11-04T09:07:10.267000)

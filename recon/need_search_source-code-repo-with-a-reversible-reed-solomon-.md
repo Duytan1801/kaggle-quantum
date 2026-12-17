@@ -1,6 +1,6 @@
 # Model-driven search: source-code repo with a reversible Reed-Solomon decoder generator and exact evaluator to turn into a DQI circuit candidate
 
-run 2026-12-17 01:28:45 (UTC) — `harness/need_search.py`
+run 2026-12-17 08:32:30 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -11,11 +11,11 @@ run 2026-12-17 01:28:45 (UTC) — `harness/need_search.py`
 * [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   This task applies the phase that a Reed–Solomon decoder supplies inside decoded quantum interferometry (DQI). The instance is the optimal polynomial intersection (OPI) instance of Khattar et al. (2025), arXiv:2510.10967. The circuit acts on the 840-qubit syndrome register: 70 field symbols
 
-* [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  This repository provides an implementation of the Decoded Quantum Interferometry (DQI) algorithm originally introduced in arXiv:2408.08292. Detailed implementation choices, performance benchmarks, and extensions are described in our paper "Quantum Circuit Design for Decoded Quantum Interferometry" (
-
 * [MaricelPS/verifiable-quantum-compilation](https://github.com/MaricelPS/verifiable-quantum-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   GitHub - MaricelPS/verifiable-quantum-compilation: Own circuits for the Google Quantum AI verifiable compilation challenge: FeMoCo Hamiltonian compression, 1/√x phasing and a tower-field Reed–Solomon decoder for DQI. Score 2.27.  ... Own circuits for the Google Quantum AI verifiable compilation chal
+
+* [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  This repository provides an implementation of the Decoded Quantum Interferometry (DQI) algorithm originally introduced in arXiv:2408.08292. Detailed implementation choices, performance benchmarks, and extensions are described in our paper "Quantum Circuit Design for Decoded Quantum Interferometry" (
 
 * [xizhuwang/Reed-Solomon-decoder](https://github.com/xizhuwang/Reed-Solomon-decoder) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   This repository contains a de-identified public RTL and software model for a Reed-Solomon protected HBMPIM data path. The public tree intentionally excludes all foundry collateral, memory compiler models, physical-design scripts, signoff decks, generated layout databases, and personal
@@ -29,6 +29,10 @@ run 2026-12-17 01:28:45 (UTC) — `harness/need_search.py`
 
 ### datasets (20)
 
+* `haileycheng/hugging-face-hub-datasets` (, 58468292 B, 2026-12-17T06:07:26.610000)
+  Hugging Face Hub Datasets: Downloads and Licenses
+* `sonika20000002/agentrule-auditor-bench` (, 428136 B, 2026-12-17T03:52:22.877000)
+  AgentRule-Auditor benchmark v1
 * `joelprince1/tetrascribe-data` (, 256613004 B, 2026-12-16T21:11:40.790000)
   TetraScribe: intent to Tetragon policy
 * `receiptmakercompany/state-tax-data` (, 24464 B, 2026-12-16T19:01:04.147000)
@@ -61,14 +65,10 @@ run 2026-12-17 01:28:45 (UTC) — `harness/need_search.py`
   Kable Arduino Sketch-to-Wiring (Adaptive Data)
 * `letrongnhan/trunglam-rq3-evidence` (, 232808 B, 2026-12-10T18:16:55.513000)
   trunglam rq3 evidence
-* `haileycheng/hugging-face-hub-datasets` (, 57142830 B, 2026-12-10T02:14:00.610000)
-  Hugging Face Hub Datasets: Downloads and Licenses
 * `removezero/2026-background-removal-api-and-batch-benchmark` (, 289191 B, 2026-12-09T17:00:50.907000)
   2026 Background Removal API & Batch Benchmark
 * `ltrngnhn/trunglam-rq2-data-20261209` (, 278818 B, 2026-12-09T08:40:31.440000)
   Trung Lam RQ2 Gold-Context Data
-* `noriresearch/verified-edtech-lms-assessment-tools-sample` (, 10811 B, 2026-12-08T06:01:25.390000)
-  Verified Open-Source LMS & Coding Labs
 ### kernels (5)
 
 * `alexchilton/24-94-lb-verified-three-task-portfolio` (alex chilton,  B, 2026-11-15T05:03:20.680000)

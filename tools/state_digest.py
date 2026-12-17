@@ -34,49 +34,25 @@ def main() -> int:
     out = ['# STATE DIGEST — regenerated ' +
            time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime()), '']
 
-    # 1. Where we stand: latest scored submission.
-    try:
-        tab = json.loads((ROOT / 'work/sha_tables/sha_table_v171.txt').read_text())
-        out += ['## Best gated tree', '',
-                '- v171 ref 59728874, COMPLETE **33.63202** (exact public pin).',
-                '- members: ' + ', '.join(f'`{k}` {v[0][:8]}' for k, v in
-                                         sorted(tab['files'].items())
-                                         if k in ('dqi.kmb', 'invsqrt.kmb',
-                                                  'dfthcsos/submission.npz')) +
-                ' (15 matched loaders).', '']
-    except Exception:                                   # noqa: BLE001
-        out += ['## Best gated tree', '- (sha table missing)', '']
-
-    # 2. Measured target arithmetic.
-    out += ['## Priced target', '',
-            '- #4 = 34.62051; gap = **+0.98849 GM**.',
-            '- DQI break-even: meanT <= 316115.87*(900/Q)^2 at R=1.1912604648.',
-            '- #4 needs DQI cost <= ~281e9 (meanT ~289k at Q=900), or '
-            'Q=940 -> T<=289,785, Q=960 -> T<=277,836.',
-            '- R is pinned by the verifier: R=ln2/-ln(0.5+2*sqrt(eps_plus)), '
-            'eps_plus=0.0008660587 at 102,400 shots/log2_delta=-128. No seed/'
-            'salt/batch/byte lever.', '']
-
-    # 3. Closures by measurement — one line each, the numbers that matter.
-    out += ['## Measured closures (do not re-run)', '']
-    for line in [
-        'chemistry: best public component 244,111,036.886 vs ours 244,111,063.569 (1.1e-7).',
-        'invsqrt: best public 60,127.72656 vs ours 60,127.7864 (1e-6); 36q floor.',
-        'DQI family: 889q/383,992-384,349 static T; 877q/482,543 mean T = 1.436x our Q^2T.',
-        'Guarded uncompute d856de9b: 307.62e9 + 2 value errors; 3fb3bafb: 306.42e9 + 1 error.',
-        'Generator helper knob 22->18: 841q/384,072T -> 2.717e11 vs our 2.581e11 (5.1% worse).',
-        'Gate censuses: 0 removable CCX (DQI 49.8M ops; invsqrt 48 dead); 0 conditional conjugates.',
-        'Public component index (926 rows): best-case GM uplift ~7e-4, below our ceiling.',
-        'arXiv/BM decoder 1837q/442k T = 6x wider, 18x costlier; no Pareto point under 865q.',
-    ]:
-        out.append('- ' + line)
-    out.append('')
-
-    # 4. Open work.
-    out += ['## Open', '',
-            '- ONLY gap-spanning route: in-place RS decoder at Q<=865 / T<= ~317k. '
-            'No source in any accessible corpus — user-provided-input blocker in ACTIVE_BUILD.md.',
-            '- Incremental: adopt any public tree above 33.63202 through submit_gate.sh.', '']
+    # 1-4. Current operational state, from the maintained JSON record.
+    cur_path = ROOT / 'work/recon/current_state.json'
+    if cur_path.exists():
+        c = json.loads(cur_path.read_text())
+        out += ['## Best banked score (maintained record)', '',
+                f"- **{c['banked_best']}** banked (refs {', '.join(str(r) for r in c['banked_refs'])}); "
+                f"hidden-exact best {c['hidden_exact_best']}.",
+                '- best trees: ' + '; '.join(c['best_trees']) + '.',
+                f"- rank {c['rank']}/{c['teams']}; leader {c['leader']}; #4 {c['top4']}; "
+                f"gap **+{c['gap_to_top4']} GM**.",
+                '- best members: ' + '; '.join(f'{k}={v}' for k, v in c['best_members'].items()) + '.',
+                f"- as of {c['as_of_utc']}.", '']
+        out += ['## Closed lanes (do not re-run)', '']
+        out += ['- ' + x + '.' for x in c['closed_lanes']]
+        out += ['', '## Next actions', '']
+        out += ['- ' + x + '.' for x in c['next_actions']]
+        out += ['- reset queue (next 00:00 UTC): ' + ' -> '.join(c['reset_queue_dec18']) + '.', '']
+    else:
+        out += ['## Current state', '- work/recon/current_state.json missing — read CALIBRATION.md tail.', '']
 
     # 5. Recon freshness — tells the wake whether to fan out or resume the build.
     asg = ROOT / 'work/recon/recon_assignments.json'

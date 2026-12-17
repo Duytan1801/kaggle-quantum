@@ -1,53 +1,9 @@
-kernel	prvsiyan/quantum-circuit-compilation-visual-guide	2026-12-17 00:17:16	Quantum Circuit Compilation: Visual Guide	prvsiyan	2026-12-17T00:13:52.090000	comp-kernels
-dataset	manwithacat/vqcc-apache-public-circuits	2026-12-17 00:27:33	VQCC public circuits (Apache-2.0)	manwithacat	2026-12-17T00:07:20.590000	search:vqcc
-kernel	leoprovorov/the-unbearable-lightness-of-quantum-circuits	2026-12-16 23:56:53	🪶 The Unbearable Lightness of Quantum Circuits	AlekseiProvorov	2026-12-16T23:56:29.937000	comp-kernels
-kernel	proamari/qcc-field-guide-inside-the-15-angle-loaders	2026-12-16 23:56:53	QCC Field Guide: Inside the 15 Angle Loaders	Marina Afanaseva	2026-12-16T23:50:00.573000	comp-kernels
-kernel	rdaccel/qcc-33-63554-reproduction-kozykappa	2026-12-16 23:56:53	QCC 33.63554 reproduction (kozykappa)	RD_Accel	2026-12-16T23:49:29.580000	comp-kernels
-dataset	rdaccel/qcc-33-63554-bundle-kozykappa	2026-12-16 23:56:54	QCC 33.63554 bundle (kozykappa)	rdaccel	2026-12-16T23:46:06.497000	global-updated
-kernel	manwithacat/the-real-150k-was-the-friends-we-made	2026-12-16 23:56:53	The Real $150K Was the Friends We Made	manwithacat	2026-12-16T23:02:51.353000	comp-kernels
+kernel	atakanaldemir/qcc-cost-surface-and-phase-checks	2026-12-17 09:14:57	QCC: Cost Surface and Phase Checks	Atakan Aldemir	2026-12-17T09:06:57.257000	comp-kernels
+dataset	cosmorin/quantum-sim-linalg-cache-v113	2026-12-17 09:14:58	Quantum Sim Linalg Cache v113 (pinned mirror)	cosmorin	2026-12-17T09:06:24.427000	global-updated
+kernel	caseyjpn20261126/qcc-33-63900-reproduction-with-credits	2026-12-17 09:04:28	QCC 33.63900 Reproduction with Credits	JAZZ	2026-12-17T08:41:56.340000	comp-kernels
+kernel	kalidenaiarys/vqcc-33-63922-lb-seven-controls-direct-dqi	2026-12-17 08:44:01	VQCC 33.63922 LB | Seven Controls + Direct DQI	Kaliden Aiarys	2026-12-17T08:37:31.757000	comp-kernels
 dataset	manwithacat/vqcc-apache-public-picks	2026-12-16 23:44:56	VQCC Apache Public Circuits: Current Picks	manwithacat	2026-12-16T23:01:40.963000	user:manwithacat
-kernel	avazaku/gauge-prox-sign-copy-qrom	2026-12-16 23:56:53	Gauge-Prox + Sign-Copy QROM	Sargis Khachatryan	2026-12-16T22:37:37.033000	comp-kernels
-dataset	prvsiyan/vqcc-frontier-components	2026-12-16 23:45:50	VQCC verified components, V60 and tables	prvsiyan	2026-12-16T21:34:18.887000	user:prvsiyan
-kernel	alexchilton/33-64-lb-which-circuits-survive-private-salt	2026-12-16 23:56:53	33.64 LB | Which Circuits Survive Private Salt?	alex chilton	2026-12-16T20:02:47.363000	comp-kernels
-kernel	kozykappa/vqcc-33-63900-lb-chemistry-refit-1-073e-6	2026-12-16 23:56:53	VQCC | 33.63900 LB | Chemistry Refit +1.073e-6	Kydyrbek Kozykorpesh	2026-12-16T19:19:32.270000	comp-kernels
 kernel	sabreenelkamash/vqcc-slack-step-kink-audit-upstream-ops	2026-12-16 23:46:12	VQCC | Slack Step + Kink Audit (Upstream + Ops)	sabreenelkamash	2026-12-16T19:07:04.307000	user:sabreenelkamash
-kernel	mzishran/google-quantum-ai-quadratic-loader-fusion	2026-12-16 23:45:22	Google Quantum AI | Quadratic Loader Fusion	mzishran	2026-12-16T18:48:44.843000	user:mzishran
-kernel	muhammadahmeddata/kickmix-circuit-tensor-forensics	2026-12-16 23:56:53	Kickmix Circuit & Tensor Forensics	Muhammad Ahmad	2026-12-16T16:40:47.873000	comp-kernels
-dataset	ridhwanhossainafridi/kingston-156q-quantum-error-mitigation	2026-12-16 23:56:57	Kingston-156Q: 156q Quantum Error Mitigation	ridhwanhossainafridi	2026-12-16T16:26:12.717000	search:quantum circuit
-kernel	cosmorin/how-to-reach-33-63898-qcc-reproduction-ladder	2026-12-16 23:56:53	How to Reach 33.63898: QCC Reproduction Ladder	cosmorin	2026-12-16T16:21:04.630000	comp-kernels
-kernel	cosmorin/how-to-reach-33-63898-quantum-circuits-refits	2026-12-16 23:56:53	How to Reach 33.63898: Quantum Circuits Refits	cosmorin	2026-12-16T16:20:40.267000	comp-kernels
-kernel	cosmorin/how-to-reach-33-63898-in-quantum-epsilon-guide	2026-12-16 23:56:53	How to Reach 33.63898 in Quantum: Epsilon Guide	cosmorin	2026-12-16T16:20:19.767000	comp-kernels
-kernel	cosmorin/33-63898-quantum-circuits-verified-chain	2026-12-16 23:56:53	33.63898 | Quantum Circuits: Verified Chain	cosmorin	2026-12-16T16:19:57.500000	comp-kernels
-kernel	dennis6886/qcc-verified-circuit-refit-lab	2026-12-16 23:56:53	QCC | Verified Circuit Refit Lab	奶龙	2026-12-16T15:40:13.133000	comp-kernels
-dataset	pallasrikarthikeya/adaption-quantum-mutation-diagnosis-quantum-prompt	2026-12-16 23:56:57	quantum_mutation_diagnosis & quantum_prompt_templa	pallasrikarthikeya	2026-12-16T15:01:27.583000	search:quantum circuit
-dataset	evgendvorkin/proba-2	2026-12-16 23:56:57	SOL | Quantum Circuit Atlas	evgendvorkin	2026-12-16T14:21:50.430000	search:quantum circuit
-kernel	mizeroluckygall/quantum-circuits-33-63900-one-norm-kink	2026-12-16 23:45:13	Quantum Circuits | 33.63900 One-Norm Kink	mizeroluckygall	2026-12-16T14:12:44.607000	user:mizeroluckygall
-kernel	evgendvorkin/google-quantum-ai-deep-eda-with-analogies	2026-12-16 23:56:53	🧠 Google Quantum AI | Deep EDA with Analogies	Дворкин Евгений Владимирович	2026-12-16T13:49:37.447000	comp-kernels
-kernel	cosmorin/how-to-reach-33-63898-in-quantum-questions	2026-12-16 23:56:53	How to Reach 33.63898 in Quantum: Questions	cosmorin	2026-12-16T13:25:39.953000	comp-kernels
-kernel	cosmorin/how-to-reach-33-63898-in-quantum-reader-q-a	2026-12-16 23:56:53	How to Reach 33.63898 in Quantum: Reader Q&A	cosmorin	2026-12-16T13:25:35.030000	comp-kernels
-kernel	cosmorin/how-to-reach-33-63898-in-quantum-help-desk	2026-12-16 23:56:53	How to Reach 33.63898 in Quantum: Help Desk	cosmorin	2026-12-16T13:23:46.947000	comp-kernels
-kernel	cosmorin/how-to-reach-33-63898-in-quantum-answers	2026-12-16 23:56:53	How to Reach 33.63898 in Quantum: Answers	cosmorin	2026-12-16T13:23:43.933000	comp-kernels
-kernel	cosmorin/how-to-reach-33-63898-in-quantum-q-a-hub	2026-12-16 23:56:53	How to Reach 33.63898 in Quantum: Q&A Hub	cosmorin	2026-12-16T13:23:38.817000	comp-kernels
-kernel	dionysuscamus/qcc-kink-v25-copy	2026-12-16 23:56:53	QCC Kink V25 Copy	Dionysus Camus	2026-12-16T13:07:56.653000	comp-kernels
-kernel	cosmorin/how-to-reach-33-63898-in-quantum-kozykappa	2026-12-16 23:56:53	How to Reach 33.63898 in Quantum: Kozykappa	cosmorin	2026-12-16T12:53:51.327000	comp-kernels
-kernel	cosmorin/how-to-reach-33-63898-in-quantum-some-joint	2026-12-16 23:56:53	How to Reach 33.63898 in Quantum: Some Joint	cosmorin	2026-12-16T12:53:47.217000	comp-kernels
-kernel	cosmorin/how-to-reach-33-63898-in-quantum-gluzdov	2026-12-16 23:56:53	How to Reach 33.63898 in Quantum: Gluzdov	cosmorin	2026-12-16T12:53:44.093000	comp-kernels
-kernel	cosmorin/how-to-reach-33-63898-in-quantum-mrmeows	2026-12-16 23:56:53	How to Reach 33.63898 in Quantum: Mrmeows	cosmorin	2026-12-16T12:53:40.180000	comp-kernels
-kernel	cosmorin/how-to-reach-33-63898-combined-portfolio	2026-12-16 23:56:53	How to Reach 33.63898: Combined Portfolio	cosmorin	2026-12-16T12:53:31.207000	comp-kernels
-kernel	cosmorin/how-to-reach-33-63898-frontier-portfolio	2026-12-16 23:56:53	How to Reach 33.63898: Frontier Portfolio	cosmorin	2026-12-16T12:53:28.367000	comp-kernels
-kernel	cosmorin/how-to-reach-33-63898-in-quantum-heliosli-v58	2026-12-16 23:56:53	How to Reach 33.63898 in Quantum: Heliosli V58	cosmorin	2026-12-16T12:53:24.283000	comp-kernels
-kernel	cosmorin/how-to-reach-33-63898-in-quantum-verified	2026-12-16 23:56:53	How to Reach 33.63898 in Quantum: Verified	cosmorin	2026-12-16T12:53:18.973000	comp-kernels
-kernel	cosmorin/how-to-reach-33-63898-in-quantum-milestone-d	2026-12-16 23:56:53	How to Reach 33.63898 in Quantum: Milestone D	cosmorin	2026-12-16T12:53:14.643000	comp-kernels
-kernel	cosmorin/how-to-reach-33-63898-in-quantum-milestone	2026-12-16 23:56:53	How to Reach 33.63898 in Quantum: Milestone	cosmorin	2026-12-16T12:53:07.297000	comp-kernels
-kernel	cosmorin/how-to-reach-33-63554-in-quantum-reference	2026-12-16 23:56:53	How to Reach 33.63554 in Quantum: Reference	cosmorin	2026-12-16T12:44:29.887000	comp-kernels
-kernel	cosmorin/how-to-reach-33-63554-in-quantum-step-by-step	2026-12-16 23:56:53	How to Reach 33.63554 in Quantum: Step by Step	cosmorin	2026-12-16T12:41:53.020000	comp-kernels
-kernel	cosmorin/how-to-reach-33-63554-in-quantum-from-zero	2026-12-16 23:56:53	How to Reach 33.63554 in Quantum: From Zero	cosmorin	2026-12-16T12:41:32.180000	comp-kernels
-kernel	cosmorin/how-to-reach-33-63554-in-quantum-score-story	2026-12-16 23:56:53	How to Reach 33.63554 in Quantum: Score Story	cosmorin	2026-12-16T12:41:02.897000	comp-kernels
-kernel	cosmorin/how-to-reach-33-63554-in-quantum-in-practice	2026-12-16 23:56:53	How to Reach 33.63554 in Quantum: In Practice	cosmorin	2026-12-16T12:38:27.080000	comp-kernels
-kernel	cosmorin/how-to-reach-33-63554-in-quantum-korean-guide	2026-12-16 23:56:53	How to Reach 33.63554 in Quantum: Korean Guide	cosmorin	2026-12-16T12:38:07.467000	comp-kernels
-kernel	areebbb/qai-beyond-the-quantum-frontier-33-63900	2026-12-16 11:40:53	QAI | Beyond the Quantum Frontier | 33.63900	Areeb Ali	2026-12-16T11:36:20.190000	comp-kernels
-kernel	areebbb/qai-beyond-the-quantum-frontier-33-63898	2026-12-16 11:00:03	QAI | Beyond the Quantum Frontier | 33.63898	Areeb Ali	2026-12-16T10:59:51.510000	comp-kernels
-kernel	kutomiy/vqcc-verify-spectrum-table-3d772260	2026-12-17 01:56:55	VQCC verify spectrum table 3d772260	kutomiy	2026-12-16T04:48:09.423000	user:kutomiy
 kernel	cosmorin/how-to-analyze-why-1-wins-across-6-competitions	2026-12-16 02:42:43	How to Analyze Why #1 Wins Across 6 Competitions	cosmorin	2026-12-16T02:36:57.830000	comp-kernels
 kernel	ozertuu/google-quantum-ai-vqcc-apex-margin-search	2026-12-15 23:49:39	Google Quantum AI VQCC Apex Margin Search	Ertuğrul Özer	2026-12-15T22:47:55.990000	comp-kernels
 kernel	mzishran/google-quantum-ai-chemistry-loader-fusion	2026-12-15 23:49:39	Google Quantum AI | Chemistry Loader Fusion	Mirza Ishran	2026-12-15T19:10:32.383000	comp-kernels
@@ -57,8 +13,6 @@ dataset	hendrichscullen/google-qcc-verifier-atlas-salt-ledger	2026-12-15 23:49:4
 kernel	pablodiegoo/google-quantum-compilation-starter-notebook	2026-12-15 23:49:39	Google Quantum Compilation Starter Notebook	Pablo Diego Pereira	2026-12-15T17:07:40.347000	comp-kernels
 dataset	pablodiegoo/google-quantum-compilation-verified-circuits-atlas	2026-12-15 23:49:45	Google Quantum Verified Circuits Atlas	pablodiegoo	2026-12-15T16:47:15.983000	search:quantum circuit
 kernel	kozykappa/vqcc-33-63898-lb-l1-kink-refinement-6-83e-11	2026-12-15 23:49:39	VQCC | 33.63898 LB | L1 Kink Refinement +6.83e-11	Kydyrbek Kozykorpesh	2026-12-15T15:24:43.013000	comp-kernels
-kernel	cosmorin/how-to-reach-33-63554-quantum-dqi-epsilon-refits	2026-12-16 00:41:57	How to Reach 33.63554: Quantum DQI Epsilon Refits	cosmorin	2026-12-15T15:17:13.377000	user:cosmorin
-kernel	cosmorin/how-to-reach-33-63554-in-quantum-circuits-refits	2026-12-15 23:49:39	How to Reach 33.63554 in Quantum Circuits: Refits	cosmorin	2026-12-15T15:16:42.067000	comp-kernels
 kernel	cosmorin/how-to-reach-33-63554-in-quantum-verified-chain	2026-12-15 23:49:39	How to Reach 33.63554 in Quantum: Verified Chain	cosmorin	2026-12-15T15:16:27.953000	comp-kernels
 kernel	cosmorin/how-to-reach-33-63554-in-quantum-epsilon-guide	2026-12-15 23:49:39	How to Reach 33.63554 in Quantum: Epsilon Guide	cosmorin	2026-12-15T15:16:12.307000	comp-kernels
 kernel	varianceofx/vqcc-projected-decoder-control	2026-12-15 23:39:18	VQCC Projected Decoder Control	varianceofx	2026-12-15T13:39:51.857000	user:varianceofx
@@ -67,7 +21,6 @@ kernel	dionysuscamus/qcc-kink-v23-copy	2026-12-15 23:49:39	QCC Kink V23 Copy	Dio
 kernel	omralinovtllama/vqcc-chemistry-refit-assignment-guard-c-u	2026-12-15 23:49:39	VQCC chemistry refit assignment guard (C&U)	Omralinov Tamerlan	2026-12-15T12:22:14.537000	comp-kernels
 kernel	kozykappa/vqcc-quadratic-flag-parity-optimization	2026-12-15 10:03:23	VQCC | Quadratic Flag & Parity Optimization	Kydyrbek Kozykorpesh	2026-12-15T09:58:11.513000	comp-kernels
 kernel	cosmorin/how-to-analyze-score-gaps-in-quantum-circuits-ja	2026-12-15 09:53:09	How to Analyze Score Gaps in Quantum Circuits JA	cosmorin	2026-12-15T09:48:19.587000	comp-kernels
-kernel	areebbb/qai-beyond-the-quantum-frontier-33-63554	2026-12-15 09:53:09	QAI | Beyond the Quantum Frontier | 33.63554	Areeb Ali	2026-12-15T09:47:50.687000	comp-kernels
 kernel	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-6389	2026-12-15 09:18:28	QCC | Past the One-Norm Kink | LB 33.6389	goodpjw2008	2026-12-15T09:09:12.973000	comp-kernels
 kernel	kalidenaiarys/vqcc-33-63890-lb-seven-controls-quadratic-flag	2026-12-15 09:18:28	VQCC 33.63890 LB | Seven Controls + Quadratic Flag	Kaliden Aiarys	2026-12-15T08:03:22.130000	comp-kernels
 kernel	kalidenaiarys/vqcc-33-63554-lb-seven-controls-dqi-audit	2026-12-15 08:13:19	VQCC | 33.63554 LB | Seven Controls + DQI Audit	Kaliden Aiarys	2026-12-15T08:03:22.130000	comp-kernels
@@ -87,7 +40,6 @@ kernel	mos3santos/quantum-ai-vqcc-33-625	2026-12-14 23:47:50	 Quantum AI VQCC -3
 kernel	zhurunda/vqcc-verified-sota-portfolio	2026-12-14 23:49:42	VQCC Verified SOTA Portfolio	zhurunda	2026-12-14T15:16:31.840000	user:zhurunda
 dataset	zhurunda/vqcc-sota-tracker	2026-12-14 23:49:40	VQCC SOTA & Private-Salt Tracker	zhurunda	2026-12-14T15:16:25.270000	user:zhurunda
 kernel	cosmorin/how-to-reach-33-63341-qcc-reproduction-ladder	2026-12-14 23:59:46	How to Reach 33.63341: QCC Reproduction Ladder	cosmorin	2026-12-14T14:54:46.483000	comp-kernels
-kernel	cosmorin/how-to-reach-33-63341-in-quantum-circuits-refits	2026-12-14 23:59:46	How to Reach 33.63341 in Quantum Circuits: Refits	cosmorin	2026-12-14T14:35:02.613000	comp-kernels
 kernel	cosmorin/how-to-reach-33-63341-in-quantum-epsilon-guide	2026-12-14 23:59:46	How to Reach 33.63341 in Quantum: Epsilon Guide	cosmorin	2026-12-14T14:34:24.397000	comp-kernels
 kernel	cosmorin/how-to-reach-33-63341-in-quantum-verified-chain	2026-12-14 23:59:46	How to Reach 33.63341 in Quantum: Verified Chain	cosmorin	2026-12-14T14:33:37.107000	comp-kernels
 kernel	dionysuscamus/qcc-33-63550-ozertuu-apex-copy	2026-12-14 23:59:46	QCC 33.63550 Ozertuu Apex Copy	Dionysus Camus	2026-12-14T14:10:34.490000	comp-kernels
@@ -186,7 +138,6 @@ kernel	qiuqiuh/qcc-verified-frontier-portfolio	2026-12-12 02:00:45	QCC Verified 
 kernel	rdaccel/qcc-33-62699-reproduction-areebbb	2026-12-12 02:00:45	QCC 33.62699 reproduction (areebbb)	RD_Accel	2026-12-10T05:54:58.630000	comp-kernels
 dataset	rdaccel/qcc-33-62699-bundle-areebbb	2026-12-12 02:00:48	QCC 33.62699 bundle (areebbb)	rdaccel	2026-12-10T05:54:13.197000	search:qcc
 kernel	hmnshudhmn24/google-quantum-ai-verifiable-quantum-circuit	2026-12-12 02:00:45	Google Quantum AI - Verifiable Quantum Circuit	Himanshu Dhiman	2026-12-10T05:51:12.613000	comp-kernels
-kernel	abhirupdas10/vqcp-artifact-validation-and-submission	2026-12-12 02:00:45	VQCP: Artifact Validation and Submission	ABHIRUP DAS	2026-12-10T04:33:42.670000	comp-kernels
 kernel	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-63200	2026-12-10 04:17:47	QCC | Past the One-Norm Kink | LB 33.63200	goodpjw2008	2026-12-10T04:16:03.517000	comp-kernels
 kernel	mizeroluckygall/quantum-circuits-33-6319-3-220-ccx-chem-loader	2026-12-10 04:03:32	Quantum Circuits | 33.6319 3,220-CCX Chem Loader	Mizero Lucky Gall	2026-12-10T03:54:18.737000	comp-kernels
 kernel	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-62699	2026-12-10 02:17:27	QCC | Past the One-Norm Kink | LB 33.62699	goodpjw2008	2026-12-10T02:10:20.813000	comp-kernels
@@ -195,7 +146,6 @@ kernel	maoxin123/qcc-33-625-3-224-ccx-chemistry-loader	2026-12-10 02:07:14	QCC 3
 kernel	jakomina/kickmix-v1	2026-12-10 01:52:54	kickmix-v1	Jacobo Tlacaelel Mina Rodriguez (jako)	2026-12-10T01:43:07.193000	comp-kernels
 kernel	evgendvorkin/spectra-to-structures-deep-eda-molecular-clues	2026-12-10 00:49:15	🧬Spectra to Structures Deep EDA & Molecular Clues	evgendvorkin	2026-12-09T21:27:32.107000	user:evgendvorkin
 kernel	mzishran/google-quantum-ai-verified-loader-refit	2026-12-09 23:56:40	Google Quantum AI | Verified Loader Refit	Mirza Ishran	2026-12-09T17:49:24.373000	comp-kernels
-kernel	mizeroluckygall/quantum-circuits-33-62699-cost-surface-release	2026-12-09 23:56:40	Quantum Circuits | 33.62699 Cost Surface Release	Mizero Lucky Gall	2026-12-09T17:27:51.667000	comp-kernels
 kernel	ozertuu/google-quantum-ai-vqcc-33-62700-sota-apex	2026-12-09 23:56:40	Google Quantum AI VQCC 33.62700 SOTA Apex	Ertuğrul Özer	2026-12-09T16:32:36.697000	comp-kernels
 kernel	ranjeet258/google-quantum-ai	2026-12-09 23:45:59	Google Quantum AI 	ranjeet258	2026-12-09T16:17:39.840000	user:ranjeet258
 kernel	maoxin123/qcc-33-627-3-223-ccx-chemistry-loader	2026-12-09 23:56:40	QCC 33.627 | 3,223-CCX Chemistry Loader	maoxin123	2026-12-09T13:20:07.507000	comp-kernels

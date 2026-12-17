@@ -19,7 +19,9 @@ DRY=0
 # observed salts); the Dec-16 fragile tickets (v195-v198, ce644eb0 family) all
 # drew errors (33.58x) and their bytes were already consumed — never resubmit.
 TICKETS=(
-  "v202|salt-robust anchor, BEST members: 7bfa + 339c2325 (60,094.022, 4/4 local salts + board) + 3d772260. GUARANTEED 33.63867"
+  "v205|BEST STATIC tree: 7bfa + 339c2325 + chem table 62dfdf86 (244,110,342.671). Hidden-exact 33.63867116; displayed 33.63869 (submitted 60000382 2026-12-17)"
+  "v203|prior best static tree: 7bfa + 339c2325 + chem refit 4c7191f8 (244,110,440.184). Hidden-exact 33.63866668; displayed 33.63869 (proven 2026-12-17)"
+  "v202|salt-robust anchor, best members: 7bfa + 339c2325 (60,094.022, 4/4 local salts + board) + 3d772260. GUARANTEED 33.63867"
   "v201|salt-robust anchor: 7bfa + c9d357ce (60,096.264) + 3d772260. Guaranteed 33.63825 (second period draw)"
   "v200|previous anchor: 7bfa + e7528f56 + 3d772260. Guaranteed 33.63533 (third period draw)"
 )

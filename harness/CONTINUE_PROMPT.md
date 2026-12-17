@@ -14,6 +14,8 @@ cat work/recon/active_research.md    # autonomous daemon's findings (runs every 
 cat work/recon/mcp_search.md        # ACTIVE search results — FRESH paper candidates
 cat work/recon/mcp_topics.md        # COMPETITION-FORUM radar — new discussion topics
 cat work/recon/need_sweep.md        # NEED-DRIVEN search: what YOUR queue asked for and what was found
+cat work/recon/deep_read_queue.md   # RANKED deep-read list: claim -> quote -> verifier-contract gate
+cat work/recon/link_graph.md        # CROSS-RESOURCE links: paper <-> component <-> tree <-> score <-> hypothesis
 cat work/harvest/PENDING.tsv          # PUBLIC RELEASES — a SENSOR feeding lanes, capped at 10 rows/wake
 cat work/harvest/TOPICS.tsv            # discussion topics not yet adjudicated (see below)
 cat work/harvest/NEEDS.tsv             # the needs YOU registered for model-driven search
@@ -41,13 +43,23 @@ abstract snippet that decides whether to read it.
    (the watches) and **`work/recon/mcp_topics.md` (new competition-FORUM topics)** FIRST.
 2. Triage with `arxiv.get_abstract` (cheap) → download only what is on-lane →
    read with `arxiv.read_paper_section` / `search_paper_text`.
-3. **A read that yields no number or bound is not a result.** Write the concrete
-   quantity (gate count, ancilla count, asymptotic rate, an optimality bound)
-   and where it applies to our three legs.
-4. Write back the SAME wake: a row in `work/LIT_CACHE.md` (verdict) + deep
-   notes in `work/recon/lit_<topic>_<date>.md`. A paper with a verdict is
-   closed — do not re-read it.
-5. If the search turned up nothing on-lane for your lane, **add a query to
+3. **Read deeply, not by keyword.** Read `work/recon/deep_read_queue.md` FIRST —
+   it ranks the abstract-closed backlog by cross-resource leverage (link graph),
+   verbatim quotes and a verifier-contract gate (`R(eps)·Q²·meanT` with a fixed
+   exact function contract). Take the top on-lane candidate(s) whose
+   `contract` is T/Q/R: download and read the NAMED section (Results / Resource
+   estimates / Method), and extract the number with its VERBATIM quote.
+   `contract=NONE` papers cannot change our score — close them OUT-OF-SCOPE
+   without a download. `work/recon/link_graph.md` shows which paper already
+   links to which component/tree/score/hypothesis — extend that link, do not
+   duplicate it.
+4. **A read that yields no number AND no verbatim quote is not a result.** Write
+   the concrete quantity (gate count, ancilla count, asymptotic rate, bound),
+   the source section, and where it applies to our three legs.
+5. Write back the SAME wake: a row in `work/LIT_CACHE.md` (verdict) + deep
+   notes in `work/recon/lit_<topic>_<date>.md`; re-run `harness/link_graph.py`
+   so the new claim is linked. A paper with a verdict is closed — do not re-read it.
+6. If the search turned up nothing on-lane for your lane, **add a query to
    `harness/mcp_queries.json`** (never edit the search code) so the next wake
    searches harder. A lane with no query is a lane that is not researched.
 6. Only after the literature step, advance the top hypothesis in

@@ -1,6 +1,7 @@
 # GOALS — breakthrough goals + leverage map (agent-maintained)
 
-## Last refresh: 2026-12-06 02:5x UTC — post-v163, strategy pass complete
+## Last refresh: 2026-12-17 05:3x UTC — FINAL MAP (all lanes closed; see tail)
+## Earlier refresh: 2026-12-06 02:5x UTC — post-v163, strategy pass complete
 # Operating point: v163 = 33.62270, rank 870 of 4,274; #4 = 34.16254; gap +0.53984 GM.
 # Best public blend 33.62329 / plateau 33.62344 (RezOps, topic 765274).
 # New #1 Z3C1oherence 35.36103 = +5.2% over public blend; "nothing public explains the gap yet."
@@ -140,3 +141,31 @@ the objective. Only a measured (Q, T) point under the break-even curve counts.
 
 **Binding lesson (unchanged):** only a measured (Q,T) point under the break-even
 curve counts. The 36.4 tier proves such points exist; none is public yet.
+
+## FINAL LEVERAGE MAP (2026-12-17 05:3x UTC) — supersedes everything above
+Banked best **33.63869** (v202/v203; hidden exact 33.63866668), rank ~823/5029;
+leader 36.40105; top-4 36.10; gap **+2.32 GM**. Best members: 7bfa DQI (zero
+failure), 339c2325 invsqrt (60,094.0218), 4c7191f8 chem (244,110,440.184).
+
+**No priced build lane remains.** Every entry above is CLOSED with a measurement:
+1. Multiplier rank <42 (the last build target): FGS plateau — 4 warm epochs stuck
+   at rank 45 (~1M flips each), cold runs converge 136/229; community 100k flips
+   from 42 = nothing. KILLED 2026-12-17.
+2. Chemistry loader: published loaders sit on architecture floors; corrections
+   rank-constrained; 653-row community ledger closed. KILLED.
+3. DQI decoder: 7bfa is the salt-robust anchor; top tier's private 253-259e9
+   decoder has no public source; jackvd parent inputs absent; flip-graph closed.
+4. Invsqrt: 339c2325 is the cheapest known; 36q width floor; MBUndo T-gain is a
+   different cost model. KILLED.
+5. Draw space: 0.85% max spread vs 22% needed for the top tier; R fixed at 1.19126.
+6. All LIT_CACHE mechanism rows carry verdicts (139 rows as of 2026-12-17).
+
+**Remaining EV-positive actions (no synthesis):**
+- Daily 00:00 UTC reset: harness/reset_submit.sh, best static tree first
+  (queue for Dec-18: v203 -> v202 -> v201 -> v200, 4/4 gate-valid).
+- Public-release radar: 10 PENDING rows/wake, verify+gate any new component.
+- Harvest the top teams' generator if published post-deadline (prize rules force
+  generating logic public); that is the only route to the 36 tier known to exist.
+
+Binding lesson: only a measured (Q,T) point under the break-even curve counts.
+None is public; do not re-run a killed lane on new words.

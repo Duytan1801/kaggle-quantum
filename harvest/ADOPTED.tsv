@@ -2586,3 +2586,72 @@ To search for one, try 'kaggle search <query>'.
 2026-12-17 01:28:09	kutomiy/vqcc-verify-spectrum-table-3d772260	research-ledger	independent re-verification of our chem 3d772260 (244,110,462.714) and the ecf0e293 DQI; no component beats ours (invsqrt 60,094.0316 > our 339c2325 60,094.0218)
 2026-12-17 01:28:09	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	research-ledger	large EDA/error-ablation analysis of the known 33.63898 frontier components (3d772260/ecf0e293/60,094.0316); no new component beats ours
 2026-12-17 01:59:14	dionysuscamus/qcc-kozykappa-chem-refit-copy	adopted-knowledge	new chemistry refit table 4c7191f8 (244,110,440.184 local official PASS, -22.53 vs our 3d772260) adopted into gated v203 and submitted as 59988759
+2026-12-17 02:24:39	tyreejones393/phi-quantum-pulses	out-of-scope	radar sweep: generic/off-topic or already-adjudicated public dataset; no component beats our banked best
+2026-12-17 02:24:39	prvsiyan/quantum-circuit-compilation-visual-guide	out-of-scope	radar sweep: generic/off-topic or already-adjudicated public dataset; no component beats our banked best
+2026-12-17 02:24:39	ridhwanhossainafridi/kingston-156q-quantum-error-mitigation	out-of-scope	radar sweep: generic/off-topic or already-adjudicated public dataset; no component beats our banked best
+2026-12-17 02:24:39	pallasrikarthikeya/adaption-quantum-mutation-diagnosis-quantum-prompt	out-of-scope	radar sweep: generic/off-topic or already-adjudicated public dataset; no component beats our banked best
+2026-12-17 02:24:39	manwithacat/vqcc-apache-public-circuits	research-ledger	radar sweep: generic/off-topic or already-adjudicated public dataset; no component beats our banked best
+2026-12-17 03:02:15	kozykappa/vqcc-33-63900-lb-chemistry-refit-1-073e-6	adopted-knowledge	original source of the 4c7191f8 chem refit adopted into v203 via dionysuscamus's verbatim copy (244,110,440.184 local PASS)
+2026-12-17 03:02:15	rdaccel/qcc-33-63554-bundle-kozykappa	research-ledger	old 33.63554 bundle; all components (e7528f5d/e24f98be) worse than our banked 7bfa/339c2325/4c7191f8
+2026-12-17 03:02:15	rdaccel/qcc-33-63554-reproduction-kozykappa	research-ledger	reproduction of the older 33.63554 frontier; no new component
+2026-12-17 03:02:15	cosmorin/how-to-reach-33-63898-quantum-circuits-refits	research-ledger	analysis of the 33.63898 draw-luck tier; no static component beats ours
+2026-12-17 03:02:15	cosmorin/how-to-reach-33-63898-frontier-portfolio	research-ledger	portfolio analysis of known frontier files; no new bytes
+2026-12-17 03:02:15	cosmorin/how-to-reach-33-63898-combined-portfolio	research-ledger	portfolio analysis of known frontier files; no new bytes
+2026-12-17 03:02:15	mizeroluckygall/quantum-circuits-33-63900-one-norm-kink	research-ledger	one-norm kink 33.63900 = lucky draw from commuting CX swaps on e24f98be (adjudicated earlier); no static gain
+2026-12-17 03:02:15	areebbb/qai-beyond-the-quantum-frontier-33-63900	research-ledger	source of the 33.63900 lucky-draw frontier; no component beats our salt-robust anchor+chem refit
+2026-12-17 03:02:15	areebbb/qai-beyond-the-quantum-frontier-33-63898	research-ledger	33.63898 lucky-draw portfolio; no new static component
+2026-12-17 03:02:15	cosmorin/how-to-reach-33-63554-quantum-dqi-epsilon-refits	research-ledger	older 33.63554 DQI epsilon refits; superseded by our anchor program
+2026-12-17 03:11:25	jinusun/vqcc-lb-33-63900-slack-step-kink-audit	research-ledger	33.63900 portfolio uses our chem 4c7191f8 but worse invsqrt eea0b104 (60,094.04 > our 339c2325 60,094.02) and draw-lucky DQI e671ea68; no better static component
+2026-12-17 03:32:54	banany338/vqcc-33-639-explained-circuits-costs-lineage	research-ledger	daemon-pulled explained copy of the current best public triplet (4c7191f8 + eea0b104 60,094.0418 + e671ea68); all components tie or lose to ours (339c2325 60,094.0218, 7bfa anchor); no new mechanism
+2026-12-17 03:43:23	abhirupdas10/vqcp-artifact-validation-and-submission	research-ledger	artifact-validation workflow for competition files; no new circuit component
+2026-12-17 03:43:23	mizeroluckygall/quantum-circuits-33-62699-cost-surface-release	research-ledger	old 33.62699 cost-surface release, superseded by our salt-robust anchor program
+2026-12-17 03:43:23	proamari/qcc-field-guide-inside-the-15-angle-loaders	research-ledger	field guide analysis of known loaders; no new bytes
+2026-12-17 03:43:23	muhammadahmeddata/kickmix-circuit-tensor-forensics	research-ledger	forensic analysis of kickmix tensors; no new component
+2026-12-17 03:43:23	manwithacat/the-real-150k-was-the-friends-we-made	research-ledger	community retrospective; no components
+2026-12-17 03:43:23	evgendvorkin/proba-2	out-of-scope	quantum circuit atlas, no competition components
+2026-12-17 03:43:23	kutomiy/vqcc-verify-spectrum-table-3d772260	research-ledger	already adjudicated: re-verification of our chem 3d772260
+2026-12-17 03:43:23	cosmorin/how-to-reach-33-63554-in-quantum-circuits-refits	research-ledger	older 33.63554 refits, superseded
+2026-12-17 03:43:24	areebbb/qai-beyond-the-quantum-frontier-33-63554	research-ledger	older frontier reproduction, superseded
+2026-12-17 03:43:24	cosmorin/how-to-reach-33-63341-in-quantum-circuits-refits	research-ledger	older frontier analysis, superseded
+2026-12-17 04:42:52	tyreejones393/phi-quantum-pulses	out-of-scope	radar re-list; adjudicated earlier (no component beats our banked best)
+2026-12-17 04:42:52	dennis6886/qcc-verified-circuit-refit-lab	research-ledger	radar re-list; adjudicated earlier (no component beats our banked best)
+2026-12-17 04:42:52	ramprasadatluri/vqcc-verifier-audited-sota-portfolio	research-ledger	radar re-list; adjudicated earlier (no component beats our banked best)
+2026-12-17 04:42:52	tyreejones393/phi-quantum-pulses-scrolls-decoder	out-of-scope	radar re-list; adjudicated earlier (no component beats our banked best)
+2026-12-17 05:34:02	dennis6886/qcc-verified-circuit-refit-lab	research-ledger	radar re-list; adjudicated earlier (no new component beats banked best)
+2026-12-17 05:34:02	banany338/vqcc-33-639-explained-circuits-costs-lineage	research-ledger	radar re-list; adjudicated earlier (no new component beats banked best)
+2026-12-17 05:34:02	dariushafshar/kaggle-board-snapshots-santa-quantum-ntl-ptcg	out-of-scope	radar re-list; adjudicated earlier (no new component beats banked best)
+2026-12-17 05:34:02	dariushafshar/quantum-circuits-silver-line-is-a-113-team-tie	research-ledger	radar re-list; adjudicated earlier (no new component beats banked best)
+2026-12-17 05:34:02	prvsiyan/vqcc-frontier-components	research-ledger	radar re-list; adjudicated earlier (no new component beats banked best)
+2026-12-17 05:51:49	rdaccel/qcc-33-63900-bundle-kozykappa	research-ledger	known kozykappa 33.63900 triple (4c7191f8 + eea0b104 60,094.0418 + draw-lucky e671ea68); all components tie/lose to ours; kernel output access denied (CLI credentials), no new bytes
+2026-12-17 05:51:49	leoprovorov/the-unbearable-lightness-of-quantum-circuits	research-ledger	already adjudicated analysis, no new components
+2026-12-17 05:51:49	evgendvorkin/google-quantum-ai-deep-eda-with-analogies	out-of-scope	EDA analogies, no competition components
+2026-12-17 05:51:49	dionysuscamus/qcc-kink-v25-copy	research-ledger	copy of known V25 kink family, no new bytes
+2026-12-17 06:09:55	rdaccel/qcc-33-63900-reproduction-kozykappa	research-ledger	radar re-list; adjudicated earlier (no new component beats our banked best)
+2026-12-17 06:09:55	evgendvorkin/proba-2	out-of-scope	radar re-list; adjudicated earlier (no new component beats our banked best)
+2026-12-17 06:09:55	evgendvorkin/google-quantum-ai-deep-eda-with-analogies	out-of-scope	radar re-list; adjudicated earlier (no new component beats our banked best)
+2026-12-17 06:09:55	alexchilton/33-64-lb-which-circuits-survive-private-salt	research-ledger	radar re-list; adjudicated earlier (no new component beats our banked best)
+2026-12-17 06:46:57	prvsiyan/quantum-circuit-compilation-visual-guide	out-of-scope	radar re-list; adjudicated earlier (no new component beats banked best)
+2026-12-17 06:46:57	cosmorin/how-to-reach-33-63898-qcc-reproduction-ladder	research-ledger	radar re-list; adjudicated earlier (no new component beats banked best)
+2026-12-17 06:46:57	cosmorin/how-to-reach-33-63898-in-quantum-verified	research-ledger	radar re-list; adjudicated earlier (no new component beats banked best)
+2026-12-17 06:46:57	cosmorin/how-to-reach-33-63898-in-quantum-some-joint	research-ledger	radar re-list; adjudicated earlier (no new component beats banked best)
+2026-12-17 07:09:23	mzishran/google-quantum-ai-quadratic-loader-fusion	research-ledger	radar re-list of the 33.63898-era reproduction/Q&A family; no new component beats our banked best
+2026-12-17 07:09:23	cosmorin/how-to-reach-33-63898-in-quantum-epsilon-guide	research-ledger	radar re-list of the 33.63898-era reproduction/Q&A family; no new component beats our banked best
+2026-12-17 07:09:23	cosmorin/33-63898-quantum-circuits-verified-chain	research-ledger	radar re-list of the 33.63898-era reproduction/Q&A family; no new component beats our banked best
+2026-12-17 07:09:23	cosmorin/how-to-reach-33-63898-in-quantum-questions	research-ledger	radar re-list of the 33.63898-era reproduction/Q&A family; no new component beats our banked best
+2026-12-17 07:09:23	cosmorin/how-to-reach-33-63898-in-quantum-reader-q-a	research-ledger	radar re-list of the 33.63898-era reproduction/Q&A family; no new component beats our banked best
+2026-12-17 07:09:24	cosmorin/how-to-reach-33-63898-in-quantum-help-desk	research-ledger	radar re-list of the 33.63898-era reproduction/Q&A family; no new component beats our banked best
+2026-12-17 07:09:24	cosmorin/how-to-reach-33-63898-in-quantum-answers	research-ledger	radar re-list of the 33.63898-era reproduction/Q&A family; no new component beats our banked best
+2026-12-17 07:09:24	cosmorin/how-to-reach-33-63898-in-quantum-q-a-hub	research-ledger	radar re-list of the 33.63898-era reproduction/Q&A family; no new component beats our banked best
+2026-12-17 07:09:24	cosmorin/how-to-reach-33-63898-in-quantum-kozykappa	research-ledger	radar re-list of the 33.63898-era reproduction/Q&A family; no new component beats our banked best
+2026-12-17 07:09:24	cosmorin/how-to-reach-33-63898-in-quantum-gluzdov	research-ledger	radar re-list of the 33.63898-era reproduction/Q&A family; no new component beats our banked best
+2026-12-17 07:22:03	cosmorin/how-to-reach-33-63898-in-quantum-mrmeows	research-ledger	radar re-list of the older 33.63898/33.63554 reproduction-and-guide family; no new component beats our banked best
+2026-12-17 07:22:03	cosmorin/how-to-reach-33-63898-in-quantum-heliosli-v58	research-ledger	radar re-list of the older 33.63898/33.63554 reproduction-and-guide family; no new component beats our banked best
+2026-12-17 07:22:03	cosmorin/how-to-reach-33-63898-in-quantum-milestone-d	research-ledger	radar re-list of the older 33.63898/33.63554 reproduction-and-guide family; no new component beats our banked best
+2026-12-17 07:22:03	cosmorin/how-to-reach-33-63898-in-quantum-milestone	research-ledger	radar re-list of the older 33.63898/33.63554 reproduction-and-guide family; no new component beats our banked best
+2026-12-17 07:22:03	cosmorin/how-to-reach-33-63554-in-quantum-reference	research-ledger	radar re-list of the older 33.63898/33.63554 reproduction-and-guide family; no new component beats our banked best
+2026-12-17 07:22:03	cosmorin/how-to-reach-33-63554-in-quantum-step-by-step	research-ledger	radar re-list of the older 33.63898/33.63554 reproduction-and-guide family; no new component beats our banked best
+2026-12-17 07:22:03	cosmorin/how-to-reach-33-63554-in-quantum-from-zero	research-ledger	radar re-list of the older 33.63898/33.63554 reproduction-and-guide family; no new component beats our banked best
+2026-12-17 07:22:03	cosmorin/how-to-reach-33-63554-in-quantum-score-story	research-ledger	radar re-list of the older 33.63898/33.63554 reproduction-and-guide family; no new component beats our banked best
+2026-12-17 07:22:03	cosmorin/how-to-reach-33-63554-in-quantum-in-practice	research-ledger	radar re-list of the older 33.63898/33.63554 reproduction-and-guide family; no new component beats our banked best
+2026-12-17 07:22:03	cosmorin/how-to-reach-33-63554-in-quantum-korean-guide	research-ledger	radar re-list of the older 33.63898/33.63554 reproduction-and-guide family; no new component beats our banked best
+2026-12-17 07:47:53	avazaku/gauge-prox-sign-copy-qrom	adopted-knowledge	NEW best chemistry table 62dfdf86 (244,110,342.671 local official PASS, -97.51 vs our 4c7191f8) adopted into gated v205 and submitted as 60000382

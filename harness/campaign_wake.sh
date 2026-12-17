@@ -155,6 +155,21 @@ else
   log "synthesis skipped (harness/synthesize.py missing)"
 fi
 
+# ---- Stage 0.74b: CROSS-RESOURCE LINK GRAPH + RANKED DEEP-READ QUEUE ----------
+# User request 2026-12-17: reading papers is useless unless a claim is linked to
+# the component/tree/score/hypothesis it can change. Elicit-style quote-per-claim
+# + AI-Co-Scientist-style verification gate, both mechanical and wake-local.
+if [ -f "$PROJ/harness/link_graph.py" ]; then
+  timeout 300 python3 "$PROJ/harness/link_graph.py" >>"$LOG" 2>&1 \
+    && log "link graph -> work/recon/link_graph.{json,md}" \
+    || log "link graph FAILED (see $LOG)"
+fi
+if [ -f "$PROJ/harness/deep_read_queue.py" ]; then
+  timeout 300 python3 "$PROJ/harness/deep_read_queue.py" --top 12 >>"$LOG" 2>&1 \
+    && log "deep-read queue -> work/recon/deep_read_queue.md" \
+    || log "deep-read queue FAILED (see $LOG)"
+fi
+
 # ---- Stage 0.75: DENSE STATE DIGEST + FRESHNESS-AWARE RECON FAN-OUT -----------
 # Pattern ported from Mirendil's Lor (https://mirendil.com/lor/): dozens of narrow
 # agents in parallel, while a dense operational context tells each one what the
