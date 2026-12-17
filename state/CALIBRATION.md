@@ -1506,3 +1506,70 @@ Next measurement: the search's best rank. Decision rule: r<=41 => keep searching
 (warm); r<=36 => decoder rebuild + official verification (the +2.1 GM gate);
 search exhausted above 42 => the tower family is a dead end and the seed gets
 recorded as a negative result with the exact search budget.
+
+### 2026-12-17 00:1x — RESET SUBMISSIONS (3/5 slots): v202 -> v201 -> v200
+Submitted per the armed queue:
+| ref | tree | predicted |
+|---|---|---|
+| 59985956 | v202 = 7bfa + 339c2325 + 3d772260 | **33.63867 ± 3e-5** (GUARANTEED anchor, best members) |
+| 59985985 | v201 = 7bfa + c9d357ce + 3d772260 | 33.63825 ± 3e-5 (second draw) |
+| 59986019 | v200 = 7bfa + e7528f56 + 3d772260 | 33.63533 (third draw) |
+All three are salt-robust 7bfa-anchor trees — no fallback expected (7bfa zero
+failures across every observed period). 2 slots remain for fresh drops today.
+Poller: work/recon/reset_scores_1217.log (10-min cadence until all scored).
+
+### 2026-12-17 00:5x — RESET SCORED: ALL 3 PREDICTIONS HIT; NEW BEST BANKED 33.63869
+| ref | tree | predicted | MEASURED | error |
+|---|---|---|---|---|
+| 59985956 | v202 (7bfa + 339c2325 + 3d772260) | 33.63867 ± 3e-5 | **33.63869** | +0.00002 |
+| 59985985 | v201 (7bfa + c9d357ce + 3d772260) | 33.63825 ± 3e-5 | 33.63827 | +0.00002 |
+| 59986019 | v200 (7bfa + e7528f56 + 3d772260) | 33.63533 | 33.63532 | -0.00001 |
+**NEW BEST BANKED: 33.63869 (v202)** — +0.00337 over yesterday's 33.63532, the
+largest banked jump since the anchor program began. The best-member enumeration
+method (enumerate ALL banked salt-robust members with the official verifier,
+recompute composites, gate the best) is fully validated: 3/3 predictions inside
+2e-5. All three trees are 7bfa-anchor salt-robust — zero-failure draws, exactly
+as predicted (no fallbacks).
+Method lesson (now twice-validated): anchor upgrades come from INVENTORY
+ENUMERATION, not new synthesis. The same enumeration found 339c2325 (best
+invsqrt) and c9d357ce before it.
+
+### Salt-model validation from the 3-tree reset (2026-12-17 00:5x)
+The three trees differ ONLY in the invsqrt member (60,094.02 / 60,096.26 /
+60,111.99). Measured board deltas: 33.63869-33.63827 = 0.00042 (predicted from
+the invsqrt ratio: 0.00042 EXACT); 33.63827-33.63532 = 0.00295 (predicted
+0.00293). Per-period draw noise on salt-robust anchors: ~2e-5 GM. The
+guaranteed-anchor model is exact to the 5th decimal — anchor upgrades are
+deterministic bank, not lottery.
+
+### 2026-12-17 01:3x — multiplier FGS lane CLOSED (pre-registered kill: exhausted above 42)
+Prediction (2026-12-16 09:3x): an FGS walk from the verified rank-45 seed (or
+cold) would reach r<=36 => decoder rebuild => +2.1 GM.
+MEASURED (budgets, all verified):
+1. Warm start from the exact rank-45 seed (solver "--continue"): 4 epochs x
+   ~1M flips + ~70k plus-transitions each => BEST STAYED 45 (zero reductions).
+2. Cold start on the tower tensor 0536: 1008 attempts x 1e6 paths => converged 136.
+3. Cold start on the kickmix tensor 0535: 1200 attempts x 8e5 paths => converged 229.
+4. Community (NR-0021): 100k exact transitions from the rank-42 certificate => no rank-41.
+VERDICT: KILLED — the flip-graph neighborhood of GF(2^12) bilinear decompositions
+at ranks 42-45 is a plateau; FGS cannot reach <=41 with these budgets. Also note
+the rank-45 seed is WORSE than the incumbent 42, so even a successful descent to
+42 would not beat the public decoder. The top tier's 253-259e9 gate therefore
+requires a NEW algebra/algorithm (not this search). Lane closed with numbers;
+do not re-run FGS on these tensors.
+Artifacts retained: work/tools/gf12_mult_seed_tower.py (exact 45 seed),
+work/recon/gf12_seed45_tower.json, gf12_basis_map.json, the tower tensor 0536,
+and work/recon/gf12_search/*.log.
+
+### 2026-12-17 02:1x — v203 submitted: chemistry refit 4c7191f8 (hidden-exact upgrade)
+New component found in dionysuscamus's verbatim copy of kozykappa's v25 chem
+refit (PENDING radar row): goodpjw2008 v25 table `4c7191f8` (SHA
+4c7191f8ffbc...e8352), official local verifier PASS at 244,110,440.1842824
+vs our 3d772260's 244,110,462.7139651 — **-22.53 cost units**. Built v203 =
+v202 (7bfa + 339c2325) with the refit table + its 15 pinned loaders; all legs
+re-verified locally; GATE-OK (zip cc10aa793181077d); submitted ref **59988759**.
+Predicted GM = 33.63866668 (+1.04e-6 hidden exact over v202's 33.63866565) —
+below the public score's 5-decimal display resolution, so expected displayed
+score 33.63869, but the hidden exact improves (tie-block leverage).
+Note: the first --submit attempt hit a 1200s timeout (845MB DQI re-hash +
+upload); retry at 2400s succeeded. No duplicate submission was created.

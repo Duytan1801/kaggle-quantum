@@ -1,6 +1,6 @@
 # Model-driven search: source-code repo with a reversible Reed-Solomon decoder generator and exact evaluator to turn into a DQI circuit candidate
 
-run 2026-12-16 10:29:58 (UTC) — `harness/need_search.py`
+run 2026-12-17 01:28:45 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -29,12 +29,16 @@ run 2026-12-16 10:29:58 (UTC) — `harness/need_search.py`
 
 ### datasets (20)
 
-* `joelprince1/tetrascribe-data` (, 246712859 B, 2026-12-16T08:48:27.613000)
+* `joelprince1/tetrascribe-data` (, 256613004 B, 2026-12-16T21:11:40.790000)
   TetraScribe: intent to Tetragon policy
+* `receiptmakercompany/state-tax-data` (, 24464 B, 2026-12-16T19:01:04.147000)
+  Phone Bill, Essentials and Alcohol Taxes by State
 * `aslanahmedov/self-driving-carbehavioural-cloning` (, 18420532 B, 2026-12-16T03:24:41.470000)
   Self Driving Car
 * `haileycheng/llm-evaluation-results-every-eval-ever` (, 1975960 B, 2026-12-16T01:29:56.413000)
   LLM Evaluation Results: Every Eval Ever
+* `albermalikmalber/issue-pilot-dataset` (, 2079837 B, 2026-12-15T21:03:26.713000)
+  Issue Pilot GitHub Issues Dataset
 * `swiftbotlabs/done-check-adapted` (, 4604102 B, 2026-12-15T17:26:57.430000)
   Done Check adapted dataset
 * `artafather/tedx-talks-speaking-pace` (, 300109010 B, 2026-12-15T15:09:09.480000)
@@ -65,10 +69,6 @@ run 2026-12-16 10:29:58 (UTC) — `harness/need_search.py`
   Trung Lam RQ2 Gold-Context Data
 * `noriresearch/verified-edtech-lms-assessment-tools-sample` (, 10811 B, 2026-12-08T06:01:25.390000)
   Verified Open-Source LMS & Coding Labs
-* `bartoszkarski/seventeen-tasks-measurement-code` (, 4204626 B, 2026-12-08T00:05:27.933000)
-  The Same Seventeen Tasks: measurement code
-* `noriresearch/verified-voice-telephony-agents-sample` (, 9571 B, 2026-12-07T13:42:24.183000)
-  AI Voice, WebRTC & Telephony SDKs
 ### kernels (5)
 
 * `alexchilton/24-94-lb-verified-three-task-portfolio` (alex chilton,  B, 2026-11-15T05:03:20.680000)

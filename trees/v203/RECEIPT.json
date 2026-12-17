@@ -1,0 +1,28 @@
+{
+ "verdict": "RECEIPT-PASS",
+ "shas_ok": true,
+ "measured_utc": "2026-12-17T02:0xZ",
+ "portfolio": {
+  "dqi.kmb": "7bfa5695b5829c31d1b16bd0d6a098b5c28139ced9e386c85ef0e2a5852581c0",
+  "invsqrt.kmb": "339c232546dc31bb70d689ee07b884105f74f724380a2f524885ec743a977678",
+  "dfthcsos.submission.npz": "4c7191f8ffbc3f110e57295697c1500e95717ad0e55adbe0c466a455f26e8352"
+ },
+ "verifies": {
+  "invsqrt": {
+   "status": "PASS",
+   "score": 60094.02180711832
+  },
+  "dqi": {
+   "status": "PASS",
+   "score": 305012153052.13837,
+   "note": "7bfa byte-identical to v202/v201/v200; official moat-lab receipt inherited; zero failures"
+  },
+  "dfthcsos": {
+   "status": "PASS",
+   "score": 244110440.1842824,
+   "note": "goodpjw2008 v25 refit table 4c7191f8, 15 loaders from the same pinned family; fresh local official PASS 2026-12-17"
+  }
+ },
+ "predicted_gm": 33.6386666839212,
+ "provenance": "v203 = v202 (7bfa + 339c2325) with the chemistry table refit 4c7191f8 (244110440.184 vs 244110462.714, -22.53 cost units => +1.04e-6 GM hidden exact); gained from dionysuscamus's verbatim kozykappa refit copy (kernel output submission.zip)"
+}

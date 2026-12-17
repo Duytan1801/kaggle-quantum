@@ -1,12 +1,19 @@
 # Model-driven search: chemistry loader product set with nP<=50 products (GM~36.0) on 1219-address/35-bit loader; proven achievable privately (board #1=36.4) but no public construction
 
-run 2026-12-16 10:30:33 (UTC) — `harness/need_search.py`
+run 2026-12-17 01:29:24 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
 *nothing new — every hit is already in `work/LIT_CACHE.md` or the seen-state.*
 
 ## Source repos (github) — generator + evaluator leads
+
+* [Manikeshmk/NP-Hard-Hardware-Solver](https://github.com/Manikeshmk/NP-Hard-Hardware-Solver) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  This project implements a complete hardware-software co-design pipeline that accelerates the solving of NP-Hard combinatorial problems. The hardware side provides parallel FPGA-ready SAT solver logic in Verilog, while the software side offers multiple SAT solving algorithms in Python — DPLL, CDCL, a
+
+* [maxostuzzi/MQ_chemistry](https://github.com/maxostuzzi/MQ_chemistry) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  The optimisation script optimisation.py takes as inputs the integers n , m , q , p
+$n,m,q,p$ which are the number of variables, number of equations, field size and number of blocks for an instance of the MQ problem. Additionally, to reduce the search space, one can indicate by specifying the additio
 
 * [simonbowly/lp-generators](https://github.com/simonbowly/lp-generators) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
       ''' Generating function taking a seed value and producing an instance
@@ -16,16 +23,10 @@ run 2026-12-16 10:30:33 (UTC) — `harness/need_search.py`
     later t
 
 * [automatedchemistry/chemunited-core](https://github.com/automatedchemistry/chemunited-core) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  chemunited-core is the shared schema and runtime-model layer for the ChemUnited stack. It gives downstream packages a consistent way to describe equipment, inter-component connections, internal topology, and unit-aware physical quantities. ... | ComponentMode / ComponentData | Base component contrac
+  chemunited-core is the shared schema and runtime-model layer for the ChemUnited stack. It gives downstream packages a consistent way to describe equipment, inter-component connections, internal topology, and unit-aware physical quantities. ... | chemunited\_core.components | Process equipment models
 
-* [WEIwjr/FactorEQ](https://github.com/WEIwjr/FactorEQ) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  factoreq.sv implements a single equality context with N variables and B variables per factor table. The defaults are N=24, B=5 and the 255-bit BLS12-381 scalar field. Set MODULUS explicitly when changing fields. Inputs are canonical residues in [0, MODULUS). The controller uses 32-bit table indices 
-
-* [Laboratoire-de-Chemoinformatique/ChemographyKit](https://github.com/Laboratoire-de-Chemoinformatique/ChemographyKit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  ChemographyKit is a comprehensive Python library for exploring chemical space and high-dimensional data using Generative Topographic Mapping (GTM). GTM is a probabilistic dimensionality reduction technique that creates non-linear mappings from high-dimensional data spaces to interpretable low-dimens
-
-* [mbzuai-nlp/ChemLab-Assets](https://github.com/mbzuai-nlp/ChemLab-Assets) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  Each asset is one specific commercial instrument, chosen from a survey of 200 instruments and modules used in university chemistry teaching and research, and built from published brochures, manuals and papers. The models reproduce documented behaviour; they are not manufacturer CAD and have not been
+* [CORE-Research-Group/Autocatalytic-Sets-and-Assembly-Theory](https://github.com/CORE-Research-Group/Autocatalytic-Sets-and-Assembly-Theory) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  We are modeling the formation of a complex final product (e.g., 'ABCDEFGH') through a network of reactions that are potentially autocatalytic. The goal is to understand how autocatalysis influences the assembly of such products, particularly in environments with varying levels of catalytic activity.
 
 ## Kaggle
 
@@ -37,7 +38,7 @@ run 2026-12-16 10:30:33 (UTC) — `harness/need_search.py`
   33 QCC V8 members
 * `michaelrustad/vqcc-dfthc-r10-merged-groups` (, 6039510 B, 2026-10-28T08:28:05.167000)
   VQCC DF-THC R10 merged-group factorization
-* `manwithacat/vqcc-apache-public-circuits` (, 14019006283 B, 2026-12-16T04:52:10.200000)
+* `manwithacat/vqcc-apache-public-circuits` (,  B, 2026-12-17T00:07:20.590000)
   VQCC public circuits (Apache-2.0)
 * `rdaccel/qcc-33-63341-bundle-ozertuu` (, 159287209 B, 2026-12-14T07:02:50.987000)
   QCC 33.63341 bundle (ozertuu)
@@ -79,12 +80,12 @@ run 2026-12-16 10:30:33 (UTC) — `harness/need_search.py`
 
 * `alexchilton/24-94-lb-verified-three-task-portfolio` (alex chilton,  B, 2026-11-15T05:03:20.680000)
   24.94 LB: Verified Three-Task Portfolio
-* `alexchilton/33-64-lb-which-circuits-survive-private-salt` (alex chilton,  B, 2026-12-16T02:47:05.673000)
+* `alexchilton/33-64-lb-which-circuits-survive-private-salt` (alex chilton,  B, 2026-12-16T20:02:47.363000)
   33.64 LB | Which Circuits Survive Private Salt?
 * `prvsiyan/verifier-guided-quantum-circuit-optimization` (prvsiyan,  B, 2026-12-10T14:31:17.053000)
   Verifier-Guided Quantum Circuit Optimization
-* `evgendvorkin/google-quantum-ai-deep-eda-with-analogies` (Дворкин Евгений Владимирович,  B, 2026-12-15T16:05:01.247000)
+* `evgendvorkin/google-quantum-ai-deep-eda-with-analogies` (Дворкин Евгений Владимирович,  B, 2026-12-16T13:49:37.447000)
   🧠 Google Quantum AI | Deep EDA with Analogies
-* `manwithacat/the-real-150k-was-the-friends-we-made` (manwithacat,  B, 2026-12-16T03:52:06.287000)
+* `manwithacat/the-real-150k-was-the-friends-we-made` (manwithacat,  B, 2026-12-16T23:02:51.353000)
   The Real $150K Was the Friends We Made
 

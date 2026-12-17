@@ -1,6 +1,6 @@
 # Model-driven search: github generator evaluator publish Pareto family of DQI decoder circuits trading qubits for Toffolis
 
-run 2026-12-16 10:30:06 (UTC) — `harness/need_search.py`
+run 2026-12-17 01:28:53 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -8,37 +8,39 @@ run 2026-12-16 10:30:06 (UTC) — `harness/need_search.py`
 
 ## Source repos (github) — generator + evaluator leads
 
+* [cotrum/BFWHT-DQI](https://github.com/cotrum/BFWHT-DQI) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  The repository contains the complete seven-stage DQI circuit, backend-free exact state calculations, gate-level Qiskit construction, decoder resource accounting, one deterministic example, and focused tests. ... As a representative operation-count estimate, for $n=64$ $n=64$, $m=2^{21}$ $m=2^ {21}$,
+
 * [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  This repository provides an implementation of the Decoded Quantum Interferometry (DQI) algorithm originally introduced in arXiv:2408.08292.  ... # Advanced Qiskit circuit generationcircuit, properties=generate_dqi_circuit ( H=None, # Use None for random matrix generationn=12, m=8, #
+  This repository provides an implementation of the Decoded Quantum Interferometry (DQI) algorithm originally introduced in arXiv:2408.08292. Detailed implementation choices, performance benchmarks, and extensions are described in our paper "Quantum Circuit Design for Decoded Quantum
 
 * [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   The cost of a circuit is its TQ-cost: the executed Toffoli count times the peak number of live qubits. A gate controlled on a classical bit counts at its promoted arity. Clifford gates are free. The evaluator measures both numbers from the op stream. results.jsonl holds the certified values.
 
 |
 
-* [cotrum/BFWHT-DQI](https://github.com/cotrum/BFWHT-DQI) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  The repository contains the complete seven-stage DQI circuit, backend-free exact state calculations, gate-level Qiskit construction, decoder resource accounting, one deterministic example, and focused tests. ... As a representative operation-count estimate, for $n=64$ $n=64$, $m=2^{21}$ $m=2^ {21}$,
-
 * [BCG-X-Official/dqi](https://github.com/BCG-X-Official/dqi) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  Develop a detailed **quantum circuit implementation** of the Decoded Quantum Interferometry (DQI) algorithm using a **quantum version of belief propagation**, a heuristic algorithm for decoding LDPC codes.
+  - Implements a **full quantum-circuit realization of DQI**, including a **quantum binary belief-propagation decoder**.
+- Provides a **pipeline from industrial ILPs to max-XORSAT instances**, enabling DQI to tackle real-world optimization tasks.
+- Benchmarks DQI performance against **classical Gurobi
 
-- Implements a **full quantum-circuit realization of DQI**, including a **quantum binary beli
+* [francescsabater/towards_dqi](https://github.com/francescsabater/towards_dqi) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  3. Develop a detailed **quantum circuit implementation** of the Decoded Quantum Interferometry (DQI) algorithm using a **quantum version of belief propagation**, a heuristic algorithm for decoding LDPC codes.
 
-* [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  Write a Python program that builds a reversible circuit; the arena proves it correct on thousands of random inputs and scores it by Toffolis × qubits. No quantum computer, no dependencies.
-
-Discovering state-of-the-art quantum circuits with large language models (Gu, Kemeny, Yelin and Lukin; Harvard
+- Implements a **full quantum-circuit realization of DQI**, including a **quantum binary b
 
 ## Kaggle
 
 ### datasets (20)
 
-* `joelprince1/tetrascribe-data` (, 246712859 B, 2026-12-16T08:48:27.613000)
-  TetraScribe: intent to Tetragon policy
-* `theflatratemovers/ai-authority-estate` (, 28067553 B, 2026-12-15T23:12:18.463000)
+* `theflatratemovers/ai-authority-estate` (, 28563986 B, 2026-12-16T22:04:49.530000)
   The Flat Rate Movers — AI Authority Estate
-* `theflatratemovers/intent-coverage` (, 35756 B, 2026-12-15T23:06:55.600000)
+* `theflatratemovers/intent-coverage` (, 35996 B, 2026-12-16T21:55:03.860000)
   The Flat Rate Movers — Intent Coverage
+* `joelprince1/tetrascribe-data` (, 256613004 B, 2026-12-16T21:11:40.790000)
+  TetraScribe: intent to Tetragon policy
+* `fotofotograf/structured-ai-image-annotation-framework` (, 210591 B, 2026-12-16T19:09:00.783000)
+  Structured AI Image Annotation Framework
 * `nicholasnassim/california-crash-data` (, 1802735 B, 2026-12-15T17:35:44.727000)
   California Intersection Crashes: The Accident Line
 * `olenadovbenchuk/ai-music-origin-precomputed-embeddings` (, 389359570 B, 2026-12-15T16:19:22.497000)
@@ -71,8 +73,6 @@ Discovering state-of-the-art quantum circuits with large language models (Gu, Ke
   Customer Churn Benchmark with Known Ground Truth
 * `zubairhussain786/agentpulse-5g-ai-agent-failure-prediction` (, 2906230 B, 2026-11-26T12:17:04.883000)
   AgentPulse-5G: AI Agent Failure Prediction
-* `beingrealfrank/us-power-plant-pipeline-eia-860m` (, 1115224 B, 2026-11-24T23:05:28.913000)
-  US Power Plant Pipeline (EIA-860M) - Point in Time
 ### kernels (5)
 
 * `malachiwmoody/vqcc-open-notes` (malachi w moody,  B, 2026-11-04T09:07:10.267000)
@@ -81,8 +81,8 @@ Discovering state-of-the-art quantum circuits with large language models (Gu, Ke
   24.94 LB: Verified Three-Task Portfolio
 * `haoxiangxuexi/exp-206-qc-portfolio24` (suhan,  B, 2026-11-03T03:00:46.477000)
   exp-206-qc-portfolio24
-* `cosmorin/how-to-analyze-why-1-wins-across-6-competitions` (cosmorin,  B, 2026-12-16T02:36:57.830000)
-  How to Analyze Why #1 Wins Across 6 Competitions
 * `kadirov0/the-atlas-of-dead-ends-141-hypotheses-we-tested` (Abdullokh Abdukodirov,  B, 2026-11-25T19:21:30.760000)
   The Atlas of Dead Ends - 141 hypotheses we tested 
+* `malavika2003nair/quantum-7` (EnchantedEuphoria,  B, 2026-11-11T16:51:04.070000)
+  Quantum 7 
 

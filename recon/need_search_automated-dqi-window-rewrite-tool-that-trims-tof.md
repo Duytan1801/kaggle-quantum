@@ -1,6 +1,6 @@
 # Model-driven search: automated DQI window-rewrite tool that trims Toffolis and re-verifies at multiple salts
 
-run 2026-12-16 10:30:13 (UTC) — `harness/need_search.py`
+run 2026-12-17 01:29:01 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -9,20 +9,20 @@ run 2026-12-16 10:30:13 (UTC) — `harness/need_search.py`
 ## Source repos (github) — generator + evaluator leads
 
 * [andigu/uncompute](https://github.com/andigu/uncompute) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  The circuit acts on the 840-qubit syndrome register: 70 field symbols of 12 bits each. On a superposition of syndromes, the basis-state signs become the relative phases that drive the DQI interference.  ... The generator truncates the stream to 6143 bytes and packs it little-endian into 49140
-
-* [manwithacat/vqcc-tools](https://github.com/manwithacat/vqcc-tools) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  Circuit-analysis and chemistry tooling for the Kaggle competition Google Quantum AI – Verifiable Quantum Circuit Compilation (VQCC). The competition scores three fixed tasks compiled to kickmix circuits: invsqrt, dqi and dfthcsos (FeMoCo chemistry). 
-
-- **QHDL** (scripts/qhdl.py + scripts/qhdl\_\*.p
+  This task applies the phase that a Reed–Solomon decoder supplies inside decoded quantum interferometry (DQI). The instance is the optimal polynomial intersection (OPI) instance of Khattar et al. (2025), arXiv:2510.10967. The circuit acts on the 840-qubit syndrome register: 70 field symbols
 
 * [corcondor/gvqcc](https://github.com/corcondor/gvqcc) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   | 平均Toffoli数 | 382115.5671582031 |
 | ローカルDQIコスト | 359753461767.22644 |
 | 信頼度設定 / salt / seed | log2\_delta=-128 / 空文字 / 既定値 | ... 元回路の平均Toffoli数382599.9932617188に対し、v2は382115.5671582031で、平均 484.426103515625 Toffoli削減、DQIコスト0.1266142478%改善 です。内訳は無条件のCCX削減480と、gauge変更による平均4.426103515625です。比較にはv2の通常の回路
 
-* [BankNatchapol/DQI-Circuit](https://github.com/BankNatchapol/DQI-Circuit) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  This repository provides an implementation of the Decoded Quantum Interferometry (DQI) algorithm originally introduced in arXiv:2408.08292. Detailed implementation choices, performance benchmarks, and extensions are described in our paper "Quantum Circuit Design for Decoded Quantum Interferometry" (
+* [manwithacat/vqcc-tools](https://github.com/manwithacat/vqcc-tools) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  The competition scores three fixed tasks compiled to kickmix circuits: invsqrt, dqi and dfthcsos (FeMoCo chemistry). 
+
+- **QHDL** (scripts/qhdl.py + scripts/qhdl\_\*.py): one agent-facing command line that answers questions about a .kmb /.kmx circuit (width peak, executed Toffolis, what a block of o
+
+* [MaricelPS/verifiable-quantum-compilation](https://github.com/MaricelPS/verifiable-quantum-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  Own circuits for the Google Quantum AI verifiable compilation challenge: FeMoCo Hamiltonian compression, 1/√x phasing and a tower-field Reed–Solomon decoder for DQI.  ... The reference computes 1/√x with Newton–Raphson. The replacement normalizes x bit by bit, reads a 256-entry table of piecewise-qu
 
 * [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   Write a Python program that builds a reversible circuit; the arena proves it correct on thousands of random inputs and scores it by Toffolis × qubits. No quantum computer, no dependencies.
@@ -33,16 +33,16 @@ In seven of eight tasks the discovered circuits beat the state of the art in bot
 
 ### datasets (20)
 
-* `manwithacat/vqcc-apache-public-circuits` (, 14019006283 B, 2026-12-16T04:52:10.200000)
+* `manwithacat/vqcc-apache-public-circuits` (,  B, 2026-12-17T00:07:20.590000)
   VQCC public circuits (Apache-2.0)
-* `manwithacat/vqcc-apache-public-picks` (, 173945485 B, 2026-12-16T03:50:56.133000)
+* `manwithacat/vqcc-apache-public-picks` (, 174038587 B, 2026-12-16T23:01:40.963000)
   VQCC Apache Public Circuits: Current Picks
-* `prvsiyan/vqcc-frontier-components` (, 159305218 B, 2026-12-15T17:55:43.110000)
+* `prvsiyan/vqcc-frontier-components` (, 159277094 B, 2026-12-16T21:34:18.887000)
   VQCC verified components, V60 and tables
+* `evgendvorkin/proba-2` (, 159840395 B, 2026-12-16T14:21:50.430000)
+  SOL | Quantum Circuit Atlas
 * `hendrichscullen/google-qcc-verifier-atlas-salt-ledger` (, 438721 B, 2026-12-15T17:49:01.440000)
   Google QCC — Verifier Atlas & Salt Ledger
-* `evgendvorkin/proba-2` (, 159368768 B, 2026-12-15T15:59:52.057000)
-  SOL | Quantum Circuit Atlas
 * `ozertuu/quantum-sim-linalg-cache` (, 159348195 B, 2026-12-15T05:49:33.183000)
   Quantum Sim Linalg Cache
 * `manwithacat/kickmix-engine-wheels` (, 1283183 B, 2026-12-14T08:02:08.137000)

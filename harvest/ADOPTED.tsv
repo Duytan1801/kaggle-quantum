@@ -2583,3 +2583,6 @@ To search for one, try 'kaggle search <query>'.
 2026-12-16 10:50:20	suman12345677/a-minimal-quantum-circuit-decoherence	out-of-scope	radar re-list; adjudicated earlier this day (no new bytes / generic quantum tutorial kernels)
 2026-12-16 10:50:20	suman12345677/quantum-kernel-methods-for-drug-discovery	out-of-scope	radar re-list; adjudicated earlier this day (no new bytes / generic quantum tutorial kernels)
 2026-12-16 10:50:20	ramprasadatluri/vqcc-verifier-audited-sota-portfolio	research-ledger	radar re-list; adjudicated earlier this day (no new bytes / generic quantum tutorial kernels)
+2026-12-17 01:28:09	kutomiy/vqcc-verify-spectrum-table-3d772260	research-ledger	independent re-verification of our chem 3d772260 (244,110,462.714) and the ecf0e293 DQI; no component beats ours (invsqrt 60,094.0316 > our 339c2325 60,094.0218)
+2026-12-17 01:28:09	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	research-ledger	large EDA/error-ablation analysis of the known 33.63898 frontier components (3d772260/ecf0e293/60,094.0316); no new component beats ours
+2026-12-17 01:59:14	dionysuscamus/qcc-kozykappa-chem-refit-copy	adopted-knowledge	new chemistry refit table 4c7191f8 (244,110,440.184 local official PASS, -22.53 vs our 3d772260) adopted into gated v203 and submitted as 59988759
