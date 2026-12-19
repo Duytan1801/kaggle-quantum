@@ -1,6 +1,6 @@
 # Model-driven search: a concrete reversible-circuit synthesis tool (e-graph/SMT/ANF) that can build an in-place GF(256) syndrome/BM block at Q<=865, T<=317k
 
-run 2026-12-17 10:25:03 (UTC) — `harness/need_search.py`
+run 2026-12-19 06:30:12 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -9,35 +9,34 @@ run 2026-12-17 10:25:03 (UTC) — `harness/need_search.py`
 ## Source repos (github) — generator + evaluator leads
 
 * [Flians/eLogic](https://github.com/Flians/eLogic) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  This project implements and compares different approaches for Majority-Inverter Graph (MIG) optimization, including traditional methods and novel e-graph-based techniques. ... conda install -c conda-forge coincbc coin-or-cbc
+  This project implements and compares different approaches for Majority-Inverter Graph (MIG) optimization, including traditional methods and novel e-graph-based techniques. ... - pygraphviz
+- pydot
+- circuitgraph ... --config-setting="--global-option=build_ext" \
+--config-setting="--global-option=-I$
 
-
---config-setting="--global-option=build_ext" \
---config-setting="--global
+* [dmitry-zakablukov/ReversibleLogicGenerator](https://github.com/dmitry-zakablukov/ReversibleLogicGenerator) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  <tr><td colspan="2">synthesis-result</td><td>synthesis-result</td><td>Circuits were added for the 'permanent' function</td><td>11 years ago</td></tr>
+<tr><td colspan="2">test</td><td>test</td><td>Circuits were added for the 'permanent' function</td><td>11 years ago</td></tr>
+<tr><td colspan="2">tool
 
 * [dennisonbertram/reversible-circuit-llm](https://github.com/dennisonbertram/reversible-circuit-llm) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   Training a small, open-source model to do the kind of work the ECDSA.fail secp256k1 point-addition challenge demands: verifier-guided, cost-minimizing synthesis/optimization of reversible quantum circuits under hard correctness constraints (cost = average Toffoli count × peak qubit width; lower is b
 
-* [dmitry-zakablukov/ReversibleLogicGenerator](https://github.com/dmitry-zakablukov/ReversibleLogicGenerator) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  <tr><td colspan="2">synthesis-result</td><td>synthesis-result</td><td>Circuits were added for the 'permanent' function</td><td>11 years ago</td></tr>
-<tr><td colspan="2">tools</td><td>tools</td><td>Python script for counting the number of T gates in a circuit was added</td><td>11 years ago</td></tr>
-
-* [Gy-Hu/E-Syn](https://github.com/Gy-Hu/E-Syn) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  ## Prerequisite
-1. Enter abc directory and run make
-2. Install necessary dependencies in package.txt
-3. Build all the rust project ( s-converter , analyzer , circuitparser , e-rewriter , infix2lisp , lisp2infix ) by enter dir and run cargo build --release
-
-### For alpha version
-1. Convert the circui
-
 * [trailofbits/trailmix](https://github.com/trailofbits/trailmix) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
   This repo synthesizes, simulates, verifies, and validates reversible quantum circuits for elliptic-curve point addition -- the inner loop of Shor's attack on ECDLP -- and scores them against the Google Quantum AI ECC whitepaper's two operating points for one secp256k1 P += Q: <= 1175 logical qubits 
+
+*dropped 1 stale/dead repo hit(s) (verified against the live GitHub API): `Allenjin123/egraph_isa_compiler_codesign` — do NOT enqueue these.*
 
 ## Kaggle
 
 ### datasets (20)
 
+* `studioozk/byo-cad-metal-parts-synthetic-defects` (, 53870744 B, 2026-12-18T15:43:14.247000)
+  BYO-CAD Metal Parts Synthetic Defects
+* `aryanmashalkar/indian-kyc-name-pairs-v4` (, 599835 B, 2026-12-17T16:12:07.963000)
+  Indian KYC name pairs v4
+* `aryanmashalkar/indian-kyc-name-pairs` (, 452653 B, 2026-12-17T13:00:04.157000)
+  Indian KYC Name Pairs (cross-script)
 * `motherofdata/smpd-data` (, 6752907 B, 2026-12-15T14:23:13.967000)
   SMTX Arrest Data
 * `studioozk/industrial-aoi-synthetic-defect-dataset-pcb-smt` (, 108100286 B, 2026-12-15T09:26:46.547000)
@@ -72,12 +71,6 @@ run 2026-12-17 10:25:03 (UTC) — `harness/need_search.py`
   gis-smth-reas-v2
 * `nitirajkulkarni/smtk-stock-performance` (, 596 B, 2024-06-21T18:06:49.637000)
   Dataset: SmartKem, Inc. (SMTK) Stock Performance
-* `nitirajkulkarni/smti-stock-performance` (, 55929 B, 2024-06-21T18:06:40.497000)
-  Dataset: Sanara MedTech Inc. (SMTI) Stock Perfo...
-* `nitirajkulkarni/smtc-stock-performance` (, 156065 B, 2024-06-21T18:06:29.663000)
-  Dataset: Semtech Corporation (SMTC) Stock Perfo...
-* `mauriziocalabrese/soldef-ai-pcb-dataset-for-defect-detection` (, 1178779597 B, 2024-03-05T17:00:59.210000)
-  SolDef_AI: PCB dataset for defect detection
 ### kernels (6)
 
 * `avikdas567/fiat-shamir-quantum-subroutine-spacetime-co-design` (Avik Das,  B, 2026-11-15T18:46:02.507000)

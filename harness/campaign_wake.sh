@@ -183,6 +183,20 @@ if [ -f "$PROJ/harness/frontier_chase.py" ]; then
     || log "frontier chase FAILED (see $LOG)"
 fi
 
+# ---- Stage 0.74d: DREAM-RSI REPLAY-BASED EXPLORATION POLICY -------------------
+# User request 2026-12-19, ported from Zheng et al. 2609.14858v2: the recorded
+# evo discovery history is a replay simulator. Replay candidate policies on it
+# (quality-cost hypervolume - parallelism penalty, Eq. 1), and deploy the best
+# for the next online rollout. Fail-safe: evo_worker falls back to the original
+# source-first FIFO if the policy file is missing/malformed.
+if [ -f "$PROJ/harness/dream_rsi.py" ]; then
+  DRSI_START=$(date +%s)
+  timeout "${DRSI_TIMEOUT:-300}" "$PROJ/work/toolchain/venv/bin/python" \
+    "$PROJ/harness/dream_rsi.py" --apply >>"$LOG" 2>&1 \
+    && log "dream-rsi replay done in $(( $(date +%s) - DRSI_START ))s -> work/recon/dream_rsi.md; policy -> work/evo/replay_policy.json" \
+    || log "dream-rsi replay FAILED (see $LOG) — worker retains prior policy"
+fi
+
 # ---- Stage 0.75: DENSE STATE DIGEST + FRESHNESS-AWARE RECON FAN-OUT -----------
 # Pattern ported from Mirendil's Lor (https://mirendil.com/lor/): dozens of narrow
 # agents in parallel, while a dense operational context tells each one what the

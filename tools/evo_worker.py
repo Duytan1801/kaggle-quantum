@@ -44,6 +44,31 @@ def log(msg: str, fh=None) -> None:
         fh.flush()
 
 
+def replay_order() -> str:
+    """Ordering selected by the Dream-RSI replay stage (harness/dream_rsi.py).
+
+    Fail-safe: any missing/malformed policy file means the historical
+    source-intake-first FIFO ordering, so a bad policy can never stall the lab.
+    """
+    try:
+        p = json.loads(Path('/home/bandoc/Downloads/opencode/work/evo/replay_policy.json').read_text())
+        return str(p.get('order', 'source_first'))
+    except Exception:
+        return 'source_first'
+
+
+# ORDER_SQL maps the paper's programmable exploration policy onto our queue.
+# Leg scores are COSTS (lower is better), hence best_first = ASC.
+ORDER_SQL = {
+    'source_first':  "CASE WHEN mechanism='source-intake' THEN 0 ELSE 1 END, id",
+    'recorded':      'id',
+    'best_first':    'score IS NULL, score ASC, id',
+    'worst_first':   'score IS NULL, score DESC, id',
+    'diverse':       'mechanism, id',
+    'recent_scored': 'score IS NULL, id DESC',
+}
+
+
 def claim(leg: str, con, stale_minutes: int = 240) -> int | None:
     con.execute("BEGIN IMMEDIATE")
     try:
@@ -51,13 +76,15 @@ def claim(leg: str, con, stale_minutes: int = 240) -> int | None:
                                time.localtime(time.time() - stale_minutes * 60))
         con.execute("UPDATE candidates SET status='PROPOSED' WHERE status='RUNNING' AND updated<?",
                     (cutoff,))
-        # 2026-12-08: a pure FIFO queue starved NEW mechanism candidates behind
-        # 743 exhausted invsqrt knob variants -- the lab was busy but made no
-        # progress.  Source-intake candidates (from need_search --source) jump
-        # the queue so a freshly discovered generator is priced THIS cycle.
+        # 2026-12-19: Dream-RSI replay-selected ordering replaces the hardcoded
+        # source-intake-first FIFO (2609.14858v2, Eq. 1).  The default still is
+        # source_first, so behaviour is unchanged until --apply deploys a policy.
+        # Note: `batch`/`stagnation` are replay-only parameters; this process
+        # claims one candidate at a time like a single paper-world worker.
+        order = ORDER_SQL.get(replay_order(), ORDER_SQL['source_first'])
         row = con.execute(
             "SELECT id,name FROM candidates WHERE leg=? AND status='PROPOSED' "
-            "ORDER BY CASE WHEN mechanism='source-intake' THEN 0 ELSE 1 END, id LIMIT 1",
+            f"ORDER BY {order} LIMIT 1",
             (leg,)).fetchone()
         if not row:
             con.commit()

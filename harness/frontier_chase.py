@@ -110,6 +110,32 @@ def verify_leg(kind: str, path: pathlib.Path) -> tuple[bool, float | None]:
         cmd = [str(ROOT / 'work/toolchain/venv/bin/python'), str(VER / 'invsqrt' / 'verify_submission_invsqrt.py'), str(path)]
     elif kind == 'dfthcsos':
         cmd = [str(ROOT / 'work/toolchain/venv/bin/python'), str(VER / 'dfthcsos' / 'verify.py'), str(path)]
+    elif kind == 'dqi':
+        # DOCTRINE: the DQI leg cannot be verified locally — the official
+        # verifier's reference decoder needs ~6 GB/worker and OOMs this box
+        # (2026-12-17: 1-worker 102,400-shot run swapped to death, empty log).
+        # Only the in-kernel moat-lab run counts (two-receipt gate).
+        # Here we measure the CHEAP discriminator — static Toffoli-like count
+        # and instruction count via the unmodified kickmix parser — and report
+        # the candidate as MOAT-ROUTED. compare_static logs the delta vs the
+        # banked anchor 7bfa (T=318933); adoption happens through
+        # work/tools/build_moat_v206_dqi.py-style kernels, never locally.
+        # kickmix.so is compiled for the 3.13 venv — never import it in the
+        # system python that invokes this script (undefined symbol otherwise).
+        code = ('import sys, json; sys.path.insert(0, %r); import kickmix as km; '
+                'c = km.Circuit.from_file(%r, format="kmb"); s = c.operation_statistics(); '
+                'print(json.dumps({"T": getattr(s, "num_toffoli_like", None), '
+                '"n": getattr(s, "num_instructions", None), "Q": c.num_qubits}))'
+                % (str(KICK), str(path)))
+        rc, out = sh([str(ROOT / 'work/toolchain/venv/bin/python'), '-c', code], timeout=900)
+        try:
+            st = json.loads(out[out.find('{'):out.rfind('}') + 1])
+            log(f'    dqi static: T={st["T"]} instr={st["n"]} Q={st["Q"]} '
+                f'(banked 7bfa T=318933) — MOAT-ROUTED: candidate needs an in-kernel '
+                f'moat-lab DQI receipt before any gate')
+        except Exception:
+            log(f'    dqi static parse unavailable ({out[-120:]!r}) — MOAT-ROUTED')
+        return False, None   # never passes locally; adoption goes through the moat gate
     else:
         return False, None
     rc, out = sh(cmd, timeout=1800, env={'PYTHONPATH': f'{KICK}:{VER}'})
@@ -160,7 +186,10 @@ def main() -> int:
             passed, sc = verify_leg(kind, p)
             results[kind] = (passed, sc)
             if not passed:
-                log(f'  {ref}: {kind} FAILED local official verifier — fragile draw, skip')
+                if kind == 'dqi':
+                    log(f'  {ref}: dqi not adopt-able locally (moat receipt required) — skip')
+                else:
+                    log(f'  {ref}: {kind} FAILED local official verifier — fragile draw, skip')
                 ok = False
                 break
             log(f'  {ref}: {kind} PASS {sc}')

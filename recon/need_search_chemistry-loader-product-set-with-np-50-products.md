@@ -1,6 +1,6 @@
 # Model-driven search: chemistry loader product set with nP<=50 products (GM~36.0) on 1219-address/35-bit loader; proven achievable privately (board #1=36.4) but no public construction
 
-run 2026-12-17 10:25:12 (UTC) — `harness/need_search.py`
+run 2026-12-19 06:30:21 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -8,29 +8,24 @@ run 2026-12-17 10:25:12 (UTC) — `harness/need_search.py`
 
 ## Source repos (github) — generator + evaluator leads
 
-* [Manikeshmk/NP-Hard-Hardware-Solver](https://github.com/Manikeshmk/NP-Hard-Hardware-Solver) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  This project implements a complete hardware-software co-design pipeline that accelerates the solving of NP-Hard combinatorial problems. The hardware side provides parallel FPGA-ready SAT solver logic in Verilog, while the software side offers multiple SAT solving algorithms in Python — DPLL, CDCL, a
+* [cwlin4916/BO_experiments](https://github.com/cwlin4916/BO_experiments) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  A physics-informed benchmarking suite for evaluating Bayesian Optimization (BO) algorithms on high-dimensional, sparse chemical formulation problems.
 
-* [simonbowly/lp-generators](https://github.com/simonbowly/lp-generators) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-      ''' Generating function taking a seed value and producing an instance
-    using the constructor method. The decorators used for this function
-    calculate and attach feature and performance data to each generated
-    instance, write each instance to a .tar file so they can be loaded
-    later t
+This repository implements a synthetic data generator based on Scheffé's Quadratic Mixture Models [Scheffé, 1958]. Unlike standard BBOB benchmarks, t
 
 * [automatedchemistry/chemunited-core](https://github.com/automatedchemistry/chemunited-core) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  chemunited-core is the shared schema and runtime-model layer for the ChemUnited stack. It gives downstream packages a consistent way to describe equipment, inter-component connections, internal topology, and unit-aware physical quantities. ... | chemunited\_core.components | Process equipment models
+  chemunited-core is the shared schema and runtime-model layer for the ChemUnited stack. It gives downstream packages a consistent way to describe equipment, inter-component connections, internal topology, and unit-aware physical quantities. ... | ComponentMode / ComponentData | Base component contrac
 
-* [CORE-Research-Group/Autocatalytic-Sets-and-Assembly-Theory](https://github.com/CORE-Research-Group/Autocatalytic-Sets-and-Assembly-Theory) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  We are modeling the formation of a complex final product (e.g., 'ABCDEFGH') through a network of reactions that are potentially autocatalytic. The goal is to understand how autocatalysis influences the assembly of such products, particularly in environments with varying levels of catalytic activity.
+* [loaderzero/GPU-Accelerated-Tox-Vanity-Address-Generator](https://github.com/loaderzero/GPU-Accelerated-Tox-Vanity-Address-Generator) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  It is a heavily modified and enhanced version of a CPU-based generator, featuring a custom OpenCL kernel for massive parallelization.  ... This is a high-performance tool for generating custom vanity addresses using GPU acceleration via OpenCL. It is a heavily modified and enhanced version of a CPU-
 
-* [xiaoyuechen/synth](https://github.com/xiaoyuechen/synth) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  This is a collection of tools for single and multiple constant
-multiplication (SCM and MCM) using shifts and adds.  Generation of
-minimal cost multiplier blocks is NP-complete even for 1 constant.
-Here we provide an optimal cost generator for a single constant <= 19 bits,
-based on reference [4].
-We 
+* [hachmannlab/chemlg](https://github.com/hachmannlab/chemlg) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  ChemLG's genetic algorithm module allows for an optimized growth of a library. That is, a library can be generated such that new members are added to the library only if they conform to a given range of target properties.  ... Even with the user-defined constraints that help eliminate undesired mole
+
+* [NVIDIA/nvalchemi-models](https://github.com/NVIDIA/nvalchemi-models) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
+  ALCHEMI Models provides reimplementations of atomistic models, with support for checkpoint conversion, differentiable calculations and compiled execution.
+
+Your application supplies atomic structures and neighbor lists. ALCHEMI Models supplies the numerical model and the derivatives
 
 ## Kaggle
 
@@ -42,7 +37,7 @@ We
   33 QCC V8 members
 * `michaelrustad/vqcc-dfthc-r10-merged-groups` (, 6039510 B, 2026-10-28T08:28:05.167000)
   VQCC DF-THC R10 merged-group factorization
-* `manwithacat/vqcc-apache-public-circuits` (,  B, 2026-12-17T00:07:20.590000)
+* `manwithacat/vqcc-apache-public-circuits` (,  B, 2026-12-19T05:58:08.207000)
   VQCC public circuits (Apache-2.0)
 * `rdaccel/qcc-33-63341-bundle-ozertuu` (, 159287209 B, 2026-12-14T07:02:50.987000)
   QCC 33.63341 bundle (ozertuu)
@@ -84,12 +79,12 @@ We
 
 * `alexchilton/24-94-lb-verified-three-task-portfolio` (alex chilton,  B, 2026-11-15T05:03:20.680000)
   24.94 LB: Verified Three-Task Portfolio
-* `alexchilton/33-64-lb-which-circuits-survive-private-salt` (alex chilton,  B, 2026-12-17T05:57:00.180000)
+* `alexchilton/33-64-lb-which-circuits-survive-private-salt` (alex chilton,  B, 2026-12-17T13:52:57.950000)
   33.64 LB | Which Circuits Survive Private Salt?
+* `manwithacat/the-real-150k-was-the-friends-we-made` (manwithacat,  B, 2026-12-19T06:13:56.657000)
+  The Real $150K Was the Friends We Made
 * `prvsiyan/verifier-guided-quantum-circuit-optimization` (prvsiyan,  B, 2026-12-10T14:31:17.053000)
   Verifier-Guided Quantum Circuit Optimization
 * `evgendvorkin/google-quantum-ai-deep-eda-with-analogies` (Дворкин Евгений Владимирович,  B, 2026-12-17T05:53:54.817000)
   🧠 Google Quantum AI | Deep EDA with Analogies
-* `manwithacat/the-real-150k-was-the-friends-we-made` (manwithacat,  B, 2026-12-17T10:03:57.507000)
-  The Real $150K Was the Friends We Made
 

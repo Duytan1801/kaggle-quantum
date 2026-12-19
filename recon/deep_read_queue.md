@@ -1,6 +1,6 @@
 # DEEP-READ QUEUE — ranked by cross-resource leverage (regenerated from link_graph.json)
 
-- ledger rows 153; already deep-read 136; on-lane abstract-closed 3
+- ledger rows 164; already deep-read 136; on-lane abstract-closed 3
 - score = 3·bridges + 2·linked-docs + 2·numbers + 3·quotes + 5·contract-gates
 
 ## Top candidates (read the named section; quote every number)

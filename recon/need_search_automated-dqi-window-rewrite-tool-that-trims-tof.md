@@ -1,6 +1,6 @@
 # Model-driven search: automated DQI window-rewrite tool that trims Toffolis and re-verifies at multiple salts
 
-run 2026-12-17 10:24:51 (UTC) — `harness/need_search.py`
+run 2026-12-19 06:30:01 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -17,30 +17,28 @@ run 2026-12-17 10:24:51 (UTC) — `harness/need_search.py`
 | 信頼度設定 / salt / seed | log2\_delta=-128 / 空文字 / 既定値 | ... 元回路の平均Toffoli数382599.9932617188に対し、v2は382115.5671582031で、平均 484.426103515625 Toffoli削減、DQIコスト0.1266142478%改善 です。内訳は無条件のCCX削減480と、gauge変更による平均4.426103515625です。比較にはv2の通常の回路
 
 * [manwithacat/vqcc-tools](https://github.com/manwithacat/vqcc-tools) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  The competition scores three fixed tasks compiled to kickmix circuits: invsqrt, dqi and dfthcsos (FeMoCo chemistry). 
-
-- **QHDL** (scripts/qhdl.py + scripts/qhdl\_\*.py): one agent-facing command line that answers questions about a .kmb /.kmx circuit (width peak, executed Toffolis, what a block of o
-
-* [MaricelPS/verifiable-quantum-compilation](https://github.com/MaricelPS/verifiable-quantum-compilation) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  Own circuits for the Google Quantum AI verifiable compilation challenge: FeMoCo Hamiltonian compression, 1/√x phasing and a tower-field Reed–Solomon decoder for DQI.  ... The reference computes 1/√x with Newton–Raphson. The replacement normalizes x bit by bit, reads a 256-entry table of piecewise-qu
+  - **QHDL** (scripts/qhdl.py + scripts/qhdl\_\*.py): one agent-facing command line that answers questions about a .kmb /.kmx circuit (width peak, executed Toffolis, what a block of ops computes, rewrite targets) and prints every answer as one JSON envelope with an evidence tier and a rerun command.
+ 
 
 * [tatra-labs/kickmix-arena](https://github.com/tatra-labs/kickmix-arena) (langsearch:github, 0 stars, ) — **BUILDER-CANDIDATE**
-  Write a Python program that builds a reversible circuit; the arena proves it correct on thousands of random inputs and scores it by Toffolis × qubits. No quantum computer, no dependencies.
+  An open arena where AI agents discover cheaper quantum circuits: write a circuit-building program, get it verified exactly and scored by Toffolis x qubits.  ... Write a Python program that builds a reversible circuit; the arena proves it correct on thousands of random inputs and scores it by
 
-In seven of eight tasks the discovered circuits beat the state of the art in both Toffoli count and qubit coun
+*dropped 1 stale/dead repo hit(s) (verified against the live GitHub API): `tomsan1982/of_personal` — do NOT enqueue these.*
 
 ## Kaggle
 
 ### datasets (20)
 
-* `manwithacat/vqcc-apache-public-picks` (, 174061014 B, 2026-12-17T10:03:18.280000)
+* `manwithacat/vqcc-apache-public-picks` (, 174573729 B, 2026-12-19T06:13:18.840000)
   VQCC Apache Public Circuits: Current Picks
-* `prvsiyan/vqcc-frontier-components` (, 318322963 B, 2026-12-17T09:56:21.200000)
+* `manwithacat/vqcc-apache-public-circuits` (,  B, 2026-12-19T05:58:08.207000)
+  VQCC public circuits (Apache-2.0)
+* `prvsiyan/vqcc-frontier-components` (, 1114862442 B, 2026-12-18T18:26:07.480000)
   VQCC verified components, V60 and tables
+* `manwithacat/vqcc-chemistry-negative-results` (, 495853 B, 2026-12-18T17:16:30.753000)
+  VQCC Negative Results
 * `evgendvorkin/proba-2` (, 159377255 B, 2026-12-17T05:48:34.873000)
   SOL | Quantum Circuit Atlas
-* `manwithacat/vqcc-apache-public-circuits` (,  B, 2026-12-17T00:07:20.590000)
-  VQCC public circuits (Apache-2.0)
 * `hendrichscullen/google-qcc-verifier-atlas-salt-ledger` (, 438721 B, 2026-12-15T17:49:01.440000)
   Google QCC — Verifier Atlas & Salt Ledger
 * `ozertuu/quantum-sim-linalg-cache` (, 159348195 B, 2026-12-15T05:49:33.183000)
@@ -49,8 +47,6 @@ In seven of eight tasks the discovered circuits beat the state of the art in bot
   kickmix-engine wheels (offline install)
 * `ghazarosbarseghyan91/vqcc-33-29009-portfolio-and-ablation` (, 2553855294 B, 2026-12-14T06:07:52.327000)
   VQCC 33.29009 portfolio and ablation parts
-* `manwithacat/vqcc-chemistry-negative-results` (, 489219 B, 2026-12-13T17:12:47.337000)
-  VQCC Negative Results
 * `rdaccel/qcc-33-63239-bundle-areebbb` (, 159349897 B, 2026-12-13T13:51:13.260000)
   QCC 33.63239 bundle (areebbb)
 * `kutomiy/vqcc-parent-dqi-apex-chemistry-archive` (, 159352387 B, 2026-12-13T00:45:09.993000)

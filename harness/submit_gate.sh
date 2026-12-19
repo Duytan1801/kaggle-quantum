@@ -31,6 +31,12 @@ fail() { echo "GATE-FAIL: $*" >&2; exit 1; }
 [ -f "$TABLE" ] || fail "sha table missing: $TABLE"
 [ -f "$RECEIPT" ] || fail "receipt missing: $RECEIPT"
 
+# Idempotency (2026-12-19): the gate persists submission.zip / SHA_TABLE.json /
+# RECEIPT.json INTO the tree, so a dry run used to poison any later real gate
+# ("EXTRA in tree" -> GATE-FAIL). These three names are never among the 18
+# pinned members; drop them before counting so repeated gate calls work.
+rm -f "$TREE/submission.zip" "$TREE/SHA_TABLE.json" "$TREE/RECEIPT.json"
+
 # 3. receipt verdict
 python3 - "$RECEIPT" <<'EOF' || fail "receipt verdict not PASS"
 import json, sys

@@ -5327,6 +5327,13 @@ and invsqrt 339c2325 are the cheapest known; e671ea68's edge is salt-specific).
 
 ### SYNTHESIS 2026-12-17 10:25 UTC — pre-registered cross-paper hypotheses
 
+> **PRUNING NOTE (2026-12-17 10:5x):** the daemon re-spawns two DEAD templates with fresh
+> random IDs each cycle. 'in-place RS decoder Q<=865 / T<=317k' = sub-900-Q lane, KILLED
+> (register contract fixes 840 syndrome qubits; verdict line ~3481 "NOT BUILDABLE FROM
+> EXISTING PARTS"). 'salt-robust cheap DQI' = COMPLETE (product = 7bfa, banked in v205).
+> 'GF(2) bilinear-rank reduction (H57)' = closed by kickmix-inversion measurement. Do NOT
+> treat the bracketed GM values below as open gaps — GOALS.md is the authoritative map.
+
 - **H-SYN-2603.214-9592** [1.66 GM] bridge 2603.21499 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
 - **H-SYN-2603.298-6649** [1.66 GM] bridge 2603.29894 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
 - **H-SYN-2609.403-2586** [1.66 GM] bridge 2609.40319 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
@@ -5340,3 +5347,218 @@ and invsqrt 339c2325 are the cheapest known; e671ea68's edge is salt-specific).
 - **H-SYN-2612.200-1366** [0.0016 GM] bridge 2612.20052 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
 - **H-SYN-2502.045-6685** [0.0002 GM] bridge 2502.04514 → 'GF(2) bilinear-rank reduction of the chemistry loader product set (H57)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
 - **H-SYN-2612.200-4303** [0.0002 GM] bridge 2612.20052 → 'GF(2) bilinear-rank reduction of the chemistry loader product set (H57)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+
+### 2026-12-17 11:4x — H-V206 (NEW/BUILD): best-of-breed DQI swap e671ea68
+Seven-controls decoder is statically cheaper than 7bfa: T=318,905 vs 318,933 (measured,
+unmodified kickmix parser). Projected +0.00099 GM for e671ea68+339c2325+62dfdf86.
+Kill criteria: moat receipt shows any private-salt error ⇒ fragile ⇒ close (v206 never
+submitted). Success: 8/8 salts PASS 0/0 errors ⇒ RECEIPT-PASS ⇒ submit from Dec-18 queue
+(v206 first, before the v205 re-roll). Status: kernel qcc-moat-v206-dqi pushed, receipt
+pending. Family write-ups: work/recon/lit_kink_family_2026-12-17.md.
+
+### SYNTHESIS 2026-12-19 00:22 UTC — pre-registered cross-paper hypotheses
+
+- **H-SYN-2603.214-4045** [1.66 GM] bridge 2603.21499 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.298-7655** [1.66 GM] bridge 2603.29894 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2609.403-2184** [1.66 GM] bridge 2609.40319 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2610.223-4533** [1.66 GM] bridge 2610.22367 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2611.127-4985** [1.66 GM] bridge 2611.12718 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-2926** [1.66 GM] bridge 2612.20052 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.214-6977** [0.0016 GM] bridge 2603.21499 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.298-8678** [0.0016 GM] bridge 2603.29894 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2609.403-1161** [0.0016 GM] bridge 2609.40319 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2610.223-6364** [0.0016 GM] bridge 2610.22367 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2611.127-6037** [0.0016 GM] bridge 2611.12718 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-1095** [0.0016 GM] bridge 2612.20052 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2502.045-9343** [0.0002 GM] bridge 2502.04514 → 'GF(2) bilinear-rank reduction of the chemistry loader product set (H57)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-2792** [0.0002 GM] bridge 2612.20052 → 'GF(2) bilinear-rank reduction of the chemistry loader product set (H57)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+
+### 2026-12-19 01:0x — H-V208 (NEW/BUILD, SUPERSEDES V206/V207): gauge-refit frontier
+Public claim 33.6431824281 (kozykappa gauge refit). MEASURED: DQI 480869d9 T=318,871
+(−62 vs 7bfa; −28 vs 6c718bf4), chem 6ab007ac 244,110,262.38 PASS at default+3 private
+salts (salt-robust), invsqrt f926b359 60,076.027 default PASS but FAILS private-2/3
+(fragile → NOT adopted). v208 = 480869d9 + 339c2325 + 6ab007ac; projected GM 33.6408549
+(+0.0022). Kill: 8-salt moat receipt shows any DQI error ⇒ close. Success: 8/8 PASS ⇒
+RECEIPT-PASS ⇒ submit_gate + submit TODAY (Dec-19; 5 slots free; last submission 41 h ago).
+Moat kernel qcc-moat-v208-dqi-receipt-480869d9-8-salts pushed; poller
+work/tools/moat_v208_poll.sh. v206/v207 receipts/threads held as fallbacks only.
+
+### 2026-12-19 01:2x — supersession
+H-V206 (e671ea68) and H-V207 (6c718bf4) are SUPERSEDED by H-V208 (480869d9,
+T=318,871 vs 318,905/318,899) plus measured chem improvement. v206 moat kernel errored
+on the dataset mount dir; no adoption. v208 moat kernel v2 RUNNING; receipt builder ready.
+
+### SYNTHESIS 2026-12-19 01:28 UTC — pre-registered cross-paper hypotheses
+
+- **H-SYN-2603.214-7495** [1.66 GM] bridge 2603.21499 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.298-9661** [1.66 GM] bridge 2603.29894 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2609.403-6138** [1.66 GM] bridge 2609.40319 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2610.223-4523** [1.66 GM] bridge 2610.22367 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2611.127-5253** [1.66 GM] bridge 2611.12718 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-8344** [1.66 GM] bridge 2612.20052 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.214-0102** [0.0016 GM] bridge 2603.21499 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.298-7328** [0.0016 GM] bridge 2603.29894 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2609.403-8540** [0.0016 GM] bridge 2609.40319 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2610.223-0584** [0.0016 GM] bridge 2610.22367 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2611.127-2112** [0.0016 GM] bridge 2611.12718 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-1486** [0.0016 GM] bridge 2612.20052 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2502.045-7095** [0.0002 GM] bridge 2502.04514 → 'GF(2) bilinear-rank reduction of the chemistry loader product set (H57)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-9687** [0.0002 GM] bridge 2612.20052 → 'GF(2) bilinear-rank reduction of the chemistry loader product set (H57)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+
+### 2026-12-19 02:0x — H-V208 KILLED; H-V209 opened (pre-registered)
+KILL evidence: moat 8-salt receipt for 480869d9 shows errors at private-1/2/4/5/7
+(all_pass=False; default 304.98e9 lucky, private up to 308.65e9 vs banked 305.01e9).
+No submission. H-V209 = 52c16613 DQI (T=318,855) + 339c2325 + 6ab007ac, projected
+33.64141758 IF salt-clean. Pre-registered kill: >=1 private-salt error. Kit ready
+(work/tools/build_moat_v209_dqi.py, build_receipt_v209.py, dataset qcc-release-v209);
+kernel push next. No-silent-day satisfied by v205 daily re-roll ref 60088675 (PENDING).
+
+### SYNTHESIS 2026-12-19 02:12 UTC — pre-registered cross-paper hypotheses
+
+- **H-SYN-2603.214-1891** [1.66 GM] bridge 2603.21499 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.298-8587** [1.66 GM] bridge 2603.29894 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2609.403-8337** [1.66 GM] bridge 2609.40319 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2610.223-7374** [1.66 GM] bridge 2610.22367 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2611.127-4982** [1.66 GM] bridge 2611.12718 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-3502** [1.66 GM] bridge 2612.20052 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.214-0232** [0.0016 GM] bridge 2603.21499 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.298-6928** [0.0016 GM] bridge 2603.29894 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2609.403-9933** [0.0016 GM] bridge 2609.40319 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2610.223-6250** [0.0016 GM] bridge 2610.22367 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2611.127-8642** [0.0016 GM] bridge 2611.12718 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-4769** [0.0016 GM] bridge 2612.20052 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2502.045-7896** [0.0002 GM] bridge 2502.04514 → 'GF(2) bilinear-rank reduction of the chemistry loader product set (H57)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-7192** [0.0002 GM] bridge 2612.20052 → 'GF(2) bilinear-rank reduction of the chemistry loader product set (H57)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+
+### 2026-12-19 03:1x — H-V209 KILLED; 33.643x family CLOSED; return to steady state
+Kill evidence: moat 8-salt receipt for 52c16613 shows errors at 6/8 salts (default
+304.97e9 lucky; private 306-308.6e9). Pre-registered prediction hit. No submission.
+H-V206 (e671ea68), H-V207 (6c718bf4), H-V208 (480869d9), H-V209 (52c16613) all closed —
+the seven-controls/gauge-refit family cannot beat the banked salt-robust 7bfa anchor.
+Steady state resumes: daily reset/re-roll, radar, frontier chase (moat-routed), 10-row cap.
+
+### SYNTHESIS 2026-12-19 03:26 UTC — pre-registered cross-paper hypotheses
+
+- **H-SYN-2603.214-4250** [1.66 GM] bridge 2603.21499 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.298-4679** [1.66 GM] bridge 2603.29894 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2609.403-0763** [1.66 GM] bridge 2609.40319 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2610.223-6577** [1.66 GM] bridge 2610.22367 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2611.127-1447** [1.66 GM] bridge 2611.12718 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-2462** [1.66 GM] bridge 2612.20052 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.298-5067** [0.0016 GM] bridge 2603.29894 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2609.403-0746** [0.0016 GM] bridge 2609.40319 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2610.223-3002** [0.0016 GM] bridge 2610.22367 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2611.127-8132** [0.0016 GM] bridge 2611.12718 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-2074** [0.0016 GM] bridge 2612.20052 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2502.045-3233** [0.0002 GM] bridge 2502.04514 → 'GF(2) bilinear-rank reduction of the chemistry loader product set (H57)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-7539** [0.0002 GM] bridge 2612.20052 → 'GF(2) bilinear-rank reduction of the chemistry loader product set (H57)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+
+### SYNTHESIS 2026-12-19 03:58 UTC — pre-registered cross-paper hypotheses
+
+- **H-SYN-2603.214-7329** [1.66 GM] bridge 2603.21499 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.298-1308** [1.66 GM] bridge 2603.29894 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2609.403-4485** [1.66 GM] bridge 2609.40319 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2610.223-5832** [1.66 GM] bridge 2610.22367 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2611.127-5711** [1.66 GM] bridge 2611.12718 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-4477** [1.66 GM] bridge 2612.20052 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.214-2042** [0.0016 GM] bridge 2603.21499 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.298-3102** [0.0016 GM] bridge 2603.29894 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2609.403-1972** [0.0016 GM] bridge 2609.40319 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2610.223-1120** [0.0016 GM] bridge 2610.22367 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-2940** [0.0016 GM] bridge 2612.20052 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2502.045-9874** [0.0002 GM] bridge 2502.04514 → 'GF(2) bilinear-rank reduction of the chemistry loader product set (H57)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-9001** [0.0002 GM] bridge 2612.20052 → 'GF(2) bilinear-rank reduction of the chemistry loader product set (H57)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+
+### SYNTHESIS 2026-12-19 04:36 UTC — pre-registered cross-paper hypotheses
+
+- **H-SYN-2603.214-9448** [1.66 GM] bridge 2603.21499 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.298-5320** [1.66 GM] bridge 2603.29894 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2609.403-8604** [1.66 GM] bridge 2609.40319 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2610.223-8923** [1.66 GM] bridge 2610.22367 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2611.127-5402** [1.66 GM] bridge 2611.12718 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-5626** [1.66 GM] bridge 2612.20052 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.214-5697** [0.0016 GM] bridge 2603.21499 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.298-9296** [0.0016 GM] bridge 2603.29894 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2609.403-7349** [0.0016 GM] bridge 2609.40319 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2610.223-2969** [0.0016 GM] bridge 2610.22367 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2611.127-1357** [0.0016 GM] bridge 2611.12718 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-1581** [0.0016 GM] bridge 2612.20052 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2502.045-5663** [0.0002 GM] bridge 2502.04514 → 'GF(2) bilinear-rank reduction of the chemistry loader product set (H57)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-2713** [0.0002 GM] bridge 2612.20052 → 'GF(2) bilinear-rank reduction of the chemistry loader product set (H57)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+
+### SYNTHESIS 2026-12-19 05:06 UTC — pre-registered cross-paper hypotheses
+
+- **H-SYN-2603.214-0927** [1.66 GM] bridge 2603.21499 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.298-9572** [1.66 GM] bridge 2603.29894 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2609.403-9162** [1.66 GM] bridge 2609.40319 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2610.223-9175** [1.66 GM] bridge 2610.22367 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2611.127-3212** [1.66 GM] bridge 2611.12718 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-7796** [1.66 GM] bridge 2612.20052 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.214-4597** [0.0016 GM] bridge 2603.21499 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.298-6799** [0.0016 GM] bridge 2603.29894 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2609.403-7209** [0.0016 GM] bridge 2609.40319 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2610.223-7196** [0.0016 GM] bridge 2610.22367 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2611.127-0393** [0.0016 GM] bridge 2611.12718 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-8506** [0.0016 GM] bridge 2612.20052 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2502.045-2258** [0.0002 GM] bridge 2502.04514 → 'GF(2) bilinear-rank reduction of the chemistry loader product set (H57)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-7973** [0.0002 GM] bridge 2612.20052 → 'GF(2) bilinear-rank reduction of the chemistry loader product set (H57)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+
+### SYNTHESIS 2026-12-19 05:29 UTC — pre-registered cross-paper hypotheses
+
+- **H-SYN-2603.214-4041** [1.66 GM] bridge 2603.21499 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.298-3693** [1.66 GM] bridge 2603.29894 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2609.403-0175** [1.66 GM] bridge 2609.40319 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2610.223-0929** [1.66 GM] bridge 2610.22367 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2611.127-0465** [1.66 GM] bridge 2611.12718 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-5761** [1.66 GM] bridge 2612.20052 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.214-9706** [0.0016 GM] bridge 2603.21499 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.298-5475** [0.0016 GM] bridge 2603.29894 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2609.403-8392** [0.0016 GM] bridge 2609.40319 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2611.127-8682** [0.0016 GM] bridge 2611.12718 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-3979** [0.0016 GM] bridge 2612.20052 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2502.045-1483** [0.0002 GM] bridge 2502.04514 → 'GF(2) bilinear-rank reduction of the chemistry loader product set (H57)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-2011** [0.0002 GM] bridge 2612.20052 → 'GF(2) bilinear-rank reduction of the chemistry loader product set (H57)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+
+### SYNTHESIS 2026-12-19 06:06 UTC — pre-registered cross-paper hypotheses
+
+- **H-SYN-2603.214-8856** [1.66 GM] bridge 2603.21499 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.298-6845** [1.66 GM] bridge 2603.29894 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2609.403-7997** [1.66 GM] bridge 2609.40319 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2610.223-3963** [1.66 GM] bridge 2610.22367 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2611.127-5189** [1.66 GM] bridge 2611.12718 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-2679** [1.66 GM] bridge 2612.20052 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.214-7025** [0.0016 GM] bridge 2603.21499 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.298-8228** [0.0016 GM] bridge 2603.29894 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2609.403-8824** [0.0016 GM] bridge 2609.40319 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2610.223-7071** [0.0016 GM] bridge 2610.22367 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2611.127-0693** [0.0016 GM] bridge 2611.12718 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-3203** [0.0016 GM] bridge 2612.20052 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2502.045-8470** [0.0002 GM] bridge 2502.04514 → 'GF(2) bilinear-rank reduction of the chemistry loader product set (H57)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-7977** [0.0002 GM] bridge 2612.20052 → 'GF(2) bilinear-rank reduction of the chemistry loader product set (H57)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+
+### SYNTHESIS 2026-12-19 06:30 UTC — pre-registered cross-paper hypotheses
+
+- **H-SYN-2603.214-1787** [1.66 GM] bridge 2603.21499 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.298-2245** [1.66 GM] bridge 2603.29894 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2609.403-8697** [1.66 GM] bridge 2609.40319 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2610.223-9500** [1.66 GM] bridge 2610.22367 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2611.127-9143** [1.66 GM] bridge 2611.12718 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-4563** [1.66 GM] bridge 2612.20052 → 'in-place RS decoder Q<=865 / T<=317k'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.214-0608** [0.0016 GM] bridge 2603.21499 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2603.298-7256** [0.0016 GM] bridge 2603.29894 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2609.403-3697** [0.0016 GM] bridge 2609.40319 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2610.223-0001** [0.0016 GM] bridge 2610.22367 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2611.127-8764** [0.0016 GM] bridge 2611.12718 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-4253** [0.0016 GM] bridge 2612.20052 → 'salt-robust cheap DQI (byte-distinct daily tickets)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2502.045-2166** [0.0002 GM] bridge 2502.04514 → 'GF(2) bilinear-rank reduction of the chemistry loader product set (H57)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+- **H-SYN-2612.200-2728** [0.0002 GM] bridge 2612.20052 → 'GF(2) bilinear-rank reduction of the chemistry loader product set (H57)'. Success = built artifact passing the local official verifier, beating the lane best; kill = no model-passing candidate in 500 proposals. See work/recon/synthesis_queue.md.
+
+### 2026-12-19 06:5x — HARNESS FIX (user request): Dream-RSI replay stage
+Ported 2609.14858v2 as harness/dream_rsi.py (Stage 0.74d) + policy-aware
+evo_worker.claim() + work/evo/replay_policy.json. Replay worlds = recorded
+per-leg attempt chains (our evo parent_id is NULL for all rows); leg scores are
+costs, so quality=(worst-cost)/(worst-best); Eq. (1) hypervolume minus
+lambda*rounds/call with rho sweep. First replay: 0.9075 -> 0.9333; deployed
+order unchanged (source_first), so no worker regression. Pre-registered
+verification in CALIBRATION (yield per 100 calls, 24 h). LIT_CACHE row 151 +
+lit_dream_rsi_2026-12-19.md. This is a harness improvement, NOT a score lane.

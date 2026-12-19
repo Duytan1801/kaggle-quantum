@@ -2659,3 +2659,107 @@ To search for one, try 'kaggle search <query>'.
 2026-12-17 10:24:22	cosmorin/how-to-reach-33-63926-in-quantum-direct-dqi	research-ledger	33.63926 uses de246c DQI (fragile, fails local at 3 salts); no better static component; output submission.zip not generated
 2026-12-17 10:45:56	zhk567/vqcc-33-63922-chemistry-refit-fork	research-ledger	chase-checked: invsqrt 8dddc177 (60,094.0018) and DQI 6c718bf4 both fragile at salts; no better static component than banked best
 2026-12-17 10:45:56	ghazarosbarseghyan91/vqcc-eda-errors-ablation-explainability-etc	research-ledger	chase-checked: invsqrt 8dddc177 (60,094.0018) and DQI 6c718bf4 both fragile at salts; no better static component than banked best
+2026-12-17 10:47:52	cosmorin/quantum-sim-linalg-cache-v113	research-ledger	linalg cache pinned mirror: kernels.get denied on pull, ds_scan found 0 trees/0 artifacts; tooling dataset, no submission components
+2026-12-17 10:50:30	kalidenaiarys/vqcc-33-63922-lb-seven-controls-direct-dqi	research-ledger	chase-verified 2026-12-17 09:50: no 18-file tree in kernel output; claimed 33.63922 rides fragile 6c718bf4-family DQI (fails at salts locally); no adoptable component
+2026-12-17 11:04:45	cosmorin/how-to-analyze-why-1-wins-across-6-competitions	research-ledger	kernel unpullable (kernels.get denied, not in user listing); title-level triage only
+2026-12-17 11:04:45	caseyjpn20261126/qcc-33-63900-reproduction-with-credits	research-ledger	IN FLIGHT: tree e671ea68+eea0b104+4c7191f8 pulled; invsqrt PASS 60094.0316 (worse than our 339c2325 60094.0218); chem 4c7191f8 known 244110440.184 (worse than our 62dfdf86); DQI e671ea68 default-salt 1-worker verify running
+2026-12-17 11:06:07	kuzija/quantum-circuit-compilation-score-economics	adopted-knowledge	score-model EDA: zero-failure decoder still has eps+ ~8.7e-4 (intrinsic floor); rotation charges Toffoli-equiv; tradeoff thresholds 0.46% T / 0.23% Q for rare-failure decoders
+2026-12-17 11:08:18	ozertuu/google-quantum-ai-vqcc-apex-margin-search	research-ledger	margin-search EDA of the 33.63554 chain (below our banked 33.63869); no tree, no component; notes local salt estimates differ from public scores
+2026-12-17 11:08:18	hendrichscullen/qcc-verifier-anatomy-cost-salt-eda	research-ledger	small derivative EDA of the (unpullable) atlas-salt-ledger kernel; one takeaway: local salt='' PASS does not guarantee a private-board pass — matches our fragile-draw doctrine
+2026-12-17 11:08:29	cosmorin/how-to-reach-33-63554-in-quantum-verified-chain	research-ledger	verified chain write-up at 33.63554, below banked 33.63869; no new component
+2026-12-17 11:08:30	cosmorin/how-to-reach-33-63554-in-quantum-epsilon-guide	research-ledger	epsilon-guide companion to the 33.63554 chain, below banked
+2026-12-17 11:08:30	cosmorin/how-to-analyze-score-gaps-in-quantum-circuits-ja	research-ledger	JA-language score-gap analysis, no tree
+2026-12-17 11:31:15	mizeroluckygall/quantum-circuits-33-63898-l1-kink-refine	research-ledger	seven-controls family (e671ea68+eea0b104+6deee374): MEASURED static T=318905 (-28 vs 7bfa 318933) so their DQI edge is real but small; their inv+chem deficits exceed it, family composite cannot tie our banked; best-of-breed v206 (e671ea68+339c2325+62dfdf86) assembled, moat receipt pending (kernel qcc-moat-v206-dqi)
+2026-12-17 11:31:15	kozykappa/vqcc-33-63898-lb-l1-kink-refinement-6-83e-11	research-ledger	seven-controls family (e671ea68+eea0b104+6deee374): MEASURED static T=318905 (-28 vs 7bfa 318933) so their DQI edge is real but small; their inv+chem deficits exceed it, family composite cannot tie our banked; best-of-breed v206 (e671ea68+339c2325+62dfdf86) assembled, moat receipt pending (kernel qcc-moat-v206-dqi)
+2026-12-17 11:31:15	dionysuscamus/qcc-kink-v23-copy	research-ledger	seven-controls family (e671ea68+eea0b104+6deee374): MEASURED static T=318905 (-28 vs 7bfa 318933) so their DQI edge is real but small; their inv+chem deficits exceed it, family composite cannot tie our banked; best-of-breed v206 (e671ea68+339c2325+62dfdf86) assembled, moat receipt pending (kernel qcc-moat-v206-dqi)
+2026-12-19 01:18:22	kozykappa/vqcc-33-6431824281-lb-gauge-refit-2-4e-6	adopted-knowledge	ALL 3 legs MEASURED: dqi 480869d9 static T=318871 (-62 vs our 7bfa 318933), invsqrt f926b359 PASS 60076.0269 at default but FAILS private-2/3 (fragile — not adopted), chem 6ab007ac PASS 244110262.38 at default+3 private salts (salt-robust — ADOPTED). v208 = 480869d9 + our salt-robust 339c2325 + 6ab007ac; projected GM 33.6408549 (+0.0022); moat kernel qcc-moat-v208-dqi-receipt-480869d9-8-salts pushed
+2026-12-19 01:18:22	rdaccel/qcc-33-63922-reproduction-cosmorin	research-ledger	reproduction/re-publish of already-measured frontiers; no component beats v208 members
+2026-12-19 01:18:22	kutomiy/vqcc-table-62dfdf86-archive-59a2e32f	research-ledger	reproduction/re-publish of already-measured frontiers; no component beats v208 members
+2026-12-19 01:19:39	tyreejones393/phi-quantum-pulses	research-ledger	dataset downloaded, ds_scan 0 trees/0 artifacts; not a submission component
+2026-12-19 01:19:39	ramprasadatluri/vqcc-verifier-audited-sota-portfolio	research-ledger	V13 portfolio claim 33.64347+ is a draw variant of the kozykappa gauge-refit components already measured (v208 lane); no new SHA
+2026-12-19 01:19:39	practricia/qcc-v8-public-frontier-cache-2026-12-18	research-ledger	small frontier-cache notebook, no new component beyond v208 members
+2026-12-19 01:19:39	varianceofx/vqcc-spectral-margin-refit	research-ledger	analysis of the 33.63922 family; chem 244110462 restated, no better component than v208
+2026-12-19 01:19:39	manwithacat/vqcc-negative-results	adopted-knowledge	negative-results ledger, knowledge only; no tree
+2026-12-19 01:19:39	thomasgamet/quantum-attempt-reset	research-ledger	reset attempt, no tree or component
+2026-12-19 01:19:39	techtech69/qcc-28-23765-reproducible-circuit-compilation	research-ledger	public score 28.23765 far below banked 33.63869; no adoptable component
+2026-12-19 02:08:59	dionysuscamus/qcc-33-64370-clean-recombination	research-ledger	MEASURED: DQI 52c16613 static T=318855 (-78 vs banked 7bfa, -16 vs v208's 480869d9) — adopted as H-V209 best-of-breed candidate; their invsqrt f926b359 fails private-2/3 (fragile, rejected), chem 4c7191f8 = 244110440.184 worse than our 6ab007ac; family salt fragility pattern from v208 receipt (errors at 5/8 salts) — v209 8-salt receipt running
+2026-12-19 02:08:59	banany338/vqcc-33-643-explained-circuits-costs-lineage	research-ledger	explainer of the 33.643x lineage; no new component, all constituent legs measured in v208/v209
+2026-12-19 02:10:35	aamod06/vqcc-salt-hardened-portfolio	research-ledger	pulled: dqi d601314d (T=318874), invsqrt f926b359 (fails private-2/3), chem e6984b4a 244110304.13 (42 units worse than v208 chem 6ab007ac); despite 'salt-hardened' title no robust new component
+2026-12-19 02:10:35	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-6437	research-ledger	33.643x one-norm kink fork of the measured gauge-refit family (fragile f926b359 invsqrt + 480869d9/d601314d DQI family); no new robust component
+2026-12-19 02:10:35	goodpjw2008/qcc-past-the-one-norm-kink-lb-33-6436	research-ledger	same one-norm kink fork at 33.6436; family closed by v208 8-salt receipt
+2026-12-19 02:10:35	kalidenaiarys/vqcc-33-64318-lb-seven-controls-dfthc-refit	research-ledger	33.64318 seven-controls + DFTHC refit = the kozykappa gauge-refit family measured in H-V208 (KILLED by 5/8 salt errors); no robust component
+2026-12-19 02:10:36	dionysuscamus/qcc-33-64317-clean-recombination	research-ledger	33.64317 fork of the clean-recombination family (dqi 52c16613/invsqrt f926b359); H-V209 receipt pending
+2026-12-19 02:10:36	dionysuscamus/qcc-33-64304-clean-recombination	research-ledger	33.64304 lineage measured: dqi d601314d T=318874, invsqrt 6b16f16c fragile family, chem 2b75c0d2 244110468.48 (+206 vs v208); no adoption
+2026-12-19 02:10:36	avazaku/matched-decoder-costs-with-gauge-prox-chemistry	adopted-knowledge	mechanism write-up on matched decoder costs + gauge-prox chemistry; constituent legs measured in H-V208/H-V209
+2026-12-19 02:10:36	areebbb/qai-beyond-the-quantum-frontier-33-64356	research-ledger	33.64356 claim in the same 33.643x family; no new robust component
+2026-12-19 03:21:53	youichwada/vqcc-33-64372-two-window-dqi-coset-dfthc	adopted-knowledge	tree pulled: dqi 52c16613 (KILLED 6/8 salts), invsqrt f926b359 (fragile), chem 139c43aa 244110082.82 PASS default+3 salts — ADOPTED into v210 with banked robust legs; submitted ref 60091161
+2026-12-19 03:21:53	yummyummy/vqcc-33-64318-cosmorin-reproduction	research-ledger	33.64318 reproduction of the closed fragile gauge-refit family; no robust component
+2026-12-19 03:21:53	techtech69/vqcc-chem-ckpt3	research-ledger	kernel output produced no tree/submission.zip; no measurable chem component
+2026-12-19 03:21:53	varianceofx/vqcc-seven-controls-quadratic-filter	research-ledger	seven-controls quadratic-filter write-up; sibling of the measured projected-decoder family (T=318905), all such DQI legs killed by 8-salt receipts
+2026-12-19 03:21:53	varianceofx/vqcc-projected-decoder-control	research-ledger	measured LIT_CACHE row 140: output dqi e24f98be static T=318905 instr=132047304; expected-cost claims do not shrink the compiled stream; family closed by 8-salt receipts (480869d9 5/8, 52c16613 6/8 errors)
+2026-12-19 03:21:53	varianceofx/vqcc-eight-control-inverse-shift	research-ledger	eight-control lineage ancestor; measured descendants all fragile at private salts
+2026-12-19 03:21:53	robertwalkup/vqcc-33-62172-adopt-channel-gauge-refit	research-ledger	public claim 33.62172 far below banked 33.63869; no component
+2026-12-19 03:21:53	rdaccel/qcc-33-63239-reproduction-areebbb	research-ledger	33.63239 reproduction below banked; no component
+2026-12-19 03:21:53	rdaccel/qcc-33-63239-bundle-areebbb	research-ledger	33.63239 bundle below banked; no component
+2026-12-19 03:21:53	rdaccel/qcc-33-62699-reproduction-areebbb	research-ledger	33.62699 reproduction below banked; no component
+2026-12-19 03:55:24	rdaccel/qcc-33-62699-bundle-areebbb	research-ledger	33.62699 bundle below banked 33.63870; same areebbb lineage already measured/closed
+2026-12-19 03:55:24	rdaccel/qcc-33-62524-reproduction-ozertuu	research-ledger	33.62524 reproduction far below banked; older frontier, no component
+2026-12-19 03:55:24	ranjeet258/gquantum-ai	research-ledger	generic QCC notebook, no claimed score above banked, no tree
+2026-12-19 03:55:24	ranjeet258/google-quantum-ai	research-ledger	generic QCC notebook, no tree
+2026-12-19 03:55:24	primeccsoc/quantum-circuit-optimizer-v2	research-ledger	optimizer v2 write-up, no new verifier-backed component
+2026-12-19 03:55:24	practricia/qcc-v6-public-frontier-33-63509	research-ledger	public frontier v6 at 33.63509 below banked; no component
+2026-12-19 03:55:24	ozertuu/gqai-33-64318-apex-margin	research-ledger	apex-margin analysis of the closed 33.64318 fragile family (8-salt receipts: 5/8 and 6/8 errors); no robust component
+2026-12-19 03:55:25	ozertuu/google-quantum-ai-vqcc-33-63565-sota-apex	research-ledger	33.63565 claim below banked; older apex lineage
+2026-12-19 03:55:25	ozertuu/google-quantum-ai-vqcc-33-63509-sota-apex	research-ledger	33.63509 claim below banked
+2026-12-19 03:55:25	ozertuu/google-quantum-ai-vqcc-33-63386-sota-apex	research-ledger	33.63386 claim below banked
+2026-12-19 04:34:51	areebbb/qai-hidden-costs-of-quantum-circuits-33-64372	adopted-knowledge	chem refit C0 244110067.180708 -> C1 244110066.772971; table 8c1b3464 PASS default+3 salts -> ADOPTED into v211 (ref 60093332) with banked robust legs; their DQI/invsqrt remain the killed fragile family
+2026-12-19 04:34:51	mzishran/google-quantum-ai-verified-loader-refit	research-ledger	output tree: dqi 3792b58e T=318856 (family fragile by two 8-salt receipts), chem 0dcd8740 244110076.89 (+10 vs our 8c1b3464), invsqrt f926b359 fragile; no component
+2026-12-19 04:34:51	mzishran/google-quantum-ai-public-input-chemistry-refit	research-ledger	same output tree as loader-refit (3792b58e+f926b359+0dcd8740); measured, no better component
+2026-12-19 04:34:51	mzishran/google-quantum-ai-inverse-triangle-fusion	research-ledger	kernel output has no submission.zip; no measurable component
+2026-12-19 04:34:51	nehathakuro/vqcc-b63-maxcos-kit	research-ledger	kit remains unpullable across wakes (kernels.get denied); title-level triage only, no tree
+2026-12-19 04:34:51	ozertuu/google-quantum-ai-vqcc-33-63341-sota-apex	research-ledger	33.63341 claim below banked 33.63870; older apex lineage
+2026-12-19 04:34:51	ozertuu/google-quantum-ai-vqcc-33-63329-sota-apex	research-ledger	33.63329 claim below banked; no component
+2026-12-19 04:34:51	ozertuu/google-quantum-ai-vqcc-33-63287-sota-apex	research-ledger	33.63287 claim below banked; no component
+2026-12-19 04:34:51	ozertuu/google-quantum-ai-vqcc-33-63240-sota-apex	research-ledger	33.63240 claim below banked; no component
+2026-12-19 04:34:52	ozertuu/google-quantum-ai-vqcc-33-63239-sota-apex	research-ledger	33.63239 claim below banked; no component
+2026-12-19 05:05:05	mzishran/google-quantum-ai-commuting-loader-fusion	research-ledger	output tree chem 0dcd8740 = 244110076.89 (+10 vs v211 8c1b3464), dqi 3792b58e fragile family; measured, no adoption
+2026-12-19 05:05:05	mzishran/google-quantum-ai-chemistry-loader-fusion	research-ledger	same output tree (3792b58e + f926b359 + 0dcd8740); measured, no better component
+2026-12-19 05:05:06	mzishran/google-quantum-ai-certified-toffoli-cancellation	research-ledger	same output tree; no new component beyond measured 0dcd8740
+2026-12-19 05:05:06	mzishran/google-quantum-ai-apex-chemistry-cost-search	research-ledger	same output tree; apex cost search yields chem +10 worse than banked v211
+2026-12-19 05:05:06	ozertuu/google-quantum-ai-vqcc-33-62700-sota-apex	research-ledger	33.62700 claim below banked 33.63871; older apex lineage
+2026-12-19 05:05:06	mos3santos/vqcc-33-64305-lb	research-ledger	33.64305 plateau claim from the draw-fragile DQI family (8-salt receipts: 5/8 and 6/8 errors); no robust component
+2026-12-19 05:05:06	mos3santos/quantum-ai-vqcc-33-625	research-ledger	33.625 claim far below banked
+2026-12-19 05:05:06	mos3santos/quantum-ai-vqcc-33-62524	research-ledger	33.62524 claim far below banked
+2026-12-19 05:05:06	moranzavdi/vqcc-33-63299-lb-copy	research-ledger	33.63299 copy below banked; no component
+2026-12-19 05:05:06	mizeroluckygall/quantum-circuits-friends-best-public-picks-fast	research-ledger	public picks write-up; constituents already measured, no new component
+2026-12-19 05:28:13	kutomiy/vqcc-dqi-choice-160-seeds-archive-4533e94b	research-ledger	output tree: dqi d601314d (killed by 8-salt receipt), invsqrt f926b359 (fragile), chem fdaee0ef 244110302.60 (+236 vs v211 8c1b3464); measured, no adoption
+2026-12-19 05:28:13	jelykadizon/from-2-08m-to-342k-cutting-invsqrt-6x	research-ledger	write-up compares a loose baseline 2.08M -> 342429 invsqrt cost (6.07x); no output tree or pinned component SHA below our 60094.022; no adoption
+2026-12-19 05:28:13	katsudonchan/road-to-259th-33-64372-quantum-verified-lab	research-ledger	33.64372 plateau path via the draw-fragile DQI family (8-salt receipts: 5/8 and 6/8 errors); no robust component
+2026-12-19 05:28:13	ayman0al0araishi/notebook3639cceb7f	research-ledger	generic notebook, no tree or claimed score
+2026-12-19 05:28:13	ozertuu/google-quantum-ai-vqcc-33-63386-sota-apex	research-ledger	33.63386 claim below banked 33.63871; older apex lineage
+2026-12-19 05:28:13	ozertuu/google-quantum-ai-vqcc-33-63341-sota-apex	research-ledger	33.63341 claim below banked
+2026-12-19 05:28:13	ozertuu/google-quantum-ai-vqcc-33-63329-sota-apex	research-ledger	33.63329 claim below banked
+2026-12-19 05:28:13	ozertuu/google-quantum-ai-vqcc-33-63287-sota-apex	research-ledger	33.63287 claim below banked
+2026-12-19 05:28:13	ozertuu/google-quantum-ai-vqcc-33-63240-sota-apex	research-ledger	33.63240 claim below banked
+2026-12-19 05:28:13	ozertuu/google-quantum-ai-vqcc-33-63239-sota-apex	research-ledger	33.63239 claim below banked
+2026-12-19 06:05:10	kozykappa/vqcc-33-64372-lb-deep-chemistry-refit	adopted-knowledge	full output tree re-pulled: chem 38fd6649 244110052.71268 PASS default+3 salts (14.06 units better than v211) -> ADOPTED into v212 ref 60096926; their DQI/invsqrt are the killed fragile family
+2026-12-19 06:05:10	mizeroluckygall/quantum-circuits-33-64372-two-window-dqi-fast	research-ledger	33.64372 plateau claim via the killed fragile DQI family; no output tree in chase pull
+2026-12-19 06:05:10	mizeroluckygall/quantum-circuits-33-633-apex-chemistry-search	research-ledger	33.633 claim below banked 33.63871; no new component
+2026-12-19 06:05:10	mizeroluckygall/quantum-circuits-33-63239-early-measure-dqi	research-ledger	33.63239 claim below banked; early-measure DQI lineage already measured and closed
+2026-12-19 06:05:10	mizeroluckygall/quantum-circuits-33-63202-cost-surface-fast	research-ledger	33.63202 claim below banked; cost-surface analysis
+2026-12-19 06:05:10	mizeroluckygall/quantum-circuits-33-6319-3-220-ccx-chem-loader	research-ledger	3,220-CCX loader is the known 6,440/2 loader half of chemistry T; loaders at cap, resynthesis closure confirmed by forum 769867 decomposition
+2026-12-19 06:05:10	mizeroluckygall/quantum-circuits-33-62524-guarded-dqi-uncompute	research-ledger	33.62524 guarded-uncompute lineage already measured/closed; below banked
+2026-12-19 06:05:10	mingkangyan/vqcc-seven-controls-with-one-norm-refit	research-ledger	seven-controls/one-norm refit = killed fragile family (8-salt receipts: 5/8 and 6/8 errors); no robust component
+2026-12-19 06:05:10	maoxin123/qcc-33-632-3-220-ccx-chemistry-loader	research-ledger	loader write-up below banked; loader resynthesis closed with numbers (forum 769867)
+2026-12-19 06:05:10	maoxin123/qcc-33-627-3-223-ccx-chemistry-loader	research-ledger	3,223-CCX loader write-up below banked; no adoption
+2026-12-19 06:05:10	manwithacat/better-living-through-chemistry	adopted-knowledge	chemistry explainer; no component beyond measured tables
+2026-12-19 06:29:09	kozykappa/vqcc-33-6437204459-lb-third-eigenvector-swap	research-ledger	output tree chem = 38fd6649 (already adopted in v212); dqi/invsqrt are the killed fragile family; no new component
+2026-12-19 06:29:09	cosmorin/how-to-hit-33-64372-cn-public-exact-lab-x-fable	research-ledger	33.64372 write-up of the draw-fragile plateau family (8-salt receipts: 5/8 and 6/8 errors); no robust component
+2026-12-19 06:29:09	cosmorin/33-64372-quantum-silver-public-verified-lab-x-neon	research-ledger	33.64372 explainer, same fragile family; no new component
+2026-12-19 06:29:09	cosmorin/33-64372-quantum-public-verified-lab-x-glm-5-4	research-ledger	33.64372 explainer, same fragile family; no new component
+2026-12-19 06:29:09	cosmorin/33-64372-quantum-chain-public-exact-lab-x-astra	research-ledger	33.64372 explainer, same fragile family; no new component
+2026-12-19 06:29:09	kozykappa/vqcc-quadratic-flag-parity-optimization	research-ledger	quadratic flag/parity write-up (earlier measured family: 0.5 expected Toffoli saved per remap, 1/16 threshold gain); no compiled component cheaper than banked after 8-salt screen
+2026-12-19 06:29:09	kozykappa/vqcc-dqi-21-bit-prefix-and-three-projected-chk	research-ledger	21-bit prefix / projected-check DQI variant in the fragile family; no robust component under two-receipt gate
+2026-12-19 06:29:09	kozykappa/vqcc-crossfit-v2-adaptive-dqi-l-bfgs	research-ledger	adaptive DQI/L-BFGS search write-up; no released verifier-backed component
+2026-12-19 06:29:09	lightningv08/33-63237-dqi-early-measurement-qubit-reuse	research-ledger	33.63237 claim below banked 33.63871; early-measure/qubit-reuse lineage already closed
+2026-12-19 06:29:09	kutomiy/vqcc-parent-dqi-apex-chemistry-archive	research-ledger	parent DQI + apex chemistry archive, below-banked lineage; no component beating v212 members

@@ -1638,3 +1638,87 @@ Our five Dec-17 submissions: 33.63869 x3 (v202/v203/v205), 33.63827 (v201),
 zero-failure; no fallbacks. The chemistry component program improved our hidden
 score by 33.6 cost units across two adoptions today with no display change —
 the right play for the private tie-break.
+
+### 2026-12-17 — v201 prediction vs actual (Dec-17 reset)
+Prediction (2026-12-16 06:1x): v201 scores **33.63825 ± 3e-5** (predicted_gm 33.63824721629; c9d357ce invsqrt).
+Actual: ref 59985985 = **33.63827** (Δ +2e-5, inside band) — **HIT**.
+Full Dec-17 reset results: 59985956 = 33.63869, 59985985 = 33.63827, 59986019 = 33.63532,
+59988759 = 33.63869, 60000382 = 33.63869. Banked best unchanged 33.63869 (v205, hidden-exact 33.63867116).
+
+### 2026-12-19 02:0x — H-V208 KILLED by the 8-salt moat receipt (fragile DQI)
+Prediction: v208 (480869d9 DQI, static T=318871, −62 vs 7bfa) projected GM 33.6408549 (+0.0022).
+Measured in-kernel at all 8 salts (qcc-moat-v208-dqi-receipt-480869d9-8-salts, COMPLETE):
+default PASS 304,980,703,516.56 (0/0), private-1 PASS 306,384,781,215.66 (**1 value error**),
+private-2 307,576,017,133.65 (**2 val**), private-3 304,984,382,230.67 (0/0),
+private-4 306,384,001,615.80 (**1 phase**), private-5 306,382,772,242.04 (**1 phase**),
+private-6 304,983,176,362.14 (0/0), private-7 308,650,444,066.33 (**3 val**).
+=> all_pass=False. The default-salt edge was a DRAW; private draws are up to 1.2% WORSE
+than banked 7bfa's 305,012,153,052.14. Gate receipt NOT built; tree NOT submitted.
+Cross-check: the family's invsqrt f926b359 also failed private-2/3 locally; both legs
+of the 33.64318 claim are fragile. Banked anchor 7bfa remains zero-failure at all salts.
+Pre-registration for v209 (52c16613, T=318855): PREDICT >=1 private-salt error (family
+pattern); only an 8/8 0/0 receipt would justify submission.
+
+### 2026-12-19 03:1x — H-V209 KILLED by 8-salt moat receipt (family closed)
+Prediction (pre-registered 2026-12-19 02:0x): "v209 (52c16613, T=318855) will show >=1
+private-salt error (family pattern)"; projected GM 33.64141758 IF salt-clean.
+Measured in-kernel (qcc-moat-v209-dqi-receipt-52c16613-8-salts, COMPLETE):
+default 304,972,132,671.95 (0/0), private-1 306,370,210,541.02 (**1 phase**),
+private-2 306,369,532,798.90 (**1 val**), private-3 308,635,229,404.14 (**2 val+1 ph**),
+private-4 306,372,476,819.04 (**1 ph**), private-5 306,370,834,097.85 (**1 val**),
+private-6 304,968,840,877.96 (0/0), private-7 306,370,862,468.45 (**1 val**).
+=> all_pass=False; PREDICTION HIT (6/8 salts have errors). No receipt built, no submission.
+Combined with H-V208 (480869d9 errors at 5/8 salts) and the fragile f926b359/6b16f16c
+invsqrt legs, the ENTIRE 33.643x gauge-refit/one-norm-kink/clean-recombination family is
+draw-fragile: static T gains (+62...+78 units) are paid back by private-salt errors that
+inflate the score to 306-308e9 vs banked 7bfa's 305.01e9 zero-failure anchor.
+
+### 2026-12-19 — v205 daily re-roll (no-silent-day submission) actual
+Submitted ref 60088675 (2026-12-19), scored **33.63869** — identical to banked best
+(v205 2026-12-17 ref 60000382). Salt-robust anchor reproduces exactly; no draw uplift
+this period. 4 slots remain Dec-19; no further submission until a new salt-clean lane
+is gated (all 33.643x candidates killed by 8-salt receipts).
+
+### 2026-12-19 — v210 prediction (pending board score)
+Prediction: v210 (banked 7bfa + 339c2325 + new salt-robust chem 139c43aa) scores
+**33.6386831 ± 2e-5** (hidden-exact gain +1.19e-5 over v205; all three legs salt-robust,
+so no DQI failure fallback expected). Submitted ref 60091161 (2026-12-19, gate zipsha
+2a7b51ca029871dc). Chemistry 139c43aa = 244,110,082.8176 at default + private-1/2/3.
+
+### 2026-12-19 — v210 prediction vs actual
+Prediction: **33.6386831 ± 2e-5** (banked 7bfa + 339c2325 + chem 139c43aa).
+Actual: ref 60091161 = **33.63870** (Δ +1.69e-5, inside band) — **HIT**. New banked best
+33.63870 (displayed); hidden-exact 33.6386831. 3 Dec-19 slots remain.
+
+### 2026-12-19 — v211 prediction (pending board score)
+Prediction: v211 (banked 7bfa + 339c2325 + chem 8c1b3464 at 244,110,066.77297) scores
+**33.63868384 ± 2e-5** (+7.4e-7 hidden-exact vs v210; all legs salt-robust). Submitted
+ref 60093332 (gate zipsha a68eccf8d0e8ca75). Note: displayed score likely remains
+33.63870 — the gain is below 5-decimal display resolution.
+
+### 2026-12-19 — v211 prediction vs actual (band refined)
+Prediction: 33.63868384 ± 2e-5. Actual: ref 60093332 = **33.63871**
+(Δ +2.62e-5 — marginal miss of the ±2e-5 band, within ±3e-5). New banked best 33.63871.
+Lesson: even zero-failure salt-robust DQI legs show ~2-3e-5 GM period-to-period variation
+(eps_plus estimate shifts R slightly); future salt-robust predictions use ±3e-5.
+
+### 2026-12-19 — v212 prediction (pending board score)
+Prediction: v212 (banked 7bfa + 339c2325 + chem 38fd6649 at 244,110,052.71268) scores
+**33.63868448 ± 3e-5** (+6.4e-7 hidden-exact vs v211; all legs salt-robust). Submitted
+ref 60096926 (gate zipsha d712f6c9aa96b92c). Displayed score likely 33.63871.
+
+### 2026-12-19 — v212 prediction vs actual
+Prediction: 33.63868448 ± 3e-5. Actual: ref 60096926 = **33.63871**
+(Δ +2.56e-5, inside the refined ±3e-5 band) — **HIT**. The +6.4e-7 hidden-exact
+chemistry gain is below the 5-decimal display, so the displayed banked best stays
+33.63871 (tied with v211). Hidden-exact best tree is v212 (chem 38fd6649).
+
+### 2026-12-19 — PRE-REGISTERED: Dream-RSI replay policy (harness change)
+Replay predicts V=**0.93330885** for order=source_first + stagnation=3 vs
+V=0.907514 for the old policy (+0.0258 replay units; 3 worlds x 5 rho values).
+Measured outcome to check in 24 h: scored-candidate yield per 100 worker calls
+over the next 24 h vs the prior 24 h baseline; and candidate mean cost trend in
+work/evo/results.tsv. Deployment order is unchanged (source_first), so any
+difference is attributable to the replay-level stop rule / policy machinery.
+If yield does not improve, the replay objective needs re-tuning (lambda, rho
+budget) — do NOT claim the paper's TB2.1 gain transfers automatically.

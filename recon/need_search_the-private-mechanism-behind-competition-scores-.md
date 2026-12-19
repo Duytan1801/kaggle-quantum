@@ -1,6 +1,6 @@
 # Model-driven search: the private mechanism behind competition scores above 34.16 on google-verifiable-quantum-circuit-compilation
 
-run 2026-12-17 10:24:30 (UTC) — `harness/need_search.py`
+run 2026-12-19 06:29:42 (UTC) — `harness/need_search.py`
 
 ## arXiv (fresh only)
 
@@ -29,6 +29,8 @@ run 2026-12-17 10:24:30 (UTC) — `harness/need_search.py`
 
 ### datasets (20)
 
+* `yentrinhthihai/k8s-evidencebench` (, 6540855 B, 2026-12-18T06:52:39.920000)
+  K8s-EvidenceBench
 * `origindatalab/odl-video-imu-capture-evaluation` (, 6585 B, 2026-12-15T09:28:54.390000)
   ODL Video + IMU Capture Evaluation
 * `openlandscape/obesity-and-lung-cancer-drug-pipeline-lists` (, 34608 B, 2026-12-12T18:32:07.013000)
@@ -67,20 +69,16 @@ run 2026-12-17 10:24:30 (UTC) — `harness/need_search.py`
   Differential-Privacy-Optimizer-Benchmark
 * `edmorrellgsk/semantic-kg` (, 1170003 B, 2025-05-14T11:51:31.670000)
   Semantic-KG
-* `mlippo/freedom-economic-index` (, 12723 B, 2024-06-01T17:34:34.653000)
-  Freedom Economic Index
-### kernels (6)
+### kernels (5)
 
-* `manwithacat/the-real-150k-was-the-friends-we-made` (manwithacat,  B, 2026-12-17T10:03:57.507000)
+* `manwithacat/the-real-150k-was-the-friends-we-made` (manwithacat,  B, 2026-12-19T06:13:56.657000)
   The Real $150K Was the Friends We Made
 * `manwithacat/dqi-salt-check-public-frontier` (manwithacat,  B, 2026-10-31T13:40:08.343000)
   DQI Salt Check: Public Frontier
+* `gatewood/33-63923-quantum-tie-band-robustness-public-lab` (gate wood,  B, 2026-12-17T18:17:25.013000)
+  33.63923 Quantum: Tie-Band Robustness Public Lab
 * `xiatian223/qcc-plateau-toolkit` (xiatian223,  B, 2026-10-27T08:53:16.440000)
   QCC Plateau Toolkit
-* `pablodiegoo/google-quantum-compilation-starter-notebook` (Pablo Diego Pereira,  B, 2026-12-15T17:07:40.347000)
-  Google Quantum Compilation Starter Notebook
-* `pablodiegoo/google-quantum-salt-survival-toffoli-audit` (Pablo Diego Pereira,  B, 2026-12-14T06:27:44.587000)
-  Google Quantum Salt Survival Toffoli Audit
-* `letusassume/verifiable-quantum-circuit-compilation-three-smal` (Syed Shahed,  B, 2026-11-27T06:40:00.760000)
-  Verifiable Quantum Circuit Compilation: three smal
+* `gatewood/quantum-frontier-tracking-same-day-ops-public-lab` (gate wood,  B, 2026-12-17T18:32:55.640000)
+  Quantum Frontier Tracking: Same-Day Ops Public Lab
 
